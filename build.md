@@ -1,1 +1,1 @@
-{schemaVersion:1,label:Analyze Build,message:Passing,color:green}
+{"schemaVersion":1,"label":"Analyze Build","message":"Passing","color":"Lime"}
