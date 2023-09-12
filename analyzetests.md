@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Ana Tests","message":"Failed","color":"orange"}
+{"schemaVersion":1,"label":"Ana Tests","message":"Failed","color":"red"}

@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Moris Build","message":"Passing","color":"Lime"}
+{"schemaVersion":1,"label":"Moris Build","message":"Failed","color":"red"}
