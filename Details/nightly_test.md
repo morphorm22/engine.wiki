@@ -119,7 +119,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libiconv: Executing phase: 'build'
 ==> libiconv: Executing phase: 'install'
 ==> libiconv: Successfully installed libiconv-1.17-swsd3q2aepihf2xy4fva7gynrmzpsqp7
-  Stage: 0.71s.  Autoreconf: 0.00s.  Configure: 21.55s.  Build: 7.69s.  Install: 1.25s.  Post-install: 0.06s.  Total: 31.31s
+  Stage: 1.15s.  Autoreconf: 0.00s.  Configure: 21.54s.  Build: 7.72s.  Install: 1.25s.  Post-install: 0.06s.  Total: 31.77s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libiconv-1.17-swsd3q2aepihf2xy4fva7gynrmzpsqp7
 ==> Installing libmd-1.0.4-dhl3qhv5gzuh5julr4ywnrcngnxyxonu [2/76]
 ==> No binary for libmd-1.0.4-dhl3qhv5gzuh5julr4ywnrcngnxyxonu found: installing from source
@@ -130,7 +130,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libmd: Executing phase: 'build'
 ==> libmd: Executing phase: 'install'
 ==> libmd: Successfully installed libmd-1.0.4-dhl3qhv5gzuh5julr4ywnrcngnxyxonu
-  Stage: 0.37s.  Autoreconf: 0.00s.  Configure: 6.54s.  Build: 0.71s.  Install: 0.32s.  Post-install: 0.05s.  Total: 8.03s
+  Stage: 0.57s.  Autoreconf: 0.00s.  Configure: 6.50s.  Build: 0.71s.  Install: 0.30s.  Post-install: 0.05s.  Total: 8.19s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libmd-1.0.4-dhl3qhv5gzuh5julr4ywnrcngnxyxonu
 ==> Installing pkgconf-1.9.5-7czcbkhw2dr6xyb5fqt6zwbrkxbdaacu [3/76]
 ==> No binary for pkgconf-1.9.5-7czcbkhw2dr6xyb5fqt6zwbrkxbdaacu found: installing from source
@@ -141,7 +141,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> pkgconf: Executing phase: 'build'
 ==> pkgconf: Executing phase: 'install'
 ==> pkgconf: Successfully installed pkgconf-1.9.5-7czcbkhw2dr6xyb5fqt6zwbrkxbdaacu
-  Stage: 0.74s.  Autoreconf: 0.00s.  Configure: 4.90s.  Build: 1.24s.  Install: 0.41s.  Post-install: 0.05s.  Total: 7.40s
+  Stage: 0.37s.  Autoreconf: 0.00s.  Configure: 4.96s.  Build: 1.19s.  Install: 0.40s.  Post-install: 0.05s.  Total: 7.03s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pkgconf-1.9.5-7czcbkhw2dr6xyb5fqt6zwbrkxbdaacu
 ==> Installing xz-5.4.1-nvezb3lt6iq7utqp6rsy4rmhqtq375rm [4/76]
 ==> No binary for xz-5.4.1-nvezb3lt6iq7utqp6rsy4rmhqtq375rm found: installing from source
@@ -152,7 +152,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> xz: Executing phase: 'build'
 ==> xz: Executing phase: 'install'
 ==> xz: Successfully installed xz-5.4.1-nvezb3lt6iq7utqp6rsy4rmhqtq375rm
-  Stage: 0.98s.  Autoreconf: 0.00s.  Configure: 12.59s.  Build: 3.61s.  Install: 2.32s.  Post-install: 0.07s.  Total: 19.62s
+  Stage: 0.74s.  Autoreconf: 0.00s.  Configure: 12.47s.  Build: 3.58s.  Install: 2.33s.  Post-install: 0.07s.  Total: 19.24s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/xz-5.4.1-nvezb3lt6iq7utqp6rsy4rmhqtq375rm
 ==> Installing zlib-ng-2.1.3-35jd4uciudyhqx3pw4tyqluabaobhndk [5/76]
 ==> No binary for zlib-ng-2.1.3-35jd4uciudyhqx3pw4tyqluabaobhndk found: installing from source
@@ -165,7 +165,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> zlib-ng: Executing phase: 'build'
 ==> zlib-ng: Executing phase: 'install'
 ==> zlib-ng: Successfully installed zlib-ng-2.1.3-35jd4uciudyhqx3pw4tyqluabaobhndk
-  Stage: 2.18s.  Autoreconf: 0.00s.  Configure: 4.81s.  Build: 1.05s.  Install: 0.12s.  Post-install: 0.04s.  Total: 8.26s
+  Stage: 2.17s.  Autoreconf: 0.00s.  Configure: 4.77s.  Build: 1.09s.  Install: 0.11s.  Post-install: 0.04s.  Total: 8.24s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/zlib-ng-2.1.3-35jd4uciudyhqx3pw4tyqluabaobhndk
 ==> Installing zstd-1.5.5-cd7ifz6svzv5zajvc7lyugvomp45tpip [6/76]
 ==> No binary for zstd-1.5.5-cd7ifz6svzv5zajvc7lyugvomp45tpip found: installing from source
@@ -175,7 +175,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> zstd: Executing phase: 'build'
 ==> zstd: Executing phase: 'install'
 ==> zstd: Successfully installed zstd-1.5.5-cd7ifz6svzv5zajvc7lyugvomp45tpip
-  Stage: 0.66s.  Edit: 0.00s.  Build: 0.00s.  Install: 13.47s.  Post-install: 0.05s.  Total: 14.22s
+  Stage: 0.43s.  Edit: 0.00s.  Build: 0.00s.  Install: 13.50s.  Post-install: 0.06s.  Total: 14.03s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/zstd-1.5.5-cd7ifz6svzv5zajvc7lyugvomp45tpip
 ==> Installing libffi-3.4.4-caartvn6463eriqtzbmkfxrykhcwr5i5 [7/76]
 ==> No binary for libffi-3.4.4-caartvn6463eriqtzbmkfxrykhcwr5i5 found: installing from source
@@ -186,7 +186,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libffi: Executing phase: 'build'
 ==> libffi: Executing phase: 'install'
 ==> libffi: Successfully installed libffi-3.4.4-caartvn6463eriqtzbmkfxrykhcwr5i5
-  Stage: 0.41s.  Autoreconf: 0.00s.  Configure: 8.88s.  Build: 1.24s.  Install: 0.46s.  Post-install: 0.04s.  Total: 11.09s
+  Stage: 0.48s.  Autoreconf: 0.00s.  Configure: 8.92s.  Build: 1.23s.  Install: 0.47s.  Post-install: 0.04s.  Total: 11.20s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libffi-3.4.4-caartvn6463eriqtzbmkfxrykhcwr5i5
 ==> Installing berkeley-db-18.1.40-mqd67zjpwsjjtz7qyfwlowympket53y7 [8/76]
 ==> No binary for berkeley-db-18.1.40-mqd67zjpwsjjtz7qyfwlowympket53y7 found: installing from source
@@ -199,7 +199,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> berkeley-db: Executing phase: 'build'
 ==> berkeley-db: Executing phase: 'install'
 ==> berkeley-db: Successfully installed berkeley-db-18.1.40-mqd67zjpwsjjtz7qyfwlowympket53y7
-  Stage: 1.40s.  Autoreconf: 0.00s.  Configure: 22.02s.  Build: 5.58s.  Install: 0.82s.  Post-install: 0.05s.  Total: 29.93s
+  Stage: 2.53s.  Autoreconf: 0.00s.  Configure: 22.03s.  Build: 5.57s.  Install: 0.84s.  Post-install: 0.06s.  Total: 31.08s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/berkeley-db-18.1.40-mqd67zjpwsjjtz7qyfwlowympket53y7
 ==> Installing ca-certificates-mozilla-2023-05-30-q3cafyyy5c53hkieisrjvdlcya4iufxh [9/76]
 ==> No binary for ca-certificates-mozilla-2023-05-30-q3cafyyy5c53hkieisrjvdlcya4iufxh found: installing from source
@@ -207,7 +207,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> No patches needed for ca-certificates-mozilla
 ==> ca-certificates-mozilla: Executing phase: 'install'
 ==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-q3cafyyy5c53hkieisrjvdlcya4iufxh
-  Stage: 0.22s.  Install: 0.00s.  Post-install: 0.04s.  Total: 0.28s
+  Stage: 0.52s.  Install: 0.00s.  Post-install: 0.04s.  Total: 0.58s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-q3cafyyy5c53hkieisrjvdlcya4iufxh
 ==> Installing gmake-4.4.1-cdhpup565vu2ryyvcujm7enpifcp7c4h [10/76]
 ==> No binary for gmake-4.4.1-cdhpup565vu2ryyvcujm7enpifcp7c4h found: installing from source
@@ -218,7 +218,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> gmake: Executing phase: 'build'
 ==> gmake: Executing phase: 'install'
 ==> gmake: Successfully installed gmake-4.4.1-cdhpup565vu2ryyvcujm7enpifcp7c4h
-  Stage: 0.97s.  Autoreconf: 0.00s.  Configure: 12.23s.  Build: 5.87s.  Install: 0.00s.  Post-install: 0.06s.  Total: 19.19s
+  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 12.33s.  Build: 5.85s.  Install: 0.00s.  Post-install: 0.04s.  Total: 18.73s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gmake-4.4.1-cdhpup565vu2ryyvcujm7enpifcp7c4h
 ==> Installing libsigsegv-2.14-pdskeaabsyk47fmsopqwtb5eolxi6xcr [11/76]
 ==> No binary for libsigsegv-2.14-pdskeaabsyk47fmsopqwtb5eolxi6xcr found: installing from source
@@ -229,7 +229,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libsigsegv: Executing phase: 'build'
 ==> libsigsegv: Executing phase: 'install'
 ==> libsigsegv: Successfully installed libsigsegv-2.14-pdskeaabsyk47fmsopqwtb5eolxi6xcr
-  Stage: 0.57s.  Autoreconf: 0.00s.  Configure: 7.38s.  Build: 2.60s.  Install: 0.20s.  Post-install: 0.04s.  Total: 10.85s
+  Stage: 0.26s.  Autoreconf: 0.00s.  Configure: 7.43s.  Build: 2.66s.  Install: 0.21s.  Post-install: 0.04s.  Total: 10.66s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libsigsegv-2.14-pdskeaabsyk47fmsopqwtb5eolxi6xcr
 ==> Installing util-macros-1.19.3-jeovqwc5pgeq3sqvdorhq4nsmyzlko4z [12/76]
 ==> No binary for util-macros-1.19.3-jeovqwc5pgeq3sqvdorhq4nsmyzlko4z found: installing from source
@@ -240,7 +240,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> util-macros: Executing phase: 'build'
 ==> util-macros: Executing phase: 'install'
 ==> util-macros: Successfully installed util-macros-1.19.3-jeovqwc5pgeq3sqvdorhq4nsmyzlko4z
-  Stage: 0.34s.  Autoreconf: 0.00s.  Configure: 1.54s.  Build: 0.01s.  Install: 0.03s.  Post-install: 0.04s.  Total: 2.01s
+  Stage: 0.54s.  Autoreconf: 0.00s.  Configure: 1.54s.  Build: 0.01s.  Install: 0.03s.  Post-install: 0.04s.  Total: 2.22s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/util-macros-1.19.3-jeovqwc5pgeq3sqvdorhq4nsmyzlko4z
 ==> Installing findutils-4.9.0-mu43v6e5jnkluk7lbetzjmopztqwhkqe [13/76]
 ==> No binary for findutils-4.9.0-mu43v6e5jnkluk7lbetzjmopztqwhkqe found: installing from source
@@ -251,7 +251,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> findutils: Executing phase: 'build'
 ==> findutils: Executing phase: 'install'
 ==> findutils: Successfully installed findutils-4.9.0-mu43v6e5jnkluk7lbetzjmopztqwhkqe
-  Stage: 0.83s.  Autoreconf: 0.00s.  Configure: 59.44s.  Build: 3.22s.  Install: 1.88s.  Post-install: 0.06s.  Total: 1m 5.49s
+  Stage: 0.53s.  Autoreconf: 0.00s.  Configure: 59.44s.  Build: 3.40s.  Install: 1.89s.  Post-install: 0.06s.  Total: 1m 5.37s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/findutils-4.9.0-mu43v6e5jnkluk7lbetzjmopztqwhkqe
 ==> Installing boost-1.83.0-uik6nedmhjxti5djtdqqhz6yxqgpdtdb [14/76]
 ==> No binary for boost-1.83.0-uik6nedmhjxti5djtdqqhz6yxqgpdtdb found: installing from source
@@ -260,7 +260,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> Ran patch() for boost
 ==> boost: Executing phase: 'install'
 ==> boost: Successfully installed boost-1.83.0-uik6nedmhjxti5djtdqqhz6yxqgpdtdb
-  Stage: 22.30s.  Install: 1m 15.59s.  Post-install: 1.79s.  Total: 1m 39.71s
+  Stage: 30.58s.  Install: 1m 15.83s.  Post-install: 1.81s.  Total: 1m 48.26s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/boost-1.83.0-uik6nedmhjxti5djtdqqhz6yxqgpdtdb
 ==> Installing lz4-1.9.4-ccgq4hqwbh7lexpoeeum7z3od3jtctuj [15/76]
 ==> No binary for lz4-1.9.4-ccgq4hqwbh7lexpoeeum7z3od3jtctuj found: installing from source
@@ -270,7 +270,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> lz4: Executing phase: 'build'
 ==> lz4: Executing phase: 'install'
 ==> lz4: Successfully installed lz4-1.9.4-ccgq4hqwbh7lexpoeeum7z3od3jtctuj
-  Stage: 0.37s.  Edit: 0.00s.  Build: 1.39s.  Install: 0.14s.  Post-install: 0.06s.  Total: 2.00s
+  Stage: 0.57s.  Edit: 0.00s.  Build: 1.37s.  Install: 0.14s.  Post-install: 0.05s.  Total: 2.17s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/lz4-1.9.4-ccgq4hqwbh7lexpoeeum7z3od3jtctuj
 ==> Installing autoconf-archive-2023.02.20-7uu6qyckwsm7hxif2be4i2nowjzaycnk [16/76]
 ==> No binary for autoconf-archive-2023.02.20-7uu6qyckwsm7hxif2be4i2nowjzaycnk found: installing from source
@@ -281,7 +281,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> autoconf-archive: Executing phase: 'build'
 ==> autoconf-archive: Executing phase: 'install'
 ==> autoconf-archive: Successfully installed autoconf-archive-2023.02.20-7uu6qyckwsm7hxif2be4i2nowjzaycnk
-  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 1.56s.  Build: 0.04s.  Install: 0.22s.  Post-install: 0.12s.  Total: 2.42s
+  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 1.55s.  Build: 0.04s.  Install: 0.21s.  Post-install: 0.10s.  Total: 2.57s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/autoconf-archive-2023.02.20-7uu6qyckwsm7hxif2be4i2nowjzaycnk
 ==> Installing zlib-1.3-7bmcnipwi7rbjrfvo5vgxyh372jswc5l [17/76]
 ==> No binary for zlib-1.3-7bmcnipwi7rbjrfvo5vgxyh372jswc5l found: installing from source
@@ -291,7 +291,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> zlib: Executing phase: 'build'
 ==> zlib: Executing phase: 'install'
 ==> zlib: Successfully installed zlib-1.3-7bmcnipwi7rbjrfvo5vgxyh372jswc5l
-  Stage: 1.20s.  Edit: 0.70s.  Build: 0.49s.  Install: 0.12s.  Post-install: 0.03s.  Total: 2.59s
+  Stage: 1.18s.  Edit: 0.69s.  Build: 0.53s.  Install: 0.11s.  Post-install: 0.05s.  Total: 2.62s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/zlib-1.3-7bmcnipwi7rbjrfvo5vgxyh372jswc5l
 ==> Installing diffutils-3.9-y5d4sip34m5kqoucvtj4lm3xh2jwn5xy [18/76]
 ==> No binary for diffutils-3.9-y5d4sip34m5kqoucvtj4lm3xh2jwn5xy found: installing from source
@@ -302,7 +302,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> diffutils: Executing phase: 'build'
 ==> diffutils: Executing phase: 'install'
 ==> diffutils: Successfully installed diffutils-3.9-y5d4sip34m5kqoucvtj4lm3xh2jwn5xy
-  Stage: 0.71s.  Autoreconf: 0.00s.  Configure: 40.22s.  Build: 1.69s.  Install: 1.01s.  Post-install: 0.05s.  Total: 43.73s
+  Stage: 0.68s.  Autoreconf: 0.00s.  Configure: 39.97s.  Build: 1.66s.  Install: 0.97s.  Post-install: 0.05s.  Total: 43.40s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/diffutils-3.9-y5d4sip34m5kqoucvtj4lm3xh2jwn5xy
 ==> Installing libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x [19/76]
 ==> No binary for libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x found: installing from source
@@ -313,7 +313,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libbsd: Executing phase: 'build'
 ==> libbsd: Executing phase: 'install'
 ==> libbsd: Successfully installed libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x
-  Stage: 0.53s.  Autoreconf: 0.00s.  Configure: 9.86s.  Build: 1.22s.  Install: 0.53s.  Post-install: 0.07s.  Total: 12.27s
+  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 9.87s.  Build: 1.19s.  Install: 0.54s.  Post-install: 0.07s.  Total: 12.29s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x
 ==> Installing ncurses-6.4-iiudiiha4fveo4sfyudgdqoterkyfq6d [20/76]
 ==> No binary for ncurses-6.4-iiudiiha4fveo4sfyudgdqoterkyfq6d found: installing from source
@@ -324,7 +324,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> ncurses: Executing phase: 'build'
 ==> ncurses: Executing phase: 'install'
 ==> ncurses: Successfully installed ncurses-6.4-iiudiiha4fveo4sfyudgdqoterkyfq6d
-  Stage: 0.89s.  Autoreconf: 0.00s.  Configure: 38.54s.  Build: 14.00s.  Install: 6.02s.  Post-install: 0.33s.  Total: 59.83s
+  Stage: 0.54s.  Autoreconf: 0.00s.  Configure: 38.61s.  Build: 13.98s.  Install: 5.99s.  Post-install: 0.32s.  Total: 59.50s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/ncurses-6.4-iiudiiha4fveo4sfyudgdqoterkyfq6d
 ==> Installing util-linux-uuid-2.38.1-msguezdu4fmia4b7k6nko2l3gtxwg7wk [21/76]
 ==> No binary for util-linux-uuid-2.38.1-msguezdu4fmia4b7k6nko2l3gtxwg7wk found: installing from source
@@ -335,7 +335,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> util-linux-uuid: Executing phase: 'build'
 ==> util-linux-uuid: Executing phase: 'install'
 ==> util-linux-uuid: Successfully installed util-linux-uuid-2.38.1-msguezdu4fmia4b7k6nko2l3gtxwg7wk
-  Stage: 0.85s.  Autoreconf: 0.00s.  Configure: 26.75s.  Build: 0.83s.  Install: 0.66s.  Post-install: 0.07s.  Total: 29.24s
+  Stage: 0.95s.  Autoreconf: 0.00s.  Configure: 26.85s.  Build: 0.83s.  Install: 0.66s.  Post-install: 0.06s.  Total: 29.40s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/util-linux-uuid-2.38.1-msguezdu4fmia4b7k6nko2l3gtxwg7wk
 ==> Installing nghttp2-1.52.0-hcq6m7vnbo7jz7ld2ggg6sehe373xey2 [22/76]
 ==> No binary for nghttp2-1.52.0-hcq6m7vnbo7jz7ld2ggg6sehe373xey2 found: installing from source
@@ -346,7 +346,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> nghttp2: Executing phase: 'build'
 ==> nghttp2: Executing phase: 'install'
 ==> nghttp2: Successfully installed nghttp2-1.52.0-hcq6m7vnbo7jz7ld2ggg6sehe373xey2
-  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 14.86s.  Build: 2.78s.  Install: 0.50s.  Post-install: 0.04s.  Total: 18.65s
+  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 14.94s.  Build: 2.68s.  Install: 0.51s.  Post-install: 0.06s.  Total: 18.75s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/nghttp2-1.52.0-hcq6m7vnbo7jz7ld2ggg6sehe373xey2
 ==> Installing libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap [23/76]
 ==> No binary for libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap found: installing from source
@@ -361,7 +361,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libxml2: Executing phase: 'build'
 ==> libxml2: Executing phase: 'install'
 ==> libxml2: Successfully installed libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap
-  Stage: 1.42s.  Autoreconf: 0.00s.  Configure: 9.15s.  Build: 5.23s.  Install: 0.53s.  Post-install: 0.07s.  Total: 16.47s
+  Stage: 1.19s.  Autoreconf: 0.00s.  Configure: 9.11s.  Build: 5.16s.  Install: 0.56s.  Post-install: 0.06s.  Total: 16.14s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap
 ==> Installing pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl [24/76]
 ==> No binary for pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl found: installing from source
@@ -371,17 +371,9 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> pigz: Executing phase: 'build'
 ==> pigz: Executing phase: 'install'
 ==> pigz: Successfully installed pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl
-  Stage: 0.34s.  Edit: 0.00s.  Build: 1.24s.  Install: 0.00s.  Post-install: 0.04s.  Total: 1.67s
+  Stage: 0.23s.  Edit: 0.00s.  Build: 1.20s.  Install: 0.00s.  Post-install: 0.06s.  Total: 1.54s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl
-==> Installing bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x [25/76]
-==> No binary for bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
-==> Ran patch() for bzip2
-==> bzip2: Executing phase: 'install'
-==> bzip2: Successfully installed bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x
-  Stage: 0.52s.  Install: 1.94s.  Post-install: 0.04s.  Total: 2.53s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x
-==> Installing m4-1.4.19-7q5aybq63whmmuvt7a2uvmq6uqvbcgfw [26/76]
+==> Installing m4-1.4.19-7q5aybq63whmmuvt7a2uvmq6uqvbcgfw [25/76]
 ==> No binary for m4-1.4.19-7q5aybq63whmmuvt7a2uvmq6uqvbcgfw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
@@ -392,8 +384,16 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> m4: Executing phase: 'build'
 ==> m4: Executing phase: 'install'
 ==> m4: Successfully installed m4-1.4.19-7q5aybq63whmmuvt7a2uvmq6uqvbcgfw
-  Stage: 1.10s.  Autoreconf: 0.00s.  Configure: 51.11s.  Build: 3.45s.  Install: 0.90s.  Post-install: 0.04s.  Total: 56.66s
+  Stage: 0.49s.  Autoreconf: 0.00s.  Configure: 51.25s.  Build: 3.48s.  Install: 0.92s.  Post-install: 0.04s.  Total: 56.24s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/m4-1.4.19-7q5aybq63whmmuvt7a2uvmq6uqvbcgfw
+==> Installing bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x [26/76]
+==> No binary for bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
+==> Ran patch() for bzip2
+==> bzip2: Executing phase: 'install'
+==> bzip2: Successfully installed bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x
+  Stage: 0.55s.  Install: 1.97s.  Post-install: 0.05s.  Total: 2.61s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-f56cpc6kndpplvxvsmkzqngdbiyzpq3x
 ==> Installing expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen [27/76]
 ==> No binary for expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/6f/6f0e6e01f7b30025fa05c85fdad1e5d0ec7fd35d9f61b22f34998de11969ff67.tar.bz2
@@ -403,9 +403,20 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> expat: Executing phase: 'build'
 ==> expat: Executing phase: 'install'
 ==> expat: Successfully installed expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen
-  Stage: 0.37s.  Autoreconf: 0.00s.  Configure: 8.65s.  Build: 4.81s.  Install: 0.50s.  Post-install: 0.06s.  Total: 14.45s
+  Stage: 0.48s.  Autoreconf: 0.00s.  Configure: 8.75s.  Build: 4.81s.  Install: 0.50s.  Post-install: 0.04s.  Total: 14.64s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen
-==> Installing readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw [28/76]
+==> Installing libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk [28/76]
+==> No binary for libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/22/2283f741d2aab935c8c52c04b57bf952d02c2c02e651172f8ac811f77b1fc77a.tar.gz
+==> No patches needed for libedit
+==> libedit: Executing phase: 'autoreconf'
+==> libedit: Executing phase: 'configure'
+==> libedit: Executing phase: 'build'
+==> libedit: Executing phase: 'install'
+==> libedit: Successfully installed libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
+  Stage: 0.54s.  Autoreconf: 0.00s.  Configure: 10.66s.  Build: 1.90s.  Install: 0.35s.  Post-install: 0.04s.  Total: 13.56s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
+==> Installing readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw [29/76]
 ==> No binary for readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
@@ -415,31 +426,9 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> readline: Executing phase: 'build'
 ==> readline: Executing phase: 'install'
 ==> readline: Successfully installed readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw
-  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 9.73s.  Build: 1.19s.  Install: 0.15s.  Post-install: 0.07s.  Total: 12.07s
+  Stage: 0.69s.  Autoreconf: 0.00s.  Configure: 9.83s.  Build: 1.20s.  Install: 0.15s.  Post-install: 0.05s.  Total: 11.99s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw
-==> Installing libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk [29/76]
-==> No binary for libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/22/2283f741d2aab935c8c52c04b57bf952d02c2c02e651172f8ac811f77b1fc77a.tar.gz
-==> No patches needed for libedit
-==> libedit: Executing phase: 'autoreconf'
-==> libedit: Executing phase: 'configure'
-==> libedit: Executing phase: 'build'
-==> libedit: Executing phase: 'install'
-==> libedit: Successfully installed libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
-  Stage: 0.38s.  Autoreconf: 0.00s.  Configure: 10.66s.  Build: 1.94s.  Install: 0.32s.  Post-install: 0.04s.  Total: 13.42s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
-==> Installing tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq [30/76]
-==> No binary for tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
-==> No patches needed for tar
-==> tar: Executing phase: 'autoreconf'
-==> tar: Executing phase: 'configure'
-==> tar: Executing phase: 'build'
-==> tar: Executing phase: 'install'
-==> tar: Successfully installed tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
-  Stage: 0.57s.  Autoreconf: 0.00s.  Configure: 47.83s.  Build: 3.79s.  Install: 0.93s.  Post-install: 0.06s.  Total: 53.27s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
-==> Installing libtool-2.4.7-znrwqylmrv5ws3uxwbxp6dhf4byzvdjf [31/76]
+==> Installing libtool-2.4.7-znrwqylmrv5ws3uxwbxp6dhf4byzvdjf [30/76]
 ==> No binary for libtool-2.4.7-znrwqylmrv5ws3uxwbxp6dhf4byzvdjf found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
 ==> Ran patch() for libtool
@@ -448,8 +437,19 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libtool: Executing phase: 'build'
 ==> libtool: Executing phase: 'install'
 ==> libtool: Successfully installed libtool-2.4.7-znrwqylmrv5ws3uxwbxp6dhf4byzvdjf
-  Stage: 0.45s.  Autoreconf: 0.00s.  Configure: 11.57s.  Build: 1.48s.  Install: 0.82s.  Post-install: 0.05s.  Total: 14.43s
+  Stage: 0.63s.  Autoreconf: 0.00s.  Configure: 11.61s.  Build: 1.43s.  Install: 0.82s.  Post-install: 0.06s.  Total: 14.63s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libtool-2.4.7-znrwqylmrv5ws3uxwbxp6dhf4byzvdjf
+==> Installing tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq [31/76]
+==> No binary for tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
+==> No patches needed for tar
+==> tar: Executing phase: 'autoreconf'
+==> tar: Executing phase: 'configure'
+==> tar: Executing phase: 'build'
+==> tar: Executing phase: 'install'
+==> tar: Successfully installed tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
+  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 47.80s.  Build: 3.73s.  Install: 0.89s.  Post-install: 0.05s.  Total: 53.02s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
 ==> Installing sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct [32/76]
 ==> No binary for sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/7a/7abcfd161c6e2742ca5c6c0895d1f853c940f203304a0b49da4e1eca5d088ca6.tar.gz
@@ -459,7 +459,7 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> sqlite: Executing phase: 'build'
 ==> sqlite: Executing phase: 'install'
 ==> sqlite: Successfully installed sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct
-  Stage: 0.72s.  Autoreconf: 0.00s.  Configure: 6.40s.  Build: 1m 0.30s.  Install: 0.30s.  Post-install: 0.08s.  Total: 1m 7.87s
+  Stage: 0.82s.  Autoreconf: 0.00s.  Configure: 6.46s.  Build: 1m 0.31s.  Install: 0.30s.  Post-install: 0.06s.  Total: 1m 8.04s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct
 ==> Installing gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb [33/76]
 ==> No binary for gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb found: installing from source
@@ -470,20 +470,9 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> gdbm: Executing phase: 'build'
 ==> gdbm: Executing phase: 'install'
 ==> gdbm: Successfully installed gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
-  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 8.38s.  Build: 2.12s.  Install: 1.03s.  Post-install: 0.05s.  Total: 12.09s
+  Stage: 0.63s.  Autoreconf: 0.00s.  Configure: 8.48s.  Build: 2.11s.  Install: 1.04s.  Post-install: 0.06s.  Total: 12.39s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
-==> Installing gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl [34/76]
-==> No binary for gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/50/50dbc8f39797950aa2c98e939947c527e5ac9ebd2c1b99dd7b06ba33a6767ae6.tar.xz
-==> No patches needed for gettext
-==> gettext: Executing phase: 'autoreconf'
-==> gettext: Executing phase: 'configure'
-==> gettext: Executing phase: 'build'
-==> gettext: Executing phase: 'install'
-==> gettext: Successfully installed gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
-  Stage: 1.07s.  Autoreconf: 0.00s.  Configure: 2m 11.75s.  Build: 1m 41.59s.  Install: 26.25s.  Post-install: 0.28s.  Total: 4m 21.02s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
-==> Installing libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3 [35/76]
+==> Installing libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3 [34/76]
 ==> No binary for libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
 ==> No patches needed for libpciaccess
@@ -492,8 +481,19 @@ Branch 'morp_full_lib' set up to track remote branch 'morp_full_lib' from 'origi
 ==> libpciaccess: Executing phase: 'build'
 ==> libpciaccess: Executing phase: 'install'
 ==> libpciaccess: Successfully installed libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3
-  Stage: 0.57s.  Autoreconf: 0.00s.  Configure: 7.80s.  Build: 1.11s.  Install: 0.33s.  Post-install: 0.03s.  Total: 9.93s
+  Stage: 0.26s.  Autoreconf: 0.00s.  Configure: 7.75s.  Build: 1.16s.  Install: 0.33s.  Post-install: 0.03s.  Total: 9.61s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3
+==> Installing gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl [35/76]
+==> No binary for gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/50/50dbc8f39797950aa2c98e939947c527e5ac9ebd2c1b99dd7b06ba33a6767ae6.tar.xz
+==> No patches needed for gettext
+==> gettext: Executing phase: 'autoreconf'
+==> gettext: Executing phase: 'configure'
+==> gettext: Executing phase: 'build'
+==> gettext: Executing phase: 'install'
+==> gettext: Successfully installed gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
+  Stage: 1.27s.  Autoreconf: 0.00s.  Configure: 2m 11.25s.  Build: 1m 41.63s.  Install: 26.29s.  Post-install: 0.28s.  Total: 4m 20.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
 ==> Installing perl-5.38.0-obi2txormv3shbutdiam4svxjwoekxml [36/76]
 ==> No binary for perl-5.38.0-obi2txormv3shbutdiam4svxjwoekxml found: installing from source
 File cpan/Compress-Raw-Zlib/Makefile.PL is read-only; trying to patch anyway
@@ -509,7 +509,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> perl: Executing phase: 'build'
 ==> perl: Executing phase: 'install'
 ==> perl: Successfully installed perl-5.38.0-obi2txormv3shbutdiam4svxjwoekxml
-  Stage: 1.52s.  Configure: 1m 13.11s.  Build: 25.22s.  Install: 15.38s.  Post-install: 0.39s.  Total: 1m 55.69s
+  Stage: 2.55s.  Configure: 1m 12.70s.  Build: 25.47s.  Install: 15.49s.  Post-install: 0.38s.  Total: 1m 56.65s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/perl-5.38.0-obi2txormv3shbutdiam4svxjwoekxml
 ==> Installing hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx [37/76]
 ==> No binary for hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx found: installing from source
@@ -520,20 +520,9 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> hwloc: Executing phase: 'build'
 ==> hwloc: Executing phase: 'install'
 ==> hwloc: Successfully installed hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 22.45s.  Build: 6.10s.  Install: 1.41s.  Post-install: 0.10s.  Total: 30.82s
+  Stage: 1.20s.  Autoreconf: 0.00s.  Configure: 22.67s.  Build: 6.08s.  Install: 1.41s.  Post-install: 0.10s.  Total: 31.54s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx
-==> Installing texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh [38/76]
-==> No binary for texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3c/3cc5706fb086b895e1dc2b407aade9f95a3a233ff856273e2b659b089f117683.tar.gz
-==> No patches needed for texinfo
-==> texinfo: Executing phase: 'autoreconf'
-==> texinfo: Executing phase: 'configure'
-==> texinfo: Executing phase: 'build'
-==> texinfo: Executing phase: 'install'
-==> texinfo: Successfully installed texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh
-  Stage: 0.94s.  Autoreconf: 0.00s.  Configure: 35.30s.  Build: 3.70s.  Install: 1.67s.  Post-install: 0.10s.  Total: 41.80s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh
-==> Installing bison-3.8.2-6pk5ocpffmu25nppg2ychp7tg3halof5 [39/76]
+==> Installing bison-3.8.2-6pk5ocpffmu25nppg2ychp7tg3halof5 [38/76]
 ==> No binary for bison-3.8.2-6pk5ocpffmu25nppg2ychp7tg3halof5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
 ==> No patches needed for bison
@@ -542,9 +531,9 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> bison: Executing phase: 'build'
 ==> bison: Executing phase: 'install'
 ==> bison: Successfully installed bison-3.8.2-6pk5ocpffmu25nppg2ychp7tg3halof5
-  Stage: 0.96s.  Autoreconf: 0.00s.  Configure: 42.29s.  Build: 1.98s.  Install: 1.69s.  Post-install: 0.07s.  Total: 47.10s
+  Stage: 0.85s.  Autoreconf: 0.00s.  Configure: 42.26s.  Build: 1.98s.  Install: 1.57s.  Post-install: 0.10s.  Total: 46.85s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/bison-3.8.2-6pk5ocpffmu25nppg2ychp7tg3halof5
-==> Installing autoconf-2.69-xvs3vg7pyymthrjeel2mdzsa5bwavhqw [40/76]
+==> Installing autoconf-2.69-xvs3vg7pyymthrjeel2mdzsa5bwavhqw [39/76]
 ==> No binary for autoconf-2.69-xvs3vg7pyymthrjeel2mdzsa5bwavhqw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/95/954bd69b391edc12d6a4a51a2dd1476543da5c6bbf05a95b59dc0dd6fd4c2969.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/77/7793209b33013dc0f81208718c68440c5aae80e7a1c4b8d336e382525af791a7
@@ -559,8 +548,19 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> autoconf: Executing phase: 'build'
 ==> autoconf: Executing phase: 'install'
 ==> autoconf: Successfully installed autoconf-2.69-xvs3vg7pyymthrjeel2mdzsa5bwavhqw
-  Stage: 1.80s.  Autoreconf: 0.00s.  Configure: 2.26s.  Build: 1.18s.  Install: 0.47s.  Post-install: 0.05s.  Total: 5.84s
+  Stage: 0.89s.  Autoreconf: 0.00s.  Configure: 2.24s.  Build: 1.20s.  Install: 0.47s.  Post-install: 0.05s.  Total: 4.94s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/autoconf-2.69-xvs3vg7pyymthrjeel2mdzsa5bwavhqw
+==> Installing texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh [40/76]
+==> No binary for texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3c/3cc5706fb086b895e1dc2b407aade9f95a3a233ff856273e2b659b089f117683.tar.gz
+==> No patches needed for texinfo
+==> texinfo: Executing phase: 'autoreconf'
+==> texinfo: Executing phase: 'configure'
+==> texinfo: Executing phase: 'build'
+==> texinfo: Executing phase: 'install'
+==> texinfo: Successfully installed texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh
+  Stage: 0.83s.  Autoreconf: 0.00s.  Configure: 35.28s.  Build: 3.74s.  Install: 1.66s.  Post-install: 0.10s.  Total: 41.71s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/texinfo-7.0.3-gax73wcmgz2petgbdpsaj3bj4kcjmnsh
 ==> Installing libxcrypt-4.4.35-urindx6wxuksyrsmxcnbtg2b45dkn7nc [41/76]
 ==> No binary for libxcrypt-4.4.35-urindx6wxuksyrsmxcnbtg2b45dkn7nc found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
@@ -570,7 +570,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> libxcrypt: Executing phase: 'build'
 ==> libxcrypt: Executing phase: 'install'
 ==> libxcrypt: Successfully installed libxcrypt-4.4.35-urindx6wxuksyrsmxcnbtg2b45dkn7nc
-  Stage: 0.63s.  Autoreconf: 0.00s.  Configure: 9.28s.  Build: 1.84s.  Install: 0.32s.  Post-install: 0.04s.  Total: 12.20s
+  Stage: 0.42s.  Autoreconf: 0.00s.  Configure: 9.29s.  Build: 1.79s.  Install: 0.34s.  Post-install: 0.05s.  Total: 11.99s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libxcrypt-4.4.35-urindx6wxuksyrsmxcnbtg2b45dkn7nc
 ==> Installing openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd [42/76]
 ==> No binary for openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd found: installing from source
@@ -578,7 +578,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> Ran patch() for openssl
 ==> openssl: Executing phase: 'install'
 ==> openssl: Successfully installed openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd
-  Stage: 1.68s.  Install: 29.35s.  Post-install: 0.08s.  Total: 31.15s
+  Stage: 1.70s.  Install: 29.26s.  Post-install: 0.10s.  Total: 31.12s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd
 ==> Installing automake-1.16.5-a2ucqae7t7fwdnlgpvhwprdbnueccufp [43/76]
 ==> No binary for automake-1.16.5-a2ucqae7t7fwdnlgpvhwprdbnueccufp found: installing from source
@@ -589,21 +589,19 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> automake: Executing phase: 'build'
 ==> automake: Executing phase: 'install'
 ==> automake: Successfully installed automake-1.16.5-a2ucqae7t7fwdnlgpvhwprdbnueccufp
-  Stage: 0.82s.  Autoreconf: 0.00s.  Configure: 3.30s.  Build: 0.44s.  Install: 0.29s.  Post-install: 0.05s.  Total: 5.00s
+  Stage: 0.78s.  Autoreconf: 0.00s.  Configure: 3.45s.  Build: 0.43s.  Install: 0.28s.  Post-install: 0.05s.  Total: 5.08s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/automake-1.16.5-a2ucqae7t7fwdnlgpvhwprdbnueccufp
-==> Installing python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn [44/76]
-==> No binary for python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/85/85c37a265e5c9dd9f75b35f954e31fbfc10383162417285e30ad25cc073a0d63.tgz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/tkinter-3.11.patch
-==> Ran patch() for python
-==> python: Executing phase: 'configure'
-==> python: Executing phase: 'build'
-==> python: Executing phase: 'install'
-==> python: Successfully installed python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
-  Stage: 1.27s.  Configure: 53.58s.  Build: 19.07s.  Install: 10.32s.  Post-install: 1.08s.  Total: 1m 25.43s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
+==> Installing libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp [44/76]
+==> No binary for libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
+==> Ran patch() for libevent
+==> libevent: Executing phase: 'autoreconf'
+==> libevent: Executing phase: 'configure'
+==> libevent: Executing phase: 'build'
+==> libevent: Executing phase: 'install'
+==> libevent: Successfully installed libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
+  Stage: 0.64s.  Autoreconf: 0.00s.  Configure: 18.84s.  Build: 3.51s.  Install: 0.60s.  Post-install: 0.05s.  Total: 23.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
 ==> Installing krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it [45/76]
 ==> No binary for krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/70/704aed49b19eb5a7178b34b2873620ec299db08752d6a8574f95d41879ab8851.tar.gz
@@ -613,7 +611,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> krb5: Executing phase: 'build'
 ==> krb5: Executing phase: 'install'
 ==> krb5: Successfully installed krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
-  Stage: 1.09s.  Autoreconf: 0.00s.  Configure: 27.80s.  Build: 17.30s.  Install: 2.28s.  Post-install: 0.07s.  Total: 48.65s
+  Stage: 0.59s.  Autoreconf: 0.00s.  Configure: 27.50s.  Build: 17.28s.  Install: 2.27s.  Post-install: 0.07s.  Total: 47.81s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
 ==> Installing curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7 [46/76]
 ==> No binary for curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7 found: installing from source
@@ -624,31 +622,22 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> curl: Executing phase: 'build'
 ==> curl: Executing phase: 'install'
 ==> curl: Successfully installed curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7
-  Stage: 0.86s.  Autoreconf: 0.00s.  Configure: 34.61s.  Build: 4.68s.  Install: 1.06s.  Post-install: 0.09s.  Total: 41.38s
+  Stage: 0.98s.  Autoreconf: 0.00s.  Configure: 34.59s.  Build: 4.69s.  Install: 1.02s.  Post-install: 0.09s.  Total: 41.47s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7
-==> Installing libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp [47/76]
-==> No binary for libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
-==> Ran patch() for libevent
-==> libevent: Executing phase: 'autoreconf'
-==> libevent: Executing phase: 'configure'
-==> libevent: Executing phase: 'build'
-==> libevent: Executing phase: 'install'
-==> libevent: Successfully installed libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
-  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 18.65s.  Build: 3.46s.  Install: 0.65s.  Post-install: 0.05s.  Total: 23.36s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
-==> Installing gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it [48/76]
-==> No binary for gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ea/eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c.tar.bz2
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/gmp/avoid-x18.diff
-==> gmp: Executing phase: 'autoreconf'
-==> gmp: Executing phase: 'configure'
-==> gmp: Executing phase: 'build'
-==> gmp: Executing phase: 'install'
-==> gmp: Successfully installed gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it
-  Stage: 1.15s.  Autoreconf: 6.28s.  Configure: 27.70s.  Build: 10.14s.  Install: 1.00s.  Post-install: 0.04s.  Total: 46.41s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it
-==> Installing numactl-2.0.14-xavs2n4zyo5as5g372tzhq4oi6zcaiei [49/76]
+==> Installing python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn [47/76]
+==> No binary for python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/85/85c37a265e5c9dd9f75b35f954e31fbfc10383162417285e30ad25cc073a0d63.tgz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/tkinter-3.11.patch
+==> Ran patch() for python
+==> python: Executing phase: 'configure'
+==> python: Executing phase: 'build'
+==> python: Executing phase: 'install'
+==> python: Successfully installed python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
+  Stage: 3.06s.  Configure: 53.48s.  Build: 19.30s.  Install: 10.14s.  Post-install: 1.06s.  Total: 1m 27.15s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
+==> Installing numactl-2.0.14-xavs2n4zyo5as5g372tzhq4oi6zcaiei [48/76]
 ==> No binary for numactl-2.0.14-xavs2n4zyo5as5g372tzhq4oi6zcaiei found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/1e/1ee27abd07ff6ba140aaf9bc6379b37825e54496e01d6f7343330cf1a4487035.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/numactl/numactl-2.0.14-symver.patch
@@ -659,19 +648,30 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> numactl: Executing phase: 'build'
 ==> numactl: Executing phase: 'install'
 ==> numactl: Successfully installed numactl-2.0.14-xavs2n4zyo5as5g372tzhq4oi6zcaiei
-  Stage: 0.37s.  Autoreconf: 4.68s.  Configure: 5.02s.  Build: 1.48s.  Install: 0.51s.  Post-install: 0.04s.  Total: 12.20s
+  Stage: 0.49s.  Autoreconf: 4.67s.  Configure: 4.97s.  Build: 1.49s.  Install: 0.52s.  Post-install: 0.04s.  Total: 12.28s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/numactl-2.0.14-xavs2n4zyo5as5g372tzhq4oi6zcaiei
-==> Installing amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb [50/76]
-==> No binary for amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb found: installing from source
-==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
-==> Fetching https://github.com/amd/blis/archive/4.1.tar.gz
-==> No patches needed for amdblis
-==> amdblis: Executing phase: 'edit'
-==> amdblis: Executing phase: 'build'
-==> amdblis: Executing phase: 'install'
-==> amdblis: Successfully installed amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
-  Stage: 2.39s.  Edit: 5.11s.  Build: 15.34s.  Install: 0.19s.  Post-install: 0.06s.  Total: 23.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
+==> Installing gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it [49/76]
+==> No binary for gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ea/eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c.tar.bz2
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/gmp/avoid-x18.diff
+==> gmp: Executing phase: 'autoreconf'
+==> gmp: Executing phase: 'configure'
+==> gmp: Executing phase: 'build'
+==> gmp: Executing phase: 'install'
+==> gmp: Successfully installed gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it
+  Stage: 0.82s.  Autoreconf: 6.21s.  Configure: 27.60s.  Build: 10.08s.  Install: 1.03s.  Post-install: 0.04s.  Total: 45.86s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gmp-6.2.1-fgt4hsscjunnbo2d4ajzpvl6rb5we6it
+==> Installing pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz [50/76]
+==> No binary for pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz found: installing from source
+==> Fetching https://github.com/pmix/pmix/releases/download/v5.0.1/pmix-5.0.1.tar.bz2
+==> No patches needed for pmix
+==> pmix: Executing phase: 'autoreconf'
+==> pmix: Executing phase: 'configure'
+==> pmix: Executing phase: 'build'
+==> pmix: Executing phase: 'install'
+==> pmix: Successfully installed pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
+  Stage: 2.56s.  Autoreconf: 0.00s.  Configure: 37.39s.  Build: 1m 2.47s.  Install: 6.74s.  Post-install: 0.10s.  Total: 1m 49.38s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
 ==> Installing openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu [51/76]
 ==> No binary for openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/e9/e9baba7701a76a51f3d85a62c383a3c9dcd97fa900b859bc7db114c1868af8a8.tar.gz
@@ -681,7 +681,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> openssh: Executing phase: 'build'
 ==> openssh: Executing phase: 'install'
 ==> openssh: Successfully installed openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu
-  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 54.88s.  Build: 3.07s.  Install: 0.61s.  Post-install: 0.05s.  Total: 59.35s
+  Stage: 0.65s.  Autoreconf: 0.00s.  Configure: 54.93s.  Build: 3.06s.  Install: 0.61s.  Post-install: 0.05s.  Total: 59.41s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu
 ==> Installing cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56 [52/76]
 ==> No binary for cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56 found: installing from source
@@ -691,19 +691,19 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> cmake: Executing phase: 'build'
 ==> cmake: Executing phase: 'install'
 ==> cmake: Successfully installed cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56
-  Stage: 1.03s.  Bootstrap: 1m 9.24s.  Build: 1m 3.22s.  Install: 1.57s.  Post-install: 0.39s.  Total: 2m 15.54s
+  Stage: 2.08s.  Bootstrap: 1m 9.22s.  Build: 1m 3.07s.  Install: 1.65s.  Post-install: 0.39s.  Total: 2m 16.49s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56
-==> Installing pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz [53/76]
-==> No binary for pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz found: installing from source
-==> Fetching https://github.com/pmix/pmix/releases/download/v5.0.1/pmix-5.0.1.tar.bz2
-==> No patches needed for pmix
-==> pmix: Executing phase: 'autoreconf'
-==> pmix: Executing phase: 'configure'
-==> pmix: Executing phase: 'build'
-==> pmix: Executing phase: 'install'
-==> pmix: Successfully installed pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
-  Stage: 2.73s.  Autoreconf: 0.00s.  Configure: 36.89s.  Build: 1m 2.45s.  Install: 6.87s.  Post-install: 0.10s.  Total: 1m 49.13s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
+==> Installing amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb [53/76]
+==> No binary for amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb found: installing from source
+==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
+==> Fetching https://github.com/amd/blis/archive/4.1.tar.gz
+==> No patches needed for amdblis
+==> amdblis: Executing phase: 'edit'
+==> amdblis: Executing phase: 'build'
+==> amdblis: Executing phase: 'install'
+==> amdblis: Successfully installed amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
+  Stage: 3.27s.  Edit: 5.19s.  Build: 15.21s.  Install: 0.17s.  Post-install: 0.05s.  Total: 24.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
 ==> Installing mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o [54/76]
 ==> No binary for mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/69/691db39178e36fc460c046591e4b0f2a52c8f2b3ee6d750cc2eab25f1eaa999d.tar.bz2
@@ -713,9 +713,20 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> mpfr: Executing phase: 'build'
 ==> mpfr: Executing phase: 'install'
 ==> mpfr: Successfully installed mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o
-  Stage: 0.81s.  Autoreconf: 9.93s.  Configure: 14.59s.  Build: 5.57s.  Install: 0.52s.  Post-install: 0.05s.  Total: 31.59s
+  Stage: 0.81s.  Autoreconf: 9.80s.  Configure: 14.55s.  Build: 5.54s.  Install: 0.58s.  Post-install: 0.05s.  Total: 31.44s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o
-==> Installing eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2 [55/76]
+==> Installing openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w [55/76]
+==> No binary for openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3d/3d81d04c54efb55d3871a465ffb098d8d72c1f48ff1cbaf2580eb058567c0a3b.tar.bz2
+==> No patches needed for openmpi
+==> openmpi: Executing phase: 'autoreconf'
+==> openmpi: Executing phase: 'configure'
+==> openmpi: Executing phase: 'build'
+==> openmpi: Executing phase: 'install'
+==> openmpi: Successfully installed openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
+  Stage: 3.35s.  Autoreconf: 0.01s.  Configure: 3m 32.19s.  Build: 3m 12.71s.  Install: 26.56s.  Post-install: 0.13s.  Total: 7m 15.18s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
+==> Installing eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2 [56/76]
 ==> No binary for eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/85/8586084f71f9bde545ee7fa6d00288b264a2b7ac3607b974e54d13e7162c1c72.tar.gz
 ==> No patches needed for eigen
@@ -723,30 +734,9 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> eigen: Executing phase: 'build'
 ==> eigen: Executing phase: 'install'
 ==> eigen: Successfully installed eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2
-  Stage: 0.55s.  Cmake: 9.22s.  Build: 0.18s.  Install: 0.39s.  Post-install: 0.10s.  Total: 10.52s
+  Stage: 0.58s.  Cmake: 9.28s.  Build: 0.16s.  Install: 0.36s.  Post-install: 0.10s.  Total: 10.58s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2
-==> Installing aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf [56/76]
-==> No binary for aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf found: installing from source
-==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
-==> Fetching https://github.com/amd/aocl-utils/archive/refs/tags/4.1.tar.gz
-==> No patches needed for aocl-utils
-==> aocl-utils: Executing phase: 'cmake'
-==> aocl-utils: Executing phase: 'build'
-==> aocl-utils: Executing phase: 'install'
-==> aocl-utils: Successfully installed aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf
-  Stage: 1.63s.  Cmake: 0.57s.  Build: 0.52s.  Install: 0.09s.  Post-install: 0.04s.  Total: 2.93s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf
-==> Installing netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo [57/76]
-==> No binary for netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/4b/4b9ba79bfd4921ca820e83979db76ab3363155709444a787979e81c22285ffa9.tar.gz
-==> Ran patch() for netlib-lapack
-==> netlib-lapack: Executing phase: 'cmake'
-==> netlib-lapack: Executing phase: 'build'
-==> netlib-lapack: Executing phase: 'install'
-==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
-  Stage: 0.75s.  Cmake: 7.19s.  Build: 32.02s.  Install: 0.95s.  Post-install: 0.06s.  Total: 41.06s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
-==> Installing snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a [58/76]
+==> Installing snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a [57/76]
 ==> No binary for snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/49/49d831bffcc5f3d01482340fe5af59852ca2fe76c3e05df0e67203ebbe0f1d90.tar.gz
 ==> No patches needed for snappy
@@ -754,9 +744,9 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> snappy: Executing phase: 'build'
 ==> snappy: Executing phase: 'install'
 ==> snappy: Successfully installed snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
-  Stage: 0.61s.  Cmake: 3.81s.  Build: 1.23s.  Install: 0.08s.  Post-install: 0.04s.  Total: 5.85s
+  Stage: 0.44s.  Cmake: 3.85s.  Build: 1.20s.  Install: 0.08s.  Post-install: 0.04s.  Total: 5.70s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
-==> Installing metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb [59/76]
+==> Installing metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb [58/76]
 ==> No binary for metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
@@ -767,19 +757,9 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> metis: Executing phase: 'build'
 ==> metis: Executing phase: 'install'
 ==> metis: Successfully installed metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb
-  Stage: 0.73s.  Cmake: 0.94s.  Build: 1.56s.  Install: 0.17s.  Post-install: 0.04s.  Total: 3.53s
+  Stage: 0.89s.  Cmake: 0.98s.  Build: 1.56s.  Install: 0.17s.  Post-install: 0.04s.  Total: 3.72s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb
-==> Installing superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo [60/76]
-==> No binary for superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3e464afa77335de200aeb739074a11e96d9bef6d0b519950cfa6684c4be1f350.tar.gz
-==> No patches needed for superlu
-==> superlu: Executing phase: 'cmake'
-==> superlu: Executing phase: 'build'
-==> superlu: Executing phase: 'install'
-==> superlu: Successfully installed superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
-  Stage: 0.77s.  Cmake: 1.17s.  Build: 1.44s.  Install: 0.19s.  Post-install: 0.07s.  Total: 3.78s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
-==> Installing libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7 [61/76]
+==> Installing libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7 [59/76]
 ==> No binary for libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
 ==> No patches needed for libaec
@@ -787,42 +767,40 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> libaec: Executing phase: 'build'
 ==> libaec: Executing phase: 'install'
 ==> libaec: Successfully installed libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
-  Stage: 0.80s.  Cmake: 0.75s.  Build: 0.79s.  Install: 0.13s.  Post-install: 0.04s.  Total: 2.60s
+  Stage: 0.50s.  Cmake: 0.74s.  Build: 0.82s.  Install: 0.14s.  Post-install: 0.04s.  Total: 2.32s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
-==> Installing openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w [62/76]
-==> No binary for openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3d/3d81d04c54efb55d3871a465ffb098d8d72c1f48ff1cbaf2580eb058567c0a3b.tar.bz2
-==> No patches needed for openmpi
-==> openmpi: Executing phase: 'autoreconf'
-==> openmpi: Executing phase: 'configure'
-==> openmpi: Executing phase: 'build'
-==> openmpi: Executing phase: 'install'
-==> openmpi: Successfully installed openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
-  Stage: 2.79s.  Autoreconf: 0.00s.  Configure: 3m 32.38s.  Build: 3m 10.57s.  Install: 27.05s.  Post-install: 0.13s.  Total: 7m 13.24s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
-==> Installing amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5 [63/76]
-==> No binary for amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5 found: installing from source
+==> Installing netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo [60/76]
+==> No binary for netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/4b/4b9ba79bfd4921ca820e83979db76ab3363155709444a787979e81c22285ffa9.tar.gz
+==> Ran patch() for netlib-lapack
+==> netlib-lapack: Executing phase: 'cmake'
+==> netlib-lapack: Executing phase: 'build'
+==> netlib-lapack: Executing phase: 'install'
+==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
+  Stage: 0.64s.  Cmake: 7.23s.  Build: 32.06s.  Install: 0.98s.  Post-install: 0.06s.  Total: 41.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
+==> Installing aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf [61/76]
+==> No binary for aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf found: installing from source
 ==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
-==> Fetching https://github.com/amd/libflame/archive/4.1.tar.gz
-==> No patches needed for amdlibflame
-==> amdlibflame: Executing phase: 'autoreconf'
-==> amdlibflame: Executing phase: 'configure'
-==> amdlibflame: Executing phase: 'build'
-==> amdlibflame: Executing phase: 'install'
-==> amdlibflame: Successfully installed amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
-  Stage: 9.30s.  Autoreconf: 0.00s.  Configure: 22.30s.  Build: 1m 34.96s.  Install: 0.83s.  Post-install: 0.12s.  Total: 2m 7.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
-==> Installing c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc [64/76]
-==> No binary for c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/e7/e72bd03827b8564bbb3dc3ea0d0e689b4863871ce3861d946f2efd7a186ecf3e.tar.gz
-==> No patches needed for c-blosc
-==> c-blosc: Executing phase: 'cmake'
-==> c-blosc: Executing phase: 'build'
-==> c-blosc: Executing phase: 'install'
-==> c-blosc: Successfully installed c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
-  Stage: 0.93s.  Cmake: 0.50s.  Build: 0.80s.  Install: 0.12s.  Post-install: 0.04s.  Total: 2.48s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
-==> Installing parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4 [65/76]
+==> Fetching https://github.com/amd/aocl-utils/archive/refs/tags/4.1.tar.gz
+==> No patches needed for aocl-utils
+==> aocl-utils: Executing phase: 'cmake'
+==> aocl-utils: Executing phase: 'build'
+==> aocl-utils: Executing phase: 'install'
+==> aocl-utils: Successfully installed aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf
+  Stage: 1.74s.  Cmake: 0.55s.  Build: 0.51s.  Install: 0.09s.  Post-install: 0.04s.  Total: 3.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/aocl-utils-4.1-lucs56hour6dlu3nedt6azdvfyu6zzaf
+==> Installing superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo [62/76]
+==> No binary for superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3e464afa77335de200aeb739074a11e96d9bef6d0b519950cfa6684c4be1f350.tar.gz
+==> No patches needed for superlu
+==> superlu: Executing phase: 'cmake'
+==> superlu: Executing phase: 'build'
+==> superlu: Executing phase: 'install'
+==> superlu: Successfully installed superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
+  Stage: 0.51s.  Cmake: 1.21s.  Build: 1.45s.  Install: 0.17s.  Post-install: 0.07s.  Total: 3.54s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
+==> Installing parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4 [63/76]
 ==> No binary for parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/43/439e359d09bb93d0e58a6e3f928f39c2eae965b6c97f64e67cd42220d6034f77.tar.gz
 ==> No patches needed for parallel-netcdf
@@ -831,8 +809,28 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> parallel-netcdf: Executing phase: 'build'
 ==> parallel-netcdf: Executing phase: 'install'
 ==> parallel-netcdf: Successfully installed parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
-  Stage: 0.37s.  Autoreconf: 0.00s.  Configure: 30.92s.  Build: 33.50s.  Install: 1.60s.  Post-install: 0.07s.  Total: 1m 6.58s
+  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 30.84s.  Build: 33.37s.  Install: 1.60s.  Post-install: 0.07s.  Total: 1m 6.52s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
+==> Installing hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw [64/76]
+==> No binary for hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw found: installing from source
+==> Fetching https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.14/hdf5-1.14.2/src/hdf5-1.14.2.tar.gz
+==> Ran patch() for hdf5
+==> hdf5: Executing phase: 'cmake'
+==> hdf5: Executing phase: 'build'
+==> hdf5: Executing phase: 'install'
+==> hdf5: Successfully installed hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
+  Stage: 14.10s.  Cmake: 20.77s.  Build: 23.16s.  Install: 0.68s.  Post-install: 0.17s.  Total: 59.02s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
+==> Installing c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc [65/76]
+==> No binary for c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/e7/e72bd03827b8564bbb3dc3ea0d0e689b4863871ce3861d946f2efd7a186ecf3e.tar.gz
+==> No patches needed for c-blosc
+==> c-blosc: Executing phase: 'cmake'
+==> c-blosc: Executing phase: 'build'
+==> c-blosc: Executing phase: 'install'
+==> c-blosc: Successfully installed c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
+  Stage: 0.88s.  Cmake: 0.50s.  Build: 0.70s.  Install: 0.12s.  Post-install: 0.04s.  Total: 2.33s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
 ==> Installing parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq [66/76]
 ==> No binary for parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
@@ -843,47 +841,21 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> parmetis: Executing phase: 'build'
 ==> parmetis: Executing phase: 'install'
 ==> parmetis: Successfully installed parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq
-  Stage: 0.49s.  Cmake: 0.74s.  Build: 1.56s.  Install: 0.16s.  Post-install: 0.05s.  Total: 3.14s
+  Stage: 0.59s.  Cmake: 0.74s.  Build: 1.59s.  Install: 0.14s.  Post-install: 0.05s.  Total: 3.26s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq
-==> Installing hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw [67/76]
-==> No binary for hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw found: installing from source
-==> Fetching https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.14/hdf5-1.14.2/src/hdf5-1.14.2.tar.gz
-==> Ran patch() for hdf5
-==> hdf5: Executing phase: 'cmake'
-==> hdf5: Executing phase: 'build'
-==> hdf5: Executing phase: 'install'
-==> hdf5: Successfully installed hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
-  Stage: 14.49s.  Cmake: 20.99s.  Build: 22.54s.  Install: 0.72s.  Post-install: 0.17s.  Total: 59.07s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
-==> Installing suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt [68/76]
-==> No binary for suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/59/59c6ca2959623f0c69226cf9afb9a018d12a37fab3a8869db5f6d7f83b6b147d.tar.gz
-==> No patches needed for suite-sparse
-==> suite-sparse: Executing phase: 'install'
-==> suite-sparse: Successfully installed suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
-  Stage: 2.16s.  Install: 18.51s.  Post-install: 0.06s.  Total: 20.86s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
-==> Installing arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq [69/76]
-==> No binary for arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ad/ada5aeb3878874383307239c9235b716a8a170c6d096a6625bfd529844df003d.tar.gz
-==> No patches needed for arpack-ng
-==> arpack-ng: Executing phase: 'cmake'
-==> arpack-ng: Executing phase: 'build'
-==> arpack-ng: Executing phase: 'install'
-==> arpack-ng: Successfully installed arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
-  Stage: 0.41s.  Cmake: 7.77s.  Build: 4.34s.  Install: 0.19s.  Post-install: 0.05s.  Total: 12.90s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
-==> Installing superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d [70/76]
-==> No binary for superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7b16c442bb01ea8b298c0aab9a2584aa4615d09786aac968cb2f3118c058206b.tar.gz
-==> No patches needed for superlu-dist
-==> superlu-dist: Executing phase: 'cmake'
-==> superlu-dist: Executing phase: 'build'
-==> superlu-dist: Executing phase: 'install'
-==> superlu-dist: Successfully installed superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
-  Stage: 0.35s.  Cmake: 9.09s.  Build: 9.63s.  Install: 0.32s.  Post-install: 0.08s.  Total: 19.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
-==> Installing matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5 [71/76]
+==> Installing amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5 [67/76]
+==> No binary for amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5 found: installing from source
+==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
+==> Fetching https://github.com/amd/libflame/archive/4.1.tar.gz
+==> No patches needed for amdlibflame
+==> amdlibflame: Executing phase: 'autoreconf'
+==> amdlibflame: Executing phase: 'configure'
+==> amdlibflame: Executing phase: 'build'
+==> amdlibflame: Executing phase: 'install'
+==> amdlibflame: Successfully installed amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
+  Stage: 9.25s.  Autoreconf: 0.00s.  Configure: 22.25s.  Build: 1m 35.14s.  Install: 0.82s.  Post-install: 0.12s.  Total: 2m 7.70s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
+==> Installing matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5 [68/76]
 ==> No binary for matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/5e/5e455527d370ab297c4abe5a2ab4d599c93ac7c1a0c85d841cc5c22f8221c400.tar.gz
 ==> Ran patch() for matio
@@ -892,9 +864,19 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> matio: Executing phase: 'build'
 ==> matio: Executing phase: 'install'
 ==> matio: Successfully installed matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5
-  Stage: 0.67s.  Autoreconf: 0.00s.  Configure: 9.37s.  Build: 15.81s.  Install: 0.34s.  Post-install: 0.05s.  Total: 26.45s
+  Stage: 1.03s.  Autoreconf: 0.00s.  Configure: 9.35s.  Build: 15.69s.  Install: 0.33s.  Post-install: 0.05s.  Total: 26.60s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5
-==> Installing netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv [72/76]
+==> Installing cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox [69/76]
+==> No binary for cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
+  Stage: 0.64s.  Cmake: 2.46s.  Build: 27.06s.  Install: 0.29s.  Post-install: 0.05s.  Total: 30.64s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
+==> Installing netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv [70/76]
 ==> No binary for netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
@@ -904,19 +886,47 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> netcdf-c: Executing phase: 'build'
 ==> netcdf-c: Executing phase: 'install'
 ==> netcdf-c: Successfully installed netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv
-  Stage: 1.56s.  Autoreconf: 0.00s.  Configure: 28.71s.  Build: 14.74s.  Install: 2.00s.  Post-install: 0.06s.  Total: 47.21s
+  Stage: 2.59s.  Autoreconf: 0.00s.  Configure: 28.64s.  Build: 14.89s.  Install: 2.00s.  Post-install: 0.06s.  Total: 48.33s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv
-==> Installing cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox [73/76]
-==> No binary for cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
-==> No patches needed for cgns
-==> cgns: Executing phase: 'cmake'
-==> cgns: Executing phase: 'build'
-==> cgns: Executing phase: 'install'
-==> cgns: Successfully installed cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
-  Stage: 0.47s.  Cmake: 2.46s.  Build: 26.74s.  Install: 0.29s.  Post-install: 0.05s.  Total: 30.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
-==> Installing armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2 [74/76]
+==> Installing suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt [71/76]
+==> No binary for suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/59/59c6ca2959623f0c69226cf9afb9a018d12a37fab3a8869db5f6d7f83b6b147d.tar.gz
+==> No patches needed for suite-sparse
+==> suite-sparse: Executing phase: 'install'
+==> suite-sparse: Successfully installed suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
+  Stage: 5.10s.  Install: 18.44s.  Post-install: 0.08s.  Total: 23.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
+==> Installing superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d [72/76]
+==> No binary for superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7b16c442bb01ea8b298c0aab9a2584aa4615d09786aac968cb2f3118c058206b.tar.gz
+==> No patches needed for superlu-dist
+==> superlu-dist: Executing phase: 'cmake'
+==> superlu-dist: Executing phase: 'build'
+==> superlu-dist: Executing phase: 'install'
+==> superlu-dist: Successfully installed superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
+  Stage: 0.47s.  Cmake: 9.15s.  Build: 9.18s.  Install: 0.34s.  Post-install: 0.08s.  Total: 19.41s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
+==> Installing arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq [73/76]
+==> No binary for arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ad/ada5aeb3878874383307239c9235b716a8a170c6d096a6625bfd529844df003d.tar.gz
+==> No patches needed for arpack-ng
+==> arpack-ng: Executing phase: 'cmake'
+==> arpack-ng: Executing phase: 'build'
+==> arpack-ng: Executing phase: 'install'
+==> arpack-ng: Successfully installed arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
+  Stage: 0.63s.  Cmake: 7.77s.  Build: 4.06s.  Install: 0.20s.  Post-install: 0.05s.  Total: 12.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
+==> Installing trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl [74/76]
+==> No binary for trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/05/054d2fabdf70fce0dfaeb20eed265bd7894045d3e00c3d1ddb72d1c77c339ca1.tar.gz
+==> No patches needed for trilinos
+==> trilinos: Executing phase: 'cmake'
+==> trilinos: Executing phase: 'build'
+==> trilinos: Executing phase: 'install'
+==> trilinos: Successfully installed trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
+  Stage: 15.23s.  Cmake: 21.17s.  Build: 10m 57.91s.  Install: 3.56s.  Post-install: 1.12s.  Total: 11m 39.57s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
+==> Installing armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2 [75/76]
 ==> No binary for armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a4/a481e1dc880b7cb352f8a28b67fe005dc1117d4341277f12999a2355d40d7599.tar.xz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/armadillo/undef_linux.patch
@@ -925,18 +935,8 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> armadillo: Executing phase: 'build'
 ==> armadillo: Executing phase: 'install'
 ==> armadillo: Successfully installed armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2
-  Stage: 0.83s.  Cmake: 0.72s.  Build: 0.69s.  Install: 0.14s.  Post-install: 0.11s.  Total: 2.62s
+  Stage: 1.28s.  Cmake: 0.68s.  Build: 0.74s.  Install: 0.13s.  Post-install: 0.11s.  Total: 3.11s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2
-==> Installing trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl [75/76]
-==> No binary for trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/05/054d2fabdf70fce0dfaeb20eed265bd7894045d3e00c3d1ddb72d1c77c339ca1.tar.gz
-==> No patches needed for trilinos
-==> trilinos: Executing phase: 'cmake'
-==> trilinos: Executing phase: 'build'
-==> trilinos: Executing phase: 'install'
-==> trilinos: Successfully installed trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
-  Stage: 6.55s.  Cmake: 21.36s.  Build: 10m 54.74s.  Install: 3.62s.  Post-install: 1.12s.  Total: 11m 27.97s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
 ==> Installing moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct [76/76]
 ==> No binary for moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct found: installing from source
 ==> No patches needed for moris
@@ -944,7 +944,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> moris: Executing phase: 'build'
 ==> moris: Executing phase: 'install'
 ==> moris: Successfully installed moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct
-  Stage: 0.00s.  Cmake: 6.59s.  Build: 4m 35.78s.  Install: 5.62s.  Post-install: 3.05s.  Total: 4m 51.23s
+  Stage: 0.00s.  Cmake: 6.63s.  Build: 4m 36.62s.  Install: 5.70s.  Post-install: 3.05s.  Total: 4m 52.21s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct
 ==> Updating view at /projects/NT_Morph/.spack-env/view
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/boost-1.83.0-uik6nedmhjxti5djtdqqhz6yxqgpdtdb
@@ -974,7 +974,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> pcre2: Executing phase: 'build'
 ==> pcre2: Executing phase: 'install'
 ==> pcre2: Successfully installed pcre2-10.42-ln2pnoq2i52xru3oj2ccio3tdakweew7
-  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 6.66s.  Build: 12.68s.  Install: 0.87s.  Post-install: 0.07s.  Total: 21.57s
+  Stage: 0.79s.  Autoreconf: 0.00s.  Configure: 6.71s.  Build: 12.81s.  Install: 0.92s.  Post-install: 0.07s.  Total: 21.34s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pcre2-10.42-ln2pnoq2i52xru3oj2ccio3tdakweew7
 ==> Installing numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6 [20/74]
 ==> No binary for numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6 found: installing from source
@@ -985,20 +985,20 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> numdiff: Executing phase: 'build'
 ==> numdiff: Executing phase: 'install'
 ==> numdiff: Successfully installed numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6
-  Stage: 0.61s.  Autoreconf: 0.00s.  Configure: 8.08s.  Build: 0.19s.  Install: 1.11s.  Post-install: 0.04s.  Total: 10.10s
+  Stage: 0.75s.  Autoreconf: 0.00s.  Configure: 8.21s.  Build: 0.20s.  Install: 1.11s.  Post-install: 0.05s.  Total: 10.38s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-ceek7pggu4y267o2kcfrgr6jcfp7bty3
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o
 ==> Installing swig-4.1.1-arb3ulcgfoguy57luuuc56co5o6662vm [34/74]
 ==> No binary for swig-4.1.1-arb3ulcgfoguy57luuuc56co5o6662vm found: installing from source
@@ -1009,20 +1009,22 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> swig: Executing phase: 'build'
 ==> swig: Executing phase: 'install'
 ==> swig: Successfully installed swig-4.1.1-arb3ulcgfoguy57luuuc56co5o6662vm
-  Stage: 0.68s.  Autoreconf: 0.00s.  Configure: 12.52s.  Build: 4.15s.  Install: 7.52s.  Post-install: 0.12s.  Total: 25.04s
+  Stage: 1.09s.  Autoreconf: 0.00s.  Configure: 12.44s.  Build: 4.15s.  Install: 7.53s.  Post-install: 0.12s.  Total: 25.40s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/swig-4.1.1-arb3ulcgfoguy57luuuc56co5o6662vm
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
-==> Installing googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv [46/74]
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
+==> Installing googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv [48/74]
 ==> No binary for googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
 ==> No patches needed for googletest
@@ -1030,58 +1032,49 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> googletest: Executing phase: 'build'
 ==> googletest: Executing phase: 'install'
 ==> googletest: Successfully installed googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv
-  Stage: 0.51s.  Cmake: 1.00s.  Build: 8.78s.  Install: 0.15s.  Post-install: 0.04s.  Total: 10.57s
+  Stage: 0.68s.  Cmake: 1.00s.  Build: 8.79s.  Install: 0.16s.  Post-install: 0.04s.  Total: 10.76s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu
-==> Installing py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon [50/74]
-==> No binary for py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18
-==> No patches needed for py-pip
-==> py-pip: Executing phase: 'install'
-==> py-pip: Successfully installed py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon
-  Stage: 0.48s.  Install: 2.29s.  Post-install: 0.16s.  Total: 3.00s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
-==> Installing esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq [52/74]
+==> Installing esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq [51/74]
 ==> No binary for esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq found: installing from source
 ==> Fetching https://acdl.mit.edu/ESP/archive/ESP121Lin.tgz
 ==> No patches needed for esp
 ==> esp: Executing phase: 'install'
 ==> esp: Successfully installed esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq
-  Stage: 25.94s.  Install: 0.41s.  Post-install: 0.84s.  Total: 27.26s
+  Stage: 20.01s.  Install: 0.41s.  Post-install: 0.84s.  Total: 21.33s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq
+==> Installing py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon [52/74]
+==> No binary for py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18
+==> No patches needed for py-pip
+==> py-pip: Executing phase: 'install'
+==> py-pip: Successfully installed py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon
+  Stage: 0.48s.  Install: 2.29s.  Post-install: 0.16s.  Total: 3.01s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-pip-23.1.2-kwbn7n6rkoh6ojruylveyccrgx2xebon
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
-==> Installing py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao [54/74]
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
+==> Installing py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao [56/74]
 ==> No binary for py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/7f/7f61f7e82647f77d4118eeaf43d64cbcd4d87e38af9611694d4866eb070cd10d
 ==> No patches needed for py-setuptools
 ==> py-setuptools: Executing phase: 'install'
 ==> py-setuptools: Successfully installed py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao
-  Stage: 0.36s.  Install: 0.89s.  Post-install: 0.09s.  Total: 1.45s
+  Stage: 0.55s.  Install: 0.87s.  Post-install: 0.09s.  Total: 1.59s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao
-==> Installing py-wheel-0.37.1-nvjyud5lbcuc2dj3ebm2u2wc5fr23xfi [55/74]
+==> Installing py-wheel-0.37.1-nvjyud5lbcuc2dj3ebm2u2wc5fr23xfi [57/74]
 ==> No binary for py-wheel-0.37.1-nvjyud5lbcuc2dj3ebm2u2wc5fr23xfi found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/4b/4bdcd7d840138086126cd09254dc6195fb4fc6f01c050a1d7236f2630db1d22a
 ==> No patches needed for py-wheel
 ==> py-wheel: Executing phase: 'install'
 ==> py-wheel: Successfully installed py-wheel-0.37.1-nvjyud5lbcuc2dj3ebm2u2wc5fr23xfi
-  Stage: 0.59s.  Install: 0.47s.  Post-install: 0.04s.  Total: 1.18s
+  Stage: 0.31s.  Install: 0.47s.  Post-install: 0.04s.  Total: 0.90s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-wheel-0.37.1-nvjyud5lbcuc2dj3ebm2u2wc5fr23xfi
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
-==> Installing py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r [61/74]
-==> No binary for py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/41/41c0cfd2d754e383c9eeb95effc9aa4ab847d0c9747077ddd7c0dcb68c3bc01f.tar.gz
-==> No patches needed for py-cython
-==> py-cython: Executing phase: 'install'
-==> py-cython: Successfully installed py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r
-  Stage: 0.78s.  Install: 47.88s.  Post-install: 0.11s.  Total: 48.85s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
 ==> Installing ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys [63/74]
 ==> No binary for ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys found: installing from source
@@ -1092,22 +1085,29 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> ipopt: Executing phase: 'build'
 ==> ipopt: Executing phase: 'install'
 ==> ipopt: Successfully installed ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys
-  Stage: 0.45s.  Autoreconf: 0.00s.  Configure: 13.74s.  Build: 1m 47.63s.  Install: 1.16s.  Post-install: 0.06s.  Total: 2m 3.19s
+  Stage: 0.68s.  Autoreconf: 0.00s.  Configure: 13.72s.  Build: 1m 48.04s.  Install: 1.08s.  Post-install: 0.06s.  Total: 2m 3.71s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
+==> Installing py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r [64/74]
+==> No binary for py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/41/41c0cfd2d754e383c9eeb95effc9aa4ab847d0c9747077ddd7c0dcb68c3bc01f.tar.gz
+==> No patches needed for py-cython
+==> py-cython: Executing phase: 'install'
+==> py-cython: Successfully installed py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r
+  Stage: 0.57s.  Install: 47.85s.  Post-install: 0.10s.  Total: 48.64s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-cython-0.29.36-67zcdowiko4pjc3w4pjfnlusmfqqmx2r
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv
-==> Installing py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6 [69/74]
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2
+==> Installing py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6 [70/74]
 ==> No binary for py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6 found: installing from source
 ==> Fetching https://files.pythonhosted.org/packages/source/n/numpy/numpy-1.25.2.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
 ==> py-numpy: Executing phase: 'install'
 ==> py-numpy: Successfully installed py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6
-  Stage: 2.22s.  Install: 2m 54.34s.  Post-install: 0.25s.  Total: 2m 56.93s
+  Stage: 1.36s.  Install: 2m 54.67s.  Post-install: 0.28s.  Total: 2m 56.43s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
 ==> Installing nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty [72/74]
 ==> No binary for nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty found: installing from source
@@ -1117,7 +1117,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> nlopt: Executing phase: 'build'
 ==> nlopt: Executing phase: 'install'
 ==> nlopt: Successfully installed nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty
-  Stage: 0.53s.  Cmake: 5.53s.  Build: 7.89s.  Install: 0.18s.  Post-install: 0.05s.  Total: 14.33s
+  Stage: 0.70s.  Cmake: 5.46s.  Build: 7.86s.  Install: 0.17s.  Post-install: 0.05s.  Total: 14.38s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct
 ==> Installing platoengine-develop-xsvfzhob2nw5b6h45dei7ir2f766tu7k [74/74]
@@ -1127,7 +1127,7 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> platoengine: Executing phase: 'build'
 ==> platoengine: Executing phase: 'install'
 ==> platoengine: Successfully installed platoengine-develop-xsvfzhob2nw5b6h45dei7ir2f766tu7k
-  Stage: 0.00s.  Cmake: 7.71s.  Build: 1m 48.78s.  Install: 0.90s.  Post-install: 0.54s.  Total: 1m 58.18s
+  Stage: 0.00s.  Cmake: 7.75s.  Build: 1m 43.52s.  Install: 0.86s.  Post-install: 0.55s.  Total: 1m 52.89s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-xsvfzhob2nw5b6h45dei7ir2f766tu7k
 ==> Updating view at /projects/NT_Morph/.spack-env/view
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/nghttp2-1.52.0-hcq6m7vnbo7jz7ld2ggg6sehe373xey2
@@ -1151,34 +1151,32 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/zlib-1.3-7bmcnipwi7rbjrfvo5vgxyh372jswc5l
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pcre2-10.42-ln2pnoq2i52xru3oj2ccio3tdakweew7
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssl-3.1.2-il3jo7yn62ojzytrek7s7wh6oyndgnnd
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pigz-2.7-lawxu52inyf5gl4zgkrwc2tqedqh66jl
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/readline-8.2-iy3ba7jvoc3dh3ryt2xej6qqt2ckjazw
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/eigen-3.4.0-pnzh2bjrhvcwdv5a77cwy6ypybwz2xb2
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/snappy-1.1.10-x2fq77yvmsitmof5zucss66lo5zgyx3a
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/googletest-1.12.1-7dewzua6wjur4qpqgcfkql4rvh2sh4zv
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/metis-5.1.0-dr4y6cyu2gxrzmf4g3mu7iswkivnwizb
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-f4wcz6dsoa6pjqmrztdktfsllvrhtlyo
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libaec-1.0.6-uz5gvppn6p7ycfm4bxnsuloyoxavjpn7
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libbsd-0.11.7-soqi3h4ytvy7pr2j2x6tzurd6ok3ht2x
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libedit-3.1-20210216-wqhbaigqyokc57yd6xztlftpsq7wjrfk
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libxml2-2.10.3-m2alymkxo7ter7uhzzqxap7gl2wpedap
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/mpfr-4.2.0-qodtfevc27kzswld2dte4sebaqiewp5o
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/swig-4.1.1-arb3ulcgfoguy57luuuc56co5o6662vm
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/libevent-2.1.12-comalzha7cnsmn3xn32dksqfgxfdtclp
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/curl-8.1.2-mckhexk2ojsva7vwndtysv2kojhrcgr7
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/tar-1.34-pgt2fwj5md2nbozb3kycq5fy334pefmq
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/sqlite-3.42.0-p4qbaotnxoppoq7ptgw2genukvhbbtct
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gdbm-1.23-zvvdcaaps6ssn2mqbnywiwkrdhivruvb
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/c-blosc-1.21.4-6ewg7jxvyugtvtifdl45w6lja4lhritc
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/expat-2.5.0-k75ttkrc233mi73kq2ooo3ogqiopxgen
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hwloc-2.9.1-5tm6h5veydvaxqtnpc4v3pzlc2h57iwx
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-wganlh7iyl7fkd6wh432if5ddyxe2g56
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gettext-0.21.1-d6qwbnggittltly266wi3zdeqtz7q7rl
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/pmix-5.0.1-qoq7j4abkc3atqzx2vegvypwux22t5vz
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
-==> Installing arborx-v1.1-rz7reflnaeitxlomgizattj6w4xhuik5 [49/73]
+==> Installing arborx-v1.1-rz7reflnaeitxlomgizattj6w4xhuik5 [47/73]
 ==> No binary for arborx-v1.1-rz7reflnaeitxlomgizattj6w4xhuik5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/plato/packages/arborx/v1.1-header_only.patch
@@ -1186,28 +1184,30 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> arborx: Executing phase: 'build'
 ==> arborx: Executing phase: 'install'
 ==> arborx: Successfully installed arborx-v1.1-rz7reflnaeitxlomgizattj6w4xhuik5
-  Stage: 0.39s.  Cmake: 0.34s.  Build: 0.06s.  Install: 0.09s.  Post-install: 0.04s.  Total: 1.01s
+  Stage: 0.63s.  Cmake: 0.34s.  Build: 0.06s.  Install: 0.09s.  Post-install: 0.04s.  Total: 1.26s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arborx-v1.1-rz7reflnaeitxlomgizattj6w4xhuik5
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/krb5-1.20.1-4lr54y4mcq4d5k5bnjkolfvpfoxdo7it
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/python-3.11.4-qfo3gdqqczuelnxgwccfava5iv2bdbwn
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openssh-9.3p1-5krmjdvyam4hygfsu4plnkqjbvs2bcuu
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-setuptools-63.4.3-mxifrdpil3wykdtvkxae5rrwvwl6fcao
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdblis-4.1-3obpcr7vr7goztndy6xjmsxpko7w3vsb
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/esp-121Lin-abj6e6k7qqppe5oscqjly7ea7xkmnjzq
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-47zkk3pmdfj2jbikq2l6pfdhopzr567w
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-5.3.0-xlqxmxaqdjyipygi7i3cawfma27cbaeo
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/amdlibflame-4.1-g5n7pjs7dcp6jmadpeo6gphkisghcpx5
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.2-g6wuwdwzlbhuoyi3m27j32jssg2zb2rw
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-x6hw56sli7rcxeus4rq4nlckjt43bvqq
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-uzz7atl6kxminxmgslzvpfbijolblqs4
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/suite-sparse-5.13.0-2hjuo3ysar2gb4sn7mrvbcvmsgbrsxvt
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/arpack-ng-3.8.0-pi75p4rfeejnqiswdvfclan55tug56cq
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/py-numpy-1.25.2-g4z5wh7sytza453ahoxlxlffyohatcf6
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-ieemmijb3theo7ula22fgjsv2ir2miys
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cgns-4.4.0-ju7xm3mbo7gmssvmtmmbwiaoa4upnxox
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/matio-1.5.17-ws3amp3rhe24wjjjteiqelt5rn5evfg5
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/superlu-dist-8.1.2-vbgpquk3qr4mcjjfjyedpv5nhz3umg4d
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-ub6jfrxydcea4vismb6nyduawpuvkqqv
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/armadillo-9.800.3-cku2x7yhzl73irf7g5pzbyg6n2px6ht2
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/nlopt-2.7.0-bjymbbp4j4dfgg2c3qcqq3ac52mxjgty
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-paplomikodx5kgmkjpttoqhcgewwa6jl
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/moris-main-gpnfz7kagemfytuyi34wadm2mqsa22ct
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-xsvfzhob2nw5b6h45dei7ir2f766tu7k
@@ -1218,74 +1218,74 @@ File cpan/Compress-Raw-Zlib/Zlib.xs is read-only; trying to patch anyway
 ==> platoanalyze: Executing phase: 'build'
 ==> platoanalyze: Executing phase: 'install'
 ==> platoanalyze: Successfully installed platoanalyze-develop-jvk7eln5zi4naoqg67gx5iomnxr5d52h
-  Stage: 0.00s.  Cmake: 3.66s.  Build: 5m 50.13s.  Install: 0.71s.  Post-install: 0.18s.  Total: 5m 54.91s
+  Stage: 0.00s.  Cmake: 3.72s.  Build: 5m 50.50s.  Install: 0.72s.  Post-install: 0.18s.  Total: 5m 55.36s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-jvk7eln5zi4naoqg67gx5iomnxr5d52h
 ==> Updating view at /projects/NT_Morph/.spack-env/view
 Internal ctest changing into directory: /projects/NT_Morph/engine/spack-build-xsvfzho
 Test project /projects/NT_Morph/engine/spack-build-xsvfzho
       Start  1: PlatoTools_UnitTester
- 1/27 Test  #1: PlatoTools_UnitTester .................................   Passed    0.20 sec
+ 1/27 Test  #1: PlatoTools_UnitTester .................................   Passed    0.21 sec
       Start  2: PlatoXMLGenerator_UnitTester
- 2/27 Test  #2: PlatoXMLGenerator_UnitTester ..........................   Passed    0.90 sec
+ 2/27 Test  #2: PlatoXMLGenerator_UnitTester ..........................   Passed    0.86 sec
       Start  3: Plato_Operations_UnitTester
- 3/27 Test  #3: Plato_Operations_UnitTester ...........................   Passed    0.25 sec
+ 3/27 Test  #3: Plato_Operations_UnitTester ...........................   Passed    0.23 sec
       Start  4: PlatoSu2ToExodus_UnitTester
  4/27 Test  #4: PlatoSu2ToExodus_UnitTester ...........................   Passed    0.02 sec
       Start  5: PlatoMainUnitTester
- 5/27 Test  #5: PlatoMainUnitTester ...................................   Passed   57.59 sec
+ 5/27 Test  #5: PlatoMainUnitTester ...................................   Passed   57.53 sec
       Start  6: PlatoXTK_UnitTester
- 6/27 Test  #6: PlatoXTK_UnitTester ...................................***Failed    1.45 sec
+ 6/27 Test  #6: PlatoXTK_UnitTester ...................................***Failed    1.43 sec
       Start  7: Analyze_CompMin3D_Restart_OC
  7/27 Test  #7: Analyze_CompMin3D_Restart_OC ..........................***Failed    2.25 sec
       Start  8: Analyze_MassProp3D_MMA
- 8/27 Test  #8: Analyze_MassProp3D_MMA ................................***Failed  100.97 sec
+ 8/27 Test  #8: Analyze_MassProp3D_MMA ................................***Failed   99.94 sec
       Start  9: Analyze_CompMin2D_OC
- 9/27 Test  #9: Analyze_CompMin2D_OC ..................................***Failed    1.06 sec
+ 9/27 Test  #9: Analyze_CompMin2D_OC ..................................***Failed    1.04 sec
       Start 10: Analyze_CompMin3D_2Load_OC
-10/27 Test #10: Analyze_CompMin3D_2Load_OC ............................***Failed   13.10 sec
+10/27 Test #10: Analyze_CompMin3D_2Load_OC ............................***Failed   12.86 sec
       Start 11: Analyze_CompMin3D_MultiBlock_OC
-11/27 Test #11: Analyze_CompMin3D_MultiBlock_OC .......................***Failed    1.51 sec
+11/27 Test #11: Analyze_CompMin3D_MultiBlock_OC .......................***Failed    1.50 sec
       Start 12: Analyze_CompMin3D_Orthotropic_OC
-12/27 Test #12: Analyze_CompMin3D_Orthotropic_OC ......................***Failed    4.23 sec
+12/27 Test #12: Analyze_CompMin3D_Orthotropic_OC ......................***Failed    4.22 sec
       Start 13: Analyze_CompMin3D_2_constraints_KSAL
-13/27 Test #13: Analyze_CompMin3D_2_constraints_KSAL ..................***Failed   39.33 sec
+13/27 Test #13: Analyze_CompMin3D_2_constraints_KSAL ..................***Failed   39.51 sec
       Start 14: Analyze_CompMin3D_2Loads_1Performer_OC
-14/27 Test #14: Analyze_CompMin3D_2Loads_1Performer_OC ................***Failed    1.57 sec
+14/27 Test #14: Analyze_CompMin3D_2Loads_1Performer_OC ................***Failed    1.54 sec
       Start 15: Analyze_DisplacementCriterion_MMA
-15/27 Test #15: Analyze_DisplacementCriterion_MMA .....................***Failed   27.38 sec
+15/27 Test #15: Analyze_DisplacementCriterion_MMA .....................***Failed   27.85 sec
       Start 16: Analyze_FixedBlocks_NoEnforceBounds_OC
-16/27 Test #16: Analyze_FixedBlocks_NoEnforceBounds_OC ................***Failed   42.06 sec
+16/27 Test #16: Analyze_FixedBlocks_NoEnforceBounds_OC ................***Failed   41.98 sec
       Start 17: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-17/27 Test #17: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........***Failed   42.07 sec
+17/27 Test #17: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........***Failed   42.06 sec
       Start 18: Analyze_Helmholtz3D_Projection_OC
-18/27 Test #18: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.51 sec
+18/27 Test #18: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.52 sec
       Start 19: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-19/27 Test #19: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.56 sec
+19/27 Test #19: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.61 sec
       Start 20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-20/27 Test #20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.64 sec
+20/27 Test #20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.59 sec
       Start 21: Analyze_Uncertain_Load_OC
-21/27 Test #21: Analyze_Uncertain_Load_OC .............................***Failed    1.57 sec
+21/27 Test #21: Analyze_Uncertain_Load_OC .............................***Failed    0.57 sec
       Start 22: Analyze_Thermal_Opt_MMA
-22/27 Test #22: Analyze_Thermal_Opt_MMA ...............................***Failed   30.57 sec
+22/27 Test #22: Analyze_Thermal_Opt_MMA ...............................***Failed   30.54 sec
       Start 23: Analyze_Tmech_Opt_MMA
-23/27 Test #23: Analyze_Tmech_Opt_MMA .................................***Failed  202.58 sec
+23/27 Test #23: Analyze_Tmech_Opt_MMA .................................***Failed  201.62 sec
       Start 24: Analyze_Tmech_PNorm_Opt_MMA
-24/27 Test #24: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  202.08 sec
+24/27 Test #24: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  201.48 sec
       Start 25: Analyze_VolAvgTensile_MMA
-25/27 Test #25: Analyze_VolAvgTensile_MMA .............................***Failed    5.30 sec
+25/27 Test #25: Analyze_VolAvgTensile_MMA .............................***Failed    5.31 sec
       Start 26: Analyze_Thermomechanics_MMA_IPOPT
-26/27 Test #26: Analyze_Thermomechanics_MMA_IPOPT .....................   Passed   49.73 sec
+26/27 Test #26: Analyze_Thermomechanics_MMA_IPOPT .....................   Passed   49.74 sec
       Start 27: Analyze_ParallelESP_MMA
-27/27 Test #27: Analyze_ParallelESP_MMA ...............................***Failed    0.29 sec
+27/27 Test #27: Analyze_ParallelESP_MMA ...............................***Failed    0.30 sec
 
 22% tests passed, 21 tests failed out of 27
 
 Label Time Summary:
-large     = 291.29 sec*proc (4 tests)
-medium    = 240.53 sec*proc (8 tests)
-small     =   9.75 sec*proc (7 tests)
+large     = 291.07 sec*proc (4 tests)
+medium    = 238.45 sec*proc (8 tests)
+small     =   9.67 sec*proc (7 tests)
 
-Total Test time (real) = 832.80 sec
+Total Test time (real) = 829.31 sec
 
 The following tests FAILED:
 	  6 - PlatoXTK_UnitTester (Failed)
@@ -1315,11 +1315,11 @@ Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
 Internal ctest changing into directory: /projects/NT_Morph/analyze/spack-build-jvk7eln
 Test project /projects/NT_Morph/analyze/spack-build-jvk7eln
       Start  1: runPlatoMathHelpersUnitTests
- 1/30 Test  #1: runPlatoMathHelpersUnitTests ....................***Failed    2.28 sec
+ 1/30 Test  #1: runPlatoMathHelpersUnitTests ....................***Failed    2.29 sec
       Start  2: runBLASUnitTests
- 2/30 Test  #2: runBLASUnitTests ................................   Passed    0.27 sec
+ 2/30 Test  #2: runBLASUnitTests ................................   Passed    0.26 sec
       Start  3: runEllipticNitscheUnitTests
- 3/30 Test  #3: runEllipticNitscheUnitTests .....................   Passed    0.26 sec
+ 3/30 Test  #3: runEllipticNitscheUnitTests .....................   Passed    0.28 sec
       Start  4: runLinearMaterialModelUnitTests
  4/30 Test  #4: runLinearMaterialModelUnitTests .................   Passed    0.23 sec
       Start  5: runPlatoMaterialModelUnitTests
@@ -1329,9 +1329,9 @@ Test project /projects/NT_Morph/analyze/spack-build-jvk7eln
       Start  7: runReadDataUnitTests
  7/30 Test  #7: runReadDataUnitTests ............................   Passed    0.25 sec
       Start  8: runPlatoSpatialModelUnitTests
- 8/30 Test  #8: runPlatoSpatialModelUnitTests ...................   Passed    0.27 sec
+ 8/30 Test  #8: runPlatoSpatialModelUnitTests ...................   Passed    0.25 sec
       Start  9: runElementUnitTests
- 9/30 Test  #9: runElementUnitTests .............................   Passed    0.23 sec
+ 9/30 Test  #9: runElementUnitTests .............................   Passed    0.25 sec
       Start 10: runPlatoMathTypesUnitTests
 10/30 Test #10: runPlatoMathTypesUnitTests ......................   Passed    0.17 sec
       Start 11: runTensorNormUnitTests
@@ -1339,45 +1339,45 @@ Test project /projects/NT_Morph/analyze/spack-build-jvk7eln
       Start 12: runCrsMatrixUtilsUnitTests
 12/30 Test #12: runCrsMatrixUtilsUnitTests ......................   Passed    0.23 sec
       Start 13: runThermostaticUnitTests
-13/30 Test #13: runThermostaticUnitTests ........................   Passed    0.25 sec
+13/30 Test #13: runThermostaticUnitTests ........................   Passed    0.26 sec
       Start 14: runElastostaticUnitTests
-14/30 Test #14: runElastostaticUnitTests ........................   Passed    0.26 sec
+14/30 Test #14: runElastostaticUnitTests ........................   Passed    0.28 sec
       Start 15: runElastic_Tet10UnitTests
-15/30 Test #15: runElastic_Tet10UnitTests .......................   Passed    0.27 sec
+15/30 Test #15: runElastic_Tet10UnitTests .......................   Passed    0.28 sec
       Start 16: runThermoelasticUnitTests
-16/30 Test #16: runThermoelasticUnitTests .......................   Passed    0.24 sec
+16/30 Test #16: runThermoelasticUnitTests .......................   Passed    0.25 sec
       Start 17: runAugLagStressUnitTests
-17/30 Test #17: runAugLagStressUnitTests ........................   Passed    0.30 sec
+17/30 Test #17: runAugLagStressUnitTests ........................   Passed    0.31 sec
       Start 18: runElectrostaticsUnitTests
-18/30 Test #18: runElectrostaticsUnitTests ......................   Passed    0.26 sec
+18/30 Test #18: runElectrostaticsUnitTests ......................   Passed    0.27 sec
       Start 19: runElectroelasticUnitTests
-19/30 Test #19: runElectroelasticUnitTests ......................   Passed    0.24 sec
+19/30 Test #19: runElectroelasticUnitTests ......................   Passed    0.23 sec
       Start 20: runSolutionFunctionUnitTests
 20/30 Test #20: runSolutionFunctionUnitTests ....................   Passed    0.24 sec
       Start 21: runSolverInterfaceUnitTests
-21/30 Test #21: runSolverInterfaceUnitTests .....................   Passed    0.32 sec
+21/30 Test #21: runSolverInterfaceUnitTests .....................   Passed    0.31 sec
       Start 22: runAugLagStressCriterionUnitTests
 22/30 Test #22: runAugLagStressCriterionUnitTests ...............   Passed    0.26 sec
       Start 23: runMultipointConstraintUnitTests
-23/30 Test #23: runMultipointConstraintUnitTests ................   Passed    0.25 sec
+23/30 Test #23: runMultipointConstraintUnitTests ................   Passed    0.26 sec
       Start 24: runVolumeAverageCriterionUnitTests
 24/30 Test #24: runVolumeAverageCriterionUnitTests ..............   Passed    0.28 sec
       Start 25: runElastostaticTotalLagrangianUnitTests
-25/30 Test #25: runElastostaticTotalLagrangianUnitTests .........   Passed    0.25 sec
+25/30 Test #25: runElastostaticTotalLagrangianUnitTests .........   Passed    0.26 sec
       Start 26: runThermoelastostaticTotalLagrangianUnitTests
 26/30 Test #26: runThermoelastostaticTotalLagrangianUnitTests ...   Passed    0.26 sec
       Start 27: runHelmholtzFilterUnitTests
-27/30 Test #27: runHelmholtzFilterUnitTests .....................   Passed    0.31 sec
+27/30 Test #27: runHelmholtzFilterUnitTests .....................   Passed    0.32 sec
       Start 28: runTachoSolverUnitTests
-28/30 Test #28: runTachoSolverUnitTests .........................   Passed    0.22 sec
+28/30 Test #28: runTachoSolverUnitTests .........................   Passed    0.23 sec
       Start 29: runMeshMapUnitTests
-29/30 Test #29: runMeshMapUnitTests .............................***Failed   10.74 sec
+29/30 Test #29: runMeshMapUnitTests .............................***Failed   10.71 sec
       Start 30: BamG_UnitTester
 30/30 Test #30: BamG_UnitTester .................................   Passed    0.02 sec
 
 93% tests passed, 2 tests failed out of 30
 
-Total Test time (real) =  19.76 sec
+Total Test time (real) =  19.80 sec
 
 The following tests FAILED:
 	  1 - runPlatoMathHelpersUnitTests (Failed)
