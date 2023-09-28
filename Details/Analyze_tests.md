@@ -1,10 +1,10 @@
-Start testing: Sep 27 06:51 MDT
+Start testing: Sep 28 04:26 MDT
 ----------------------------------------------------------
 1/30 Testing: runPlatoMathHelpersUnitTests
 1/30 Test: runPlatoMathHelpersUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/PlatoMathHelpersUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runPlatoMathHelpersUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/PlatoMathHelpersUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runPlatoMathHelpersUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -13,62 +13,62 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.59e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.75e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00553 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (2.86e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (4.48e-05 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (2.11e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.000107 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (6.98e-05 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.0039 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.0102 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00652 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (3.35e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (6.61e-05 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (3.35e-05 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.000133 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (9.39e-05 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.0043 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00973 sec)
 8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
  pth::is_same(tMatrixAB->rowMap(), tSlowDumbMatrixAB->rowMap()) = 1 == true : passed
- pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:433
- [FAILED]  (0.00854 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:417
+ pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:433
+ [FAILED]  (0.00895 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
+ Location: /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:417
  
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00297 sec)
-10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (1.53e-05 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (2.23e-05 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (7.09e-06 sec)
-13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (5.87e-06 sec)
-14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (2.03e-05 sec)
-15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (9.28e-06 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.000166 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (2.59e-05 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (2.32e-05 sec)
-19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (1.25e-05 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (4.01e-05 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (3.93e-05 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (6.6e-06 sec)
-23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00323 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.000136 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.000153 sec)
+9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.003 sec)
+10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (2.06e-05 sec)
+11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (1.15e-05 sec)
+12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (1.03e-05 sec)
+13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (1.05e-05 sec)
+14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (2.64e-05 sec)
+15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (1.41e-05 sec)
+16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.000158 sec)
+17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (3.25e-05 sec)
+18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (2.93e-05 sec)
+19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (1.78e-05 sec)
+20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (4.54e-05 sec)
+21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (4.2e-05 sec)
+22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (1.01e-05 sec)
+23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00327 sec)
+24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.000133 sec)
+25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.000174 sec)
 26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
  pth::is_same(tMatrixB1A1->rowMap(), tSlowDumbMatrixB1A1->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixB1A1->rowMap(), tMatrixB1A1->columnIndices(), tMatrixB1A1->entries(), tSlowDumbMatrixB1A1->columnIndices(), tSlowDumbMatrixB1A1->entries()) = 1 == true : passed
- pth::is_same(tMatrixA1B3->rowMap(), tSlowDumbMatrixA1B3->rowMap()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1617
- pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1618
- pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1622
+ pth::is_same(tMatrixA1B3->rowMap(), tSlowDumbMatrixA1B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1617
+ pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1618
+ pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1622
  pth::is_equivalent(tMatrixA2B3->rowMap(), tMatrixA2B3->columnIndices(), tMatrixA2B3->entries(), tSlowDumbMatrixA2B3->columnIndices(), tSlowDumbMatrixA2B3->entries()) = 1 == true : passed
- [FAILED]  (9.49e-05 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1418
+ [FAILED]  (8.66e-05 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
+ Location: /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1418
  
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (5.01e-05 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (1.65e-05 sec)
-29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (1.98e-05 sec)
-30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.016 sec)
-31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00297 sec)
+27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (3.88e-05 sec)
+28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (2.13e-05 sec)
+29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (2.51e-05 sec)
+30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0161 sec)
+31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00283 sec)
 
 The following tests FAILED:
     8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
     26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
 
-Total Time: 0.0548 sec
+Total Time: 0.0564 sec
 
 Summary: total = 32, run = 32, passed = 30, failed = 2
 
@@ -81,22 +81,22 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpirun detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[1549,1],0]
+  Process name: [[21022,1],0]
   Exit code:    1
 --------------------------------------------------------------------------
 <end of output>
-Test time =   2.27 sec
+Test time =   2.28 sec
 ----------------------------------------------------------
 Test Failed.
-"runPlatoMathHelpersUnitTests" end time: Sep 27 06:51 MDT
+"runPlatoMathHelpersUnitTests" end time: Sep 28 04:26 MDT
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 2/30 Testing: runBLASUnitTests
 2/30 Test: runBLASUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/BLASUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runBLASUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/BLASUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runBLASUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -105,20 +105,20 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.99e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.43e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (5.52e-05 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (2.2e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (9.02e-06 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (4.61e-06 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00271 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0111 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.0036 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00318 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (6.49e-05 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (2.29e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (9.56e-06 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (4.89e-06 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00295 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0109 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00364 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00341 sec)
 
-Total Time: 0.0208 sec
+Total Time: 0.0212 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
@@ -127,15 +127,15 @@ End Result: TEST PASSED
 Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runBLASUnitTests" end time: Sep 27 06:51 MDT
+"runBLASUnitTests" end time: Sep 28 04:26 MDT
 "runBLASUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 3/30 Testing: runEllipticNitscheUnitTests
 3/30 Test: runEllipticNitscheUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/EllipticNitscheUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runEllipticNitscheUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/EllipticNitscheUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runEllipticNitscheUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -144,34 +144,34 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.8e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.44e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000254 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00307 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00881 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00213 sec)
-4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00235 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00233 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00271 sec)
-7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00211 sec)
-8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00168 sec)
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000239 sec)
+1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00285 sec)
+2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00856 sec)
+3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00128 sec)
+4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00116 sec)
+5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.0015 sec)
+6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00181 sec)
+7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00168 sec)
+8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00178 sec)
 9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00173 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00172 sec)
-11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00164 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00167 sec)
-13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00151 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00127 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00135 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00128 sec)
+10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00166 sec)
+11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00123 sec)
+12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00121 sec)
+13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00121 sec)
+14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00122 sec)
+15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00129 sec)
+16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00134 sec)
 17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00137 sec)
-18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00135 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00132 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00138 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00139 sec)
+18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00127 sec)
+19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00125 sec)
+20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00134 sec)
+21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00132 sec)
 
-Total Time: 0.0448 sec
+Total Time: 0.0386 sec
 
 Summary: total = 22, run = 22, passed = 22, failed = 0
 
@@ -180,15 +180,15 @@ End Result: TEST PASSED
 Test time =   0.27 sec
 ----------------------------------------------------------
 Test Passed.
-"runEllipticNitscheUnitTests" end time: Sep 27 06:51 MDT
+"runEllipticNitscheUnitTests" end time: Sep 28 04:26 MDT
 "runEllipticNitscheUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 4/30 Testing: runLinearMaterialModelUnitTests
 4/30 Test: runLinearMaterialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/LinearMaterialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runLinearMaterialModelUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/LinearMaterialModelUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runLinearMaterialModelUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -197,42 +197,42 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.34e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.3e-06)
 
 Running unit tests ...
 
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000139 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (9.41e-05 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.46e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (5.94e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (3.16e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.97e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.99e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.05e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.43e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (4.23e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000144 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (5.65e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (5.15e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (4.91e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (5.15e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (5.11e-05 sec)
-17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (4.72e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (5.19e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (4.76e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (4.68e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (4.58e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (4.57e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (4.55e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (4.56e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (4.55e-05 sec)
-26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (4.53e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (4.53e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (4.55e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (4.54e-05 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000138 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (9.52e-05 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.56e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (6.56e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (3.41e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (3.2e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (3.25e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.3e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.66e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.23e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (4.47e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000156 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (5.94e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (5.37e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (5.21e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (5.41e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (5.43e-05 sec)
+17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (5e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (5.49e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (5.02e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (4.94e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (4.87e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (4.83e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (4.84e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (4.85e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (4.83e-05 sec)
+26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (4.82e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (4.9e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (4.83e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (4.84e-05 sec)
 
-Total Time: 0.00181 sec
+Total Time: 0.0019 sec
 
 Summary: total = 30, run = 30, passed = 30, failed = 0
 
@@ -241,101 +241,15 @@ End Result: TEST PASSED
 Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"runLinearMaterialModelUnitTests" end time: Sep 27 06:51 MDT
+"runLinearMaterialModelUnitTests" end time: Sep 28 04:26 MDT
 "runLinearMaterialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 5/30 Testing: runPlatoMaterialModelUnitTests
 5/30 Test: runPlatoMaterialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/PlatoMaterialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runPlatoMaterialModelUnitTests" start time: Sep 27 06:51 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 2.31e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000174 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (1.38e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000142 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.00125 sec)
-4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000117 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.00107 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000101 sec)
-7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000267 sec)
-
-Total Time: 0.00327 sec
-
-Summary: total = 8, run = 8, passed = 8, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.22 sec
-----------------------------------------------------------
-Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Sep 27 06:51 MDT
-"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-6/30 Testing: runMaterialBasisUnitTests
-6/30 Test: runMaterialBasisUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/MaterialBasisUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runMaterialBasisUnitTests" start time: Sep 27 06:51 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 3.37e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_MaterialBasis_Parse_3D_UnitTest ... 
-ANALYZE REPORT: Reading basis
-Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000000000000e+00}
-
-
-ANALYZE REPORT: Reading basis
-Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
-
-[Passed] (0.000312 sec)
-1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
-ANALYZE REPORT: Reading basis
-Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
-
-[Passed] (9.89e-05 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (9.15e-05 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (9.73e-05 sec)
-
-Total Time: 0.0007 sec
-
-Summary: total = 4, run = 4, passed = 4, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.17 sec
-----------------------------------------------------------
-Test Passed.
-"runMaterialBasisUnitTests" end time: Sep 27 06:51 MDT
-"runMaterialBasisUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-7/30 Testing: runReadDataUnitTests
-7/30 Test: runReadDataUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ReadDataUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runReadDataUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/PlatoMaterialModelUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runPlatoMaterialModelUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -348,30 +262,33 @@ Sorting tests by group name then by the order they were added ... (time = 2.26e-
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (4.83e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (4.15e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.23e-05 sec)
-3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.0052 sec)
-4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00951 sec)
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000174 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (2.76e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000132 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.00101 sec)
+4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000106 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.00101 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (9.55e-05 sec)
+7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000251 sec)
 
-Total Time: 0.0148 sec
+Total Time: 0.00293 sec
 
-Summary: total = 5, run = 5, passed = 5, failed = 0
+Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadDataUnitTests" end time: Sep 27 06:51 MDT
-"runReadDataUnitTests" time elapsed: 00:00:00
+"runPlatoMaterialModelUnitTests" end time: Sep 28 04:26 MDT
+"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/30 Testing: runPlatoSpatialModelUnitTests
-8/30 Test: runPlatoSpatialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/PlatoSpatialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runPlatoSpatialModelUnitTests" start time: Sep 27 06:51 MDT
+6/30 Testing: runMaterialBasisUnitTests
+6/30 Test: runMaterialBasisUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/MaterialBasisUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runMaterialBasisUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -380,18 +297,101 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.23e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.45e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00513 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.0111 sec)
-2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00592 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00527 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00434 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.0042 sec)
+0. PlatoAnalyzeUnitTests_MaterialBasis_Parse_3D_UnitTest ... 
+ANALYZE REPORT: Reading basis
+Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000000000000e+00}
 
-Total Time: 0.0361 sec
+
+ANALYZE REPORT: Reading basis
+Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
+
+[Passed] (0.000345 sec)
+1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
+ANALYZE REPORT: Reading basis
+Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
+
+[Passed] (0.000113 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000103 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000111 sec)
+
+Total Time: 0.000779 sec
+
+Summary: total = 4, run = 4, passed = 4, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"runMaterialBasisUnitTests" end time: Sep 28 04:26 MDT
+"runMaterialBasisUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/30 Testing: runReadDataUnitTests
+7/30 Test: runReadDataUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ReadDataUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runReadDataUnitTests" start time: Sep 28 04:26 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.92e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.36e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (5.22e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.13e-05 sec)
+3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00542 sec)
+4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00991 sec)
+
+Total Time: 0.0155 sec
+
+Summary: total = 5, run = 5, passed = 5, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"runReadDataUnitTests" end time: Sep 28 04:26 MDT
+"runReadDataUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/30 Testing: runPlatoSpatialModelUnitTests
+8/30 Test: runPlatoSpatialModelUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/PlatoSpatialModelUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runPlatoSpatialModelUnitTests" start time: Sep 28 04:26 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.11e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00473 sec)
+1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.0145 sec)
+2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00851 sec)
+3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00565 sec)
+4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00535 sec)
+5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00418 sec)
+
+Total Time: 0.0431 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
@@ -400,15 +400,15 @@ End Result: TEST PASSED
 Test time =   0.27 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Sep 27 06:51 MDT
+"runPlatoSpatialModelUnitTests" end time: Sep 28 04:26 MDT
 "runPlatoSpatialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 9/30 Testing: runElementUnitTests
 9/30 Test: runElementUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ElementUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElementUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ElementUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElementUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -417,74 +417,74 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.15e-05)
+Sorting tests by group name then by the order they were added ... (time = 1.32e-05)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (1.43e-05 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (7.56e-06 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (5.65e-05 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (2.77e-05 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (5.8e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (6.59e-06 sec)
-6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (1.19e-05 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (2.72e-05 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (7.84e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (6.84e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (9.67e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (0.00014 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (1.37e-05 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000451 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000511 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (3.89e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (8.12e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.29e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (9.43e-06 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (8.02e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000363 sec)
-21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (0.000152 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (6.12e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (7.12e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (6.47e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (1.74e-05 sec)
-26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (7.93e-06 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (1.51e-05 sec)
-28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (5.48e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (5.75e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (2.26e-05 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (8.23e-06 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (6.49e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.47e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (0.000118 sec)
-35. Tet10_Tet10_Constants_UnitTest ... [Passed] (6.7e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (3e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (8.17e-06 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (6.71e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (8.23e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (7.41e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (0.000176 sec)
-42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.0104 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (5.31e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (2.2e-05 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (6.2e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (1.02e-05 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (5.09e-06 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (5.26e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (4.35e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (9.27e-06 sec)
-51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (4.88e-06 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (4.38e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (7.1e-06 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (2.68e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (4.26e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (1.32e-05 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (5.17e-06 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (4.03e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000157 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (5.09e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (2.06e-05 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (3.32e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.86e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (2.93e-05 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (1.17e-05 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.2e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.52e-06 sec)
+6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (4.39e-06 sec)
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (9.6e-06 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (3.31e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.42e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.53e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (5.07e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (5.52e-06 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000169 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000343 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.69e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (3.06e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (1.93e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.7e-06 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.89e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000141 sec)
+21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (5.37e-05 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (2.19e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.56e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.33e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (6.22e-06 sec)
+26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (2.98e-06 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (5.69e-06 sec)
+28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (1.93e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (2.05e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (7.96e-06 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (2.89e-06 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.36e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (1.87e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (4.16e-05 sec)
+35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.53e-06 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (1.07e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.02e-06 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.31e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.84e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (2.38e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (6.22e-05 sec)
+42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00415 sec)
+43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (2.63e-05 sec)
+44. Tet10_SurfaceArea_UnitTest ... [Passed] (1.11e-05 sec)
+45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.91e-06 sec)
+46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (5.07e-06 sec)
+47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (2.44e-06 sec)
+48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.56e-06 sec)
+49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.13e-06 sec)
+50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (4.93e-06 sec)
+51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (2.31e-06 sec)
+52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.14e-06 sec)
+53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.65e-06 sec)
+54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (1.32e-05 sec)
+55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.03e-06 sec)
+56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (6.63e-06 sec)
+57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (2.52e-06 sec)
+58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.06e-06 sec)
+59. Tri6_BasisFunctions_UnitTest ... [Passed] (7.65e-05 sec)
+60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (2.47e-05 sec)
+61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (9.89e-06 sec)
 
-Total Time: 0.0142 sec
+Total Time: 0.00584 sec
 
 Summary: total = 62, run = 62, passed = 62, failed = 0
 
@@ -493,15 +493,15 @@ End Result: TEST PASSED
 Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"runElementUnitTests" end time: Sep 27 06:51 MDT
+"runElementUnitTests" end time: Sep 28 04:26 MDT
 "runElementUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 10/30 Testing: runPlatoMathTypesUnitTests
 10/30 Test: runPlatoMathTypesUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/PlatoMathTypesUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runPlatoMathTypesUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/PlatoMathTypesUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runPlatoMathTypesUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -510,16 +510,16 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.73e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.03e-06)
 
 Running unit tests ...
 
-0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000342 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (8.27e-05 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (3.16e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (8.17e-06 sec)
+0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000397 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (9.63e-05 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (3.69e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (9.51e-06 sec)
 
-Total Time: 0.000565 sec
+Total Time: 0.000647 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
@@ -528,15 +528,15 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Sep 27 06:51 MDT
+"runPlatoMathTypesUnitTests" end time: Sep 28 04:26 MDT
 "runPlatoMathTypesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 11/30 Testing: runTensorNormUnitTests
 11/30 Test: runTensorNormUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/TensorNormUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runTensorNormUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/TensorNormUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runTensorNormUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -545,15 +545,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.71e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.95e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000269 sec)
-1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (9.44e-05 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (7.55e-05 sec)
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000273 sec)
+1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (8.88e-05 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (7.5e-05 sec)
 
-Total Time: 0.000546 sec
+Total Time: 0.000551 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -562,15 +562,15 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Sep 27 06:51 MDT
+"runTensorNormUnitTests" end time: Sep 28 04:26 MDT
 "runTensorNormUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 12/30 Testing: runCrsMatrixUtilsUnitTests
 12/30 Test: runCrsMatrixUtilsUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/CrsMatrixUtilsUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runCrsMatrixUtilsUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/CrsMatrixUtilsUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runCrsMatrixUtilsUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -579,17 +579,17 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.96e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (5.86e-06 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.94e-06 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.2e-06 sec)
-3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.17e-06 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (8.61e-06 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (5.37e-06 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (2.25e-06 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.29e-06 sec)
+3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.1e-06 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (8.24e-06 sec)
 
-Total Time: 0.000107 sec
+Total Time: 0.000103 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
@@ -598,15 +598,15 @@ End Result: TEST PASSED
 Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Sep 27 06:51 MDT
+"runCrsMatrixUtilsUnitTests" end time: Sep 28 04:26 MDT
 "runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 13/30 Testing: runThermostaticUnitTests
 13/30 Test: runThermostaticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ThermostaticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runThermostaticUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ThermostaticUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runThermostaticUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -615,33 +615,33 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.81e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00362 sec)
-1. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.0144 sec)
-2. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00605 sec)
-3. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.00481 sec)
+0. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00327 sec)
+1. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.0115 sec)
+2. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00479 sec)
+3. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.00466 sec)
 
-Total Time: 0.029 sec
+Total Time: 0.0243 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.25 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermostaticUnitTests" end time: Sep 27 06:51 MDT
+"runThermostaticUnitTests" end time: Sep 28 04:26 MDT
 "runThermostaticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 14/30 Testing: runElastostaticUnitTests
 14/30 Test: runElastostaticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ElastostaticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElastostaticUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ElastostaticUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElastostaticUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -650,37 +650,37 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.64e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.57e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00588 sec)
-1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.00952 sec)
-2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.0046 sec)
-3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.00468 sec)
-4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.00287 sec)
-5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00285 sec)
-6. ElastostaticTests_3D_UnitTest ... [Passed] (0.00285 sec)
-7. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00374 sec)
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.0057 sec)
+1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.00909 sec)
+2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.00433 sec)
+3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.0046 sec)
+4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.00341 sec)
+5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00279 sec)
+6. ElastostaticTests_3D_UnitTest ... [Passed] (0.00284 sec)
+7. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00359 sec)
 
-Total Time: 0.0372 sec
+Total Time: 0.0365 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.27 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastostaticUnitTests" end time: Sep 27 06:51 MDT
+"runElastostaticUnitTests" end time: Sep 28 04:26 MDT
 "runElastostaticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 15/30 Testing: runElastic_Tet10UnitTests
 15/30 Test: runElastic_Tet10UnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/Elastic_Tet10UnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElastic_Tet10UnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/Elastic_Tet10UnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElastic_Tet10UnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -689,17 +689,17 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.78e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.35e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00865 sec)
-1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00323 sec)
-2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00291 sec)
-3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.00262 sec)
-4. Tet10_ComputeStresses_UnitTest ... [Passed] (0.00292 sec)
-5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.00331 sec)
-6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00327 sec)
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00838 sec)
+1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00719 sec)
+2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00274 sec)
+3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.00261 sec)
+4. Tet10_ComputeStresses_UnitTest ... [Passed] (0.00281 sec)
+5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.0032 sec)
+6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00319 sec)
 7. Tet10_ElastostaticResidual3D_TractionBC_Solution_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -714,9 +714,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000204 s
-             time for numeric factorization:                    0.006554 s
-             total time spent:                                  0.006757 s
+             time for copying A into supernodes:                0.000193 s
+             time for numeric factorization:                    0.006521 s
+             total time spent:                                  0.006714 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -729,7 +729,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.0135 sec)
+[Passed] (0.0133 sec)
 8. Tet10_ElastostaticResidual3D_PressureBC_Solution_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -744,9 +744,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000065 s
-             time for numeric factorization:                    0.006622 s
-             total time spent:                                  0.006687 s
+             time for copying A into supernodes:                0.000059 s
+             time for numeric factorization:                    0.006431 s
+             total time spent:                                  0.006490 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -754,14 +754,14 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000136 s
+             time for numeric solve:                            0.000108 s
+             total time spent:                                  0.000110 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.0129 sec)
+[Passed] (0.0125 sec)
 
-Total Time: 0.0534 sec
+Total Time: 0.0561 sec
 
 Summary: total = 9, run = 9, passed = 9, failed = 0
 
@@ -770,15 +770,15 @@ End Result: TEST PASSED
 Test time =   0.28 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastic_Tet10UnitTests" end time: Sep 27 06:51 MDT
+"runElastic_Tet10UnitTests" end time: Sep 28 04:26 MDT
 "runElastic_Tet10UnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 16/30 Testing: runThermoelasticUnitTests
 16/30 Test: runThermoelasticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ThermoelasticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runThermoelasticUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ThermoelasticUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runThermoelasticUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -787,7 +787,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.76e-06)
 
 Running unit tests ...
 
@@ -805,9 +805,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000031 s
-             time for numeric factorization:                    0.000049 s
-             total time spent:                                  0.000081 s
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000046 s
+             total time spent:                                  0.000075 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -815,12 +815,12 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000009 s
+             time for numeric solve:                            0.000003 s
+             total time spent:                                  0.000008 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00719 sec)
+[Passed] (0.00683 sec)
 1. PlatoAnalyzeUnitTests_VolAvgStressPNormShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -835,9 +835,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000005 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000007 s
-             total time spent:                                  0.000012 s
+             total time spent:                                  0.000013 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -845,15 +845,15 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000002 s
              total time spent:                                  0.000003 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00822 sec)
-2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.00524 sec)
+[Passed] (0.00928 sec)
+2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.00607 sec)
 
-Total Time: 0.0208 sec
+Total Time: 0.0223 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -862,15 +862,15 @@ End Result: TEST PASSED
 Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermoelasticUnitTests" end time: Sep 27 06:51 MDT
+"runThermoelasticUnitTests" end time: Sep 28 04:26 MDT
 "runThermoelasticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 17/30 Testing: runAugLagStressUnitTests
 17/30 Test: runAugLagStressUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/AugLagStressUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runAugLagStressUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/AugLagStressUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runAugLagStressUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -879,18 +879,18 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.56e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.44e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (4.26e-05 sec)
-1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (2.3e-05 sec)
-2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (3.21e-05 sec)
-3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.00508 sec)
-4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.0101 sec)
+0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (4e-05 sec)
+1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (2.51e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (3.05e-05 sec)
+3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.00494 sec)
+4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.0082 sec)
 5. PlatoAnalyzeUnitTests_AugLagQuadratic_EvalTensileEnergyScalarFuncBase2D_UnitTest ... Function: F-0 Value: 775.077291
-[Passed] (0.00383 sec)
-6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00878 sec)
+[Passed] (0.00143 sec)
+6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00405 sec)
 7. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 21.308384
@@ -943,7 +943,7 @@ Function: F-0 Value: 19.773401
 Function: F-0 Value: 19.773401
 Function: F-0 Value: 19.773401
 1.00000000e-10     1.48750849e+01     1.48751944e+01     1.09483342e-04
-[Passed] (0.00698 sec)
+[Passed] (0.00484 sec)
 8. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.240806
@@ -996,7 +996,7 @@ Function: F-0 Value: 0.237703
 Function: F-0 Value: 0.237703
 Function: F-0 Value: 0.237703
 1.00000000e-10     3.08591213e-02     3.08635062e-02     4.38485786e-06
-[Passed] (0.00342 sec)
+[Passed] (0.00231 sec)
 9. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 19.990642
@@ -1049,8 +1049,8 @@ Function: F-0 Value: 19.773401
 Function: F-0 Value: 19.773401
 Function: F-0 Value: 19.773401
 1.00000000e-10     2.16214940e+00     2.16208385e+00     6.55560673e-05
-[Passed] (0.00469 sec)
-10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.00359 sec)
+[Passed] (0.00344 sec)
+10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.00251 sec)
 11. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
@@ -1063,7 +1063,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00188 sec)
+[Passed] (0.00152 sec)
 12. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
@@ -1076,7 +1076,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00308 sec)
+[Passed] (0.00304 sec)
 13. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     3.08591213e-02     3.08591212e-02     1.38084523e-10
@@ -1089,7 +1089,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     3.08591213e-02     3.08591284e-02     7.10969381e-09
 1.00000000e-09     3.08591213e-02     3.08586027e-02     5.18627168e-07
 1.00000000e-10     3.08591213e-02     3.08635062e-02     4.38485786e-06
-[Passed] (0.0016 sec)
+[Passed] (0.00154 sec)
 14. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     2.16214940e+00     2.16214940e+00     1.87810212e-10
@@ -1102,12 +1102,12 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     2.16214940e+00     2.16215259e+00     3.18894234e-06
 1.00000000e-09     2.16214940e+00     2.16209687e+00     5.25294505e-05
 1.00000000e-10     2.16214940e+00     2.16208385e+00     6.55560673e-05
-[Passed] (0.00413 sec)
-15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00271 sec)
-16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.00251 sec)
-17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (1.05e-05 sec)
-18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (8.8e-06 sec)
-19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (8.46e-06 sec)
+[Passed] (0.00409 sec)
+15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00258 sec)
+16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.0024 sec)
+17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (9.79e-06 sec)
+18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (8.02e-06 sec)
+19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (8.19e-06 sec)
 20. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     8.71228138e-02     8.71228138e-02     8.74300632e-16
@@ -1133,7 +1133,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     7.67211177e-01     7.67211635e-01     4.58121025e-07
 1.00000000e-09     7.67211177e-01     7.67198897e-01     1.22798378e-05
 1.00000000e-10     7.67211177e-01     7.67265510e-01     5.43335437e-05
-[Passed] (0.00149 sec)
+[Passed] (0.00143 sec)
 22. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     8.43566483e-02     8.43566483e-02     1.94289029e-16
@@ -1146,7 +1146,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     8.43566483e-02     8.43566411e-02     7.22857720e-09
 1.00000000e-09     8.43566483e-02     8.43566420e-02     6.30339134e-09
 1.00000000e-10     8.43566483e-02     8.43565958e-02     5.25626840e-08
-[Passed] (0.00296 sec)
+[Passed] (0.0029 sec)
 23. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     1.10155417e+01     1.10155417e+01     1.75914749e-09
@@ -1159,9 +1159,9 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     1.10155417e+01     1.10155587e+01     1.69960907e-05
 1.00000000e-09     1.10155417e+01     1.10155180e+01     2.37416928e-05
 1.00000000e-10     1.10155417e+01     1.10157927e+01     2.51001498e-04
-[Passed] (0.0031 sec)
+[Passed] (0.00309 sec)
 24. PlatoAnalyzeUnitTests_AugLagGeneral_computeStructuralMass_UnitTest ... [Passed] (0.00254 sec)
-25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (1.08e-05 sec)
+25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (1.05e-05 sec)
 26. PlatoAnalyzeUnitTests_MassPlusTensileEnergy2D_UnitTest ... Function: F-0 Value: 0.500000
 Function: F-1 Value: 775.077291
 [Passed] (0.00118 sec)
@@ -1257,7 +1257,7 @@ Function: F-1 Value: 0.342807
 Function: F-0 Value: 0.132437
 Function: F-1 Value: 0.342807
 1.00000000e-10     1.29759370e-01     1.29759629e-01     2.58908757e-07
-[Passed] (0.00231 sec)
+[Passed] (0.00229 sec)
 28. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.482992
@@ -1350,7 +1350,7 @@ Function: F-1 Value: 0.335892
 Function: F-0 Value: 0.448954
 Function: F-1 Value: 0.335892
 1.00000000e-10     3.61615967e-01     3.61616292e-01     3.25134366e-07
-[Passed] (0.00377 sec)
+[Passed] (0.00373 sec)
 29. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.133336
@@ -1443,7 +1443,7 @@ Function: F-1 Value: 0.342807
 Function: F-0 Value: 0.132437
 Function: F-1 Value: 0.342807
 1.00000000e-10     8.96965385e-03     8.97000067e-03     3.46814160e-07
-[Passed] (0.00232 sec)
+[Passed] (0.00228 sec)
 30. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.451789
@@ -1536,104 +1536,26 @@ Function: F-1 Value: 0.335892
 Function: F-0 Value: 0.448954
 Function: F-1 Value: 0.335892
 1.00000000e-10     2.82793451e-02     2.82792308e-02     1.14326595e-07
-[Passed] (0.00382 sec)
+[Passed] (0.00379 sec)
 
-Total Time: 0.0879 sec
+Total Time: 0.0721 sec
 
 Summary: total = 31, run = 31, passed = 31, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.31 sec
+Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"runAugLagStressUnitTests" end time: Sep 27 06:51 MDT
+"runAugLagStressUnitTests" end time: Sep 28 04:26 MDT
 "runAugLagStressUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 18/30 Testing: runElectrostaticsUnitTests
 18/30 Test: runElectrostaticsUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ElectrostaticsUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElectrostaticsUnitTests" start time: Sep 27 06:51 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 2.66e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00312 sec)
-1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.011 sec)
-2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000474 sec)
-3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000399 sec)
-4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (0.00031 sec)
-5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (0.000312 sec)
-6. PlatoAnalyzeUnitTests_DarkCurrentDensityQuadratic_UnitTest ... [Passed] (0.00028 sec)
-7. PlatoAnalyzeUnitTests_LightGeneratedCurrentDensityConstant_UnitTest ... [Passed] (0.000201 sec)
-8. PlatoAnalyzeUnitTests_LightCurrentDensityTwoPhaseAlloy_UnitTest ... [Passed] (0.0038 sec)
-9. PlatoAnalyzeUnitTests_DarkCurrentDensityTwoPhaseAlloy_UnitTest ... [Passed] (0.00316 sec)
-10. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.00343 sec)
-11. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_UnitTest ... [Passed] (0.00309 sec)
-12. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.00205 sec)
-13. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00231 sec)
-14. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_NonConstantPotential_UnitTest ... [Passed] (0.00248 sec)
-
-Total Time: 0.0367 sec
-
-Summary: total = 15, run = 15, passed = 15, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.26 sec
-----------------------------------------------------------
-Test Passed.
-"runElectrostaticsUnitTests" end time: Sep 27 06:51 MDT
-"runElectrostaticsUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-19/30 Testing: runElectroelasticUnitTests
-19/30 Test: runElectroelasticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ElectroelasticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElectroelasticUnitTests" start time: Sep 27 06:51 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 1.05e-06)
-
-Running unit tests ...
-
-0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.0072 sec)
-
-Total Time: 0.00728 sec
-
-Summary: total = 1, run = 1, passed = 1, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.23 sec
-----------------------------------------------------------
-Test Passed.
-"runElectroelasticUnitTests" end time: Sep 27 06:51 MDT
-"runElectroelasticUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-20/30 Testing: runSolutionFunctionUnitTests
-20/30 Test: runSolutionFunctionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/SolutionFunctionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runSolutionFunctionUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ElectrostaticsUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElectrostaticsUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1646,41 +1568,40 @@ Sorting tests by group name then by the order they were added ... (time = 2.32e-
 
 Running unit tests ...
 
-0. DerivativeTests_Solution2D_UnitTest ... 
-ANALYZE REPORT: Solution Type: Measure the solution in the specified direction.
-Normal Vector: 1 1
+0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00305 sec)
+1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.0111 sec)
+2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000469 sec)
+3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000395 sec)
+4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (0.000314 sec)
+5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (0.000312 sec)
+6. PlatoAnalyzeUnitTests_DarkCurrentDensityQuadratic_UnitTest ... [Passed] (0.000296 sec)
+7. PlatoAnalyzeUnitTests_LightGeneratedCurrentDensityConstant_UnitTest ... [Passed] (0.000204 sec)
+8. PlatoAnalyzeUnitTests_LightCurrentDensityTwoPhaseAlloy_UnitTest ... [Passed] (0.0036 sec)
+9. PlatoAnalyzeUnitTests_DarkCurrentDensityTwoPhaseAlloy_UnitTest ... [Passed] (0.00314 sec)
+10. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.00328 sec)
+11. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_UnitTest ... [Passed] (0.00292 sec)
+12. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.00205 sec)
+13. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00231 sec)
+14. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_NonConstantPotential_UnitTest ... [Passed] (0.00251 sec)
 
+Total Time: 0.0363 sec
 
-ANALYZE REPORT: Solution in given direction: 0.5
-
-[Passed] (0.00358 sec)
-1. DerivativeTests_Solution2D_Mag_UnitTest ... 
-ANALYZE REPORT: Solution Type: Measure the solution in the specified direction.
-Normal Vector: 1 1
-
-
-ANALYZE REPORT: Solution in given direction: 0.5
-
-[Passed] (0.00938 sec)
-
-Total Time: 0.0131 sec
-
-Summary: total = 2, run = 2, passed = 2, failed = 0
+Summary: total = 15, run = 15, passed = 15, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runSolutionFunctionUnitTests" end time: Sep 27 06:51 MDT
-"runSolutionFunctionUnitTests" time elapsed: 00:00:00
+"runElectrostaticsUnitTests" end time: Sep 28 04:26 MDT
+"runElectrostaticsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-21/30 Testing: runSolverInterfaceUnitTests
-21/30 Test: runSolverInterfaceUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/SolverInterfaceUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runSolverInterfaceUnitTests" start time: Sep 27 06:51 MDT
+19/30 Testing: runElectroelasticUnitTests
+19/30 Test: runElectroelasticUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ElectroelasticUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElectroelasticUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1689,7 +1610,86 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.63e-06)
+Sorting tests by group name then by the order they were added ... (time = 1e-06)
+
+Running unit tests ...
+
+0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.00729 sec)
+
+Total Time: 0.00737 sec
+
+Summary: total = 1, run = 1, passed = 1, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"runElectroelasticUnitTests" end time: Sep 28 04:26 MDT
+"runElectroelasticUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/30 Testing: runSolutionFunctionUnitTests
+20/30 Test: runSolutionFunctionUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/SolutionFunctionUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runSolutionFunctionUnitTests" start time: Sep 28 04:26 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.78e-06)
+
+Running unit tests ...
+
+0. DerivativeTests_Solution2D_UnitTest ... 
+ANALYZE REPORT: Solution Type: Measure the solution in the specified direction.
+Normal Vector: 1 1
+
+
+ANALYZE REPORT: Solution in given direction: 0.5
+
+[Passed] (0.00342 sec)
+1. DerivativeTests_Solution2D_Mag_UnitTest ... 
+ANALYZE REPORT: Solution Type: Measure the solution in the specified direction.
+Normal Vector: 1 1
+
+
+ANALYZE REPORT: Solution in given direction: 0.5
+
+[Passed] (0.00792 sec)
+
+Total Time: 0.0114 sec
+
+Summary: total = 2, run = 2, passed = 2, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"runSolutionFunctionUnitTests" end time: Sep 28 04:26 MDT
+"runSolutionFunctionUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/30 Testing: runSolverInterfaceUnitTests
+21/30 Test: runSolverInterfaceUnitTests
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/SolverInterfaceUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runSolverInterfaceUnitTests" start time: Sep 28 04:26 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 4.07e-06)
 
 Running unit tests ...
 
@@ -1707,25 +1707,25 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000026 s
-             time for numeric factorization:                    0.000043 s
-             total time spent:                                  0.000069 s
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000044 s
+             total time spent:                                  0.000074 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
+             time for extra work e.g.,copy rhs:                 0.000005 s
              time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000008 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00052 sec)
+[Passed] (0.000509 sec)
 1. PlatoAnalyzeUnitTests_TachoSolver_AsymmetricSparsityPatternThrows_UnitTest ... TachoSolver: Release
 ====================
-[Passed] (0.00016 sec)
+[Passed] (0.000155 sec)
 2. PlatoAnalyzeUnitTests_TachoSolver_BlockMatrix_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -1755,13 +1755,13 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.000139 sec)
-3. SolverInterfaceTests_MatrixConversionEpetra_UnitTest ... [Passed] (0.0045 sec)
-4. SolverInterfaceTests_VectorConversionToEpetraVector_UnitTest ... [Passed] (0.00728 sec)
-5. SolverInterfaceTests_VectorConversionToEpetraVector_invalidInput_UnitTest ... [Passed] (0.0014 sec)
+[Passed] (0.000145 sec)
+3. SolverInterfaceTests_MatrixConversionEpetra_UnitTest ... [Passed] (0.00433 sec)
+4. SolverInterfaceTests_VectorConversionToEpetraVector_UnitTest ... [Passed] (0.00726 sec)
+5. SolverInterfaceTests_VectorConversionToEpetraVector_invalidInput_UnitTest ... [Passed] (0.00127 sec)
 6. SolverInterfaceTests_VectorConversionFromEpetraVector_UnitTest ... [Passed] (0.00129 sec)
-7. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidInput_UnitTest ... [Passed] (0.00125 sec)
-8. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.00128 sec)
+7. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidInput_UnitTest ... [Passed] (0.00161 sec)
+8. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.0016 sec)
 9. SolverInterfaceTests_EpetraElastic2D_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -1807,20 +1807,20 @@ TachoSolver: Release
                 iter:   20           residual = 1.430416e-15
 
 
-		Solution time: 0.000722 (sec.)
+		Solution time: 0.000860 (sec.)
 		total iterations: 20
-[Passed] (0.00371 sec)
-10. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00289 sec)
-11. SolverInterfaceTests_MatrixConversionTpetra_wrongSize_UnitTest ... [Passed] (0.00278 sec)
-12. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.00121 sec)
+[Passed] (0.00447 sec)
+10. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00346 sec)
+11. SolverInterfaceTests_MatrixConversionTpetra_wrongSize_UnitTest ... [Passed] (0.00245 sec)
+12. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.00134 sec)
 13. SolverInterfaceTests_VectorConversionToTpetraVector_invalidInput_UnitTest ... [Passed] (0.00113 sec)
-14. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.00116 sec)
+14. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.00119 sec)
 15. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidInput_UnitTest ... [Passed] (0.00112 sec)
-16. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.00113 sec)
-17. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.0187 sec)
-18. SolverInterfaceTests_TpetraSolver_accept_parameterlist_input_UnitTest ... [Passed] (0.013 sec)
-19. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00122 sec)
-20. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.00116 sec)
+16. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.00115 sec)
+17. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.0184 sec)
+18. SolverInterfaceTests_TpetraSolver_accept_parameterlist_input_UnitTest ... [Passed] (0.0126 sec)
+19. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00123 sec)
+20. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.00111 sec)
 21. SolverInterfaceTests_TachoElastic2D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -1835,9 +1835,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000552 s
-             total time spent:                                  0.000564 s
+             time for copying A into supernodes:                0.000011 s
+             time for numeric factorization:                    0.000514 s
+             total time spent:                                  0.000525 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -1850,9 +1850,9 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00275 sec)
+[Passed] (0.00262 sec)
 
-Total Time: 0.0702 sec
+Total Time: 0.0709 sec
 
 Summary: total = 22, run = 22, passed = 22, failed = 0
 
@@ -1861,15 +1861,15 @@ End Result: TEST PASSED
 Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"runSolverInterfaceUnitTests" end time: Sep 27 06:51 MDT
+"runSolverInterfaceUnitTests" end time: Sep 28 04:26 MDT
 "runSolverInterfaceUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 22/30 Testing: runAugLagStressCriterionUnitTests
 22/30 Test: runAugLagStressCriterionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/AugLagStressCriterionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runAugLagStressCriterionUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/AugLagStressCriterionUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runAugLagStressCriterionUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1878,23 +1878,23 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.06e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.31e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000401 sec)
-1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (0.000119 sec)
-2. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (0.000188 sec)
-3. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (0.000109 sec)
-4. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (7.12e-05 sec)
-5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (4.78e-05 sec)
-6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (4.53e-05 sec)
-7. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00496 sec)
+0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000192 sec)
+1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (6.15e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (9.84e-05 sec)
+3. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (4.06e-05 sec)
+4. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (2.37e-05 sec)
+5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (2.13e-05 sec)
+6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (1.97e-05 sec)
+7. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00296 sec)
 8. PlatoAnalyzeUnitTests_MassCriterion_Normalized_Evaluate_UnitTest ... Function: F-0 Value: 0.500000
-[Passed] (0.00284 sec)
+[Passed] (0.00848 sec)
 9. PlatoAnalyzeUnitTests_MassCriterion_NotNormalized_Evaluate_UnitTest ... Function: F-0 Value: 1.000000
-[Passed] (0.00241 sec)
-10. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises3D_UnitTest ... [Passed] (0.00396 sec)
+[Passed] (0.00113 sec)
+10. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises3D_UnitTest ... [Passed] (0.00294 sec)
 11. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 5.318615
@@ -1947,7 +1947,7 @@ Function: F-0 Value: 5.058458
 Function: F-0 Value: 5.058458
 Function: F-0 Value: 5.058458
 1.00000000e-10     2.55254644e+00     2.55256557e+00     1.91288564e-05
-[Passed] (0.00272 sec)
+[Passed] (0.0024 sec)
 12. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 19.872779
@@ -2000,7 +2000,7 @@ Function: F-0 Value: 18.911367
 Function: F-0 Value: 18.911367
 Function: F-0 Value: 18.911367
 1.00000000e-10     9.43548284e+00     9.43551311e+00     3.02719648e-05
-[Passed] (0.00461 sec)
+[Passed] (0.00422 sec)
 13. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 5.093929
@@ -2053,7 +2053,7 @@ Function: F-0 Value: 5.058458
 Function: F-0 Value: 5.058458
 Function: F-0 Value: 5.058458
 1.00000000e-10     3.53766945e-01     3.53799212e-01     3.22670388e-05
-[Passed] (0.00195 sec)
+[Passed] (0.00224 sec)
 14. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 19.032994
@@ -2106,26 +2106,26 @@ Function: F-0 Value: 18.911367
 Function: F-0 Value: 18.911367
 Function: F-0 Value: 18.911367
 1.00000000e-10     1.21333557e+00     1.21333462e+00     9.55632621e-07
-[Passed] (0.00348 sec)
+[Passed] (0.00338 sec)
 
-Total Time: 0.0282 sec
+Total Time: 0.0284 sec
 
 Summary: total = 15, run = 15, passed = 15, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.27 sec
+Test time =   0.25 sec
 ----------------------------------------------------------
 Test Passed.
-"runAugLagStressCriterionUnitTests" end time: Sep 27 06:51 MDT
+"runAugLagStressCriterionUnitTests" end time: Sep 28 04:26 MDT
 "runAugLagStressCriterionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 23/30 Testing: runMultipointConstraintUnitTests
 23/30 Test: runMultipointConstraintUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/MultipointConstraintUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runMultipointConstraintUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/MultipointConstraintUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runMultipointConstraintUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -2134,11 +2134,11 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.29e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.99e-06)
 
 Running unit tests ...
 
-0. MultipointConstraintTests_BuildCondensedSystem_UnitTest ... [Passed] (0.00419 sec)
+0. MultipointConstraintTests_BuildCondensedSystem_UnitTest ... [Passed] (0.00403 sec)
 1. MultipointConstraintTests_Elastic2DTieMPC_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2154,21 +2154,21 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000033 s
-             time for numeric factorization:                    0.000045 s
-             total time spent:                                  0.000078 s
+             time for numeric factorization:                    0.000039 s
+             total time spent:                                  0.000072 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
+             time for extra work e.g.,copy rhs:                 0.000004 s
              time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000009 s
+             total time spent:                                  0.000007 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00901 sec)
+[Passed] (0.00815 sec)
 2. MultipointConstraintTests_Elastic3DPbcMPC_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2183,9 +2183,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000016 s
-             time for numeric factorization:                    0.000041 s
-             total time spent:                                  0.000057 s
+             time for copying A into supernodes:                0.000013 s
+             time for numeric factorization:                    0.000031 s
+             total time spent:                                  0.000044 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2193,31 +2193,31 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000006 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00621 sec)
+[Passed] (0.00433 sec)
 
-Total Time: 0.0195 sec
+Total Time: 0.0166 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.25 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"runMultipointConstraintUnitTests" end time: Sep 27 06:51 MDT
+"runMultipointConstraintUnitTests" end time: Sep 28 04:26 MDT
 "runMultipointConstraintUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 24/30 Testing: runVolumeAverageCriterionUnitTests
 24/30 Test: runVolumeAverageCriterionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/VolumeAverageCriterionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runVolumeAverageCriterionUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/VolumeAverageCriterionUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runVolumeAverageCriterionUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -2245,26 +2245,26 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000032 s
-             time for numeric factorization:                    0.000063 s
-             total time spent:                                  0.000095 s
+             time for numeric factorization:                    0.000062 s
+             total time spent:                                  0.000094 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000008 s
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000009 s
 
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000005 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000006 s
-             total time spent:                                  0.000011 s
+             total time spent:                                  0.000012 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2272,12 +2272,12 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000002 s
+             time for numeric solve:                            0.000002 s
+             total time spent:                                  0.000003 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00722 sec)
+[Passed] (0.00713 sec)
 1. VolumeAverageCriterionTests_VolumeAverageVonMisesStressShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2325,7 +2325,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00844 sec)
+[Passed] (0.00798 sec)
 2. VolumeAverageCriterionTests_VolumeAverageVonMisesStressGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2341,8 +2341,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000059 s
-             total time spent:                                  0.000067 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000060 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2350,8 +2350,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000006 s
+             time for numeric solve:                            0.000021 s
+             total time spent:                                  0.000021 s
 
 TachoSolver: Factorize Cholesky
 ===============================
@@ -2359,222 +2359,6 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000055 s
-             total time spent:                                  0.000062 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000006 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000061 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000069 s
-             total time spent:                                  0.000076 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000061 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000060 s
-             total time spent:                                  0.000066 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000060 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000060 s
 
@@ -2584,7 +2368,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000004 s
              total time spent:                                  0.000005 s
 
 TachoSolver: Factorize Cholesky
@@ -2592,9 +2376,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000063 s
-             total time spent:                                  0.000070 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000060 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2612,7 +2396,25 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000060 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2629,7 +2431,25 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -2702,7 +2522,223 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000058 s
+             total time spent:                                  0.000064 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2738,43 +2774,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2813,56 +2813,8 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     8.76490047e+00     8.76490047e+00     3.40314443e-09
 TachoSolver: Release
 ====================
-[Passed] (0.0151 sec)
+[Passed] (0.0147 sec)
 3. VolumeAverageCriterionTests_VolumeAverageTensileEnergyAxial_3D_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                     24
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000004 s
-             time for numeric factorization:                    0.000006 s
-             total time spent:                                  0.000010 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000002 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000004 s
-             time for numeric factorization:                    0.000005 s
-             total time spent:                                  0.000009 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000002 s
-
-TachoSolver: Release
-====================
-[Passed] (0.00378 sec)
-4. VolumeAverageCriterionTests_VolumeAverageTensileEnergyShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
              number of equations:                                     24
@@ -2896,7 +2848,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000004 s
              time for numeric factorization:                    0.000005 s
-             total time spent:                                  0.000009 s
+             total time spent:                                  0.000010 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2909,7 +2861,55 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00383 sec)
+[Passed] (0.00379 sec)
+4. VolumeAverageCriterionTests_VolumeAverageTensileEnergyShear_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000004 s
+             time for numeric factorization:                    0.000006 s
+             total time spent:                                  0.000010 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000002 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000004 s
+             time for numeric factorization:                    0.000006 s
+             total time spent:                                  0.000010 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000002 s
+
+TachoSolver: Release
+====================
+[Passed] (0.00377 sec)
 5. VolumeAverageCriterionTests_VolumeAverageTensileEnergyGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2924,9 +2924,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000050 s
-             total time spent:                                  0.000056 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000070 s
+             total time spent:                                  0.000077 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2934,8 +2934,134 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000020 s
-             total time spent:                                  0.000021 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000060 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
 
 TachoSolver: Factorize Cholesky
 ===============================
@@ -3016,7 +3142,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3052,7 +3178,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3088,7 +3214,115 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3124,241 +3358,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000058 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3397,9 +3397,9 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     2.24863477e+00     2.24863479e+00     2.09527649e-08
 TachoSolver: Release
 ====================
-[Passed] (0.0147 sec)
+[Passed] (0.0148 sec)
 
-Total Time: 0.0532 sec
+Total Time: 0.0522 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
@@ -3408,15 +3408,15 @@ End Result: TEST PASSED
 Test time =   0.28 sec
 ----------------------------------------------------------
 Test Passed.
-"runVolumeAverageCriterionUnitTests" end time: Sep 27 06:51 MDT
+"runVolumeAverageCriterionUnitTests" end time: Sep 28 04:26 MDT
 "runVolumeAverageCriterionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 25/30 Testing: runElastostaticTotalLagrangianUnitTests
 25/30 Test: runElastostaticTotalLagrangianUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ElastostaticTotalLagrangianUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runElastostaticTotalLagrangianUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ElastostaticTotalLagrangianUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runElastostaticTotalLagrangianUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3425,38 +3425,38 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.3e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.49e-06)
 
 Running unit tests ...
 
-0. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00367 sec)
-1. ElastostaticTotalLagrangianTests_CriterionKirchhoffEnergyPotential_UnitTest ... [Passed] (0.00925 sec)
-2. ElastostaticTotalLagrangianTests_CriterionNeoHookeanEnergyPotential_UnitTest ... [Passed] (0.00224 sec)
-3. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00231 sec)
-4. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00227 sec)
-5. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.00181 sec)
-6. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00182 sec)
-7. ElastostaticTotalLagrangianTests_StressEvaluatorKirchhoffTensor_Uniaxial_UnitTest ... [Passed] (0.00173 sec)
-8. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.00187 sec)
+0. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00305 sec)
+1. ElastostaticTotalLagrangianTests_CriterionKirchhoffEnergyPotential_UnitTest ... [Passed] (0.0109 sec)
+2. ElastostaticTotalLagrangianTests_CriterionNeoHookeanEnergyPotential_UnitTest ... [Passed] (0.00388 sec)
+3. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.0043 sec)
+4. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00397 sec)
+5. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.00257 sec)
+6. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00254 sec)
+7. ElastostaticTotalLagrangianTests_StressEvaluatorKirchhoffTensor_Uniaxial_UnitTest ... [Passed] (0.00244 sec)
+8. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.00251 sec)
 
-Total Time: 0.0272 sec
+Total Time: 0.0364 sec
 
 Summary: total = 9, run = 9, passed = 9, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastostaticTotalLagrangianUnitTests" end time: Sep 27 06:51 MDT
+"runElastostaticTotalLagrangianUnitTests" end time: Sep 28 04:26 MDT
 "runElastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 26/30 Testing: runThermoelastostaticTotalLagrangianUnitTests
 26/30 Test: runThermoelastostaticTotalLagrangianUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/ThermoelastostaticTotalLagrangianUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runThermoelastostaticTotalLagrangianUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/ThermoelastostaticTotalLagrangianUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runThermoelastostaticTotalLagrangianUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3465,38 +3465,38 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.96e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.23e-06)
 
 Running unit tests ...
 
-0. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.00659 sec)
-1. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00991 sec)
-2. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00389 sec)
-3. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.0033 sec)
-4. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.00295 sec)
-5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.00312 sec)
-6. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.00228 sec)
-7. ThermoelastostaticTotalLagrangianTests_getCell2PKS_UnitTest ... [Passed] (4.53e-05 sec)
-8. ThermoelastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00901 sec)
+0. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.00323 sec)
+1. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00888 sec)
+2. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00135 sec)
+3. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.0017 sec)
+4. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.00151 sec)
+5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.00167 sec)
+6. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.00157 sec)
+7. ThermoelastostaticTotalLagrangianTests_getCell2PKS_UnitTest ... [Passed] (3.4e-05 sec)
+8. ThermoelastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.0059 sec)
 
-Total Time: 0.0414 sec
+Total Time: 0.026 sec
 
 Summary: total = 9, run = 9, passed = 9, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.27 sec
+Test time =   0.25 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermoelastostaticTotalLagrangianUnitTests" end time: Sep 27 06:51 MDT
+"runThermoelastostaticTotalLagrangianUnitTests" end time: Sep 28 04:26 MDT
 "runThermoelastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 27/30 Testing: runHelmholtzFilterUnitTests
 27/30 Test: runHelmholtzFilterUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/HelmholtzFilterUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runHelmholtzFilterUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/HelmholtzFilterUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runHelmholtzFilterUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3505,11 +3505,11 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.22e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.03e-06)
 
 Running unit tests ...
 
-0. HelmholtzFilterTests_LengthScaleKeywordError_UnitTest ... [Passed] (0.00333 sec)
+0. HelmholtzFilterTests_LengthScaleKeywordError_UnitTest ... [Passed] (0.00345 sec)
 1. HelmholtzFilterTests_HelmholtzProblemError_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -3524,18 +3524,18 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000042 s
-             time for numeric factorization:                    0.000477 s
-             total time spent:                                  0.000519 s
+             time for copying A into supernodes:                0.000047 s
+             time for numeric factorization:                    0.000495 s
+             total time spent:                                  0.000543 s
 
 TachoSolver: Solve SymLU
 ========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000006 s
-             time for numeric solve:                            0.000019 s
-             total time spent:                                  0.000025 s
+             time for extra work e.g.,copy rhs:                 0.000005 s
+             time for numeric solve:                            0.000021 s
+             total time spent:                                  0.000026 s
 
 TachoSolver: Factorize SymLU
 ============================
@@ -3543,8 +3543,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000011 s
-             time for numeric factorization:                    0.000409 s
-             total time spent:                                  0.000419 s
+             time for numeric factorization:                    0.000427 s
+             total time spent:                                  0.000438 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -3552,12 +3552,12 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000018 s
-             total time spent:                                  0.000019 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000020 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.0137 sec)
+[Passed] (0.0134 sec)
 2. HelmholtzFilterTests_Helmholtz2DUniformFieldTest_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -3588,10 +3588,10 @@ TachoSolver: Release
                 iter:    5           residual = 2.310323e-15
 
 
-		Solution time: 0.000351 (sec.)
+		Solution time: 0.000359 (sec.)
 		total iterations: 5
 Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.3e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00375 sec)
+[Passed] (0.00394 sec)
 3. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet4_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -3626,10 +3626,10 @@ Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.3e-15 achieved relative 
                 iter:    9           residual = 4.223442e-16
 
 
-		Solution time: 0.000419 (sec.)
+		Solution time: 0.000401 (sec.)
 		total iterations: 9
 Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.2e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00461 sec)
+[Passed] (0.00563 sec)
 4. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex8_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -3662,10 +3662,10 @@ Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.2e-16 achieved relative 
                 iter:    7           residual = 5.742698e-16
 
 
-		Solution time: 0.000579 (sec.)
+		Solution time: 0.000547 (sec.)
 		total iterations: 7
 Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 6.9e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00501 sec)
+[Passed] (0.00513 sec)
 5. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet10_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -3706,10 +3706,10 @@ Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 6.9e-16 achieved relative 
                 iter:   15           residual = 4.078862e-15
 
 
-		Solution time: 0.007285 (sec.)
+		Solution time: 0.007126 (sec.)
 		total iterations: 15
 Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0202 sec)
+[Passed] (0.02 sec)
 6. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex27_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -3744,29 +3744,29 @@ Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative 
                 iter:    9           residual = 5.221524e-15
 
 
-		Solution time: 0.010891 (sec.)
+		Solution time: 0.010648 (sec.)
 		total iterations: 9
 Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 5.3e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0339 sec)
+[Passed] (0.0327 sec)
 
-Total Time: 0.0847 sec
+Total Time: 0.0844 sec
 
 Summary: total = 7, run = 7, passed = 7, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.32 sec
+Test time =   0.31 sec
 ----------------------------------------------------------
 Test Passed.
-"runHelmholtzFilterUnitTests" end time: Sep 27 06:51 MDT
+"runHelmholtzFilterUnitTests" end time: Sep 28 04:26 MDT
 "runHelmholtzFilterUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 28/30 Testing: runTachoSolverUnitTests
 28/30 Test: runTachoSolverUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/TachoSolverUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runTachoSolverUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/TachoSolverUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runTachoSolverUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3775,7 +3775,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.61e-06)
 
 Running unit tests ...
 
@@ -3788,37 +3788,28 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 2.5639e-05
+ExternalInterface:: analyze time 2.3391e-05
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 3.155e-06
+ExternalInterface:: initialize time 6.898e-06
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000019 s
-             time for numeric factorization:                    0.000046 s
-             total time spent:                                  0.000066 s
+             time for numeric factorization:                    0.000045 s
+             total time spent:                                  0.000064 s
 
-ExternalInterface:: factorize time 8.2222e-05
+ExternalInterface:: factorize time 7.9031e-05
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
+             time for extra work e.g.,copy rhs:                 0.000006 s
              time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000008 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000001 s
+             total time spent:                                  0.000009 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3892,7 +3883,16 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000170014
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for numeric solve:                            0.000000 s
+             total time spent:                                  0.000001 s
+
+tacho:: solve time (10) = 0.000162096
 tacho:: relative error = 7.6391e-16
 tacho PASS 
 TachoSolver: Factorize Cholesky
@@ -3995,7 +3995,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.00016394
+tacho:: solve time (10) = 0.000149643
 tacho:: relative error = 4.67673e-16
 tacho PASS 
 TachoSolver: Release
@@ -4008,29 +4008,20 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 1.1469e-05
+ExternalInterface:: analyze time 1.0033e-05
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 1.518e-06
+ExternalInterface:: initialize time 1.206e-06
 TachoSolver: Factorize SymLU
 ============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000001 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000053 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000051 s
 
-ExternalInterface:: factorize time 6.5725e-05
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000002 s
-
+ExternalInterface:: factorize time 6.4035e-05
 TachoSolver: Solve SymLU
 ========================
 Summary: NumericTools (SmallDenseSolve)
@@ -4064,7 +4055,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
 TachoSolver: Solve SymLU
@@ -4073,7 +4064,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
 TachoSolver: Solve SymLU
@@ -4082,7 +4073,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
 TachoSolver: Solve SymLU
@@ -4091,7 +4082,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
 TachoSolver: Solve SymLU
@@ -4100,7 +4091,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
 TachoSolver: Solve SymLU
@@ -4109,10 +4100,19 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000170958
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for numeric solve:                            0.000000 s
+             total time spent:                                  0.000001 s
+
+tacho:: solve time (10) = 0.000144109
 tacho:: relative error = 1.59389e-16
 tacho PASS 
 TachoSolver: Factorize SymLU
@@ -4121,8 +4121,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000001 s
-             time for numeric factorization:                    0.000009 s
-             total time spent:                                  0.000009 s
+             time for numeric factorization:                    0.000007 s
+             total time spent:                                  0.000008 s
 
 results after refactoring (numeric only) matrix
 TachoSolver: Solve SymLU
@@ -4215,14 +4215,14 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000001 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000179073
+tacho:: solve time (10) = 0.000155656
 tacho:: relative error = 2.1883e-16
 tacho PASS 
 TachoSolver: Release
 ====================
-[Passed] (0.00106 sec)
+[Passed] (0.000958 sec)
 
-Total Time: 0.00113 sec
+Total Time: 0.00103 sec
 
 Summary: total = 1, run = 1, passed = 1, failed = 0
 
@@ -4231,15 +4231,15 @@ End Result: TEST PASSED
 Test time =   0.22 sec
 ----------------------------------------------------------
 Test Passed.
-"runTachoSolverUnitTests" end time: Sep 27 06:51 MDT
+"runTachoSolverUnitTests" end time: Sep 28 04:26 MDT
 "runTachoSolverUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 29/30 Testing: runMeshMapUnitTests
 29/30 Test: runMeshMapUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.5-dniknkdmwhq6eohrkyys5kh26bdmmyv2/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/MeshMapUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests
-"runMeshMapUnitTests" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.3-h77mrxksqso3mfbye3jzenwbiykt7kdq/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/MeshMapUnitTests"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests
+"runMeshMapUnitTests" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -4248,157 +4248,26 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.44e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.27e-06)
 
 Running unit tests ...
 
-0. PlatoTestMeshMap_GetBasis_Tet4_UnitTest ... [Passed] (0.0149 sec)
-1. PlatoTestMeshMap_GetBasis_Tet10_UnitTest ... [Passed] (0.00712 sec)
-2. PlatoTestMeshMap_GetBasis_Hex8_UnitTest ... [Passed] (0.00296 sec)
-3. PlatoTestMeshMap_GetBasis_Quad4_UnitTest ... [Passed] (0.00115 sec)
-4. PlatoTestMeshMap_GetBasis_Hex27_UnitTest ... [Passed] (0.00535 sec)
-5. PlatoTestMeshMap_SymmetryPlane_UnitTest ... [Passed] (8.29e-05 sec)
-6. PlatoTestMeshMap_Translation_UnitTest ... [Passed] (2.72e-05 sec)
-7. PlatoTestMeshMap_SymmetryMeshMap_Tet10_UnitTest ... [Passed] (0.0035 sec)
-8. PlatoTestMeshMap_SymmetryMeshMap_UnitTest ... [Passed] (0.00343 sec)
-9. PlatoTestMeshMap_SymmetryMeshMap_Hex8_UnitTest ... [Passed] (0.0033 sec)
-10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... 
-
-FILE: /projects/MFNT_Morph/analyze/src/Plato_MeshMap.hpp
-FUNCTION: void Plato::Geometry::MeshMap<ScalarT>::setMatrixValues(Plato::Mesh, Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT, Plato::Geometry::MeshMap<ScalarT>::VectorArrayT, Plato::Geometry::MeshMap<ScalarT>::SparseMatrix&) [with ElementT = Plato::Quad4; ScalarT = double; Plato::Mesh = std::shared_ptr<Plato::EngineMesh>; Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT = Kokkos::View<int*, Kokkos::HostSpace>; Plato::Geometry::MeshMap<ScalarT>::VectorArrayT = Kokkos::View<double**, Kokkos::LayoutRight, Kokkos::HostSpace>]
-LINE:269
-MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE IN MESH MAP. TRY INCREASING SEARCH TOLERANCE 
-
-
-
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 1.85037e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 2.77556e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 1.85037e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 1.85037e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0.6) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0.8) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(tInField_host(i), tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- [FAILED]  (0.00124 sec) PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMeshMapTests.cpp:949
- 
-11. PlatoTestMeshMap_SymmetryMeshMapWFilter_UnitTest ... [Passed] (0.00369 sec)
-12. PlatoTestMeshMap_SymmetryMeshMapWFilter_Hex8_UnitTest ... [Passed] (0.00362 sec)
+0. PlatoTestMeshMap_GetBasis_Tet4_UnitTest ... [Passed] (0.015 sec)
+1. PlatoTestMeshMap_GetBasis_Tet10_UnitTest ... [Passed] (0.00679 sec)
+2. PlatoTestMeshMap_GetBasis_Hex8_UnitTest ... [Passed] (0.00279 sec)
+3. PlatoTestMeshMap_GetBasis_Quad4_UnitTest ... [Passed] (0.00113 sec)
+4. PlatoTestMeshMap_GetBasis_Hex27_UnitTest ... [Passed] (0.00529 sec)
+5. PlatoTestMeshMap_SymmetryPlane_UnitTest ... [Passed] (5.29e-05 sec)
+6. PlatoTestMeshMap_Translation_UnitTest ... [Passed] (2.18e-05 sec)
+7. PlatoTestMeshMap_SymmetryMeshMap_Tet10_UnitTest ... [Passed] (0.00359 sec)
+8. PlatoTestMeshMap_SymmetryMeshMap_UnitTest ... [Passed] (0.00345 sec)
+9. PlatoTestMeshMap_SymmetryMeshMap_Hex8_UnitTest ... [Passed] (0.00327 sec)
+10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... [Passed] (0.00119 sec)
+11. PlatoTestMeshMap_SymmetryMeshMapWFilter_UnitTest ... [Passed] (0.00363 sec)
+12. PlatoTestMeshMap_SymmetryMeshMapWFilter_Hex8_UnitTest ... [Passed] (0.0035 sec)
 13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... 
 
-FILE: /projects/MFNT_Morph/analyze/src/Plato_MeshMap.hpp
+FILE: /projects/NT_Morph/analyze/src/Plato_MeshMap.hpp
 FUNCTION: void Plato::Geometry::MeshMap<ScalarT>::setMatrixValues(Plato::Mesh, Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT, Plato::Geometry::MeshMap<ScalarT>::VectorArrayT, Plato::Geometry::MeshMap<ScalarT>::SparseMatrix&) [with ElementT = Plato::Quad4; ScalarT = double; Plato::Mesh = std::shared_ptr<Plato::EngineMesh>; Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT = Kokkos::View<int*, Kokkos::HostSpace>; Plato::Geometry::MeshMap<ScalarT>::VectorArrayT = Kokkos::View<double**, Kokkos::LayoutRight, Kokkos::HostSpace>]
 LINE:269
 MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE IN MESH MAP. TRY INCREASING SEARCH TOLERANCE 
@@ -4415,8 +4284,8 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
           <= tol = 1e-12 : passed
  
  Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 0) = 1
-          <= tol = 1e-12 : FAILED
+        = rel_err(1, 1) = 3.33067e-16
+          <= tol = 1e-12 : passed
  
  Check: rel_err(1.0, tOutField_host(i))
         = rel_err(1, 1) = 0
@@ -4447,8 +4316,8 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
           <= tol = 1e-12 : FAILED
  
  Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
+        = rel_err(1, 0) = 1
+          <= tol = 1e-12 : FAILED
  
  Check: rel_err(1.0, tOutField_host(i))
         = rel_err(1, 1) = 0
@@ -4549,20 +4418,19 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
  Check: rel_err(1.0, tOutField_host(i))
         = rel_err(1, 1) = 0
           <= tol = 1e-12 : passed
- [FAILED]  (0.00131 sec) PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMeshMapTests.cpp:1237
+ [FAILED]  (0.00127 sec) PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest
+ Location: /projects/NT_Morph/analyze/unit_tests/PlatoMeshMapTests.cpp:1237
  
-14. PlatoTestMeshMap_SymmetryMeshMapWFilter_Tet4_UnitTest ... [Passed] (0.0037 sec)
-15. PlatoTestMeshMap_TransposeMatrix_UnitTest ... [Passed] (0.213 sec)
-16. PlatoTestMeshMap_TransposeMatrix_Tet10_UnitTest ... [Passed] (8.26 sec)
+14. PlatoTestMeshMap_SymmetryMeshMapWFilter_Tet4_UnitTest ... [Passed] (0.00365 sec)
+15. PlatoTestMeshMap_TransposeMatrix_UnitTest ... [Passed] (0.208 sec)
+16. PlatoTestMeshMap_TransposeMatrix_Tet10_UnitTest ... [Passed] (8.01 sec)
 
 The following tests FAILED:
-    10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... 
     13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... 
 
-Total Time: 8.55 sec
+Total Time: 8.3 sec
 
-Summary: total = 17, run = 17, passed = 15, failed = 2
+Summary: total = 17, run = 17, passed = 16, failed = 1
 
 End Result: TEST FAILED
 --------------------------------------------------------------------------
@@ -4573,22 +4441,22 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpirun detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[1765,1],0]
+  Process name: [[21190,1],0]
   Exit code:    1
 --------------------------------------------------------------------------
 <end of output>
-Test time =  10.79 sec
+Test time =  10.54 sec
 ----------------------------------------------------------
 Test Failed.
-"runMeshMapUnitTests" end time: Sep 27 06:51 MDT
+"runMeshMapUnitTests" end time: Sep 28 04:26 MDT
 "runMeshMapUnitTests" time elapsed: 00:00:10
 ----------------------------------------------------------
 
 30/30 Testing: BamG_UnitTester
 30/30 Test: BamG_UnitTester
-Command: "/projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/BamG/unittest/BamG_UnitTester"
-Directory: /projects/MFNT_Morph/analyze/spack-build-2dp4cha/unit_tests/BamG/unittest
-"BamG_UnitTester" start time: Sep 27 06:51 MDT
+Command: "/projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/BamG/unittest/BamG_UnitTester"
+Directory: /projects/NT_Morph/analyze/spack-build-56f3ptl/unit_tests/BamG/unittest
+"BamG_UnitTester" start time: Sep 28 04:26 MDT
 Output:
 ----------------------------------------------------------
 
@@ -4597,47 +4465,47 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 5e-06)
+Sorting tests by group name then by the order they were added ... (time = 6e-06)
 
 Running unit tests ...
 
-0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.4e-05 sec)
+0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.9e-05 sec)
 1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1e-05 sec)
-2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (4e-06 sec)
+2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (5e-06 sec)
 3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (1.1e-05 sec)
 4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (4e-06 sec)
 5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (3e-06 sec)
-6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (3e-06 sec)
+6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (4e-06 sec)
 7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
 8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (3e-06 sec)
-9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (2e-06 sec)
-10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (5e-06 sec)
+9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (3e-06 sec)
+10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (8e-06 sec)
 11. PlatoTestBamG_generateConnectivity_Quad4_UnitTest ... [Passed] (2e-06 sec)
-12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (6e-06 sec)
+12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (4e-06 sec)
 13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
 14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (2e-06 sec)
-15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (9e-06 sec)
-16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (9.7e-05 sec)
-17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (2.5e-05 sec)
-18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.1e-05 sec)
-19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (4e-06 sec)
-20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3e-05 sec)
-21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.4e-05 sec)
-22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (3.6e-05 sec)
-23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (1.7e-05 sec)
-24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (1.6e-05 sec)
+15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (1.1e-05 sec)
+16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000117 sec)
+17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3.2e-05 sec)
+18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.6e-05 sec)
+19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (5e-06 sec)
+20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.9e-05 sec)
+21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.8e-05 sec)
+22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4.4e-05 sec)
+23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2.2e-05 sec)
+24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (1.9e-05 sec)
 
-Total Time: 0.000552 sec
+Total Time: 0.00064 sec
 
 Summary: total = 25, run = 25, passed = 25, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.01 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"BamG_UnitTester" end time: Sep 27 06:51 MDT
+"BamG_UnitTester" end time: Sep 28 04:26 MDT
 "BamG_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Sep 27 06:51 MDT
+End testing: Sep 28 04:26 MDT
