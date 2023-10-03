@@ -1,10 +1,10 @@
-Start testing: Oct 02 05:39 MDT
+Start testing: Oct 03 07:07 MDT
 ----------------------------------------------------------
 1/26 Testing: PlatoTools_UnitTester
 1/26 Test: PlatoTools_UnitTester
 Command: "/projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/tools/unittest/PlatoTools_UnitTester"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/tools/unittest
-"PlatoTools_UnitTester" start time: Oct 02 05:39 MDT
+"PlatoTools_UnitTester" start time: Oct 03 07:07 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -42,7 +42,7 @@ Output:
 [       OK ] PlatoTestInputData.ExpandNestedWithArray (0 ms)
 [ RUN      ] PlatoTestInputData.RealValuedExpression
 [       OK ] PlatoTestInputData.RealValuedExpression (0 ms)
-[----------] 16 tests from PlatoTestInputData (1 ms total)
+[----------] 16 tests from PlatoTestInputData (2 ms total)
 
 [----------] 11 tests from ParseCSMUtilities
 [ RUN      ] ParseCSMUtilities.skipLinesWithComments
@@ -81,7 +81,7 @@ Output:
 Test time =   0.20 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoTools_UnitTester" end time: Oct 02 05:39 MDT
+"PlatoTools_UnitTester" end time: Oct 03 07:07 MDT
 "PlatoTools_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -89,7 +89,7 @@ Test Passed.
 2/26 Test: PlatoXMLGenerator_UnitTester
 Command: "/projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/input_generator/unittest
-"PlatoXMLGenerator_UnitTester" start time: Oct 02 05:39 MDT
+"PlatoXMLGenerator_UnitTester" start time: Oct 03 07:07 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 594 tests from 2 test suites.
@@ -815,7 +815,7 @@ INFO: Using default value of "false" for parameter "enforce_bounds" because it w
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (23 ms)
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (24 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseOptimizationParameters_MeshMap
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -920,7 +920,7 @@ ERROR:XMLGenerator:parseMesh: Unrecognized keyword.
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
 [       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (26 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (131 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (133 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -1076,7 +1076,7 @@ INFO: Using default value of "1000" for parameter "amgx_max_iterations" because 
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (10 ms)
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.Clean_XML_Files
 [       OK ] PlatoTestXMLGenerator.Clean_XML_Files (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers
@@ -1146,13 +1146,13 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories
 [       OK ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic
@@ -1198,11 +1198,11 @@ INFO: Parameter "initial_guess_file_name" was not set and there is no default va
 [       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_noNeedToDecompose (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_hasBeenDecomped
 INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_hasBeenDecomped (2 ms)
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_hasBeenDecomped (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_emptyMeshName
 [       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_emptyMeshName (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers
-[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers (2 ms)
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noObjectives
 [       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noObjectives (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noNeedToDecompose
@@ -2370,7 +2370,7 @@ tBlockName = block_2
 [ RUN      ] PlatoTestXMLGenerator.XMLGXTKOperations
 INFO: Parameter "optimization_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 Second tReadData.str() = <?xmlversion="1.0"?><Operation><Name>UpdateProblem</Name><Function>Generate_Model_Op</Function><Operation><compute_sens>true</compute_sens><output_mesh>true</output_mesh><output_mesh_file>xmlg_xtk_run_mesh.exo</output_mesh_file><verbose>false</verbose></Operation><Input><SharedDataName>Topology</SharedDataName><ArgumentName>Topology</ArgumentName><Layout>ScalarField</Layout></Input><Output><SharedDataName>InitialControl</SharedDataName><Layout>ScalarField</Layout></Output></Operation><Operation><Name>ComputeUpperBounds</Name><Function>Compute_Bounds</Function><Options><val>0.75</val></Options><Output><SharedDataName>UpperBoundVector</SharedDataName><Layout>ScalarField</Layout></Output></Operation><Operation><Name>ComputeLowerBounds</Name><Function>Compute_Bounds</Function><Options><val>-0.75</val></Options><Output><SharedDataName>LowerBoundVector</SharedDataName><Layout>ScalarField</Layout></Output></Operation><Operation><Name>ComputeObjectiveGradientXTK</Name><Function>Objective_Sensitivity</Function><GradientX>ObjectiveGradientXX</GradientX><GradientY>ObjectiveGradientXY</GradientY><GradientZ>ObjectiveGradientXZ</GradientZ><vec_field_base>dfdx</vec_field_base><Output><SharedDataName>TODO-CriterionGradient-criterion_1_service_2_scenario_1</SharedDataName><Layout>ScalarField</Layout></Output></Operation><Operation><Name>ComputeConstraintGradient1XTK</Name><Function>Constraint_Sensitivity</Function><GradientX>ConstraintGradientXX</GradientX><GradientY>ConstraintGradientXY</GradientY><GradientZ>ConstraintGradientXZ</GradientZ><vec_field_base>dhdx</vec_field_base><Output><SharedDataName>CriterionGradient-criterion_3_service_1_scenario_</SharedDataName><Layout>ScalarField</Layout></Output></Operation><Operation><Name>LoadObjectiveGradientXFromHDF5</Name><Function>Load_From_HDF5</Function><FileName>./Objective_Gradx.hdf</FileName><Input><SharedDataName>ObjectiveGradientXX</SharedDataName><Layout>Node</Layout></Input><Input><SharedDataName>ObjectiveGradientXY</SharedDataName><Layout>Node</Layout></Input><Input><SharedDataName>ObjectiveGradientXZ</SharedDataName><Layout>Node</Layout></Input></Operation><Operation><Name>LoadConstraintGradientXFromHDF5</Name><Function>Load_From_HDF5</Function><FileName>./Constraint_Gradx_id_1.hdf</FileName><Input><SharedDataName>ConstraintGradientXX</SharedDataName><Layout>Node</Layout></Input><Input><SharedDataName>ConstraintGradientXY</SharedDataName><Layout>Node</Layout></Input><Input><SharedDataName>ConstraintGradientXZ</SharedDataName><Layout>Node</Layout></Input></Operation>
-[       OK ] PlatoTestXMLGenerator.XMLGXTKOperations (2 ms)
+[       OK ] PlatoTestXMLGenerator.XMLGXTKOperations (3 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateThermal
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2396,7 +2396,7 @@ INFO: Using default value of "0" for parameter "restart_iteration" because it wa
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical (13 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical (12 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2407,7 +2407,7 @@ INFO: Auto-determined not to normalize in aggregator.
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical (11 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical (10 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical_2
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2491,16 +2491,16 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 [       OK ] PlatoTestXMLGenerator.AnalyzeNewtonRaphsonParamList (8 ms)
-[----------] 571 tests from PlatoTestXMLGenerator (643 ms total)
+[----------] 571 tests from PlatoTestXMLGenerator (635 ms total)
 
 [----------] Global test environment tear-down
-[==========] 594 tests from 2 test suites ran. (643 ms total)
+[==========] 594 tests from 2 test suites ran. (635 ms total)
 [  PASSED  ] 594 tests.
 <end of output>
-Test time =   0.85 sec
+Test time =   0.84 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoXMLGenerator_UnitTester" end time: Oct 02 05:39 MDT
+"PlatoXMLGenerator_UnitTester" end time: Oct 03 07:07 MDT
 "PlatoXMLGenerator_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -2508,7 +2508,7 @@ Test Passed.
 3/26 Test: Plato_Operations_UnitTester
 Command: "/projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/operations/unittest/Plato_Operations_UnitTester"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/operations/unittest
-"Plato_Operations_UnitTester" start time: Oct 02 05:39 MDT
+"Plato_Operations_UnitTester" start time: Oct 03 07:07 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 14 tests from 2 test suites.
@@ -2538,7 +2538,7 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [ RUN      ] LocalOperation.read_table_2
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.read_table_2 (1 ms)
+[       OK ] LocalOperation.read_table_2 (2 ms)
 [ RUN      ] LocalOperation.parse_tokens
 [       OK ] LocalOperation.parse_tokens (0 ms)
 [ RUN      ] LocalOperation.compute
@@ -2547,7 +2547,7 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [       OK ] LocalOperation.HarvestDataFromFile (2 ms)
-[----------] 13 tests from LocalOperation (9 ms total)
+[----------] 13 tests from LocalOperation (11 ms total)
 
 [----------] 1 test from EnforceBounds
 [ RUN      ] EnforceBounds.applyBounds
@@ -2555,13 +2555,13 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [----------] 1 test from EnforceBounds (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 14 tests from 2 test suites ran. (9 ms total)
+[==========] 14 tests from 2 test suites ran. (12 ms total)
 [  PASSED  ] 14 tests.
 <end of output>
-Test time =   0.25 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"Plato_Operations_UnitTester" end time: Oct 02 05:39 MDT
+"Plato_Operations_UnitTester" end time: Oct 03 07:07 MDT
 "Plato_Operations_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -2569,7 +2569,7 @@ Test Passed.
 4/26 Test: PlatoSu2ToExodus_UnitTester
 Command: "/projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/base/src/Su2ToExodus/unittest
-"PlatoSu2ToExodus_UnitTester" start time: Oct 02 05:39 MDT
+"PlatoSu2ToExodus_UnitTester" start time: Oct 03 07:07 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -2592,17 +2592,17 @@ Output:
 [ RUN      ] PlatoTestSu2ToExodus.getFaceIndex
 [       OK ] PlatoTestSu2ToExodus.getFaceIndex (0 ms)
 [ RUN      ] PlatoTestSu2ToExodus.readSu2FileFromStream
-[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (1 ms)
-[----------] 9 tests from PlatoTestSu2ToExodus (1 ms total)
+[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (2 ms)
+[----------] 9 tests from PlatoTestSu2ToExodus (3 ms total)
 
 [----------] Global test environment tear-down
-[==========] 9 tests from 1 test suite ran. (2 ms total)
+[==========] 9 tests from 1 test suite ran. (3 ms total)
 [  PASSED  ] 9 tests.
 <end of output>
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoSu2ToExodus_UnitTester" end time: Oct 02 05:39 MDT
+"PlatoSu2ToExodus_UnitTester" end time: Oct 03 07:07 MDT
 "PlatoSu2ToExodus_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -2610,7 +2610,7 @@ Test Passed.
 5/26 Test: PlatoMainUnitTester
 Command: "/projects/MFNT_Morph/engine/spack-build-vomdahx/apps/services/unittest/PlatoMainUnitTester"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/apps/services/unittest
-"PlatoMainUnitTester" start time: Oct 02 05:39 MDT
+"PlatoMainUnitTester" start time: Oct 03 07:07 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 613 tests from 36 test suites.
@@ -2665,7 +2665,7 @@ Output:
 [ RUN      ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsPSO
 [       OK ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsPSO (0 ms)
 [ RUN      ] PlatoTest.PSO_PrintParticleData
-[       OK ] PlatoTest.PSO_PrintParticleData (2 ms)
+[       OK ] PlatoTest.PSO_PrintParticleData (3 ms)
 [ RUN      ] PlatoTest.PSO_PrintGlobalBestParticleData
 [       OK ] PlatoTest.PSO_PrintGlobalBestParticleData (2 ms)
 [ RUN      ] PlatoTest.PSO_PrintDiagnostics
@@ -2721,7 +2721,7 @@ OBJECTIVE: BEST = 3, MEAN = 3.0008, STDDEV = 0.00245993
 
 CONTROL[0]: BEST = 4.89683e-09, MEAN = 0.000256772, STDDEV = 0.000977146
 CONTROL[1]: BEST = -1, MEAN = -1.00029, STDDEV = 0.000899968
-[       OK ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice (10 ms)
+[       OK ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice (9 ms)
 [ RUN      ] PlatoTest.PSO_SolveBCPSO_Himmelblau
 
 NUM ITERATIONS = 170
@@ -2771,7 +2771,7 @@ OBJECTIVE: BEST = 2.3378e-11, MEAN = 0.00421394, STDDEV = 0.0115692
 
 CONTROL[0]: BEST = 0.749997, MEAN = 0.764554, STDDEV = 0.0503761
 CONTROL[1]: BEST = 0.600003, MEAN = 0.587043, STDDEV = 0.0277125
-[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (23 ms)
+[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (22 ms)
 [ RUN      ] PlatoTest.PSO_SolveBCPSO_Rocket
 NUM ITERATIONS = 53
 NUM FUNCTION EVALUATIONS = 530
@@ -3057,7 +3057,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.SynthesisOptimizationSubProblemOne
 [       OK ] PlatoTest.SynthesisOptimizationSubProblemOne (0 ms)
 [ RUN      ] PlatoTest.SynthesisOptimizationSubProblemTwo
-[       OK ] PlatoTest.SynthesisOptimizationSubProblemTwo (1 ms)
+[       OK ] PlatoTest.SynthesisOptimizationSubProblemTwo (2 ms)
 [ RUN      ] PlatoTest.OptimalityCriteria
 [       OK ] PlatoTest.OptimalityCriteria (0 ms)
 [ RUN      ] PlatoTest.HostOptimalityCriteriaUpdate
@@ -3073,7 +3073,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo
 [       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (41 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (2912 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (2932 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
 [       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (3506 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
@@ -3145,11 +3145,11 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.is_diagnostic_file_close
 [       OK ] PlatoTest.is_diagnostic_file_close (0 ms)
 [ RUN      ] PlatoTest.write_umma_diagnostics_header_plus_data
-[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (1 ms)
+[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (2 ms)
 [ RUN      ] PlatoTest.get_umma_stop_criterion_description
 [       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
 [ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
-[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (5106 ms)
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (5139 ms)
 [ RUN      ] PlatoTest.DeviceProject
 [       OK ] PlatoTest.DeviceProject (0 ms)
 [ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
@@ -3193,17 +3193,17 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ProxyVolume
 [       OK ] PlatoTest.ProxyVolume (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
-[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (2048 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (2066 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (11791 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (11873 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (3804 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (3849 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (6144 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (6200 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (5880 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (5927 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (12448 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (12511 ms)
 [ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
 [ RUN      ] PlatoTest.ReadCorrelationMatrixFile
 [       OK ] PlatoTest.ReadCorrelationMatrixFile (2 ms)
@@ -3285,9 +3285,9 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.BetaCDF
 [       OK ] PlatoTest.BetaCDF (0 ms)
 [ RUN      ] PlatoTest.BetaCDF2
-[       OK ] PlatoTest.BetaCDF2 (3 ms)
+[       OK ] PlatoTest.BetaCDF2 (7 ms)
 [ RUN      ] PlatoTest.PERF_PlotBetaCDF
-[       OK ] PlatoTest.PERF_PlotBetaCDF (150 ms)
+[       OK ] PlatoTest.PERF_PlotBetaCDF (155 ms)
 [ RUN      ] PlatoTest.BetaDistribution
 [       OK ] PlatoTest.BetaDistribution (0 ms)
 [ RUN      ] PlatoTest.SromObjectiveTestOne
@@ -3301,15 +3301,15 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.NormalDistribution
 [       OK ] PlatoTest.NormalDistribution (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
-[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (598 ms)
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (591 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_beta
-[       OK ] PlatoTest.solve_srom_problem_beta (33 ms)
+[       OK ] PlatoTest.solve_srom_problem_beta (32 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_uniform
 [       OK ] PlatoTest.solve_srom_problem_uniform (1 ms)
 [ RUN      ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess
 [       OK ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess (0 ms)
 [ RUN      ] PlatoTest.OutputSromDiagnostics
-[       OK ] PlatoTest.OutputSromDiagnostics (2 ms)
+[       OK ] PlatoTest.OutputSromDiagnostics (1 ms)
 [ RUN      ] PlatoTest.EvaluateHimmelblau
 [       OK ] PlatoTest.EvaluateHimmelblau (0 ms)
 [ RUN      ] PlatoTest.EvaluateGoldsteinPrice
@@ -3326,7 +3326,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 BestObjectiveValue = 4.78997e-08
 NumFunctionEvaluations = 4573
 Best1: 0.0757576, Best2: 0.0049697
-[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (113 ms)
+[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (114 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface
 NumIterationsDone = 289
 NumFunctionEvaluations = 3558
@@ -3524,15 +3524,15 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
 [       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error
-[       OK ] PlatoTest.compute_sample_probability_pairs_error (5 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_error (6 ms)
 [ RUN      ] PlatoTest.random_sample_initial_guess
 [       OK ] PlatoTest.random_sample_initial_guess (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs
 [       OK ] PlatoTest.compute_sample_probability_pairs (6 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_OneRandVar
-[       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (33 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (30 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_TwoRandVars
-[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (81 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (77 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution
 [       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set
@@ -3909,9 +3909,9 @@ LINE:935
 MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [       OK ] PlatoTest.generate_load_sroms_error (0 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (83 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (100 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_only_random_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (43 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (65 ms)
 [ RUN      ] PlatoTest.SROM_ToLower
 [       OK ] PlatoTest.SROM_ToLower (0 ms)
 [ RUN      ] PlatoTest.SROM_WriteAndReadData
@@ -3925,11 +3925,11 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile
 [       OK ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile (2 ms)
 [ RUN      ] PlatoTest.SROM_SolveSromProblem
-[       OK ] PlatoTest.SROM_SolveSromProblem (35 ms)
+[       OK ] PlatoTest.SROM_SolveSromProblem (53 ms)
 [ RUN      ] PlatoTest.SROM_ReadSampleProbabilityPairs
 [       OK ] PlatoTest.SROM_ReadSampleProbabilityPairs (2 ms)
 [ RUN      ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta
-[       OK ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta (34 ms)
+[       OK ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta (36 ms)
 [ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error
 [       OK ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials
@@ -3971,7 +3971,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms_Error
 [       OK ] PlatoTest.SROM_BuildMaterialSroms_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms
-[       OK ] PlatoTest.SROM_BuildMaterialSroms (117 ms)
+[       OK ] PlatoTest.SROM_BuildMaterialSroms (68 ms)
 [ RUN      ] PlatoTest.SROM_ToString
 [       OK ] PlatoTest.SROM_ToString (0 ms)
 [ RUN      ] PlatoTest.SROM_CheckMaterialSet
@@ -4072,7 +4072,7 @@ X(0, 4) = 2.15266691
 ****** Optimization stopping due to exceeding maximum number of iterations. ******
 
 
-[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (881 ms)
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (870 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
 NUMBER OF ITERATIONS = 75
 BEST OBJECTIVE VALUE = 0.04567480496
@@ -4085,7 +4085,7 @@ X(0, 1) = 0.6176981585
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (45 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (47 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 70
 BEST OBJECTIVE VALUE = 5.43887587e-12
@@ -4098,7 +4098,7 @@ X(0, 1) = -3.283185663
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (253 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (254 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 74
 BEST OBJECTIVE VALUE = 30.00000018
@@ -4111,7 +4111,7 @@ X(0, 1) = -0.400013662
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (211 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (212 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
 NUMBER OF ITERATIONS = 15
 BEST OBJECTIVE VALUE = 3
@@ -4139,10 +4139,10 @@ X(0, 1) = 0.9502228127
 
 [       OK ] PlatoTest.MethodMovingAsymptotes_CircleRadius (1 ms)
 [ RUN      ] PlatoTest.WriteParameterStudyData_Constructor
-[       OK ] PlatoTest.WriteParameterStudyData_Constructor (2 ms)
+[       OK ] PlatoTest.WriteParameterStudyData_Constructor (1 ms)
 [ RUN      ] PlatoTest.FreeFunctions_tokenize
 [       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
-[----------] 365 tests from PlatoTest (57086 ms total)
+[----------] 365 tests from PlatoTest (57448 ms total)
 
 [----------] 2 tests from Vector3DVariations
 [ RUN      ] Vector3DVariations.strToEnum
@@ -4165,10 +4165,10 @@ X(0, 1) = 0.9502228127
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applySmall
 [       OK ] PlatoSubproblemLibraryOverhangFilter.applySmall (0 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applyLarge
-[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (8 ms)
+[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (22 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.gradientCheck
-[       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (6 ms)
-[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (14 ms total)
+[       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (8 ms)
+[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (32 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter
 [ RUN      ] PlatoSubproblemLibraryKernelThenHeavisideFilter.applySmall
@@ -4179,8 +4179,8 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 INFO: KernelThenProjectionFilter advanced continuation on parameters.
 INFO: KernelThenProjectionFilter advanced continuation on parameters.
 INFO: KernelThenProjectionFilter advanced continuation on parameters.
-[       OK ] PlatoSubproblemLibraryKernelThenHeavisideFilter.gradientCheck (2 ms)
-[----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter (2 ms total)
+[       OK ] PlatoSubproblemLibraryKernelThenHeavisideFilter.gradientCheck (3 ms)
+[----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter (3 ms total)
 
 [----------] 8 tests from PlatoSubproblemLibraryStandardization
 [ RUN      ] PlatoSubproblemLibraryStandardization.solveBipolarNormalize
@@ -4367,13 +4367,13 @@ test not run; must be run in parallel
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
 [       OK ] PlatoSubproblemLibraryKernelFilter.medium (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
-time-based random seed: 1696246844
+time-based random seed: 1696338515
 [       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
-k1:1.40667e-05,k2:1.28746e-05
+k1:1.50204e-05,k2:1.28746e-05
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
-k1:0.00126696,k2:0.00137901
+k1:0.00121617,k2:0.00148702
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (0 ms)
@@ -4673,8 +4673,8 @@ a fatal message
 [ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective
 [       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective (0 ms)
 [ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass
-[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass (94 ms)
-[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective (94 ms total)
+[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass (96 ms)
+[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective (96 ms total)
 
 [----------] 4 tests from PlatoSubproblemLibraryBasicDenseVectorOperations
 [ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.dot
@@ -4753,7 +4753,7 @@ mesh_services                                     |0              |0            
 file_input_output                                 |0              |0              |0              
 physics_compute                                   |0              |0              |0              
 aggregator                                        |0              |0              |0              
-uncategorized                                     |7.499999999e-08|100            |1              
+uncategorized                                     |6.500000005e-08|100            |1              
 [       OK ] PlatoTimersTree.expectSuccessAllPartitionEnumMapped (0 ms)
 [ RUN      ] PlatoTimersTree.expectedGracefulFailureAllPartitionEnumMapped
 Plato Timers:
@@ -4802,16 +4802,16 @@ get_string_from_partition_enum: could not match partition (7); displayed time sh
 [----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 613 tests from 36 test suites ran. (57244 ms total)
+[==========] 613 tests from 36 test suites ran. (57628 ms total)
 [  PASSED  ] 613 tests.
 
   YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =  57.47 sec
+Test time =  57.86 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoMainUnitTester" end time: Oct 02 05:40 MDT
+"PlatoMainUnitTester" end time: Oct 03 07:08 MDT
 "PlatoMainUnitTester" time elapsed: 00:00:57
 ----------------------------------------------------------
 
@@ -4819,7 +4819,7 @@ Test Passed.
 6/26 Test: Analyze_CompMin3D_Restart_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Oct 02 05:40 MDT
+"Analyze_CompMin3D_Restart_OC" start time: Oct 03 07:08 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -4897,24 +4897,19 @@ Done writing output mesh..
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =   2.58 sec
+Test time =  11.33 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_Restart_OC" end time: Oct 02 05:40 MDT
-"Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:02
+Test Passed.
+"Analyze_CompMin3D_Restart_OC" end time: Oct 03 07:08 MDT
+"Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:11
 ----------------------------------------------------------
 
 7/26 Testing: Analyze_MassProp3D_MMA
 7/26 Test: Analyze_MassProp3D_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Oct 02 05:40 MDT
+"Analyze_MassProp3D_MMA" start time: Oct 03 07:08 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -4993,91 +4988,7 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        3.916632e+02   1.412369e+01   5.000000e-02   4.000000e-01  1.797693e+308
-
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (plato_analyze_3) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (plato_analyze_3) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        4.691834e+01   7.674474e+00  -6.686475e-02   6.000000e-01   3.447448e+02
-
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (plato_analyze_3) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        7.550593e+01   1.473361e+01  -1.072318e-01   3.219477e-01   2.858758e+01
-
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (plato_analyze_3) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        1.320063e+02   1.295135e+01  -8.120020e-02   4.015539e-01   5.650040e+01
-
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (plato_analyze_3) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        5.477808e+01   1.287528e+01  -1.176954e-01   3.286872e-01   7.722824e+01
+0         1        4.334762e+02   1.395703e+01   5.000000e-02   4.000000e-01  1.797693e+308
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_3) Compute Objective Value
@@ -5098,7 +5009,28 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        4.175787e+01   7.703505e+00  -7.752159e-02   2.159636e-01   1.302021e+01
+1         2        2.715894e+02   1.948398e+01  -5.944925e-02   6.000000e-01   1.618868e+02
+
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+2         3        1.349664e+02   8.641021e+00  -5.054698e-02   3.132556e-01   1.366230e+02
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
@@ -5119,7 +5051,7 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        5.451447e+01   1.272272e+01  -1.206100e-01   3.973683e-01   1.275660e+01
+3         4        1.896014e+02   2.690578e+01  -6.540507e-02   3.474736e-01   5.463503e+01
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
@@ -5140,7 +5072,7 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        8.453520e+00   3.602224e+00  -9.115850e-02   4.997298e-01   4.606095e+01
+4         5        1.486624e+02   9.597862e+00  -7.006589e-02   4.260117e-01   4.093902e+01
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
@@ -5161,7 +5093,7 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        4.997972e+01   1.101668e+01  -1.172528e-01   4.998816e-01   4.152620e+01
+5         6        8.802670e+01   9.784977e+00  -6.976071e-02   3.929420e-01   6.063569e+01
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
@@ -5182,7 +5114,7 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        3.990428e-01   8.708331e-01  -1.042783e-01   4.999404e-01   4.958068e+01
+6         7        6.828444e+01   5.205739e+00  -5.330860e-02   3.662350e-01   1.974226e+01
 
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
@@ -5203,28 +5135,87 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.825766e+01   5.017476e+00  -9.042289e-02   4.680418e-01   1.785861e+01
+7         8        4.077081e+01   2.667861e+00  -4.805996e-02   4.469290e-01   2.751362e+01
+
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+8         9        2.863786e+01   1.859937e+00  -2.926975e-02   3.921919e-01   1.213296e+01
+
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+9        10        2.276793e+01   1.253265e+00  -1.806900e-02   3.208614e-01   5.869927e+00
+
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+10        11        1.962920e+01   1.054027e+00  -8.654983e-03   3.128224e-01   3.138731e+00
 
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time = 526.14 sec
+Test time = 782.00 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_MassProp3D_MMA" end time: Oct 02 05:49 MDT
-"Analyze_MassProp3D_MMA" time elapsed: 00:08:46
+Test Passed.
+"Analyze_MassProp3D_MMA" end time: Oct 03 07:21 MDT
+"Analyze_MassProp3D_MMA" time elapsed: 00:13:02
 ----------------------------------------------------------
 
 8/26 Testing: Analyze_CompMin2D_OC
 8/26 Test: Analyze_CompMin2D_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Oct 02 05:49 MDT
+"Analyze_CompMin2D_OC" start time: Oct 03 07:21 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5286,24 +5277,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin2
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 21.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =   1.09 sec
+Test time =   5.78 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin2D_OC" end time: Oct 02 05:49 MDT
-"Analyze_CompMin2D_OC" time elapsed: 00:00:01
+Test Passed.
+"Analyze_CompMin2D_OC" end time: Oct 03 07:21 MDT
+"Analyze_CompMin2D_OC" time elapsed: 00:00:05
 ----------------------------------------------------------
 
 9/26 Testing: Analyze_CompMin3D_2Load_OC
 9/26 Test: Analyze_CompMin3D_2Load_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Oct 02 05:49 MDT
+"Analyze_CompMin3D_2Load_OC" start time: Oct 03 07:21 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5371,24 +5357,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
-exodiff: ERROR: .. First file has 5 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =  57.89 sec
+Test time = 181.83 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_2Load_OC" end time: Oct 02 05:50 MDT
-"Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:57
+Test Passed.
+"Analyze_CompMin3D_2Load_OC" end time: Oct 03 07:24 MDT
+"Analyze_CompMin3D_2Load_OC" time elapsed: 00:03:01
 ----------------------------------------------------------
 
 10/26 Testing: Analyze_CompMin3D_MultiBlock_OC
 10/26 Test: Analyze_CompMin3D_MultiBlock_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Oct 02 05:50 MDT
+"Analyze_CompMin3D_MultiBlock_OC" start time: Oct 03 07:24 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5451,24 +5432,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =   1.83 sec
+Test time =   9.79 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Oct 02 05:50 MDT
-"Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:01
+Test Passed.
+"Analyze_CompMin3D_MultiBlock_OC" end time: Oct 03 07:25 MDT
+"Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:09
 ----------------------------------------------------------
 
 11/26 Testing: Analyze_CompMin3D_Orthotropic_OC
 11/26 Test: Analyze_CompMin3D_Orthotropic_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Oct 02 05:50 MDT
+"Analyze_CompMin3D_Orthotropic_OC" start time: Oct 03 07:25 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5529,24 +5505,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 21.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =  10.36 sec
+Test time = 147.76 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Oct 02 05:50 MDT
-"Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:10
+Test Passed.
+"Analyze_CompMin3D_Orthotropic_OC" end time: Oct 03 07:27 MDT
+"Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:02:27
 ----------------------------------------------------------
 
 12/26 Testing: Analyze_CompMin3D_2_constraints_KSAL
 12/26 Test: Analyze_CompMin3D_2_constraints_KSAL
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2_constraints_KSAL
-"Analyze_CompMin3D_2_constraints_KSAL" start time: Oct 02 05:50 MDT
+"Analyze_CompMin3D_2_constraints_KSAL" start time: Oct 03 07:27 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5608,24 +5579,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 8.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =  83.89 sec
+Test time = 255.06 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_2_constraints_KSAL" end time: Oct 02 05:52 MDT
-"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:01:23
+Test Passed.
+"Analyze_CompMin3D_2_constraints_KSAL" end time: Oct 03 07:31 MDT
+"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:04:15
 ----------------------------------------------------------
 
 13/26 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
 13/26 Test: Analyze_CompMin3D_2Loads_1Performer_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Oct 02 05:52 MDT
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Oct 03 07:31 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5688,24 +5654,19 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_CompMin3
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
-exodiff: ERROR: .. First file has 2 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =   1.92 sec
+Test time =  10.40 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Oct 02 05:52 MDT
-"Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:01
+Test Passed.
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Oct 03 07:31 MDT
+"Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:10
 ----------------------------------------------------------
 
 14/26 Testing: Analyze_DisplacementCriterion_MMA
 14/26 Test: Analyze_DisplacementCriterion_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Oct 02 05:52 MDT
+"Analyze_DisplacementCriterion_MMA" start time: Oct 03 07:31 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5789,35 +5750,44 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Displace
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        0.000000e+00   0.000000e+00  -1.000000e+00   5.000000e-01  1.797693e+308
+0         1        0.000000e+00   0.000000e+00   7.192815e-01   5.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        0.000000e+00   0.000000e+00  -1.000000e+00   0.000000e+00   0.000000e+00
+1         2        0.000000e+00   0.000000e+00   9.950429e-02   2.009057e-01   0.000000e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        0.000000e+00   0.000000e+00  -1.000000e+00   0.000000e+00   0.000000e+00
+2         3        0.000000e+00   0.000000e+00   1.830820e-03   4.904615e-02   0.000000e+00
+
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+3         4        0.000000e+00   0.000000e+00   8.765591e-07   1.005338e-03   0.000000e+00
+
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+4         5        0.000000e+00   0.000000e+00  -7.575725e-08   5.418037e-07   0.000000e+00
+
+Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
+5         6        0.000000e+00   0.000000e+00  -7.394228e-08   1.032597e-09   0.000000e+00
 
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
-exodiff: ERROR: .. First file has 3 result times while the second file has 11.
+exodiff: ERROR: .. First file has 6 result times while the second file has 11.
 CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 218.96 sec
+Test time = 656.73 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_DisplacementCriterion_MMA" end time: Oct 02 05:55 MDT
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:03:38
+"Analyze_DisplacementCriterion_MMA" end time: Oct 03 07:42 MDT
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:10:56
 ----------------------------------------------------------
 
 15/26 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
 15/26 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Oct 02 05:55 MDT
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Oct 03 07:42 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5907,6 +5877,96 @@ Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Compute Lower Bounds
 Operation: (platomain_1) Compute Upper Bounds
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
@@ -5985,24 +6045,19 @@ Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
-exodiff: ERROR: .. First file has 5 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time = 376.47 sec
+Test time = 1195.75 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Oct 02 06:02 MDT
-"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:06:16
+Test Passed.
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Oct 03 08:02 MDT
+"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:19:55
 ----------------------------------------------------------
 
 16/26 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 16/26 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Oct 02 06:02 MDT
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Oct 03 08:02 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6092,6 +6147,102 @@ Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Compute Lower Bounds
 Operation: (platomain_1) Compute Upper Bounds
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) EnforceBounds
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
@@ -6175,24 +6326,19 @@ Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
-exodiff: ERROR: .. First file has 5 result times while the second file has 11.
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time = 375.31 sec
+Test time = 1196.82 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Oct 02 06:08 MDT
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:06:15
+Test Passed.
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Oct 03 08:22 MDT
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:19:56
 ----------------------------------------------------------
 
 17/26 Testing: Analyze_Helmholtz3D_Projection_OC
 17/26 Test: Analyze_Helmholtz3D_Projection_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_Projection_OC" start time: Oct 03 08:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6211,24 +6357,24 @@ FILE: /projects/MFNT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.c
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[strallc:811059] *** Process received signal ***
-[strallc:811059] Signal: Aborted (6)
-[strallc:811059] Signal code:  (-6)
-[strallc:811059] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f479f242520]
-[strallc:811059] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f479f296a7c]
-[strallc:811059] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f479f242476]
-[strallc:811059] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f479f2287f3]
-[strallc:811059] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f479f6a2b9e]
-[strallc:811059] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f479f6ae20c]
-[strallc:811059] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f479f6ae277]
-[strallc:811059] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f479f6ae4d8]
-[strallc:811059] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x560a404ab426]
-[strallc:811059] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x560a405ad2cb]
-[strallc:811059] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x560a40515c9b]
-[strallc:811059] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f479f229d90]
-[strallc:811059] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f479f229e40]
-[strallc:811059] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x560a40517535]
-[strallc:811059] *** End of error message ***
+[strallc:2575181] *** Process received signal ***
+[strallc:2575181] Signal: Aborted (6)
+[strallc:2575181] Signal code:  (-6)
+[strallc:2575181] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fcc29842520]
+[strallc:2575181] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fcc29896a7c]
+[strallc:2575181] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fcc29842476]
+[strallc:2575181] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fcc298287f3]
+[strallc:2575181] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7fcc29ca2b9e]
+[strallc:2575181] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7fcc29cae20c]
+[strallc:2575181] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7fcc29cae277]
+[strallc:2575181] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7fcc29cae4d8]
+[strallc:2575181] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x55f3f0a14426]
+[strallc:2575181] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x55f3f0b162cb]
+[strallc:2575181] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x55f3f0a7ec9b]
+[strallc:2575181] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fcc29829d90]
+[strallc:2575181] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fcc29829e40]
+[strallc:2575181] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x55f3f0a80535]
+[strallc:2575181] *** End of error message ***
 Running the command:
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
@@ -6240,7 +6386,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[6457,1],2]
+  Process name: [[12924,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6248,10 +6394,10 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (m
 
 
 <end of output>
-Test time =   1.50 sec
+Test time =   1.53 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_Projection_OC" end time: Oct 03 08:22 MDT
 "Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -6259,7 +6405,7 @@ Test Failed.
 18/26 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Oct 03 08:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6293,24 +6439,24 @@ FILE: /projects/MFNT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.c
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[strallc:811081] *** Process received signal ***
-[strallc:811081] Signal: Aborted (6)
-[strallc:811081] Signal code:  (-6)
-[strallc:811081] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fef11842520]
-[strallc:811081] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fef11896a7c]
-[strallc:811081] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fef11842476]
-[strallc:811081] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fef118287f3]
-[strallc:811081] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7fef11ca2b9e]
-[strallc:811081] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7fef11cae20c]
-[strallc:811081] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7fef11cae277]
-[strallc:811081] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7fef11cae4d8]
-[strallc:811081] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x55a681ebc426]
-[strallc:811081] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x55a681fbe2cb]
-[strallc:811081] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x55a681f26c9b]
-[strallc:811081] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fef11829d90]
-[strallc:811081] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fef11829e40]
-[strallc:811081] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x55a681f28535]
-[strallc:811081] *** End of error message ***
+[strallc:2575203] *** Process received signal ***
+[strallc:2575203] Signal: Aborted (6)
+[strallc:2575203] Signal code:  (-6)
+[strallc:2575203] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f72d5c42520]
+[strallc:2575203] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f72d5c96a7c]
+[strallc:2575203] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f72d5c42476]
+[strallc:2575203] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f72d5c287f3]
+[strallc:2575203] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f72d60a2b9e]
+[strallc:2575203] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f72d60ae20c]
+[strallc:2575203] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f72d60ae277]
+[strallc:2575203] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f72d60ae4d8]
+[strallc:2575203] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x55bf400fb426]
+[strallc:2575203] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x55bf401fd2cb]
+[strallc:2575203] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x55bf40165c9b]
+[strallc:2575203] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f72d5c29d90]
+[strallc:2575203] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f72d5c29e40]
+[strallc:2575203] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x55bf40167535]
+[strallc:2575203] *** End of error message ***
 Running the command:
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
@@ -6322,7 +6468,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[6483,1],2]
+  Process name: [[12866,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6333,7 +6479,7 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (m
 Test time =   1.58 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Oct 03 08:22 MDT
 "Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -6341,7 +6487,7 @@ Test Failed.
 19/26 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Oct 03 08:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6375,24 +6521,24 @@ FILE: /projects/MFNT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.c
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[strallc:811103] *** Process received signal ***
-[strallc:811103] Signal: Aborted (6)
-[strallc:811103] Signal code:  (-6)
-[strallc:811103] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f4f6f242520]
-[strallc:811103] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f4f6f296a7c]
-[strallc:811103] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f4f6f242476]
-[strallc:811103] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f4f6f2287f3]
-[strallc:811103] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f4f6f6a2b9e]
-[strallc:811103] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f4f6f6ae20c]
-[strallc:811103] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f4f6f6ae277]
-[strallc:811103] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f4f6f6ae4d8]
-[strallc:811103] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x55bfb00d0426]
-[strallc:811103] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x55bfb01d22cb]
-[strallc:811103] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x55bfb013ac9b]
-[strallc:811103] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f4f6f229d90]
-[strallc:811103] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f4f6f229e40]
-[strallc:811103] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x55bfb013c535]
-[strallc:811103] *** End of error message ***
+[strallc:2575225] *** Process received signal ***
+[strallc:2575225] Signal: Aborted (6)
+[strallc:2575225] Signal code:  (-6)
+[strallc:2575225] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f4d9a242520]
+[strallc:2575225] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f4d9a296a7c]
+[strallc:2575225] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f4d9a242476]
+[strallc:2575225] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f4d9a2287f3]
+[strallc:2575225] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f4d9a6a2b9e]
+[strallc:2575225] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f4d9a6ae20c]
+[strallc:2575225] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f4d9a6ae277]
+[strallc:2575225] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f4d9a6ae4d8]
+[strallc:2575225] [ 8] ../../base/src/input_generator/XMLGenerator(+0x17426)[0x55ae407f2426]
+[strallc:2575225] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1192cb)[0x55ae408f42cb]
+[strallc:2575225] [10] ../../base/src/input_generator/XMLGenerator(+0x81c9b)[0x55ae4085cc9b]
+[strallc:2575225] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f4d9a229d90]
+[strallc:2575225] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f4d9a229e40]
+[strallc:2575225] [13] ../../base/src/input_generator/XMLGenerator(+0x83535)[0x55ae4085e535]
+[strallc:2575225] *** End of error message ***
 Running the command:
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
 source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
@@ -6404,7 +6550,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[6501,1],2]
+  Process name: [[12968,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6412,10 +6558,10 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (m
 
 
 <end of output>
-Test time =   1.55 sec
+Test time =   1.58 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Oct 02 06:08 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Oct 03 08:22 MDT
 "Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -6423,7 +6569,7 @@ Test Failed.
 20/26 Test: Analyze_Uncertain_Load_OC
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Uncertain_Load_OC
-"Analyze_Uncertain_Load_OC" start time: Oct 02 06:08 MDT
+"Analyze_Uncertain_Load_OC" start time: Oct 03 08:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6472,7 +6618,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[6527,1],1]
+  Process name: [[12990,1],1]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6480,10 +6626,10 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:16 (m
 
 
 <end of output>
-Test time =   0.56 sec
+Test time =   0.58 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Uncertain_Load_OC" end time: Oct 02 06:08 MDT
+"Analyze_Uncertain_Load_OC" end time: Oct 03 08:22 MDT
 "Analyze_Uncertain_Load_OC" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -6491,7 +6637,7 @@ Test Failed.
 21/26 Test: Analyze_Thermal_Opt_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Oct 02 06:08 MDT
+"Analyze_Thermal_Opt_MMA" start time: Oct 03 08:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6562,118 +6708,114 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermal_
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        1.666615e+03   3.383273e+02  -6.078471e-15   2.000000e-01  1.797693e+308
+0         1        1.666205e+03   3.381591e+02  -6.078471e-15   2.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        6.706530e+02   9.411160e+01   9.321507e-03   8.000000e-01   9.959618e+02
+1         2        6.705365e+02   9.407438e+01   9.321645e-03   8.000000e-01   9.956684e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        4.032645e+02   4.628646e+01  -1.640858e-02   3.056607e-01   2.673885e+02
+2         3        4.032227e+02   4.627689e+01  -1.640712e-02   3.056309e-01   2.673138e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        2.104013e+02   1.923402e+01  -1.428017e-02   2.653193e-01   1.928632e+02
+3         4        2.103935e+02   1.923251e+01  -1.427942e-02   2.653003e-01   1.928292e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        1.287919e+02   1.021048e+01  -1.288810e-02   2.881798e-01   8.160936e+01
+4         5        1.287898e+02   1.021007e+01  -1.288800e-02   2.881776e-01   8.160369e+01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        9.297256e+01   7.119055e+00  -1.009029e-02   2.525519e-01   3.581935e+01
+5         6        9.297109e+01   7.118785e+00  -1.009045e-02   2.525482e-01   3.581873e+01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        8.037424e+01   6.012353e+00  -4.829349e-03   2.491480e-01   1.259832e+01
+6         7        8.037308e+01   6.012140e+00  -4.829263e-03   2.491443e-01   1.259801e+01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        7.534731e+01   5.454250e+00  -2.717974e-03   2.151023e-01   5.026927e+00
+7         8        7.534636e+01   5.454078e+00  -2.717898e-03   2.151037e-01   5.026721e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        7.261513e+01   5.104076e+00  -1.639119e-03   2.199393e-01   2.732182e+00
+8         9        7.261433e+01   5.103938e+00  -1.639056e-03   2.198858e-01   2.732029e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        7.101433e+01   4.884744e+00  -9.718125e-04   2.252614e-01   1.600796e+00
+9        10        7.101364e+01   4.884630e+00  -9.717682e-04   2.252594e-01   1.600689e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        7.010550e+01   4.751461e+00  -5.824331e-04   2.096794e-01   9.088345e-01
+10        11        7.010486e+01   4.751361e+00  -5.824144e-04   2.096773e-01   9.087819e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        6.957910e+01   4.667383e+00  -3.631018e-04   2.249688e-01   5.263981e-01
+11        12        6.957849e+01   4.667292e+00  -3.630854e-04   2.249686e-01   5.263668e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        6.925141e+01   4.612079e+00  -2.485353e-04   2.266412e-01   3.276857e-01
+12        13        6.925083e+01   4.611994e+00  -2.485358e-04   2.266419e-01   3.276635e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        6.903231e+01   4.571511e+00  -1.738065e-04   2.280361e-01   2.191013e-01
+13        14        6.903174e+01   4.571430e+00  -1.738005e-04   2.280248e-01   2.190910e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        6.889337e+01   4.543769e+00  -1.059597e-04   2.197218e-01   1.389460e-01
+14        15        6.889280e+01   4.543690e+00  -1.059577e-04   2.196967e-01   1.389398e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        6.880635e+01   4.523170e+00  -7.899642e-05   2.210191e-01   8.701474e-02
+15        16        6.880578e+01   4.523091e+00  -7.899624e-05   2.210240e-01   8.701222e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        6.874225e+01   4.507639e+00  -6.094546e-05   2.138475e-01   6.409670e-02
+16        17        6.874169e+01   4.507561e+00  -6.094266e-05   2.138227e-01   6.409547e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        6.868702e+01   4.494805e+00  -5.085072e-05   2.555472e-01   5.523154e-02
+17        18        6.868646e+01   4.494728e+00  -5.084920e-05   2.555941e-01   5.523155e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        6.863935e+01   4.483545e+00  -3.989740e-05   2.458271e-01   4.767822e-02
+18        19        6.863878e+01   4.483468e+00  -3.989838e-05   2.458259e-01   4.767807e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        6.859784e+01   4.474498e+00  -3.706733e-05   3.752253e-01   4.150335e-02
+19        20        6.859728e+01   4.474421e+00  -3.706775e-05   3.752416e-01   4.150276e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        6.855591e+01   4.466815e+00  -3.315096e-05   3.910188e-01   4.192886e-02
+20        21        6.855535e+01   4.466738e+00  -3.315029e-05   3.910544e-01   4.192876e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-21        22        6.851824e+01   4.460569e+00  -2.727576e-05   4.037549e-01   3.767450e-02
+21        22        6.851766e+01   4.460491e+00  -2.727558e-05   4.037443e-01   3.768231e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-22        23        6.848428e+01   4.455170e+00  -2.368229e-05   4.979304e-01   3.396003e-02
+22        23        6.848371e+01   4.455092e+00  -2.368299e-05   4.979334e-01   3.395944e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-23        24        6.845068e+01   4.450206e+00  -2.229977e-05   4.191728e-01   3.359948e-02
+23        24        6.845011e+01   4.450128e+00  -2.229951e-05   4.191651e-01   3.360023e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-24        25        6.841701e+01   4.445614e+00  -1.951668e-05   3.882241e-01   3.367280e-02
+24        25        6.841643e+01   4.445536e+00  -1.951712e-05   3.882191e-01   3.367315e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-25        26        6.838551e+01   4.442030e+00  -1.748080e-05   4.064983e-01   3.149869e-02
+25        26        6.838493e+01   4.441952e+00  -1.748057e-05   4.065159e-01   3.149704e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-26        27        6.835617e+01   4.439116e+00  -1.582454e-05   4.989063e-01   2.934231e-02
+26        27        6.835559e+01   4.439038e+00  -1.582556e-05   4.989072e-01   2.934295e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-27        28        6.833027e+01   4.436042e+00  -1.395477e-05   4.762694e-01   2.589363e-02
+27        28        6.832970e+01   4.435964e+00  -1.395400e-05   4.762293e-01   2.588994e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-28        29        6.830504e+01   4.433311e+00  -1.246262e-05   4.732488e-01   2.523617e-02
+28        29        6.830447e+01   4.433233e+00  -1.246214e-05   4.731831e-01   2.523535e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-29        30        6.828106e+01   4.430865e+00  -1.165720e-05   3.764818e-01   2.397896e-02
+29        30        6.828049e+01   4.430788e+00  -1.165683e-05   3.764589e-01   2.397928e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-30        31        6.825206e+01   4.428332e+00  -1.420987e-05   4.960014e-01   2.899678e-02
+30        31        6.825149e+01   4.428255e+00  -1.421127e-05   4.960027e-01   2.899654e-02
 
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =  46.44 sec
+Test time =  49.90 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_Thermal_Opt_MMA" end time: Oct 02 06:09 MDT
-"Analyze_Thermal_Opt_MMA" time elapsed: 00:00:46
+Test Passed.
+"Analyze_Thermal_Opt_MMA" end time: Oct 03 08:23 MDT
+"Analyze_Thermal_Opt_MMA" time elapsed: 00:00:49
 ----------------------------------------------------------
 
 22/26 Testing: Analyze_Tmech_Opt_MMA
 22/26 Test: Analyze_Tmech_Opt_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Oct 02 06:09 MDT
+"Analyze_Tmech_Opt_MMA" start time: Oct 03 08:23 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6739,67 +6881,67 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_Op
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        2.138823e+01   4.577590e+00  -6.078471e-15   2.000000e-01  1.797693e+308
+0         1        1.696805e+01   2.819175e+00  -6.078471e-15   2.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        8.660232e+00   1.278288e+00   1.410894e-02   8.000000e-01   1.272800e+01
+1         2        6.732735e+00   7.584611e-01   6.614878e-03   8.000000e-01   1.023532e+01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        5.439397e+00   6.204669e-01  -1.745287e-02   2.597397e-01   3.220835e+00
+2         3        4.196841e+00   4.109763e-01  -1.476798e-02   2.402322e-01   2.535893e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        2.869102e+00   2.567470e-01  -1.386517e-02   2.399105e-01   2.570295e+00
+3         4        2.512193e+00   2.074632e-01  -1.127465e-02   2.059715e-01   1.684649e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        1.911046e+00   1.465485e-01  -8.282221e-03   2.425482e-01   9.580557e-01
+4         5        1.761028e+00   1.285101e-01  -7.621750e-03   2.234609e-01   7.511650e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        1.457682e+00   1.017650e-01  -5.963204e-03   2.061793e-01   4.533640e-01
+5         6        1.359962e+00   9.097150e-02  -5.894429e-03   2.061459e-01   4.010655e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        1.229411e+00   8.134132e-02  -4.077190e-03   2.050939e-01   2.282718e-01
+6         7        1.149921e+00   7.277677e-02  -3.886250e-03   2.367486e-01   2.100414e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        1.108651e+00   7.102892e-02  -2.757815e-03   1.959596e-01   1.207593e-01
+7         8        1.042218e+00   6.388444e-02  -2.475278e-03   1.931121e-01   1.077024e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        1.034777e+00   6.460417e-02  -1.926875e-03   1.850530e-01   7.387398e-02
+8         9        9.829769e-01   5.923745e-02  -1.555128e-03   1.833557e-01   5.924148e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        9.872261e-01   6.035290e-02  -1.384639e-03   2.072681e-01   4.755108e-02
+9        10        9.503346e-01   5.667198e-02  -9.512334e-04   2.003263e-01   3.264232e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        9.579565e-01   5.769729e-02  -9.480072e-04   1.951684e-01   2.926964e-02
+10        11        9.326706e-01   5.513845e-02  -6.293504e-04   2.031976e-01   1.766393e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        9.411221e-01   5.616032e-02  -5.478683e-04   1.929933e-01   1.683436e-02
+11        12        9.224865e-01   5.420203e-02  -3.889684e-04   1.887767e-01   1.018415e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        9.320621e-01   5.530207e-02  -3.411582e-04   1.794622e-01   9.060067e-03
+12        13        9.165883e-01   5.361362e-02  -2.643359e-04   1.913503e-01   5.898181e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        9.269570e-01   5.481650e-02  -2.082183e-04   1.735715e-01   5.105102e-03
+13        14        9.131999e-01   5.326320e-02  -1.629701e-04   1.790308e-01   3.388404e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        9.241268e-01   5.454155e-02  -1.322338e-04   1.919370e-01   2.830178e-03
+14        15        9.112002e-01   5.304533e-02  -1.087792e-04   1.603424e-01   1.999722e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        9.224916e-01   5.437611e-02  -8.278973e-05   1.763114e-01   1.635217e-03
+15        16        9.098549e-01   5.289311e-02  -7.222195e-05   1.481808e-01   1.345270e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        9.215424e-01   5.427832e-02  -5.818876e-05   1.582956e-01   9.491817e-04
+16        17        9.089740e-01   5.278945e-02  -5.109592e-05   1.522902e-01   8.808746e-04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        9.209602e-01   5.421090e-02  -4.028803e-05   1.512725e-01   5.821462e-04
+17        18        9.083346e-01   5.271270e-02  -3.868961e-05   1.761507e-01   6.394675e-04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        9.206706e-01   5.416917e-02  -3.077575e-05   1.759543e-01   2.896392e-04
+18        19        9.079315e-01   5.265822e-02  -2.984619e-05   1.585957e-01   4.030463e-04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        9.204655e-01   5.413789e-02  -2.366885e-05   1.760077e-01   2.050510e-04
+19        20        9.077110e-01   5.262387e-02  -2.013232e-05   1.870622e-01   2.204862e-04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        9.202423e-01   5.410920e-02  -1.879346e-05   1.900275e-01   2.232327e-04
+20        21        9.075879e-01   5.260031e-02  -1.558417e-05   1.435603e-01   1.231638e-04
 
 EPU was skipped becasue there is only one file part.
 Running the command:
@@ -6810,18 +6952,18 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (m
 
 
 <end of output>
-Test time = 1095.85 sec
+Test time = 2184.15 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_Opt_MMA" end time: Oct 02 06:27 MDT
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:18:15
+"Analyze_Tmech_Opt_MMA" end time: Oct 03 09:00 MDT
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:36:24
 ----------------------------------------------------------
 
 23/26 Testing: Analyze_Tmech_PNorm_Opt_MMA
 23/26 Test: Analyze_Tmech_PNorm_Opt_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_PNorm_Opt_MMA
-"Analyze_Tmech_PNorm_Opt_MMA" start time: Oct 02 06:27 MDT
+"Analyze_Tmech_PNorm_Opt_MMA" start time: Oct 03 09:00 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6887,67 +7029,67 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Tmech_PN
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        4.334719e+06   1.724619e+06  -6.050715e-15   2.000000e-01  1.797693e+308
+0         1        3.854792e+06   1.331142e+06  -6.050715e-15   2.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        2.623255e+10   6.055049e+11  -8.631901e-02   8.000000e-01   2.622821e+10
+1         2        3.604654e+06   4.514083e+05  -8.547328e-02   8.000000e-01   2.501379e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        1.471127e+10   3.236726e+11  -1.208454e-01   4.500000e-01   1.152128e+10
+2         3        3.351884e+06   6.080187e+05  -7.938158e-02   4.257884e-01   2.527707e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        1.427963e+08   3.597894e+08  -1.310205e-01   5.000000e-01   1.456847e+10
+3         4        2.745416e+06   1.165039e+05  -5.237625e-02   4.999964e-01   6.064677e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        1.910302e+07   1.946773e+07  -1.068720e-01   4.999999e-01   1.236933e+08
+4         5        2.480510e+06   3.176631e+05  -6.377411e-02   4.999810e-01   2.649058e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        5.266066e+06   6.738530e+06  -8.167163e-02   4.999983e-01   1.383695e+07
+5         6        2.113906e+06   1.831206e+05  -4.391287e-02   4.994906e-01   3.666037e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        3.515052e+06   1.641126e+06  -5.816451e-02   4.999980e-01   1.751014e+06
+6         7        1.781896e+06   1.295461e+05  -3.152385e-02   4.999871e-01   3.320108e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        2.379545e+06   3.509611e+06  -4.962930e-02   4.999949e-01   1.135508e+06
+7         8        1.615596e+06   1.040709e+05  -2.314669e-02   4.999778e-01   1.662992e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        1.571838e+06   1.803003e+06  -2.916338e-02   4.590265e-01   8.077066e+05
+8         9        1.525586e+06   1.045899e+05  -2.310416e-02   4.999859e-01   9.001036e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        9.068112e+05   3.074952e+05  -2.523085e-02   4.999667e-01   6.650267e+05
+9        10        1.413666e+06   9.460990e+04  -2.248394e-02   4.999921e-01   1.119199e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        9.940552e+05   4.704473e+05  -1.939997e-02   4.999846e-01   8.724396e+04
+10        11        1.273074e+06   7.958819e+04  -2.107024e-02   4.999870e-01   1.405923e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        9.187625e+05   2.957981e+05  -2.220943e-02   4.999995e-01   7.529264e+04
+11        12        1.148725e+06   7.420867e+04  -1.636761e-02   4.999838e-01   1.243490e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        7.732830e+05   5.528145e+05  -2.234982e-02   4.999950e-01   1.454796e+05
+12        13        1.016684e+06   5.818701e+04  -1.403632e-02   4.999803e-01   1.320412e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        7.348786e+05   2.189952e+05  -1.695576e-02   4.999947e-01   3.840440e+04
+13        14        9.129293e+05   4.525914e+04  -7.065268e-03   4.998208e-01   1.037543e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        7.047262e+05   2.696093e+05  -1.556685e-02   4.999951e-01   3.015238e+04
+14        15        8.352002e+05   4.187702e+04  -4.928934e-03   3.199146e-01   7.772905e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        5.903789e+05   8.323961e+04  -1.173964e-02   4.999976e-01   1.143473e+05
+15        16        7.702146e+05   3.790022e+04  -3.673275e-03   3.464398e-01   6.498566e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        5.303162e+05   6.388946e+04  -9.148623e-03   4.999551e-01   6.006277e+04
+16        17        7.162438e+05   3.570091e+04  -2.997389e-03   2.357279e-01   5.397079e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        4.900354e+05   1.043104e+05  -5.688846e-03   4.997979e-01   4.028076e+04
+17        18        6.731025e+05   3.445660e+04  -2.582731e-03   2.739563e-01   4.314123e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        4.525220e+05   3.504908e+04  -3.301726e-03   4.999044e-01   3.751345e+04
+18        19        6.377044e+05   3.320348e+04  -2.366808e-03   3.687936e-01   3.539814e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        4.285800e+05   3.108871e+04  -2.164745e-03   4.998917e-01   2.394192e+04
+19        20        6.069367e+05   3.172858e+04  -2.232783e-03   3.223945e-01   3.076768e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        4.104797e+05   2.863236e+04  -1.688976e-03   4.924124e-01   1.810035e+04
+20        21        5.782367e+05   3.010934e+04  -2.240565e-03   3.784767e-01   2.869999e+04
 
 EPU was skipped becasue there is only one file part.
 Running the command:
@@ -6958,18 +7100,18 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (m
 
 
 <end of output>
-Test time = 1092.52 sec
+Test time = 2183.24 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_PNorm_Opt_MMA" end time: Oct 02 06:45 MDT
-"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:18:12
+"Analyze_Tmech_PNorm_Opt_MMA" end time: Oct 03 09:36 MDT
+"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:36:23
 ----------------------------------------------------------
 
 24/26 Testing: Analyze_VolAvgTensile_MMA
 24/26 Test: Analyze_VolAvgTensile_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Oct 02 06:45 MDT
+"Analyze_VolAvgTensile_MMA" start time: Oct 03 09:36 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7023,88 +7165,84 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_VolAvgTe
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        0.000000e+00   0.000000e+00  -1.355550e-02   3.000000e-01  1.797693e+308
+0         1        1.080048e+01   3.928770e+00  -1.355550e-02   3.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        0.000000e+00   0.000000e+00  -1.357583e-02   3.829129e-05   0.000000e+00
+1         2        5.977540e+00   1.729093e+00  -1.257327e-02   9.999953e-02   4.822942e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        0.000000e+00   0.000000e+00  -1.359612e-02   3.823485e-05   0.000000e+00
+2         3        3.726146e+00   9.251407e-01  -1.076632e-02   9.999897e-02   2.251394e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        0.000000e+00   0.000000e+00  -1.361701e-02   3.935263e-05   0.000000e+00
+3         4        2.470900e+00   5.409752e-01  -9.057983e-03   9.999866e-02   1.255246e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        0.000000e+00   0.000000e+00  -1.363842e-02   4.032591e-05   0.000000e+00
+4         5        1.955572e+00   3.971386e-01  -4.394499e-03   9.999824e-02   5.153275e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        0.000000e+00   0.000000e+00  -1.366027e-02   4.116476e-05   0.000000e+00
+5         6        1.657899e+00   3.186644e-01  -3.744971e-03   9.999782e-02   2.976727e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        0.000000e+00   0.000000e+00  -1.368250e-02   4.188078e-05   0.000000e+00
+6         7        1.414500e+00   2.548874e-01  -3.715772e-03   9.999788e-02   2.433998e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        0.000000e+00   0.000000e+00  -1.370504e-02   4.248626e-05   0.000000e+00
+7         8        1.205330e+00   2.020493e-01  -3.644235e-03   9.999808e-02   2.091699e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        0.000000e+00   0.000000e+00  -1.372786e-02   4.299352e-05   0.000000e+00
+8         9        1.076041e+00   1.660043e-01  -2.651132e-03   9.999753e-02   1.292888e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        0.000000e+00   0.000000e+00  -1.375090e-02   4.341446e-05   0.000000e+00
+9        10        1.005137e+00   1.474434e-01  -1.670633e-03   9.999765e-02   7.090397e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        0.000000e+00   0.000000e+00  -1.377412e-02   4.376021e-05   0.000000e+00
+10        11        9.663265e-01   1.378220e-01  -1.023654e-03   9.999723e-02   3.881045e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        0.000000e+00   0.000000e+00  -1.379749e-02   4.404099e-05   0.000000e+00
+11        12        9.429020e-01   1.322833e-01  -7.130595e-04   9.999734e-02   2.342456e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        0.000000e+00   0.000000e+00  -1.382097e-02   4.426597e-05   0.000000e+00
+12        13        9.260409e-01   1.283557e-01  -5.665911e-04   9.999675e-02   1.686111e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        0.000000e+00   0.000000e+00  -1.384456e-02   4.444330e-05   0.000000e+00
+13        14        9.132193e-01   1.252985e-01  -4.517077e-04   9.999420e-02   1.282155e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        0.000000e+00   0.000000e+00  -1.386821e-02   4.458015e-05   0.000000e+00
+14        15        9.032362e-01   1.228176e-01  -3.752919e-04   9.998646e-02   9.983155e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        0.000000e+00   0.000000e+00  -1.389192e-02   4.468273e-05   0.000000e+00
+15        16        8.949554e-01   1.207439e-01  -3.394485e-04   9.999023e-02   8.280745e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        0.000000e+00   0.000000e+00  -1.391566e-02   4.475639e-05   0.000000e+00
+16        17        8.880103e-01   1.190750e-01  -2.930271e-04   9.997337e-02   6.945127e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        0.000000e+00   0.000000e+00  -1.393944e-02   4.480574e-05   0.000000e+00
+17        18        8.826097e-01   1.178065e-01  -2.285629e-04   9.998550e-02   5.400541e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        0.000000e+00   0.000000e+00  -1.396322e-02   4.483469e-05   0.000000e+00
+18        19        8.782565e-01   1.167760e-01  -1.801166e-04   9.997178e-02   4.353205e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        0.000000e+00   0.000000e+00  -1.398702e-02   4.484658e-05   0.000000e+00
+19        20        8.744466e-01   1.158355e-01  -1.574732e-04   9.997557e-02   3.809979e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        0.000000e+00   0.000000e+00  -2.979933e-02   4.484423e-05   0.000000e+00
+20        21        8.532164e-01   1.036433e-01  -4.875750e-04   9.998418e-02   2.123012e-02
 
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
-CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
-  Test failed
-
-
 <end of output>
-Test time =   6.03 sec
+Test time =   7.32 sec
 ----------------------------------------------------------
-Test Failed.
-"Analyze_VolAvgTensile_MMA" end time: Oct 02 06:45 MDT
-"Analyze_VolAvgTensile_MMA" time elapsed: 00:00:06
+Test Passed.
+"Analyze_VolAvgTensile_MMA" end time: Oct 03 09:36 MDT
+"Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
 ----------------------------------------------------------
 
 25/26 Testing: Analyze_Thermomechanics_MMA_IPOPT
 25/26 Test: Analyze_Thermomechanics_MMA_IPOPT
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/epu" "-DSEACAS_EXODIFF=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff" "-DSEACAS_DECOMP=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/decomp" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Oct 02 06:45 MDT
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Oct 03 09:36 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7174,99 +7312,103 @@ source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_Thermome
 ####################################################################################
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-0         1        2.703369e+01   3.034898e+00   0.000000e+00   5.000000e-01  1.797693e+308
+0         1        2.705320e+01   3.021707e+00   0.000000e+00   5.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        1.717998e+01   1.405993e+00  -5.032983e-02   3.012616e-01   9.853713e+00
+1         2        1.719441e+01   1.390017e+00  -5.030576e-02   3.011430e-01   9.858785e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        1.109880e+01   7.923123e-01  -2.213239e-02   2.395769e-01   6.081175e+00
+2         3        1.110857e+01   7.698865e-01  -2.251107e-02   2.344889e-01   6.085842e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        8.849060e+00   6.189198e-01  -9.277429e-03   2.301963e-01   2.249745e+00
+3         4        8.827219e+00   5.869307e-01  -9.864236e-03   2.873759e-01   2.281353e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        8.030001e+00   5.520971e-01  -4.172730e-03   2.174616e-01   8.190589e-01
+4         5        8.016076e+00   5.175289e-01  -4.255851e-03   2.040012e-01   8.111431e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        7.663218e+00   5.215344e-01  -2.551452e-03   2.057659e-01   3.667831e-01
+5         6        7.649492e+00   4.855247e-01  -2.803529e-03   2.254064e-01   3.665834e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        7.444008e+00   5.029778e-01  -1.637969e-03   1.905915e-01   2.192098e-01
+6         7        7.434978e+00   4.664214e-01  -1.553243e-03   1.845269e-01   2.145145e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        7.301756e+00   4.914416e-01  -1.035342e-03   1.707473e-01   1.422521e-01
+7         8        7.295427e+00   4.545342e-01  -1.102700e-03   1.779262e-01   1.395512e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        7.198462e+00   4.834571e-01  -8.612814e-04   1.562112e-01   1.032942e-01
+8         9        7.191073e+00   4.459108e-01  -8.484776e-04   1.574387e-01   1.043533e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        7.089519e+00   4.752124e-01  -9.209518e-04   1.463969e-01   1.089425e-01
+9        10        7.084742e+00   4.371817e-01  -9.039840e-04   1.323150e-01   1.063310e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        6.923384e+00   4.624870e-01  -1.534144e-03   1.943683e-01   1.661349e-01
+10        11        6.918876e+00   4.235021e-01  -1.543124e-03   1.949826e-01   1.658665e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        6.620983e+00   4.414635e-01  -3.542188e-03   2.332825e-01   3.024012e-01
+11        12        6.616935e+00   4.010538e-01  -3.621327e-03   2.356861e-01   3.019406e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        6.263503e+00   4.194496e-01  -4.025680e-03   2.450775e-01   3.574799e-01
+12        13        6.270642e+00   3.781154e-01  -3.952378e-03   2.416156e-01   3.462938e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        5.977941e+00   4.023439e-01  -3.762093e-03   3.335102e-01   2.855623e-01
+13        14        5.989133e+00   3.598374e-01  -3.692349e-03   2.608370e-01   2.815088e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        5.775444e+00   3.899362e-01  -2.641227e-03   4.884185e-01   2.024974e-01
+14        15        5.784181e+00   3.460619e-01  -2.613176e-03   3.050484e-01   2.049518e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        5.646620e+00   3.819805e-01  -1.978024e-03   4.998479e-01   1.288232e-01
+15        16        5.651288e+00   3.366671e-01  -1.866949e-03   3.668478e-01   1.328926e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        5.557174e+00   3.757189e-01  -1.562713e-03   4.998891e-01   8.944626e-02
+16        17        5.565481e+00   3.297176e-01  -1.270944e-03   3.187218e-01   8.580698e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        5.511192e+00   3.724629e-01  -1.067048e-03   4.999420e-01   4.598180e-02
+17        18        5.512751e+00   3.247619e-01  -8.605527e-04   3.287700e-01   5.272998e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        5.492949e+00   3.715698e-01  -6.994116e-04   4.999675e-01   1.824309e-02
+18        19        5.479393e+00   3.208097e-01  -5.061973e-04   3.134166e-01   3.335798e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        5.488138e+00   3.727826e-01  -5.482571e-04   4.999778e-01   4.811518e-03
+19        20        5.457416e+00   3.179022e-01  -3.647669e-04   3.668969e-01   2.197749e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        5.484987e+00   3.745691e-01  -4.626974e-04   4.999814e-01   3.150189e-03
+20        21        5.440773e+00   3.154280e-01  -2.788849e-04   3.152616e-01   1.664274e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-21        22        5.477573e+00   3.753708e-01  -3.416294e-04   4.999750e-01   7.414513e-03
+21        22        5.427365e+00   3.134094e-01  -2.250813e-04   3.127864e-01   1.340856e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-22        23        5.466612e+00   3.747541e-01  -2.451954e-04   4.999724e-01   1.096059e-02
+22        23        5.416751e+00   3.117270e-01  -1.797367e-04   4.700444e-01   1.061332e-02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-23        24        5.456388e+00   3.737472e-01  -1.811037e-04   4.466831e-01   1.022399e-02
+23        24        5.407821e+00   3.102994e-01  -1.513776e-04   3.486725e-01   8.930668e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-24        25        5.447955e+00   3.729531e-01  -1.546400e-04   4.921545e-01   8.432981e-03
+24        25        5.400261e+00   3.090983e-01  -1.279075e-04   4.071210e-01   7.559100e-03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-25        26        5.440077e+00   3.723224e-01  -1.480062e-04   4.347677e-01   7.878478e-03
+25        26        5.393638e+00   3.080223e-01  -1.078934e-04   3.922690e-01   6.623145e-03
 
 EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-jfyfamkxkhvtampdtwbnyrfoqwphd32y/bin/exodiff;-i;-m;-f;/projects/MFNT_Morph/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/projects/MFNT_Morph/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
+CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgentest.cmake:63 (message):
+  Test failed
+
+
 <end of output>
-Test time =  99.83 sec
+Test time = 153.03 sec
 ----------------------------------------------------------
-Test Passed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Oct 02 06:47 MDT
-"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:01:39
+Test Failed.
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Oct 03 09:39 MDT
+"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:02:33
 ----------------------------------------------------------
 
 26/26 Testing: Analyze_ParallelESP_MMA
 26/26 Test: Analyze_ParallelESP_MMA
 Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.26.3-eto3unatd6tpci5na6fsygs6tiflqy4d/bin/cmake" "-DTEST_COMMAND=source /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/MFNT_Morph/engine/examples/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-3sa6vr477fkkaawc6bclohah3o3hthz6/bin/numdiff" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/MFNT_Morph/engine/base/config/runxmlgennumdifftest.cmake"
 Directory: /projects/MFNT_Morph/engine/spack-build-vomdahx/examples/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Oct 02 06:47 MDT
+"Analyze_ParallelESP_MMA" start time: Oct 03 09:39 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7318,18 +7460,18 @@ CMake Error at /projects/MFNT_Morph/engine/base/config/runxmlgennumdifftest.cmak
 
 
 <end of output>
-Test time =   0.30 sec
+Test time =   0.31 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Oct 02 06:47 MDT
+"Analyze_ParallelESP_MMA" end time: Oct 03 09:39 MDT
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Oct 02 06:47 MDT
+End testing: Oct 03 09:39 MDT
 
-large = 1379.32 sec*proc
+large = 3045.60 sec*proc
 
-medium = 1382.49 sec*proc
+medium = 3337.07 sec*proc
 
-small =  11.09 sec*proc
+small =  28.84 sec*proc
 
