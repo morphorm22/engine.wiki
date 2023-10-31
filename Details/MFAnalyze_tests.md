@@ -1,10 +1,10 @@
-Start testing: Oct 30 09:35 MDT
+Start testing: Oct 31 09:35 MDT
 ----------------------------------------------------------
 1/31 Testing: runPlatoMathHelpersUnitTests
 1/31 Test: runPlatoMathHelpersUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/PlatoMathHelpersUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runPlatoMathHelpersUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathHelpersUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runPlatoMathHelpersUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -13,90 +13,61 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.11e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.92e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00548 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (2.83e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (4.37e-05 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (2.15e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.000117 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (6.43e-05 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00337 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00297 sec)
-8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
- pth::is_same(tMatrixAB->rowMap(), tSlowDumbMatrixAB->rowMap()) = 1 == true : passed
- pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:428
- [FAILED]  (0.00678 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:412
- 
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00283 sec)
-10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (1.57e-05 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (2.31e-05 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (7.55e-06 sec)
-13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (5.86e-06 sec)
-14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (2.04e-05 sec)
-15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (9.69e-06 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.000178 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (2.68e-05 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (2.36e-05 sec)
-19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (1.26e-05 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (4.06e-05 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (3.91e-05 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (6.65e-06 sec)
-23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00337 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.00014 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.000178 sec)
-26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
- pth::is_same(tMatrixB1A1->rowMap(), tSlowDumbMatrixB1A1->rowMap()) = 1 == true : passed
- pth::is_equivalent(tMatrixB1A1->rowMap(), tMatrixB1A1->columnIndices(), tMatrixB1A1->entries(), tSlowDumbMatrixB1A1->columnIndices(), tSlowDumbMatrixB1A1->entries()) = 1 == true : passed
- pth::is_same(tMatrixA1B3->rowMap(), tSlowDumbMatrixA1B3->rowMap()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1614
- pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1615
- pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1619
- pth::is_equivalent(tMatrixA2B3->rowMap(), tMatrixA2B3->columnIndices(), tMatrixA2B3->entries(), tSlowDumbMatrixA2B3->columnIndices(), tSlowDumbMatrixA2B3->entries()) = 1 == true : passed
- [FAILED]  (0.000104 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1415
- 
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (3.58e-05 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (1.6e-05 sec)
-29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (2.05e-05 sec)
-30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.016 sec)
-31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00287 sec)
-
-The following tests FAILED:
-    8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
-    26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
-
-Total Time: 0.0452 sec
-
-Summary: total = 32, run = 32, passed = 30, failed = 2
-
-End Result: TEST FAILED
+[strallc:3180513] *** Process received signal ***
+[strallc:3180513] Signal: Floating point exception (8)
+[strallc:3180513] Signal code: Invalid floating point operation (7)
+[strallc:3180513] Failing at address: 0x7fb2c1f48120
+[strallc:3180513] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fb2c8442520]
+[strallc:3180513] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fb2c1f48120]
+[strallc:3180513] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fb2c1ec8c1a]
+[strallc:3180513] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fb2c1f683e3]
+[strallc:3180513] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fb2c1c64a13]
+[strallc:3180513] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fb2c1d20ce5]
+[strallc:3180513] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fb2c34f12c3]
+[strallc:3180513] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fb2c34fa7f9]
+[strallc:3180513] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fb2c349b628]
+[strallc:3180513] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fb2c349ec2d]
+[strallc:3180513] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fb2c349eea9]
+[strallc:3180513] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fb2c8aafd23]
+[strallc:3180513] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fb2c953648f]
+[strallc:3180513] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fb2c9545d75]
+[strallc:3180513] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fb2d1dc7da5]
+[strallc:3180513] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fb2d1dc8285]
+[strallc:3180513] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathHelpersUnitTests(+0x675f6)[0x555c63ef65f6]
+[strallc:3180513] [17] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathHelpersUnitTests(_ZNK14PlatoUnitTests65PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x3d)[0x555c63ef800d]
+[strallc:3180513] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fb2c95e01cb]
+[strallc:3180513] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fb2c95e6183]
+[strallc:3180513] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fb2c95e8093]
+[strallc:3180513] [21] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fb2c95e8c57]
+[strallc:3180513] [22] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathHelpersUnitTests(main+0x4f)[0x555c63eceb7f]
+[strallc:3180513] [23] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fb2c8429d90]
+[strallc:3180513] [24] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fb2c8429e40]
+[strallc:3180513] [25] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathHelpersUnitTests(_start+0x25)[0x555c63ecec75]
+[strallc:3180513] *** End of error message ***
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-mpirun detected that one or more processes exited with non-zero status, thus causing
-the job to be terminated. The first process to do so was:
-
-  Process name: [[65154,1],0]
-  Exit code:    1
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
 --------------------------------------------------------------------------
 <end of output>
-Test time =   2.27 sec
+Test time =   2.18 sec
 ----------------------------------------------------------
 Test Failed.
-"runPlatoMathHelpersUnitTests" end time: Oct 30 09:35 MDT
+"runPlatoMathHelpersUnitTests" end time: Oct 31 09:35 MDT
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 2/31 Testing: runBLASUnitTests
 2/31 Test: runBLASUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/BLASUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runBLASUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BLASUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runBLASUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -105,37 +76,64 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.13e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.03e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (5.96e-05 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (2.49e-05 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (6.31e-05 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (2.36e-05 sec)
 2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (1.03e-05 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.12e-06 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00305 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0151 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00363 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00331 sec)
-
-Total Time: 0.0253 sec
-
-Summary: total = 8, run = 8, passed = 8, failed = 0
-
-End Result: TEST PASSED
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.71e-06 sec)
+[strallc:3180519] *** Process received signal ***
+[strallc:3180519] Signal: Floating point exception (8)
+[strallc:3180519] Signal code: Invalid floating point operation (7)
+[strallc:3180519] Failing at address: 0x7f1497b48120
+[strallc:3180519] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f14a6c42520]
+[strallc:3180519] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f1497b48120]
+[strallc:3180519] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f1497ac8c1a]
+[strallc:3180519] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f1497b683e3]
+[strallc:3180519] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f1497864a13]
+[strallc:3180519] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f1497920ce5]
+[strallc:3180519] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f14986f12c3]
+[strallc:3180519] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f14986fa7f9]
+[strallc:3180519] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f149869b628]
+[strallc:3180519] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f149869ec2d]
+[strallc:3180519] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f149869eea9]
+[strallc:3180519] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f14a6e70d23]
+[strallc:3180519] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f14a730148f]
+[strallc:3180519] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f14a7310d75]
+[strallc:3180519] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f14a7ebdda5]
+[strallc:3180519] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f14a7ebe285]
+[strallc:3180519] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BLASUnitTests(_ZNK9BLASTests52PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0xf8)[0x5562f7c26ca8]
+[strallc:3180519] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f14a7e8c1cb]
+[strallc:3180519] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f14a7e92183]
+[strallc:3180519] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f14a7e94093]
+[strallc:3180519] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f14a7e94c57]
+[strallc:3180519] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BLASUnitTests(main+0x4f)[0x5562f7c249af]
+[strallc:3180519] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f14a6c29d90]
+[strallc:3180519] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f14a6c29e40]
+[strallc:3180519] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BLASUnitTests(_start+0x25)[0x5562f7c24aa5]
+[strallc:3180519] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.27 sec
+Test time =   2.20 sec
 ----------------------------------------------------------
-Test Passed.
-"runBLASUnitTests" end time: Oct 30 09:35 MDT
-"runBLASUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runBLASUnitTests" end time: Oct 31 09:35 MDT
+"runBLASUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 3/31 Testing: runElectroThermalUnitTests
 3/31 Test: runElectroThermalUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElectroThermalUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElectroThermalUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroThermalUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElectroThermalUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -144,36 +142,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.09e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.05e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00341 sec)
-1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.0295 sec)
-2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
-====================
-TachoSolver: Release
-====================
-[Passed] (0.0172 sec)
-
-Total Time: 0.0503 sec
-
-Summary: total = 3, run = 3, passed = 3, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180525] *** Process received signal ***
+[strallc:3180525] Signal: Floating point exception (8)
+[strallc:3180525] Signal code: Invalid floating point operation (7)
+[strallc:3180525] Failing at address: 0x7f6621f48120
+[strallc:3180525] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f6628442520]
+[strallc:3180525] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f6621f48120]
+[strallc:3180525] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f6621ec8c1a]
+[strallc:3180525] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f6621f683e3]
+[strallc:3180525] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f6621c64a13]
+[strallc:3180525] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f6621d20ce5]
+[strallc:3180525] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f66234f12c3]
+[strallc:3180525] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f66234fa7f9]
+[strallc:3180525] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f662349b628]
+[strallc:3180525] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f662349ec2d]
+[strallc:3180525] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f662349eea9]
+[strallc:3180525] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f6628b96d23]
+[strallc:3180525] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f662952048f]
+[strallc:3180525] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f662952fd75]
+[strallc:3180525] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f6631e67da5]
+[strallc:3180525] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f6631e68285]
+[strallc:3180525] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroThermalUnitTests(_ZNK14ElectroThermal62PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x102)[0x55e2ed792712]
+[strallc:3180525] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f6631d0d1cb]
+[strallc:3180525] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f6631d13183]
+[strallc:3180525] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f6631d15093]
+[strallc:3180525] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f6631d15c57]
+[strallc:3180525] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroThermalUnitTests(main+0x4f)[0x55e2ed79044f]
+[strallc:3180525] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f6628429d90]
+[strallc:3180525] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f6628429e40]
+[strallc:3180525] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroThermalUnitTests(_start+0x25)[0x55e2ed790545]
+[strallc:3180525] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.29 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runElectroThermalUnitTests" end time: Oct 30 09:35 MDT
-"runElectroThermalUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElectroThermalUnitTests" end time: Oct 31 09:35 MDT
+"runElectroThermalUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 4/31 Testing: runEllipticNitscheUnitTests
 4/31 Test: runEllipticNitscheUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/EllipticNitscheUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runEllipticNitscheUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/EllipticNitscheUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runEllipticNitscheUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -182,51 +204,61 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.91e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.55e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000322 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00343 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.0106 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00386 sec)
-4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00353 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00292 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00347 sec)
-7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00287 sec)
-8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00214 sec)
-9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00227 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00216 sec)
-11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.0021 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00162 sec)
-13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00147 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00168 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00159 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00154 sec)
-17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00166 sec)
-18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00149 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.0014 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00142 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00143 sec)
-
-Total Time: 0.0554 sec
-
-Summary: total = 22, run = 22, passed = 22, failed = 0
-
-End Result: TEST PASSED
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000287 sec)
+[strallc:3180531] *** Process received signal ***
+[strallc:3180531] Signal: Floating point exception (8)
+[strallc:3180531] Signal code: Invalid floating point operation (7)
+[strallc:3180531] Failing at address: 0x7fbe83748120
+[strallc:3180531] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fbe89c42520]
+[strallc:3180531] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fbe83748120]
+[strallc:3180531] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fbe836c8c1a]
+[strallc:3180531] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fbe837683e3]
+[strallc:3180531] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fbe83464a13]
+[strallc:3180531] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fbe83520ce5]
+[strallc:3180531] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fbe84cf12c3]
+[strallc:3180531] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fbe84cfa7f9]
+[strallc:3180531] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fbe84c9b628]
+[strallc:3180531] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fbe84c9ec2d]
+[strallc:3180531] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fbe84c9eea9]
+[strallc:3180531] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fbe8a2afd23]
+[strallc:3180531] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fbe8ad3448f]
+[strallc:3180531] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fbe8ad43d75]
+[strallc:3180531] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fbe935c3da5]
+[strallc:3180531] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fbe935c4285]
+[strallc:3180531] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/EllipticNitscheUnitTests(_ZNK20EllipticNitscheTests42EllipticNitscheTests_StrainTensor_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x8e)[0x556105b10d6e]
+[strallc:3180531] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fbe8ade01cb]
+[strallc:3180531] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fbe8ade6183]
+[strallc:3180531] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fbe8ade8093]
+[strallc:3180531] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fbe8ade8c57]
+[strallc:3180531] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/EllipticNitscheUnitTests(main+0x4f)[0x556105b0c8df]
+[strallc:3180531] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fbe89c29d90]
+[strallc:3180531] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fbe89c29e40]
+[strallc:3180531] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/EllipticNitscheUnitTests(_start+0x25)[0x556105b0c9d5]
+[strallc:3180531] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.29 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runEllipticNitscheUnitTests" end time: Oct 30 09:35 MDT
-"runEllipticNitscheUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runEllipticNitscheUnitTests" end time: Oct 31 09:35 MDT
+"runEllipticNitscheUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 5/31 Testing: runLinearMaterialModelUnitTests
 5/31 Test: runLinearMaterialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/LinearMaterialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runLinearMaterialModelUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/LinearMaterialModelUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runLinearMaterialModelUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -235,98 +267,59 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 5.5e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.04e-06)
 
 Running unit tests ...
 
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.00017 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000117 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (3.35e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (8.38e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (4.42e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (4.14e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.12e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (4.19e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (4.18e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (4.66e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (5.97e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000202 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (7.84e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (7.15e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (6.87e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (7.13e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (7.09e-05 sec)
-17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (6.65e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (7.2e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (6.62e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (6.49e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (6.41e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (6.41e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (6.36e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (6.82e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (6.44e-05 sec)
-26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (6.36e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (6.38e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (6.35e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (6.36e-05 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000141 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (9.7e-05 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.48e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (6.17e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (3.18e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.97e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.99e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.06e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.36e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (4.4e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000148 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (5.68e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (5.18e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (4.92e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (5.15e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (5.14e-05 sec)
+17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (4.74e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (5.16e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (4.7e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (4.65e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (4.57e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (4.55e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (4.56e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (4.53e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (4.54e-05 sec)
+26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (4.52e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (4.57e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (4.56e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (4.51e-05 sec)
 
-Total Time: 0.00256 sec
+Total Time: 0.00183 sec
 
 Summary: total = 30, run = 30, passed = 30, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.24 sec
-----------------------------------------------------------
-Test Passed.
-"runLinearMaterialModelUnitTests" end time: Oct 30 09:35 MDT
-"runLinearMaterialModelUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-6/31 Testing: runPlatoMaterialModelUnitTests
-6/31 Test: runPlatoMaterialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/PlatoMaterialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runPlatoMaterialModelUnitTests" start time: Oct 30 09:35 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 2.39e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.00018 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (1.13e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000141 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.00108 sec)
-4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000116 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.00108 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000114 sec)
-7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000269 sec)
-
-Total Time: 0.00313 sec
-
-Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
 Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Oct 30 09:35 MDT
-"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
+"runLinearMaterialModelUnitTests" end time: Oct 31 09:35 MDT
+"runLinearMaterialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/31 Testing: runMaterialBasisUnitTests
-7/31 Test: runMaterialBasisUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/MaterialBasisUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runMaterialBasisUnitTests" start time: Oct 30 09:35 MDT
+6/31 Testing: runPlatoMaterialModelUnitTests
+6/31 Test: runPlatoMaterialModelUnitTests
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMaterialModelUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runPlatoMaterialModelUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -335,7 +328,46 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.61e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.14e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000181 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (1.22e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000136 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.00105 sec)
+4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000112 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.00108 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000102 sec)
+7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000262 sec)
+
+Total Time: 0.00306 sec
+
+Summary: total = 8, run = 8, passed = 8, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.25 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoMaterialModelUnitTests" end time: Oct 31 09:35 MDT
+"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/31 Testing: runMaterialBasisUnitTests
+7/31 Test: runMaterialBasisUnitTests
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MaterialBasisUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runMaterialBasisUnitTests" start time: Oct 31 09:35 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.63e-06)
 
 Running unit tests ...
 
@@ -349,34 +381,34 @@ Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000
 REPORT: Reading basis
 Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
 
-[Passed] (0.00034 sec)
+[Passed] (0.000328 sec)
 1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
 
 REPORT: Reading basis
 Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
 
-[Passed] (0.000111 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000104 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000116 sec)
+[Passed] (0.000107 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.0001 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000115 sec)
 
-Total Time: 0.000792 sec
+Total Time: 0.000765 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.17 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runMaterialBasisUnitTests" end time: Oct 30 09:35 MDT
+"runMaterialBasisUnitTests" end time: Oct 31 09:35 MDT
 "runMaterialBasisUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 8/31 Testing: runReadDataUnitTests
 8/31 Test: runReadDataUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ReadDataUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runReadDataUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ReadDataUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runReadDataUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -385,34 +417,63 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.38e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (6.26e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (4.99e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.17e-05 sec)
-3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00612 sec)
-4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.0156 sec)
-
-Total Time: 0.0219 sec
-
-Summary: total = 5, run = 5, passed = 5, failed = 0
-
-End Result: TEST PASSED
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.81e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (4.26e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.06e-05 sec)
+[strallc:3180555] *** Process received signal ***
+[strallc:3180555] Signal: Floating point exception (8)
+[strallc:3180555] Signal code: Invalid floating point operation (7)
+[strallc:3180555] Failing at address: 0x7f736a748120
+[strallc:3180555] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f7370c42520]
+[strallc:3180555] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f736a748120]
+[strallc:3180555] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f736a6c8c1a]
+[strallc:3180555] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f736a7683e3]
+[strallc:3180555] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f736a464a13]
+[strallc:3180555] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f736a520ce5]
+[strallc:3180555] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f736bcf12c3]
+[strallc:3180555] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f736bcfa7f9]
+[strallc:3180555] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f736bc9b628]
+[strallc:3180555] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f736bc9ec2d]
+[strallc:3180555] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f736bc9eea9]
+[strallc:3180555] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f7371796d23]
+[strallc:3180555] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f737a4f848f]
+[strallc:3180555] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f737a507d75]
+[strallc:3180555] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f737a67fda5]
+[strallc:3180555] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f737a680285]
+[strallc:3180555] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ReadDataUnitTests(_ZNK14PlatoUnitTests38PlatoAnalyzeUnitTests_readCSV_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x3f7)[0x5591f6a688f7]
+[strallc:3180555] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f737a64c1cb]
+[strallc:3180555] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f737a652183]
+[strallc:3180555] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f737a654093]
+[strallc:3180555] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f737a654c57]
+[strallc:3180555] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ReadDataUnitTests(main+0x4f)[0x5591f6a6457f]
+[strallc:3180555] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f7370c29d90]
+[strallc:3180555] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f7370c29e40]
+[strallc:3180555] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ReadDataUnitTests(_start+0x25)[0x5591f6a64675]
+[strallc:3180555] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.26 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runReadDataUnitTests" end time: Oct 30 09:35 MDT
-"runReadDataUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runReadDataUnitTests" end time: Oct 31 09:35 MDT
+"runReadDataUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 9/31 Testing: runPlatoSpatialModelUnitTests
 9/31 Test: runPlatoSpatialModelUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/PlatoSpatialModelUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runPlatoSpatialModelUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoSpatialModelUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runPlatoSpatialModelUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -421,35 +482,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.2e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.12e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00562 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.0156 sec)
-2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00819 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00551 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00573 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00404 sec)
-
-Total Time: 0.0449 sec
-
-Summary: total = 6, run = 6, passed = 6, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180561] *** Process received signal ***
+[strallc:3180561] Signal: Floating point exception (8)
+[strallc:3180561] Signal code: Invalid floating point operation (7)
+[strallc:3180561] Failing at address: 0x7f8096f48120
+[strallc:3180561] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f809d442520]
+[strallc:3180561] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f8096f48120]
+[strallc:3180561] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f8096ec8c1a]
+[strallc:3180561] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f8096f683e3]
+[strallc:3180561] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f8096c64a13]
+[strallc:3180561] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f8096d20ce5]
+[strallc:3180561] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f80984f12c3]
+[strallc:3180561] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f80984fa7f9]
+[strallc:3180561] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f809849b628]
+[strallc:3180561] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f809849ec2d]
+[strallc:3180561] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f809849eea9]
+[strallc:3180561] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f809df96d23]
+[strallc:3180561] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f809e53248f]
+[strallc:3180561] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f809e541d75]
+[strallc:3180561] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f80a6f50da5]
+[strallc:3180561] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f80a6f51285]
+[strallc:3180561] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoSpatialModelUnitTests(_ZNK14PlatoUnitTests40PlatoAnalyzeUnitTests_PlatoMask_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x144)[0x55824e15bb84]
+[strallc:3180561] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f80a6f1d1cb]
+[strallc:3180561] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f80a6f23183]
+[strallc:3180561] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f80a6f25093]
+[strallc:3180561] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f80a6f25c57]
+[strallc:3180561] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoSpatialModelUnitTests(main+0x4f)[0x55824e1593df]
+[strallc:3180561] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f809d429d90]
+[strallc:3180561] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f809d429e40]
+[strallc:3180561] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoSpatialModelUnitTests(_start+0x25)[0x55824e1594d5]
+[strallc:3180561] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.28 sec
+Test time =   2.18 sec
 ----------------------------------------------------------
-Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Oct 30 09:35 MDT
-"runPlatoSpatialModelUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runPlatoSpatialModelUnitTests" end time: Oct 31 09:35 MDT
+"runPlatoSpatialModelUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 10/31 Testing: runElementUnitTests
 10/31 Test: runElementUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElementUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElementUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElementUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElementUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -458,91 +544,102 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.41e-05)
+Sorting tests by group name then by the order they were added ... (time = 1.29e-05)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (3.48e-06 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.91e-06 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (3.11e-05 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (1.05e-05 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.28e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.42e-06 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (3.93e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (3.07e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (2.51e-05 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (1.09e-05 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.17e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.41e-06 sec)
 6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (5.02e-06 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (1.05e-05 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (3.1e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.46e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.74e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (5.38e-05 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (5.51e-06 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000173 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000185 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.42e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.98e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (1.97e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.61e-06 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.9e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000135 sec)
-21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (5.6e-05 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (2.33e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.93e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.35e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (7.61e-06 sec)
-26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.12e-06 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (1.72e-05 sec)
-28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (2.12e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (2.19e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (8.58e-06 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.17e-06 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.39e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (2e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (4.34e-05 sec)
-35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.73e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (1.11e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.1e-06 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.45e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (3.08e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (2.52e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (6.64e-05 sec)
-42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00453 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (2.52e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (0.000158 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (3.01e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (5.54e-06 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (2.37e-06 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.52e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.25e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (5.31e-06 sec)
-51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (2.6e-06 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.06e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (4.06e-06 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (1.3e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (6.79e-06 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (2.62e-06 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.04e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (7.48e-05 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (2.46e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (9.65e-06 sec)
-
-Total Time: 0.00622 sec
-
-Summary: total = 62, run = 62, passed = 62, failed = 0
-
-End Result: TEST PASSED
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (1.04e-05 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (3.03e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.49e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.85e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (5.75e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (5.76e-06 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000179 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000186 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.43e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (3.24e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (2.02e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.65e-06 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.85e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000136 sec)
+21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (5.69e-05 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (2.29e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.71e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.49e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (6.73e-06 sec)
+26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (1.53e-05 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (6.2e-06 sec)
+28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (2.06e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (2.07e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (8.81e-06 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.2e-06 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.45e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (2.02e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (4.43e-05 sec)
+35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.51e-06 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (1.18e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.11e-06 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.52e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (3.02e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (2.6e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (6.52e-05 sec)
+[strallc:3180567] *** Process received signal ***
+[strallc:3180567] Signal: Floating point exception (8)
+[strallc:3180567] Signal code: Invalid floating point operation (7)
+[strallc:3180567] Failing at address: 0x7fbe16348120
+[strallc:3180567] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fbe25642520]
+[strallc:3180567] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fbe16348120]
+[strallc:3180567] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fbe162c8c1a]
+[strallc:3180567] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fbe163683e3]
+[strallc:3180567] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fbe16064a13]
+[strallc:3180567] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fbe16120ce5]
+[strallc:3180567] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fbe174f12c3]
+[strallc:3180567] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fbe174fa7f9]
+[strallc:3180567] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fbe1749b628]
+[strallc:3180567] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fbe1749ec2d]
+[strallc:3180567] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fbe1749eea9]
+[strallc:3180567] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fbe25870d23]
+[strallc:3180567] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fbe25cc248f]
+[strallc:3180567] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fbe25cd1d75]
+[strallc:3180567] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fbe26379da5]
+[strallc:3180567] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fbe2637a285]
+[strallc:3180567] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElementUnitTests(_ZNK34Tet10_IntegrateExpression_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x55eaad9ad788]
+[strallc:3180567] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fbe262211cb]
+[strallc:3180567] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fbe26227183]
+[strallc:3180567] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fbe26229093]
+[strallc:3180567] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fbe26229c57]
+[strallc:3180567] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElementUnitTests(main+0x4f)[0x55eaad983e9f]
+[strallc:3180567] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fbe25629d90]
+[strallc:3180567] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fbe25629e40]
+[strallc:3180567] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElementUnitTests(_start+0x25)[0x55eaad983f95]
+[strallc:3180567] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.25 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runElementUnitTests" end time: Oct 30 09:35 MDT
-"runElementUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElementUnitTests" end time: Oct 31 09:35 MDT
+"runElementUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 11/31 Testing: runPlatoMathTypesUnitTests
 11/31 Test: runPlatoMathTypesUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/PlatoMathTypesUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runPlatoMathTypesUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/PlatoMathTypesUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runPlatoMathTypesUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -551,16 +648,16 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.67e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.61e-06)
 
 Running unit tests ...
 
-0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000424 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (0.000103 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (4.07e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (1.02e-05 sec)
+0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000418 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (0.000101 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (4.11e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (1e-05 sec)
 
-Total Time: 0.00069 sec
+Total Time: 0.000683 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
@@ -569,15 +666,15 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Oct 30 09:35 MDT
+"runPlatoMathTypesUnitTests" end time: Oct 31 09:35 MDT
 "runPlatoMathTypesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 12/31 Testing: runTensorNormUnitTests
 12/31 Test: runTensorNormUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/TensorNormUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runTensorNormUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/TensorNormUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runTensorNormUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -586,15 +683,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.41e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.62e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000264 sec)
-1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (8.92e-05 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (6.57e-05 sec)
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000256 sec)
+1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (8.85e-05 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (6.9e-05 sec)
 
-Total Time: 0.000524 sec
+Total Time: 0.000516 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -603,15 +700,15 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Oct 30 09:35 MDT
+"runTensorNormUnitTests" end time: Oct 31 09:35 MDT
 "runTensorNormUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 13/31 Testing: runCrsMatrixUtilsUnitTests
 13/31 Test: runCrsMatrixUtilsUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/CrsMatrixUtilsUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runCrsMatrixUtilsUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/CrsMatrixUtilsUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runCrsMatrixUtilsUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -620,34 +717,34 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.8e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.48e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (6.54e-06 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.97e-06 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.33e-06 sec)
-3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.4e-06 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (8.04e-06 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (6.19e-06 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (2.39e-06 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.49e-06 sec)
+3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.54e-06 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (8.98e-06 sec)
 
-Total Time: 0.000117 sec
+Total Time: 0.000124 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Oct 30 09:35 MDT
+"runCrsMatrixUtilsUnitTests" end time: Oct 31 09:35 MDT
 "runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 14/31 Testing: runThermostaticUnitTests
 14/31 Test: runThermostaticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ThermostaticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runThermostaticUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermostaticUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runThermostaticUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -656,37 +753,61 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.46e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.6e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_MaterialThermalConductionTwoPhaseAlloy_UnitTest ... [Passed] (0.00018 sec)
-1. DerivativeTests_InternalThermalFlux_UnitTest ... [Passed] (0.00311 sec)
-2. DerivativeTests_InternalThermalFluxTwoPhaseAlloy_UnitTest ... [Passed] (0.0109 sec)
-3. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00384 sec)
-4. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.0106 sec)
-5. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00655 sec)
-6. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.00558 sec)
-7. ThermostaticTests_LocalMeasureThermalFluxes_UnitTest ... [Passed] (0.00165 sec)
-
-Total Time: 0.0426 sec
-
-Summary: total = 8, run = 8, passed = 8, failed = 0
-
-End Result: TEST PASSED
+0. DerivativeTests_MaterialThermalConductionTwoPhaseAlloy_UnitTest ... [Passed] (0.00015 sec)
+[strallc:3180591] *** Process received signal ***
+[strallc:3180591] Signal: Floating point exception (8)
+[strallc:3180591] Signal code: Invalid floating point operation (7)
+[strallc:3180591] Failing at address: 0x7f68b5148120
+[strallc:3180591] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f68bb642520]
+[strallc:3180591] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f68b5148120]
+[strallc:3180591] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f68b50c8c1a]
+[strallc:3180591] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f68b51683e3]
+[strallc:3180591] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f68b4e64a13]
+[strallc:3180591] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f68b4f20ce5]
+[strallc:3180591] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f68b66f12c3]
+[strallc:3180591] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f68b66fa7f9]
+[strallc:3180591] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f68b669b628]
+[strallc:3180591] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f68b669ec2d]
+[strallc:3180591] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f68b669eea9]
+[strallc:3180591] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f68bbcafd23]
+[strallc:3180591] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f68bc73948f]
+[strallc:3180591] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f68bc748d75]
+[strallc:3180591] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f68c4fd4da5]
+[strallc:3180591] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f68c4fd5285]
+[strallc:3180591] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermostaticUnitTests(_ZNK17ThermostaticTests44DerivativeTests_InternalThermalFlux_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x5638d9365c58]
+[strallc:3180591] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f68bc7e01cb]
+[strallc:3180591] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f68bc7e6183]
+[strallc:3180591] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f68bc7e8093]
+[strallc:3180591] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f68bc7e8c57]
+[strallc:3180591] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermostaticUnitTests(main+0x4f)[0x5638d93551ef]
+[strallc:3180591] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f68bb629d90]
+[strallc:3180591] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f68bb629e40]
+[strallc:3180591] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermostaticUnitTests(_start+0x25)[0x5638d93552e5]
+[strallc:3180591] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.28 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runThermostaticUnitTests" end time: Oct 30 09:35 MDT
-"runThermostaticUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runThermostaticUnitTests" end time: Oct 31 09:35 MDT
+"runThermostaticUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 15/31 Testing: runElastostaticUnitTests
 15/31 Test: runElastostaticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElastostaticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElastostaticUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElastostaticUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -695,43 +816,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.42e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.71e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00565 sec)
-1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.0154 sec)
-2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.00885 sec)
-3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.00611 sec)
-4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.00445 sec)
-5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00372 sec)
-6. ElastostaticTests_3D_UnitTest ... [Passed] (0.00368 sec)
-7. ElastostaticTests_StressEvaluatorErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00155 sec)
-8. ElastostaticTests_StressEvaluatorErsatzHookesLaw_3D_UnitTest ... [Passed] (0.00263 sec)
-9. ElastostaticTests_StressEvaluatorHookesLaw_2D_UnitTest ... [Passed] (0.00116 sec)
-10. ElastostaticTests_StressEvaluatorHookesLaw_3D_UnitTest ... [Passed] (0.00257 sec)
-11. ElastostaticTests_CriterionElasticEnergyPotential_GeneralHookesLaw_2D_UnitTest ... [Passed] (0.00141 sec)
-12. ElastostaticTests_CriterionElasticEnergyPotential_ErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00131 sec)
-13. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00359 sec)
-
-Total Time: 0.0624 sec
-
-Summary: total = 14, run = 14, passed = 14, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180597] *** Process received signal ***
+[strallc:3180597] Signal: Floating point exception (8)
+[strallc:3180597] Signal code: Invalid floating point operation (7)
+[strallc:3180597] Failing at address: 0x7f86aa948120
+[strallc:3180597] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f86b0e42520]
+[strallc:3180597] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f86aa948120]
+[strallc:3180597] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f86aa8c8c1a]
+[strallc:3180597] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f86aa9683e3]
+[strallc:3180597] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f86aa664a13]
+[strallc:3180597] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f86aa720ce5]
+[strallc:3180597] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f86abef12c3]
+[strallc:3180597] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f86abefa7f9]
+[strallc:3180597] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f86abe9b628]
+[strallc:3180597] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f86abe9ec2d]
+[strallc:3180597] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f86abe9eea9]
+[strallc:3180597] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f86b1596d23]
+[strallc:3180597] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f86b1f4048f]
+[strallc:3180597] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f86b1f4fd75]
+[strallc:3180597] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f86ba899da5]
+[strallc:3180597] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f86ba89a285]
+[strallc:3180597] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticUnitTests(_ZNK17ElastostaticTests48DerivativeTests_InternalElasticEnergy3D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0xe3)[0x559396f3d323]
+[strallc:3180597] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f86ba73f1cb]
+[strallc:3180597] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f86ba745183]
+[strallc:3180597] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f86ba747093]
+[strallc:3180597] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f86ba747c57]
+[strallc:3180597] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticUnitTests(main+0x4f)[0x559396f2d11f]
+[strallc:3180597] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f86b0e29d90]
+[strallc:3180597] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f86b0e29e40]
+[strallc:3180597] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticUnitTests(_start+0x25)[0x559396f2d215]
+[strallc:3180597] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.30 sec
+Test time =   2.18 sec
 ----------------------------------------------------------
-Test Passed.
-"runElastostaticUnitTests" end time: Oct 30 09:35 MDT
-"runElastostaticUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElastostaticUnitTests" end time: Oct 31 09:35 MDT
+"runElastostaticUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 16/31 Testing: runElastic_Tet10UnitTests
 16/31 Test: runElastic_Tet10UnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/Elastic_Tet10UnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElastic_Tet10UnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/Elastic_Tet10UnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElastic_Tet10UnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -740,110 +878,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.63e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.64e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00774 sec)
-1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00761 sec)
-2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00272 sec)
-3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.0025 sec)
-4. Tet10_ComputeStresses_UnitTest ... [Passed] (0.0028 sec)
-5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.00335 sec)
-6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00324 sec)
-7. Tet10_ElastostaticResidual3D_TractionBC_Solution_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                    375
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000204 s
-             time for numeric factorization:                    0.006588 s
-             total time spent:                                  0.006791 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000111 s
-             total time spent:                                  0.000116 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 6.698248e-06	Residual norm: 2.635231e-01
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 6.698248e-06	Residual norm: 1.437367e-15
-
-TachoSolver: Release
-====================
-[Passed] (0.0156 sec)
-8. Tet10_ElastostaticResidual3D_PressureBC_Solution_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                    375
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000060 s
-             time for numeric factorization:                    0.006504 s
-             total time spent:                                  0.006564 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000109 s
-             total time spent:                                  0.000110 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 6.698248e-06	Residual norm: 2.635231e-01
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 6.698248e-06	Residual norm: 1.453583e-15
-
-TachoSolver: Release
-====================
-[Passed] (0.0146 sec)
-
-Total Time: 0.0604 sec
-
-Summary: total = 9, run = 9, passed = 9, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180603] *** Process received signal ***
+[strallc:3180603] Signal: Floating point exception (8)
+[strallc:3180603] Signal code: Invalid floating point operation (7)
+[strallc:3180603] Failing at address: 0x7fd0f5748120
+[strallc:3180603] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fd0fbc42520]
+[strallc:3180603] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fd0f5748120]
+[strallc:3180603] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fd0f56c8c1a]
+[strallc:3180603] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fd0f57683e3]
+[strallc:3180603] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fd0f5464a13]
+[strallc:3180603] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fd0f5520ce5]
+[strallc:3180603] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fd0f6cf12c3]
+[strallc:3180603] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fd0f6cfa7f9]
+[strallc:3180603] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fd0f6c9b628]
+[strallc:3180603] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fd0f6c9ec2d]
+[strallc:3180603] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fd0f6c9eea9]
+[strallc:3180603] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fd0fc796d23]
+[strallc:3180603] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fd1056af48f]
+[strallc:3180603] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fd1056bed75]
+[strallc:3180603] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fd10578eda5]
+[strallc:3180603] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fd10578f285]
+[strallc:3180603] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/Elastic_Tet10UnitTests(_ZNK48DerivativeTests_InternalElasticEnergy3D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0xe3)[0x55f9b20be2b3]
+[strallc:3180603] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fd10575b1cb]
+[strallc:3180603] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fd105761183]
+[strallc:3180603] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fd105763093]
+[strallc:3180603] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fd105763c57]
+[strallc:3180603] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/Elastic_Tet10UnitTests(main+0x4f)[0x55f9b20a995f]
+[strallc:3180603] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fd0fbc29d90]
+[strallc:3180603] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fd0fbc29e40]
+[strallc:3180603] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/Elastic_Tet10UnitTests(_start+0x25)[0x55f9b20a9a55]
+[strallc:3180603] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.29 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runElastic_Tet10UnitTests" end time: Oct 30 09:35 MDT
-"runElastic_Tet10UnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElastic_Tet10UnitTests" end time: Oct 31 09:35 MDT
+"runElastic_Tet10UnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 17/31 Testing: runThermoelasticUnitTests
 17/31 Test: runThermoelasticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ThermoelasticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runThermoelasticUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelasticUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runThermoelasticUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -852,104 +940,59 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.22e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.26e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_VolAvgStressPNormAxial_3D_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                     24
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000032 s
-             time for numeric factorization:                    0.000049 s
-             total time spent:                                  0.000082 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000008 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 2.172556e-01	Residual norm: 2.159347e+00
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 2.172556e-01	Residual norm: 2.540316e-16
-
-TachoSolver: Release
-====================
-[Passed] (0.00726 sec)
-1. PlatoAnalyzeUnitTests_VolAvgStressPNormShear_3D_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                     24
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000008 s
-             total time spent:                                  0.000014 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000002 s
-             time for numeric solve:                            0.000002 s
-             total time spent:                                  0.000003 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 2.828427e-01	Residual norm: 2.828427e-01
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 2.828427e-01	Residual norm: 4.674548e-17
-
-TachoSolver: Release
-====================
-[Passed] (0.00945 sec)
-2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.00652 sec)
-
-Total Time: 0.0233 sec
-
-Summary: total = 3, run = 3, passed = 3, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180610] *** Process received signal ***
+[strallc:3180610] Signal: Floating point exception (8)
+[strallc:3180610] Signal code: Invalid floating point operation (7)
+[strallc:3180610] Failing at address: 0x7f6313148120
+[strallc:3180610] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f6319642520]
+[strallc:3180610] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f6313148120]
+[strallc:3180610] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f63130c8c1a]
+[strallc:3180610] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f63131683e3]
+[strallc:3180610] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f6312e64a13]
+[strallc:3180610] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f6312f20ce5]
+[strallc:3180610] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f63146f12c3]
+[strallc:3180610] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f63146fa7f9]
+[strallc:3180610] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f631469b628]
+[strallc:3180610] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f631469ec2d]
+[strallc:3180610] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f631469eea9]
+[strallc:3180610] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f631a196d23]
+[strallc:3180610] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f632309f48f]
+[strallc:3180610] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f63230aed75]
+[strallc:3180610] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEdididi+0x160)[0x7f632317c540]
+[strallc:3180610] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelasticUnitTests(_ZNK56PlatoAnalyzeUnitTests_VolAvgStressPNormAxial_3D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x89)[0x56109e146c89]
+[strallc:3180610] [16] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f632314b1cb]
+[strallc:3180610] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f6323151183]
+[strallc:3180610] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f6323153093]
+[strallc:3180610] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f6323153c57]
+[strallc:3180610] [20] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelasticUnitTests(main+0x4f)[0x56109e14390f]
+[strallc:3180610] [21] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f6319629d90]
+[strallc:3180610] [22] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f6319629e40]
+[strallc:3180610] [23] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelasticUnitTests(_start+0x25)[0x56109e143a05]
+[strallc:3180610] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.25 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runThermoelasticUnitTests" end time: Oct 30 09:35 MDT
-"runThermoelasticUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runThermoelasticUnitTests" end time: Oct 31 09:35 MDT
+"runThermoelasticUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 18/31 Testing: runAugLagStressUnitTests
 18/31 Test: runAugLagStressUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/AugLagStressUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runAugLagStressUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runAugLagStressUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -958,683 +1001,63 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.03e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.37e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (4.53e-05 sec)
-1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (2.32e-05 sec)
-2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (3e-05 sec)
-3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.0048 sec)
-4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.0108 sec)
-5. PlatoAnalyzeUnitTests_AugLagQuadratic_EvalTensileEnergyScalarFuncBase2D_UnitTest ... Function: F-0 Value: 775.077291
-[Passed] (0.00428 sec)
-6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00735 sec)
-7. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradZ_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 21.308384
-Function: F-0 Value: 18.331803
-Function: F-0 Value: 22.941536
-Function: F-0 Value: 16.978984
-1.00000000e-01     1.48750849e+01     1.48750834e+01     1.48466976e-06
-Function: F-0 Value: 19.922620
-Function: F-0 Value: 19.625116
-Function: F-0 Value: 20.072776
-Function: F-0 Value: 19.477761
-1.00000000e-02     1.48750849e+01     1.48750849e+01     1.48588697e-10
-Function: F-0 Value: 19.788281
-Function: F-0 Value: 19.758531
-Function: F-0 Value: 19.803170
-Function: F-0 Value: 19.743670
-1.00000000e-03     1.48750849e+01     1.48750849e+01     4.23128199e-12
-Function: F-0 Value: 19.774889
-Function: F-0 Value: 19.771914
-Function: F-0 Value: 19.776376
-Function: F-0 Value: 19.770426
-1.00000000e-04     1.48750849e+01     1.48750849e+01     2.77431411e-11
-Function: F-0 Value: 19.773550
-Function: F-0 Value: 19.773252
-Function: F-0 Value: 19.773699
-Function: F-0 Value: 19.773104
-1.00000000e-05     1.48750849e+01     1.48750849e+01     5.76219961e-10
-Function: F-0 Value: 19.773416
-Function: F-0 Value: 19.773386
-Function: F-0 Value: 19.773431
-Function: F-0 Value: 19.773371
-1.00000000e-06     1.48750849e+01     1.48750849e+01     1.14092735e-09
-Function: F-0 Value: 19.773403
-Function: F-0 Value: 19.773400
-Function: F-0 Value: 19.773404
-Function: F-0 Value: 19.773398
-1.00000000e-07     1.48750849e+01     1.48750848e+01     7.64266535e-08
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-08     1.48750849e+01     1.48750847e+01     2.36298773e-07
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-09     1.48750849e+01     1.48750837e+01     1.24290098e-06
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-10     1.48750849e+01     1.48751944e+01     1.09483342e-04
-[Passed] (0.00728 sec)
-8. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 0.240806
-Function: F-0 Value: 0.234634
-Function: F-0 Value: 0.243943
-Function: F-0 Value: 0.231599
-1.00000000e-01     3.08591213e-02     3.08591212e-02     1.38084523e-10
-Function: F-0 Value: 0.238011
-Function: F-0 Value: 0.237394
-Function: F-0 Value: 0.238320
-Function: F-0 Value: 0.237086
-1.00000000e-02     3.08591213e-02     3.08591213e-02     1.45300438e-14
-Function: F-0 Value: 0.237733
-Function: F-0 Value: 0.237672
-Function: F-0 Value: 0.237764
-Function: F-0 Value: 0.237641
-1.00000000e-03     3.08591213e-02     3.08591213e-02     3.48287371e-13
-Function: F-0 Value: 0.237706
-Function: F-0 Value: 0.237700
-Function: F-0 Value: 0.237709
-Function: F-0 Value: 0.237696
-1.00000000e-04     3.08591213e-02     3.08591213e-02     8.29294966e-12
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237702
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237702
-1.00000000e-05     3.08591213e-02     3.08591213e-02     2.02509780e-11
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-1.00000000e-06     3.08591213e-02     3.08591213e-02     3.59479807e-13
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-1.00000000e-07     3.08591213e-02     3.08591249e-02     3.52459863e-09
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-1.00000000e-08     3.08591213e-02     3.08591284e-02     7.10969381e-09
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-1.00000000e-09     3.08591213e-02     3.08586027e-02     5.18627168e-07
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-Function: F-0 Value: 0.237703
-1.00000000e-10     3.08591213e-02     3.08635062e-02     4.38485786e-06
-[Passed] (0.00329 sec)
-9. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 19.990642
-Function: F-0 Value: 19.558206
-Function: F-0 Value: 20.209945
-Function: F-0 Value: 19.345041
-1.00000000e-01     2.16214940e+00     2.16214940e+00     1.87814209e-10
-Function: F-0 Value: 19.795033
-Function: F-0 Value: 19.751790
-Function: F-0 Value: 19.816685
-Function: F-0 Value: 19.730199
-1.00000000e-02     2.16214940e+00     2.16214940e+00     3.59934305e-12
-Function: F-0 Value: 19.775563
-Function: F-0 Value: 19.771239
-Function: F-0 Value: 19.777726
-Function: F-0 Value: 19.769077
-1.00000000e-03     2.16214940e+00     2.16214940e+00     1.07642784e-11
-Function: F-0 Value: 19.773617
-Function: F-0 Value: 19.773185
-Function: F-0 Value: 19.773834
-Function: F-0 Value: 19.772969
-1.00000000e-04     2.16214940e+00     2.16214940e+00     4.29392522e-10
-Function: F-0 Value: 19.773423
-Function: F-0 Value: 19.773379
-Function: F-0 Value: 19.773444
-Function: F-0 Value: 19.773358
-1.00000000e-05     2.16214940e+00     2.16214940e+00     5.59445823e-10
-Function: F-0 Value: 19.773403
-Function: F-0 Value: 19.773399
-Function: F-0 Value: 19.773405
-Function: F-0 Value: 19.773397
-1.00000000e-06     2.16214940e+00     2.16214941e+00     4.82270268e-09
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773402
-Function: F-0 Value: 19.773401
-1.00000000e-07     2.16214940e+00     2.16214954e+00     1.39529763e-07
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-08     2.16214940e+00     2.16215259e+00     3.18894234e-06
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-09     2.16214940e+00     2.16209687e+00     5.25294505e-05
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-Function: F-0 Value: 19.773401
-1.00000000e-10     2.16214940e+00     2.16208385e+00     6.55560673e-05
-[Passed] (0.0052 sec)
-10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.003 sec)
-11. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-02     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-03     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-04     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-05     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-06     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-07     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00193 sec)
-12. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-02     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-03     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-04     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-05     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-06     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-07     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
-1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00383 sec)
-13. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     3.08591213e-02     3.08591212e-02     1.38084523e-10
-1.00000000e-02     3.08591213e-02     3.08591213e-02     1.45300438e-14
-1.00000000e-03     3.08591213e-02     3.08591213e-02     3.48287371e-13
-1.00000000e-04     3.08591213e-02     3.08591213e-02     8.29294966e-12
-1.00000000e-05     3.08591213e-02     3.08591213e-02     2.02509780e-11
-1.00000000e-06     3.08591213e-02     3.08591213e-02     3.59479807e-13
-1.00000000e-07     3.08591213e-02     3.08591249e-02     3.52459863e-09
-1.00000000e-08     3.08591213e-02     3.08591284e-02     7.10969381e-09
-1.00000000e-09     3.08591213e-02     3.08586027e-02     5.18627168e-07
-1.00000000e-10     3.08591213e-02     3.08635062e-02     4.38485786e-06
-[Passed] (0.00173 sec)
-14. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     2.16214940e+00     2.16214940e+00     1.87405647e-10
-1.00000000e-02     2.16214940e+00     2.16214940e+00     1.90070182e-13
-1.00000000e-03     2.16214940e+00     2.16214940e+00     3.97779587e-11
-1.00000000e-04     2.16214940e+00     2.16214940e+00     5.00446795e-10
-1.00000000e-05     2.16214940e+00     2.16214940e+00     4.47156090e-10
-1.00000000e-06     2.16214940e+00     2.16214939e+00     9.68421165e-09
-1.00000000e-07     2.16214940e+00     2.16214935e+00     5.58694890e-08
-1.00000000e-08     2.16214940e+00     2.16215117e+00     1.76785687e-06
-1.00000000e-09     2.16214940e+00     2.16208562e+00     6.37797105e-05
-1.00000000e-10     2.16214940e+00     2.16212825e+00     2.11471464e-05
-[Passed] (0.00409 sec)
-15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00257 sec)
-16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.00251 sec)
-17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (1.05e-05 sec)
-18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (8.74e-06 sec)
-19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (7.93e-06 sec)
-20. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     8.71228138e-02     8.71228138e-02     8.74300632e-16
-1.00000000e-02     8.71228138e-02     8.71228138e-02     1.63757896e-15
-1.00000000e-03     8.71228138e-02     8.71228138e-02     3.77198273e-14
-1.00000000e-04     8.71228138e-02     8.71228138e-02     5.92817462e-13
-1.00000000e-05     8.71228138e-02     8.71228138e-02     1.99770755e-12
-1.00000000e-06     8.71228138e-02     8.71228138e-02     2.20571339e-11
-1.00000000e-07     8.71228138e-02     8.71228130e-02     7.27343394e-10
-1.00000000e-08     8.71228138e-02     8.71228182e-02     4.45369737e-09
-1.00000000e-09     8.71228138e-02     8.71227350e-02     7.88130295e-08
-1.00000000e-10     8.71228138e-02     8.71241967e-02     1.38298062e-06
-[Passed] (0.00154 sec)
-21. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     7.67211177e-01     7.67211177e-01     1.67197478e-10
-1.00000000e-02     7.67211177e-01     7.67211177e-01     8.41438030e-13
-1.00000000e-03     7.67211177e-01     7.67211177e-01     1.00682795e-11
-1.00000000e-04     7.67211177e-01     7.67211177e-01     1.73118631e-10
-1.00000000e-05     7.67211177e-01     7.67211177e-01     1.39224077e-10
-1.00000000e-06     7.67211177e-01     7.67211179e-01     2.11542117e-09
-1.00000000e-07     7.67211177e-01     7.67211158e-01     1.92748757e-08
-1.00000000e-08     7.67211177e-01     7.67211635e-01     4.58121025e-07
-1.00000000e-09     7.67211177e-01     7.67198897e-01     1.22798378e-05
-1.00000000e-10     7.67211177e-01     7.67265510e-01     5.43335437e-05
-[Passed] (0.0015 sec)
-22. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     8.43566483e-02     8.43566483e-02     1.94289029e-16
-1.00000000e-02     8.43566483e-02     8.43566483e-02     1.66533454e-15
-1.00000000e-03     8.43566483e-02     8.43566483e-02     5.71764858e-14
-1.00000000e-04     8.43566483e-02     8.43566483e-02     5.47520362e-13
-1.00000000e-05     8.43566483e-02     8.43566483e-02     1.00114361e-13
-1.00000000e-06     8.43566483e-02     8.43566483e-02     2.13793844e-11
-1.00000000e-07     8.43566483e-02     8.43566479e-02     4.74720444e-10
-1.00000000e-08     8.43566483e-02     8.43566411e-02     7.22857720e-09
-1.00000000e-09     8.43566483e-02     8.43566420e-02     6.30339134e-09
-1.00000000e-10     8.43566483e-02     8.43565958e-02     5.25626840e-08
-[Passed] (0.00293 sec)
-23. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-1.00000000e-01     1.10155417e+01     1.10155417e+01     1.75914749e-09
-1.00000000e-02     1.10155417e+01     1.10155417e+01     2.49400500e-12
-1.00000000e-03     1.10155417e+01     1.10155417e+01     2.40465425e-11
-1.00000000e-04     1.10155417e+01     1.10155417e+01     7.96628541e-10
-1.00000000e-05     1.10155417e+01     1.10155417e+01     8.90865692e-09
-1.00000000e-06     1.10155417e+01     1.10155417e+01     9.56545243e-09
-1.00000000e-07     1.10155417e+01     1.10155413e+01     4.59575851e-07
-1.00000000e-08     1.10155417e+01     1.10155587e+01     1.69960907e-05
-1.00000000e-09     1.10155417e+01     1.10155180e+01     2.37416928e-05
-1.00000000e-10     1.10155417e+01     1.10157927e+01     2.51001498e-04
-[Passed] (0.00307 sec)
-24. PlatoAnalyzeUnitTests_AugLagGeneral_computeStructuralMass_UnitTest ... [Passed] (0.00258 sec)
-25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (1.1e-05 sec)
-26. PlatoAnalyzeUnitTests_MassPlusTensileEnergy2D_UnitTest ... Function: F-0 Value: 0.500000
-Function: F-1 Value: 775.077291
-[Passed] (0.00116 sec)
-27. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 0.142453
-Function: F-1 Value: 0.347163
-Function: F-0 Value: 0.123025
-Function: F-1 Value: 0.338451
-Function: F-0 Value: 0.153105
-Function: F-1 Value: 0.351519
-Function: F-0 Value: 0.114188
-Function: F-1 Value: 0.334095
-1.00000000e-01     1.29759370e-01     1.29759360e-01     1.00659802e-08
-Function: F-0 Value: 0.133411
-Function: F-1 Value: 0.343243
-Function: F-0 Value: 0.131469
-Function: F-1 Value: 0.342371
-Function: F-0 Value: 0.134391
-Function: F-1 Value: 0.343678
-Function: F-0 Value: 0.130507
-Function: F-1 Value: 0.341936
-1.00000000e-02     1.29759370e-01     1.29759370e-01     1.01310627e-12
-Function: F-0 Value: 0.132534
-Function: F-1 Value: 0.342851
-Function: F-0 Value: 0.132340
-Function: F-1 Value: 0.342763
-Function: F-0 Value: 0.132631
-Function: F-1 Value: 0.342894
-Function: F-0 Value: 0.132243
-Function: F-1 Value: 0.342720
-1.00000000e-03     1.29759370e-01     1.29759370e-01     1.06026299e-14
-Function: F-0 Value: 0.132446
-Function: F-1 Value: 0.342811
-Function: F-0 Value: 0.132427
-Function: F-1 Value: 0.342803
-Function: F-0 Value: 0.132456
-Function: F-1 Value: 0.342816
-Function: F-0 Value: 0.132417
-Function: F-1 Value: 0.342798
-1.00000000e-04     1.29759370e-01     1.29759370e-01     2.90878432e-14
-Function: F-0 Value: 0.132438
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132436
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132439
-Function: F-1 Value: 0.342808
-Function: F-0 Value: 0.132435
-Function: F-1 Value: 0.342806
-1.00000000e-05     1.29759370e-01     1.29759370e-01     7.27989891e-12
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-06     1.29759370e-01     1.29759370e-01     1.83821014e-11
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-07     1.29759370e-01     1.29759370e-01     4.11829321e-10
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-08     1.29759370e-01     1.29759375e-01     5.40783290e-09
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-09     1.29759370e-01     1.29759259e-01     1.11165585e-07
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-10     1.29759370e-01     1.29759629e-01     2.58908757e-07
-[Passed] (0.00244 sec)
-28. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 0.482992
-Function: F-1 Value: 0.340109
-Function: F-0 Value: 0.416961
-Function: F-1 Value: 0.331674
-Function: F-0 Value: 0.519178
-Function: F-1 Value: 0.344327
-Function: F-0 Value: 0.386912
-Function: F-1 Value: 0.327456
-1.00000000e-01     3.61615967e-01     3.61615935e-01     3.24261188e-08
-Function: F-0 Value: 0.452264
-Function: F-1 Value: 0.336313
-Function: F-0 Value: 0.445665
-Function: F-1 Value: 0.335470
-Function: F-0 Value: 0.455595
-Function: F-1 Value: 0.336735
-Function: F-0 Value: 0.442395
-Function: F-1 Value: 0.335048
-1.00000000e-02     3.61615967e-01     3.61615967e-01     3.24618110e-12
-Function: F-0 Value: 0.449284
-Function: F-1 Value: 0.335934
-Function: F-0 Value: 0.448624
-Function: F-1 Value: 0.335849
-Function: F-0 Value: 0.449615
-Function: F-1 Value: 0.335976
-Function: F-0 Value: 0.448295
-Function: F-1 Value: 0.335807
-1.00000000e-03     3.61615967e-01     3.61615967e-01     3.49165141e-14
-Function: F-0 Value: 0.448987
-Function: F-1 Value: 0.335896
-Function: F-0 Value: 0.448921
-Function: F-1 Value: 0.335887
-Function: F-0 Value: 0.449020
-Function: F-1 Value: 0.335900
-Function: F-0 Value: 0.448888
-Function: F-1 Value: 0.335883
-1.00000000e-04     3.61615967e-01     3.61615967e-01     1.10816911e-12
-Function: F-0 Value: 0.448958
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448951
-Function: F-1 Value: 0.335891
-Function: F-0 Value: 0.448961
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448948
-Function: F-1 Value: 0.335891
-1.00000000e-05     3.61615967e-01     3.61615967e-01     9.27258270e-13
-Function: F-0 Value: 0.448955
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448955
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-06     3.61615967e-01     3.61615967e-01     1.48051016e-11
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-07     3.61615967e-01     3.61615967e-01     6.23573138e-10
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-08     3.61615967e-01     3.61615962e-01     5.15698390e-09
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-09     3.61615967e-01     3.61615922e-01     4.49399756e-08
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-10     3.61615967e-01     3.61616292e-01     3.25134366e-07
-[Passed] (0.00384 sec)
-29. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 0.133336
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.131542
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.134240
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.130652
-Function: F-1 Value: 0.342807
-1.00000000e-01     8.96965385e-03     8.96965385e-03     5.75928194e-16
-Function: F-0 Value: 0.132526
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132347
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132616
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132257
-Function: F-1 Value: 0.342807
-1.00000000e-02     8.96965385e-03     8.96965385e-03     1.63029312e-14
-Function: F-0 Value: 0.132446
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132428
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132455
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132419
-Function: F-1 Value: 0.342807
-1.00000000e-03     8.96965385e-03     8.96965385e-03     1.28950670e-13
-Function: F-0 Value: 0.132438
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132436
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132439
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132435
-Function: F-1 Value: 0.342807
-1.00000000e-04     8.96965385e-03     8.96965385e-03     1.79543706e-12
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-05     8.96965385e-03     8.96965386e-03     5.00467896e-12
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-06     8.96965385e-03     8.96965383e-03     2.87646035e-11
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-07     8.96965385e-03     8.96965414e-03     2.85798588e-10
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-08     8.96965385e-03     8.96966205e-03     8.19613764e-09
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-09     8.96965385e-03     8.96952882e-03     1.25030625e-07
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-Function: F-0 Value: 0.132437
-Function: F-1 Value: 0.342807
-1.00000000e-10     8.96965385e-03     8.97000067e-03     3.46814160e-07
-[Passed] (0.00243 sec)
-30. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 0.451789
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.446133
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.454637
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.443325
-Function: F-1 Value: 0.335892
-1.00000000e-01     2.82793451e-02     2.82793451e-02     1.43635104e-15
-Function: F-0 Value: 0.449237
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448672
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.449520
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448389
-Function: F-1 Value: 0.335892
-1.00000000e-02     2.82793451e-02     2.82793451e-02     1.64174230e-14
-Function: F-0 Value: 0.448983
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448926
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.449011
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448898
-Function: F-1 Value: 0.335892
-1.00000000e-03     2.82793451e-02     2.82793451e-02     4.55677163e-14
-Function: F-0 Value: 0.448957
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448952
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448960
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448949
-Function: F-1 Value: 0.335892
-1.00000000e-04     2.82793451e-02     2.82793451e-02     1.30381816e-12
-Function: F-0 Value: 0.448955
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448955
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-05     2.82793451e-02     2.82793451e-02     6.94744956e-12
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-06     2.82793451e-02     2.82793451e-02     6.61422306e-11
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-07     2.82793451e-02     2.82793448e-02     3.43697983e-10
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-08     2.82793451e-02     2.82793705e-02     2.53764687e-08
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-09     2.82793451e-02     2.82792123e-02     1.32830312e-07
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-Function: F-0 Value: 0.448954
-Function: F-1 Value: 0.335892
-1.00000000e-10     2.82793451e-02     2.82792308e-02     1.14326595e-07
-[Passed] (0.00393 sec)
-
-Total Time: 0.0886 sec
-
-Summary: total = 31, run = 31, passed = 31, failed = 0
-
-End Result: TEST PASSED
+0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (5.34e-05 sec)
+1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (2.54e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (3.21e-05 sec)
+[strallc:3180616] *** Process received signal ***
+[strallc:3180616] Signal: Floating point exception (8)
+[strallc:3180616] Signal code: Invalid floating point operation (7)
+[strallc:3180616] Failing at address: 0x7ffb2d348120
+[strallc:3180616] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7ffb33442520]
+[strallc:3180616] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7ffb2d348120]
+[strallc:3180616] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7ffb2d2c8c1a]
+[strallc:3180616] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7ffb2d3683e3]
+[strallc:3180616] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7ffb2d064a13]
+[strallc:3180616] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7ffb2d120ce5]
+[strallc:3180616] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7ffb2e4f12c3]
+[strallc:3180616] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7ffb2e4fa7f9]
+[strallc:3180616] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7ffb2e49b628]
+[strallc:3180616] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7ffb2e49ec2d]
+[strallc:3180616] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7ffb2e49eea9]
+[strallc:3180616] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7ffb33b96d23]
+[strallc:3180616] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7ffb34c5148f]
+[strallc:3180616] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7ffb34c60d75]
+[strallc:3180616] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7ffb3d4f5da5]
+[strallc:3180616] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7ffb3d4f6285]
+[strallc:3180616] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressUnitTests(_ZNK16AugLagStressTest63PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x561ff7b53138]
+[strallc:3180616] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7ffb34cb91cb]
+[strallc:3180616] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7ffb34cbf183]
+[strallc:3180616] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7ffb34cc1093]
+[strallc:3180616] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7ffb34cc1c57]
+[strallc:3180616] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressUnitTests(main+0x4f)[0x561ff7b4979f]
+[strallc:3180616] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7ffb33429d90]
+[strallc:3180616] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7ffb33429e40]
+[strallc:3180616] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressUnitTests(_start+0x25)[0x561ff7b49895]
+[strallc:3180616] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.32 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runAugLagStressUnitTests" end time: Oct 30 09:35 MDT
-"runAugLagStressUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runAugLagStressUnitTests" end time: Oct 31 09:35 MDT
+"runAugLagStressUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 19/31 Testing: runElectrostaticsUnitTests
 19/31 Test: runElectrostaticsUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElectrostaticsUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElectrostaticsUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectrostaticsUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElectrostaticsUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1643,43 +1066,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.59e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.13e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00338 sec)
-1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.00814 sec)
-2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000203 sec)
-3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000168 sec)
-4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (0.00012 sec)
-5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (0.000117 sec)
-6. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseLight_UnitTest ... [Passed] (0.00211 sec)
-7. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseDark_UnitTest ... [Passed] (0.00206 sec)
-8. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.00214 sec)
-9. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Dark_UnitTest ... [Passed] (0.00208 sec)
-10. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Light_UnitTest ... [Passed] (0.00206 sec)
-11. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.00132 sec)
-12. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00151 sec)
-13. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_NonConstantPotential_UnitTest ... [Passed] (0.00163 sec)
-
-Total Time: 0.0272 sec
-
-Summary: total = 14, run = 14, passed = 14, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180622] *** Process received signal ***
+[strallc:3180622] Signal: Floating point exception (8)
+[strallc:3180622] Signal code: Invalid floating point operation (7)
+[strallc:3180622] Failing at address: 0x7f3fcaf48120
+[strallc:3180622] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f3fd1442520]
+[strallc:3180622] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f3fcaf48120]
+[strallc:3180622] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f3fcaec8c1a]
+[strallc:3180622] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f3fcaf683e3]
+[strallc:3180622] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f3fcac64a13]
+[strallc:3180622] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f3fcad20ce5]
+[strallc:3180622] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f3fcc4f12c3]
+[strallc:3180622] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f3fcc4fa7f9]
+[strallc:3180622] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f3fcc49b628]
+[strallc:3180622] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f3fcc49ec2d]
+[strallc:3180622] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f3fcc49eea9]
+[strallc:3180622] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f3fd1f96d23]
+[strallc:3180622] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f3fdae9548f]
+[strallc:3180622] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f3fdaea4d75]
+[strallc:3180622] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f3fdaf74da5]
+[strallc:3180622] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f3fdaf75285]
+[strallc:3180622] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectrostaticsUnitTests(_ZNK18ElectrostaticsTest68PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x55db662bc748]
+[strallc:3180622] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f3fdaf411cb]
+[strallc:3180622] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f3fdaf47183]
+[strallc:3180622] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f3fdaf49093]
+[strallc:3180622] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f3fdaf49c57]
+[strallc:3180622] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectrostaticsUnitTests(main+0x4f)[0x55db662b790f]
+[strallc:3180622] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f3fd1429d90]
+[strallc:3180622] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f3fd1429e40]
+[strallc:3180622] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectrostaticsUnitTests(_start+0x25)[0x55db662b7a05]
+[strallc:3180622] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.26 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runElectrostaticsUnitTests" end time: Oct 30 09:35 MDT
-"runElectrostaticsUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElectrostaticsUnitTests" end time: Oct 31 09:35 MDT
+"runElectrostaticsUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 20/31 Testing: runElectroelasticUnitTests
 20/31 Test: runElectroelasticUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElectroelasticUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElectroelasticUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroelasticUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElectroelasticUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1688,30 +1128,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.09e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.29e-06)
 
 Running unit tests ...
 
-0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.00712 sec)
-
-Total Time: 0.00719 sec
-
-Summary: total = 1, run = 1, passed = 1, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180628] *** Process received signal ***
+[strallc:3180628] Signal: Floating point exception (8)
+[strallc:3180628] Signal code: Invalid floating point operation (7)
+[strallc:3180628] Failing at address: 0x7f292d148120
+[strallc:3180628] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f2933642520]
+[strallc:3180628] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f292d148120]
+[strallc:3180628] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f292d0c8c1a]
+[strallc:3180628] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f292d1683e3]
+[strallc:3180628] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f292ce64a13]
+[strallc:3180628] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f292cf20ce5]
+[strallc:3180628] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f292e6f12c3]
+[strallc:3180628] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f292e6fa7f9]
+[strallc:3180628] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f292e69b628]
+[strallc:3180628] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f292e69ec2d]
+[strallc:3180628] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f292e69eea9]
+[strallc:3180628] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f2934173d23]
+[strallc:3180628] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f29341e848f]
+[strallc:3180628] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f29341f7d75]
+[strallc:3180628] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f293d118da5]
+[strallc:3180628] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f293d119285]
+[strallc:3180628] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroelasticUnitTests(_ZNK59ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0xc3)[0x55d100b6fed3]
+[strallc:3180628] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f293d0e51cb]
+[strallc:3180628] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f293d0eb183]
+[strallc:3180628] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f293d0ed093]
+[strallc:3180628] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f293d0edc57]
+[strallc:3180628] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroelasticUnitTests(main+0x4f)[0x55d100b6df5f]
+[strallc:3180628] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f2933629d90]
+[strallc:3180628] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f2933629e40]
+[strallc:3180628] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElectroelasticUnitTests(_start+0x25)[0x55d100b6e055]
+[strallc:3180628] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.24 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runElectroelasticUnitTests" end time: Oct 30 09:35 MDT
-"runElectroelasticUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElectroelasticUnitTests" end time: Oct 31 09:35 MDT
+"runElectroelasticUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 21/31 Testing: runSolutionFunctionUnitTests
 21/31 Test: runSolutionFunctionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/SolutionFunctionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runSolutionFunctionUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolutionFunctionUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runSolutionFunctionUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1720,49 +1190,59 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.3e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.06e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_Solution2D_UnitTest ... 
-
-REPORT: Solution Type: Measure the solution in the specified direction.
-Normal Vector: 1 1
-
-
-
-REPORT: Solution in given direction: 0.5
-
-[Passed] (0.00378 sec)
-1. DerivativeTests_Solution2D_Mag_UnitTest ... 
-
-REPORT: Solution Type: Measure the solution in the specified direction.
-Normal Vector: 1 1
-
-
-
-REPORT: Solution in given direction: 0.5
-
-[Passed] (0.00815 sec)
-
-Total Time: 0.012 sec
-
-Summary: total = 2, run = 2, passed = 2, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180634] *** Process received signal ***
+[strallc:3180634] Signal: Floating point exception (8)
+[strallc:3180634] Signal code: Invalid floating point operation (7)
+[strallc:3180634] Failing at address: 0x7f3cae148120
+[strallc:3180634] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f3cb4642520]
+[strallc:3180634] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f3cae148120]
+[strallc:3180634] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f3cae0c8c1a]
+[strallc:3180634] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f3cae1683e3]
+[strallc:3180634] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f3cade64a13]
+[strallc:3180634] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f3cadf20ce5]
+[strallc:3180634] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f3caf6f12c3]
+[strallc:3180634] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f3caf6fa7f9]
+[strallc:3180634] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f3caf69b628]
+[strallc:3180634] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f3caf69ec2d]
+[strallc:3180634] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f3caf69eea9]
+[strallc:3180634] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f3cb4cafd23]
+[strallc:3180634] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f3cb573448f]
+[strallc:3180634] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f3cb5743d75]
+[strallc:3180634] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEdididi+0x160)[0x7f3cbdfc2540]
+[strallc:3180634] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolutionFunctionUnitTests(_ZNK35DerivativeTests_Solution2D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x92)[0x56090ebea562]
+[strallc:3180634] [16] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f3cb57e01cb]
+[strallc:3180634] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f3cb57e6183]
+[strallc:3180634] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f3cb57e8093]
+[strallc:3180634] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f3cb57e8c57]
+[strallc:3180634] [20] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolutionFunctionUnitTests(main+0x4f)[0x56090ebe884f]
+[strallc:3180634] [21] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f3cb4629d90]
+[strallc:3180634] [22] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f3cb4629e40]
+[strallc:3180634] [23] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolutionFunctionUnitTests(_start+0x25)[0x56090ebe8945]
+[strallc:3180634] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.25 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runSolutionFunctionUnitTests" end time: Oct 30 09:35 MDT
-"runSolutionFunctionUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runSolutionFunctionUnitTests" end time: Oct 31 09:35 MDT
+"runSolutionFunctionUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 22/31 Testing: runSolverInterfaceUnitTests
 22/31 Test: runSolverInterfaceUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/SolverInterfaceUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runSolverInterfaceUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolverInterfaceUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runSolverInterfaceUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1771,7 +1251,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.89e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.55e-06)
 
 Running unit tests ...
 
@@ -1789,9 +1269,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000030 s
-             time for numeric factorization:                    0.000049 s
-             total time spent:                                  0.000079 s
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000044 s
+             total time spent:                                  0.000073 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -1804,10 +1284,10 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00053 sec)
+[Passed] (0.000528 sec)
 1. PlatoAnalyzeUnitTests_TachoSolver_AsymmetricSparsityPatternThrows_UnitTest ... TachoSolver: Release
 ====================
-[Passed] (0.000162 sec)
+[Passed] (0.000158 sec)
 2. PlatoAnalyzeUnitTests_TachoSolver_BlockMatrix_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -1823,7 +1303,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000003 s
-             time for numeric factorization:                    0.000003 s
+             time for numeric factorization:                    0.000002 s
              total time spent:                                  0.000005 s
 
 TachoSolver: Solve Cholesky
@@ -1837,121 +1317,57 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00015 sec)
-3. SolverInterfaceTests_MatrixConversionEpetra_UnitTest ... [Passed] (0.00467 sec)
-4. SolverInterfaceTests_VectorConversionToEpetraVector_UnitTest ... [Passed] (0.00747 sec)
-5. SolverInterfaceTests_VectorConversionToEpetraVector_invalidInput_UnitTest ... [Passed] (0.00135 sec)
-6. SolverInterfaceTests_VectorConversionFromEpetraVector_UnitTest ... [Passed] (0.00139 sec)
-7. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidInput_UnitTest ... [Passed] (0.00134 sec)
-8. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.00135 sec)
-9. SolverInterfaceTests_EpetraElastic2D_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 1.0461e+02
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 2.486204e-01
-                iter:    2           residual = 1.293108e-01
-                iter:    3           residual = 5.180438e-02
-                iter:    4           residual = 1.892536e-02
-                iter:    5           residual = 5.192401e-03
-                iter:    6           residual = 2.184582e-03
-                iter:    7           residual = 1.016474e-03
-                iter:    8           residual = 1.982088e-04
-                iter:    9           residual = 3.390335e-05
-                iter:   10           residual = 7.470146e-06
-                iter:   11           residual = 1.836648e-06
-                iter:   12           residual = 2.793658e-07
-                iter:   13           residual = 3.895556e-08
-                iter:   14           residual = 3.629621e-09
-                iter:   15           residual = 5.319250e-10
-                iter:   16           residual = 4.477966e-11
-                iter:   17           residual = 3.137220e-12
-                iter:   18           residual = 3.083901e-13
-                iter:   19           residual = 2.543472e-14
-                iter:   20           residual = 1.430416e-15
-
-
-		Solution time: 0.000694 (sec.)
-		total iterations: 20
-[Passed] (0.00363 sec)
-10. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00287 sec)
-11. SolverInterfaceTests_MatrixConversionTpetra_wrongSize_UnitTest ... [Passed] (0.0028 sec)
-12. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.00131 sec)
-13. SolverInterfaceTests_VectorConversionToTpetraVector_invalidInput_UnitTest ... [Passed] (0.0011 sec)
-14. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.00114 sec)
-15. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidInput_UnitTest ... [Passed] (0.00116 sec)
-16. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.0011 sec)
-17. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.0184 sec)
-18. SolverInterfaceTests_TpetraSolver_accept_parameterlist_input_UnitTest ... [Passed] (0.0129 sec)
-19. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00124 sec)
-20. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.0011 sec)
-21. SolverInterfaceTests_TachoElastic2D_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                    162
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000583 s
-             total time spent:                                  0.000595 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000018 s
-             total time spent:                                  0.000019 s
-
-TachoSolver: Release
-====================
-[Passed] (0.00281 sec)
-
-Total Time: 0.0703 sec
-
-Summary: total = 22, run = 22, passed = 22, failed = 0
-
-End Result: TEST PASSED
+[Passed] (0.000153 sec)
+[strallc:3180640] *** Process received signal ***
+[strallc:3180640] Signal: Floating point exception (8)
+[strallc:3180640] Signal code: Invalid floating point operation (7)
+[strallc:3180640] Failing at address: 0x7f049b948120
+[strallc:3180640] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f04a1642520]
+[strallc:3180640] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f049b948120]
+[strallc:3180640] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f049b8c8c1a]
+[strallc:3180640] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f049b9683e3]
+[strallc:3180640] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f049b664a13]
+[strallc:3180640] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f049b720ce5]
+[strallc:3180640] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f049caf12c3]
+[strallc:3180640] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f049cafa7f9]
+[strallc:3180640] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f049ca9b628]
+[strallc:3180640] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f049ca9ec2d]
+[strallc:3180640] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f049ca9eea9]
+[strallc:3180640] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f04a2715d23]
+[strallc:3180640] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f04a278a48f]
+[strallc:3180640] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f04a2799d75]
+[strallc:3180640] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f04abd24da5]
+[strallc:3180640] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f04abd25285]
+[strallc:3180640] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolverInterfaceUnitTests(_ZNK52SolverInterfaceTests_MatrixConversionEpetra_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x86)[0x5645ddd17b56]
+[strallc:3180640] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f04abcf11cb]
+[strallc:3180640] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f04abcf7183]
+[strallc:3180640] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f04abcf9093]
+[strallc:3180640] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f04abcf9c57]
+[strallc:3180640] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolverInterfaceUnitTests(main+0x4f)[0x5645ddd09fff]
+[strallc:3180640] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f04a1629d90]
+[strallc:3180640] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f04a1629e40]
+[strallc:3180640] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/SolverInterfaceUnitTests(_start+0x25)[0x5645ddd0a0f5]
+[strallc:3180640] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.31 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runSolverInterfaceUnitTests" end time: Oct 30 09:35 MDT
-"runSolverInterfaceUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runSolverInterfaceUnitTests" end time: Oct 31 09:35 MDT
+"runSolverInterfaceUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 23/31 Testing: runAugLagStressCriterionUnitTests
 23/31 Test: runAugLagStressCriterionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/AugLagStressCriterionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runAugLagStressCriterionUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressCriterionUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runAugLagStressCriterionUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -1960,254 +1376,67 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.43e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.8e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.00017 sec)
-1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (5.08e-05 sec)
-2. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (8.92e-05 sec)
-3. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (3.57e-05 sec)
-4. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (2.06e-05 sec)
-5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (1.79e-05 sec)
-6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (1.69e-05 sec)
-7. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00344 sec)
-8. PlatoAnalyzeUnitTests_MassCriterion_Normalized_Evaluate_UnitTest ... Function: F-0 Value: 0.500000
-[Passed] (0.0109 sec)
-9. PlatoAnalyzeUnitTests_MassCriterion_NotNormalized_Evaluate_UnitTest ... Function: F-0 Value: 1.000000
-[Passed] (0.00384 sec)
-10. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises3D_UnitTest ... [Passed] (0.00718 sec)
-11. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 5.318615
-Function: F-0 Value: 4.808023
-Function: F-0 Value: 5.588742
-Function: F-0 Value: 4.567061
-1.00000000e-01     2.55254644e+00     2.55254644e+00     1.99840144e-14
-Function: F-0 Value: 5.084033
-Function: F-0 Value: 5.032982
-Function: F-0 Value: 5.109704
-Function: F-0 Value: 5.007602
-1.00000000e-02     2.55254644e+00     2.55254644e+00     5.95079541e-14
-Function: F-0 Value: 5.061011
-Function: F-0 Value: 5.055906
-Function: F-0 Value: 5.063565
-Function: F-0 Value: 5.053355
-1.00000000e-03     2.55254644e+00     2.55254644e+00     6.66577904e-13
-Function: F-0 Value: 5.058714
-Function: F-0 Value: 5.058203
-Function: F-0 Value: 5.058969
-Function: F-0 Value: 5.057948
-1.00000000e-04     2.55254644e+00     2.55254644e+00     7.32747196e-14
-Function: F-0 Value: 5.058484
-Function: F-0 Value: 5.058433
-Function: F-0 Value: 5.058509
-Function: F-0 Value: 5.058407
-1.00000000e-05     2.55254644e+00     2.55254644e+00     5.10791409e-12
-Function: F-0 Value: 5.058461
-Function: F-0 Value: 5.058456
-Function: F-0 Value: 5.058464
-Function: F-0 Value: 5.058453
-1.00000000e-06     2.55254644e+00     2.55254644e+00     5.08408426e-10
-Function: F-0 Value: 5.058459
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058459
-Function: F-0 Value: 5.058458
-1.00000000e-07     2.55254644e+00     2.55254646e+00     1.96976506e-08
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-08     2.55254644e+00     2.55254643e+00     1.13885945e-08
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-09     2.55254644e+00     2.55254484e+00     1.59530678e-06
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-10     2.55254644e+00     2.55256557e+00     1.91288564e-05
-[Passed] (0.00491 sec)
-12. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 19.872779
-Function: F-0 Value: 17.985386
-Function: F-0 Value: 20.870519
-Function: F-0 Value: 17.093952
-1.00000000e-01     9.43548284e+00     9.43548284e+00     8.88178420e-15
-Function: F-0 Value: 19.005899
-Function: F-0 Value: 18.817189
-Function: F-0 Value: 19.100786
-Function: F-0 Value: 18.723364
-1.00000000e-02     9.43548284e+00     9.43548284e+00     1.13686838e-13
-Function: F-0 Value: 18.920804
-Function: F-0 Value: 18.901933
-Function: F-0 Value: 18.930245
-Function: F-0 Value: 18.892503
-1.00000000e-03     9.43548284e+00     9.43548284e+00     2.36433095e-12
-Function: F-0 Value: 18.912310
-Function: F-0 Value: 18.910423
-Function: F-0 Value: 18.913254
-Function: F-0 Value: 18.909480
-1.00000000e-04     9.43548284e+00     9.43548284e+00     7.99715849e-12
-Function: F-0 Value: 18.911461
-Function: F-0 Value: 18.911272
-Function: F-0 Value: 18.911555
-Function: F-0 Value: 18.911178
-1.00000000e-05     9.43548284e+00     9.43548284e+00     2.64378741e-10
-Function: F-0 Value: 18.911376
-Function: F-0 Value: 18.911357
-Function: F-0 Value: 18.911386
-Function: F-0 Value: 18.911348
-1.00000000e-06     9.43548284e+00     9.43548284e+00     1.66000902e-09
-Function: F-0 Value: 18.911368
-Function: F-0 Value: 18.911366
-Function: F-0 Value: 18.911369
-Function: F-0 Value: 18.911365
-1.00000000e-07     9.43548284e+00     9.43548277e+00     6.82100261e-08
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911366
-1.00000000e-08     9.43548284e+00     9.43548256e+00     2.81372849e-07
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-1.00000000e-09     9.43548284e+00     9.43547936e+00     3.47881516e-06
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-1.00000000e-10     9.43548284e+00     9.43551311e+00     3.02719648e-05
-[Passed] (0.00583 sec)
-13. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_2D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 5.093929
-Function: F-0 Value: 5.023175
-Function: F-0 Value: 5.129587
-Function: F-0 Value: 4.988079
-1.00000000e-01     3.53766945e-01     3.53766945e-01     3.48054918e-14
-Function: F-0 Value: 5.061997
-Function: F-0 Value: 5.054922
-Function: F-0 Value: 5.065538
-Function: F-0 Value: 5.051387
-1.00000000e-02     3.53766945e-01     3.53766945e-01     5.27689004e-13
-Function: F-0 Value: 5.058812
-Function: F-0 Value: 5.058105
-Function: F-0 Value: 5.059166
-Function: F-0 Value: 5.057751
-1.00000000e-03     3.53766945e-01     3.53766945e-01     4.03899136e-12
-Function: F-0 Value: 5.058494
-Function: F-0 Value: 5.058423
-Function: F-0 Value: 5.058529
-Function: F-0 Value: 5.058388
-1.00000000e-04     3.53766945e-01     3.53766945e-01     7.16782189e-11
-Function: F-0 Value: 5.058462
-Function: F-0 Value: 5.058455
-Function: F-0 Value: 5.058466
-Function: F-0 Value: 5.058451
-1.00000000e-05     3.53766945e-01     3.53766945e-01     1.60728431e-10
-Function: F-0 Value: 5.058459
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058459
-Function: F-0 Value: 5.058458
-1.00000000e-06     3.53766945e-01     3.53766944e-01     6.31230623e-10
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058459
-Function: F-0 Value: 5.058458
-1.00000000e-07     3.53766945e-01     3.53766931e-01     1.38058772e-08
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-08     3.53766945e-01     3.53767208e-01     2.63009730e-07
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-09     3.53766945e-01     3.53762279e-01     4.66638050e-06
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-Function: F-0 Value: 5.058458
-1.00000000e-10     3.53766945e-01     3.53799212e-01     3.22670388e-05
-[Passed] (0.00337 sec)
-14. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_3D_UnitTest ...         
-Step Size          Grad'*Step         FD Approx          abs(Error)
-Function: F-0 Value: 19.032994
-Function: F-0 Value: 18.790326
-Function: F-0 Value: 19.155211
-Function: F-0 Value: 18.669871
-1.00000000e-01     1.21333557e+00     1.21333557e+00     7.34967642e-14
-Function: F-0 Value: 18.923503
-Function: F-0 Value: 18.899236
-Function: F-0 Value: 18.935645
-Function: F-0 Value: 18.887112
-1.00000000e-02     1.21333557e+00     1.21333557e+00     7.21644966e-13
-Function: F-0 Value: 18.912580
-Function: F-0 Value: 18.910153
-Function: F-0 Value: 18.913793
-Function: F-0 Value: 18.908940
-1.00000000e-03     1.21333557e+00     1.21333557e+00     4.13380441e-12
-Function: F-0 Value: 18.911488
-Function: F-0 Value: 18.911245
-Function: F-0 Value: 18.911609
-Function: F-0 Value: 18.911124
-1.00000000e-04     1.21333557e+00     1.21333557e+00     2.95947711e-11
-Function: F-0 Value: 18.911379
-Function: F-0 Value: 18.911355
-Function: F-0 Value: 18.911391
-Function: F-0 Value: 18.911342
-1.00000000e-05     1.21333557e+00     1.21333557e+00     5.21053423e-10
-Function: F-0 Value: 18.911368
-Function: F-0 Value: 18.911365
-Function: F-0 Value: 18.911369
-Function: F-0 Value: 18.911364
-1.00000000e-06     1.21333557e+00     1.21333557e+00     4.73583395e-11
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911366
-1.00000000e-07     1.21333557e+00     1.21333556e+00     1.71240910e-08
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-1.00000000e-08     1.21333557e+00     1.21333705e+00     1.47205506e-06
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-1.00000000e-09     1.21333557e+00     1.21333107e+00     4.50834630e-06
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-Function: F-0 Value: 18.911367
-1.00000000e-10     1.21333557e+00     1.21333462e+00     9.55632621e-07
-[Passed] (0.00421 sec)
-
-Total Time: 0.0443 sec
-
-Summary: total = 15, run = 15, passed = 15, failed = 0
-
-End Result: TEST PASSED
+0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000481 sec)
+1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (7.26e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (0.000101 sec)
+3. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (4.35e-05 sec)
+4. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (2.5e-05 sec)
+5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (2.22e-05 sec)
+6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (2.1e-05 sec)
+[strallc:3180646] *** Process received signal ***
+[strallc:3180646] Signal: Floating point exception (8)
+[strallc:3180646] Signal code: Invalid floating point operation (7)
+[strallc:3180646] Failing at address: 0x7ffb9dd48120
+[strallc:3180646] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7ffba3e42520]
+[strallc:3180646] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7ffb9dd48120]
+[strallc:3180646] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7ffb9dcc8c1a]
+[strallc:3180646] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7ffb9dd683e3]
+[strallc:3180646] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7ffb9da64a13]
+[strallc:3180646] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7ffb9db20ce5]
+[strallc:3180646] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7ffb9eef12c3]
+[strallc:3180646] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7ffb9eefa7f9]
+[strallc:3180646] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7ffb9ee9b628]
+[strallc:3180646] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7ffb9ee9ec2d]
+[strallc:3180646] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7ffb9ee9eea9]
+[strallc:3180646] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7ffba4996d23]
+[strallc:3180646] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7ffbade9a48f]
+[strallc:3180646] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7ffbadea9d75]
+[strallc:3180646] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7ffbadf79da5]
+[strallc:3180646] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7ffbadf7a285]
+[strallc:3180646] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressCriterionUnitTests(_ZNK25AugLagStressCriterionTest78PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x560a3a0f6c98]
+[strallc:3180646] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7ffbadf461cb]
+[strallc:3180646] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7ffbadf4c183]
+[strallc:3180646] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7ffbadf4e093]
+[strallc:3180646] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7ffbadf4ec57]
+[strallc:3180646] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressCriterionUnitTests(main+0x4f)[0x560a3a0ede1f]
+[strallc:3180646] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7ffba3e29d90]
+[strallc:3180646] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7ffba3e29e40]
+[strallc:3180646] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/AugLagStressCriterionUnitTests(_start+0x25)[0x560a3a0edf15]
+[strallc:3180646] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.27 sec
+Test time =   2.18 sec
 ----------------------------------------------------------
-Test Passed.
-"runAugLagStressCriterionUnitTests" end time: Oct 30 09:35 MDT
-"runAugLagStressCriterionUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runAugLagStressCriterionUnitTests" end time: Oct 31 09:35 MDT
+"runAugLagStressCriterionUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 24/31 Testing: runMultipointConstraintUnitTests
 24/31 Test: runMultipointConstraintUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/MultipointConstraintUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runMultipointConstraintUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MultipointConstraintUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runMultipointConstraintUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -2216,90 +1445,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.38e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.6e-06)
 
 Running unit tests ...
 
-0. MultipointConstraintTests_BuildCondensedSystem_UnitTest ... [Passed] (0.00488 sec)
-1. MultipointConstraintTests_Elastic2DTieMPC_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                     12
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000067 s
-             time for numeric factorization:                    0.000084 s
-             total time spent:                                  0.000150 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000009 s
-             time for numeric solve:                            0.000007 s
-             total time spent:                                  0.000017 s
-
-TachoSolver: Release
-====================
-[Passed] (0.0115 sec)
-2. MultipointConstraintTests_Elastic3DPbcMPC_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                     54
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000025 s
-             time for numeric factorization:                    0.000061 s
-             total time spent:                                  0.000086 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000002 s
-             time for numeric solve:                            0.000008 s
-             total time spent:                                  0.000010 s
-
-TachoSolver: Release
-====================
-[Passed] (0.0109 sec)
-
-Total Time: 0.0275 sec
-
-Summary: total = 3, run = 3, passed = 3, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180652] *** Process received signal ***
+[strallc:3180652] Signal: Floating point exception (8)
+[strallc:3180652] Signal code: Invalid floating point operation (7)
+[strallc:3180652] Failing at address: 0x7f1f3e748120
+[strallc:3180652] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f1f44842520]
+[strallc:3180652] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f1f3e748120]
+[strallc:3180652] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f1f3e6c8c1a]
+[strallc:3180652] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f1f3e7683e3]
+[strallc:3180652] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f1f3e464a13]
+[strallc:3180652] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f1f3e520ce5]
+[strallc:3180652] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f1f3f8f12c3]
+[strallc:3180652] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f1f3f8fa7f9]
+[strallc:3180652] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f1f3f89b628]
+[strallc:3180652] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f1f3f89ec2d]
+[strallc:3180652] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f1f3f89eea9]
+[strallc:3180652] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f1f45926d23]
+[strallc:3180652] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f1f4603248f]
+[strallc:3180652] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f1f46041d75]
+[strallc:3180652] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f1f4e902da5]
+[strallc:3180652] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f1f4e903285]
+[strallc:3180652] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MultipointConstraintUnitTests(_ZNK55MultipointConstraintTests_BuildCondensedSystem_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0xcf)[0x55b53041f80f]
+[strallc:3180652] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f1f459e01cb]
+[strallc:3180652] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f1f459e6183]
+[strallc:3180652] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f1f459e8093]
+[strallc:3180652] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f1f459e8c57]
+[strallc:3180652] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MultipointConstraintUnitTests(main+0x4f)[0x55b53041bd5f]
+[strallc:3180652] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f1f44829d90]
+[strallc:3180652] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f1f44829e40]
+[strallc:3180652] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MultipointConstraintUnitTests(_start+0x25)[0x55b53041be55]
+[strallc:3180652] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.27 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runMultipointConstraintUnitTests" end time: Oct 30 09:35 MDT
-"runMultipointConstraintUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runMultipointConstraintUnitTests" end time: Oct 31 09:35 MDT
+"runMultipointConstraintUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 25/31 Testing: runVolumeAverageCriterionUnitTests
 25/31 Test: runVolumeAverageCriterionUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/VolumeAverageCriterionUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runVolumeAverageCriterionUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/VolumeAverageCriterionUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runVolumeAverageCriterionUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -2308,7 +1507,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.69e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.33e-06)
 
 Running unit tests ...
 
@@ -2326,9 +1525,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000036 s
-             time for numeric factorization:                    0.000047 s
-             total time spent:                                  0.000083 s
+             time for copying A into supernodes:                0.000034 s
+             time for numeric factorization:                    0.000048 s
+             total time spent:                                  0.000082 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2336,8 +1535,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000009 s
+             time for numeric solve:                            0.000003 s
+             total time spent:                                  0.000008 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 4.156922e-01	Residual norm: 8.281734e+02
 
@@ -2352,8 +1551,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000008 s
-             total time spent:                                  0.000014 s
+             time for numeric factorization:                    0.000007 s
+             total time spent:                                  0.000012 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2366,7 +1565,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00786 sec)
+[Passed] (0.00721 sec)
 1. VolumeAverageCriterionTests_VolumeAverageVonMisesStressShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2381,18 +1580,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000014 s
-             total time spent:                                  0.000023 s
+             time for copying A into supernodes:                0.000005 s
+             time for numeric factorization:                    0.000007 s
+             total time spent:                                  0.000012 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000002 s
-             time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000005 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000002 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 5.656854e-01	Residual norm: 5.656854e-01
 
@@ -2406,22 +1605,22 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000012 s
-             total time spent:                                  0.000021 s
+             time for copying A into supernodes:                0.000004 s
+             time for numeric factorization:                    0.000005 s
+             total time spent:                                  0.000010 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000002 s
-             time for numeric solve:                            0.000002 s
-             total time spent:                                  0.000004 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000002 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.0135 sec)
+[Passed] (0.00407 sec)
 2. VolumeAverageCriterionTests_VolumeAverageVonMisesStressGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -2436,9 +1635,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000010 s
-             time for numeric factorization:                    0.000080 s
-             total time spent:                                  0.000090 s
+             time for copying A into supernodes:                0.000008 s
+             time for numeric factorization:                    0.000061 s
+             total time spent:                                  0.000068 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2446,8 +1645,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000007 s
-             total time spent:                                  0.000008 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852723e+02
 
@@ -2461,9 +1660,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000010 s
-             time for numeric factorization:                    0.000076 s
-             total time spent:                                  0.000086 s
+             time for copying A into supernodes:                0.000008 s
+             time for numeric factorization:                    0.000057 s
+             total time spent:                                  0.000065 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2471,17 +1670,17 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000008 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000010 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000085 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000063 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2489,8 +1688,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001470e-01	Residual norm: 2.918039e+02
 
@@ -2504,9 +1703,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000063 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2514,8 +1713,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002407e-01	Residual norm: 2.788399e+02
 
@@ -2529,9 +1728,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2539,8 +1738,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001013e-01	Residual norm: 2.984357e+02
 
@@ -2554,9 +1753,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2564,8 +1763,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002887e-01	Residual norm: 2.725061e+02
 
@@ -2579,9 +1778,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000055 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2589,8 +1788,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001888e-01	Residual norm: 2.859209e+02
 
@@ -2604,9 +1803,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2614,8 +1813,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001982e-01	Residual norm: 2.846246e+02
 
@@ -2629,9 +1828,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2639,8 +1838,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001841e-01	Residual norm: 2.865706e+02
 
@@ -2654,9 +1853,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000074 s
-             total time spent:                                  0.000083 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2664,8 +1863,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002029e-01	Residual norm: 2.839779e+02
 
@@ -2679,9 +1878,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000085 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000055 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2689,8 +1888,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001930e-01	Residual norm: 2.853371e+02
 
@@ -2704,9 +1903,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000009 s
-             time for numeric factorization:                    0.000075 s
-             total time spent:                                  0.000084 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000056 s
+             total time spent:                                  0.000062 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2714,8 +1913,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000005 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001940e-01	Residual norm: 2.852074e+02
 
@@ -2730,8 +1929,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2754,9 +1953,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2779,9 +1978,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2805,8 +2004,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2814,7 +2013,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000004 s
              total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852658e+02
@@ -2829,9 +2028,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2839,7 +2038,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000004 s
              total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001934e-01	Residual norm: 2.852852e+02
@@ -2855,8 +2054,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2879,9 +2078,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000061 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2905,8 +2104,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2914,7 +2113,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000004 s
              total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852716e+02
@@ -2929,9 +2128,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -2955,8 +2154,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3004,8 +2203,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000052 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3029,9 +2228,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3055,8 +2254,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000057 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3084,7 +2283,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     8.76490047e+00     8.76490047e+00     3.40314443e-09
 TachoSolver: Release
 ====================
-[Passed] (0.0258 sec)
+[Passed] (0.0249 sec)
 3. VolumeAverageCriterionTests_VolumeAverageTensileEnergyAxial_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -3094,31 +2293,6 @@ TachoSolver: Release
 
 TachoSolver: Initialize
 =======================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000005 s
-             time for numeric factorization:                    0.000006 s
-             total time spent:                                  0.000011 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000002 s
-             total time spent:                                  0.000003 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 4.156922e-01	Residual norm: 8.281734e+02
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 4.156922e-01	Residual norm: 2.012121e-13
-
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
@@ -3137,9 +2311,34 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000001 s
              total time spent:                                  0.000002 s
 
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 4.156922e-01	Residual norm: 8.281734e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 4.156922e-01	Residual norm: 2.012121e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000005 s
+             time for numeric factorization:                    0.000005 s
+             total time spent:                                  0.000010 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000002 s
+
 TachoSolver: Release
 ====================
-[Passed] (0.00402 sec)
+[Passed] (0.00387 sec)
 4. VolumeAverageCriterionTests_VolumeAverageTensileEnergyShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -3156,7 +2355,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000004 s
              time for numeric factorization:                    0.000006 s
-             total time spent:                                  0.000011 s
+             total time spent:                                  0.000010 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3179,7 +2378,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000005 s
+             time for copying A into supernodes:                0.000004 s
              time for numeric factorization:                    0.000006 s
              total time spent:                                  0.000010 s
 
@@ -3194,7 +2393,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.0039 sec)
+[Passed] (0.00382 sec)
 5. VolumeAverageCriterionTests_VolumeAverageTensileEnergyGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -3209,18 +2408,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000050 s
-             total time spent:                                  0.000057 s
+             total time spent:                                  0.000056 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000017 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000022 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852723e+03
 
@@ -3235,8 +2434,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000054 s
-             total time spent:                                  0.000061 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3245,16 +2444,16 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000005 s
 
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3277,9 +2476,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3302,9 +2501,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000059 s
+             total time spent:                                  0.000065 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3328,7 +2527,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3352,9 +2551,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3377,8 +2576,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3402,9 +2601,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3427,8 +2626,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3477,8 +2676,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000052 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3504,7 +2703,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000059 s
+             total time spent:                                  0.000060 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3527,7 +2726,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
@@ -3553,8 +2752,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for numeric factorization:                    0.000068 s
+             total time spent:                                  0.000074 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3578,7 +2777,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3602,7 +2801,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
@@ -3627,8 +2826,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000052 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3652,7 +2851,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
@@ -3677,9 +2876,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000060 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3728,7 +2927,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000053 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3753,7 +2952,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3777,8 +2976,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
              total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
@@ -3802,9 +3001,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000053 s
-             total time spent:                                  0.000060 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -3827,7 +3026,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000053 s
              total time spent:                                  0.000059 s
 
@@ -3857,26 +3056,26 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     2.24863477e+00     2.24863479e+00     2.09527653e-08
 TachoSolver: Release
 ====================
-[Passed] (0.0187 sec)
+[Passed] (0.0186 sec)
 
-Total Time: 0.0738 sec
+Total Time: 0.0626 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.31 sec
+Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"runVolumeAverageCriterionUnitTests" end time: Oct 30 09:35 MDT
+"runVolumeAverageCriterionUnitTests" end time: Oct 31 09:35 MDT
 "runVolumeAverageCriterionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 26/31 Testing: runElastostaticTotalLagrangianUnitTests
 26/31 Test: runElastostaticTotalLagrangianUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ElastostaticTotalLagrangianUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runElastostaticTotalLagrangianUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticTotalLagrangianUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runElastostaticTotalLagrangianUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3885,43 +3084,62 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.79e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.47e-06)
 
 Running unit tests ...
 
-0. ElastostaticTotalLagrangianTests_ComputeDeviatoricStressTensor_UnitTest ... [Passed] (5.5e-05 sec)
-1. ElastostaticTotalLagrangianTests_ApplyCauchyStressTransformation_UnitTest ... [Passed] (1.99e-05 sec)
-2. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureVonMises_PureShear_UnitTest ... [Passed] (0.00322 sec)
-3. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00851 sec)
-4. ElastostaticTotalLagrangianTests_CriterionKirchhoffEnergyPotential_UnitTest ... [Passed] (0.00149 sec)
-5. ElastostaticTotalLagrangianTests_CriterionNeoHookeanEnergyPotential_UnitTest ... [Passed] (0.002 sec)
-6. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00205 sec)
-7. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00206 sec)
-8. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.00204 sec)
-9. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00209 sec)
-10. ElastostaticTotalLagrangianTests_StressEvaluatorKirchhoffTensor_Uniaxial_UnitTest ... [Passed] (0.00144 sec)
-11. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.0015 sec)
-12. ElastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00146 sec)
-13. ElastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.0014 sec)
-
-Total Time: 0.0296 sec
-
-Summary: total = 14, run = 14, passed = 14, failed = 0
-
-End Result: TEST PASSED
+0. ElastostaticTotalLagrangianTests_ComputeDeviatoricStressTensor_UnitTest ... [Passed] (6.3e-05 sec)
+1. ElastostaticTotalLagrangianTests_ApplyCauchyStressTransformation_UnitTest ... [Passed] (2.3e-05 sec)
+[strallc:3180664] *** Process received signal ***
+[strallc:3180664] Signal: Floating point exception (8)
+[strallc:3180664] Signal code: Invalid floating point operation (7)
+[strallc:3180664] Failing at address: 0x7fafa1f48120
+[strallc:3180664] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fafa8442520]
+[strallc:3180664] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fafa1f48120]
+[strallc:3180664] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fafa1ec8c1a]
+[strallc:3180664] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fafa1f683e3]
+[strallc:3180664] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fafa1c64a13]
+[strallc:3180664] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fafa1d20ce5]
+[strallc:3180664] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fafa34f12c3]
+[strallc:3180664] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fafa34fa7f9]
+[strallc:3180664] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fafa349b628]
+[strallc:3180664] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fafa349ec2d]
+[strallc:3180664] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fafa349eea9]
+[strallc:3180664] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fafa8b96d23]
+[strallc:3180664] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fafa954048f]
+[strallc:3180664] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fafa954fd75]
+[strallc:3180664] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fafb1e7bda5]
+[strallc:3180664] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fafb1e7c285]
+[strallc:3180664] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticTotalLagrangianUnitTests(_ZNK32ElastostaticTotalLagrangianTests82ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureVonMises_PureShear_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x8b)[0x56155a3d774b]
+[strallc:3180664] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fafb1d211cb]
+[strallc:3180664] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fafb1d27183]
+[strallc:3180664] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fafb1d29093]
+[strallc:3180664] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fafb1d29c57]
+[strallc:3180664] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticTotalLagrangianUnitTests(main+0x4f)[0x56155a3c729f]
+[strallc:3180664] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fafa8429d90]
+[strallc:3180664] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fafa8429e40]
+[strallc:3180664] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ElastostaticTotalLagrangianUnitTests(_start+0x25)[0x56155a3c7395]
+[strallc:3180664] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.26 sec
+Test time =   2.18 sec
 ----------------------------------------------------------
-Test Passed.
-"runElastostaticTotalLagrangianUnitTests" end time: Oct 30 09:35 MDT
-"runElastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runElastostaticTotalLagrangianUnitTests" end time: Oct 31 09:35 MDT
+"runElastostaticTotalLagrangianUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 27/31 Testing: runThermoelastostaticTotalLagrangianUnitTests
 27/31 Test: runThermoelastostaticTotalLagrangianUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/ThermoelastostaticTotalLagrangianUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runThermoelastostaticTotalLagrangianUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelastostaticTotalLagrangianUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runThermoelastostaticTotalLagrangianUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3930,41 +3148,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.79e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.21e-06)
 
 Running unit tests ...
 
-0. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureThermoMechVonMises_PureShear_UnitTest ... [Passed] (0.00345 sec)
-1. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.00814 sec)
-2. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00125 sec)
-3. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00155 sec)
-4. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00166 sec)
-5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.00147 sec)
-6. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.00147 sec)
-7. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.00145 sec)
-8. ThermoelastostaticTotalLagrangianTests_getCell2PKS_UnitTest ... [Passed] (3.07e-05 sec)
-9. ThermoelastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00576 sec)
-10. ThermoelastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00162 sec)
-11. ThermoelastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00128 sec)
-
-Total Time: 0.0293 sec
-
-Summary: total = 12, run = 12, passed = 12, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180670] *** Process received signal ***
+[strallc:3180670] Signal: Floating point exception (8)
+[strallc:3180670] Signal code: Invalid floating point operation (7)
+[strallc:3180670] Failing at address: 0x7f9c71748120
+[strallc:3180670] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f9c77c42520]
+[strallc:3180670] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7f9c71748120]
+[strallc:3180670] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7f9c716c8c1a]
+[strallc:3180670] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7f9c717683e3]
+[strallc:3180670] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7f9c71464a13]
+[strallc:3180670] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7f9c71520ce5]
+[strallc:3180670] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7f9c72cf12c3]
+[strallc:3180670] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7f9c72cfa7f9]
+[strallc:3180670] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7f9c72c9b628]
+[strallc:3180670] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7f9c72c9ec2d]
+[strallc:3180670] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7f9c72c9eea9]
+[strallc:3180670] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7f9c78d34d23]
+[strallc:3180670] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7f9c78da948f]
+[strallc:3180670] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7f9c78db8d75]
+[strallc:3180670] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7f9c816f4da5]
+[strallc:3180670] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7f9c816f5285]
+[strallc:3180670] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelastostaticTotalLagrangianUnitTests(_ZNK38ThermoelastostaticTotalLagrangianTests92ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureThermoMechVonMises_PureShear_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x98)[0x555a10c3a888]
+[strallc:3180670] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f9c78eb91cb]
+[strallc:3180670] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f9c78ebf183]
+[strallc:3180670] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7f9c78ec1093]
+[strallc:3180670] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f9c78ec1c57]
+[strallc:3180670] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelastostaticTotalLagrangianUnitTests(main+0x4f)[0x555a10c1caef]
+[strallc:3180670] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f9c77c29d90]
+[strallc:3180670] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f9c77c29e40]
+[strallc:3180670] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/ThermoelastostaticTotalLagrangianUnitTests(_start+0x25)[0x555a10c1cbe5]
+[strallc:3180670] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.26 sec
+Test time =   2.20 sec
 ----------------------------------------------------------
-Test Passed.
-"runThermoelastostaticTotalLagrangianUnitTests" end time: Oct 30 09:35 MDT
-"runThermoelastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runThermoelastostaticTotalLagrangianUnitTests" end time: Oct 31 09:35 MDT
+"runThermoelastostaticTotalLagrangianUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 28/31 Testing: runHelmholtzFilterUnitTests
 28/31 Test: runHelmholtzFilterUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/HelmholtzFilterUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runHelmholtzFilterUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/HelmholtzFilterUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runHelmholtzFilterUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -3973,268 +3210,60 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.27e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.74e-06)
 
 Running unit tests ...
 
-0. HelmholtzFilterTests_LengthScaleKeywordError_UnitTest ... [Passed] (0.00366 sec)
-1. HelmholtzFilterTests_HelmholtzProblemError_UnitTest ... TachoSolver: Analyze
-====================
-  Linear system A
-             number of equations:                                    125
-
-  A is a small problem ( < 1024 ) and LAPACK is used
-
-TachoSolver: Initialize
-=======================
-TachoSolver: Factorize SymLU
-============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000086 s
-             time for numeric factorization:                    0.000909 s
-             total time spent:                                  0.000995 s
-
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000008 s
-             time for numeric solve:                            0.000037 s
-             total time spent:                                  0.000045 s
-
-TachoSolver: Factorize SymLU
-============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000018 s
-             time for numeric factorization:                    0.000802 s
-             total time spent:                                  0.000820 s
-
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000002 s
-             time for numeric solve:                            0.000034 s
-             total time spent:                                  0.000036 s
-
-TachoSolver: Release
-====================
-[Passed] (0.0209 sec)
-2. HelmholtzFilterTests_Helmholtz2DUniformFieldTest_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 5.8391e+00
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 1.424447e-03
-                iter:    2           residual = 1.119829e-06
-                iter:    3           residual = 2.083960e-09
-                iter:    4           residual = 1.843538e-12
-                iter:    5           residual = 2.310323e-15
-
-
-		Solution time: 0.000440 (sec.)
-		total iterations: 5
-Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.3e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00576 sec)
-3. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet4_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 2.4721e+00
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 1.084833e-02
-                iter:    2           residual = 1.719361e-04
-                iter:    3           residual = 3.498286e-06
-                iter:    4           residual = 8.594347e-08
-                iter:    5           residual = 2.203038e-09
-                iter:    6           residual = 4.359715e-11
-                iter:    7           residual = 9.850315e-13
-                iter:    8           residual = 2.497639e-14
-                iter:    9           residual = 4.223442e-16
-
-
-		Solution time: 0.000754 (sec.)
-		total iterations: 9
-Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.2e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00812 sec)
-4. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex8_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 1.3635e+00
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 5.564578e-03
-                iter:    2           residual = 3.053513e-05
-                iter:    3           residual = 1.669000e-07
-                iter:    4           residual = 1.245143e-09
-                iter:    5           residual = 7.841476e-12
-                iter:    6           residual = 6.524743e-14
-                iter:    7           residual = 5.742698e-16
-
-
-		Solution time: 0.000672 (sec.)
-		total iterations: 7
-Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 6.9e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00612 sec)
-5. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet10_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 2.0871e+01
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 1.860782e-01
-                iter:    2           residual = 1.466580e-02
-                iter:    3           residual = 2.062601e-03
-                iter:    4           residual = 2.397641e-04
-                iter:    5           residual = 2.610291e-05
-                iter:    6           residual = 2.731638e-06
-                iter:    7           residual = 2.644173e-07
-                iter:    8           residual = 2.873309e-08
-                iter:    9           residual = 3.295887e-09
-                iter:   10           residual = 3.369873e-10
-                iter:   11           residual = 3.146082e-11
-                iter:   12           residual = 3.305344e-12
-                iter:   13           residual = 3.373544e-13
-                iter:   14           residual = 3.820900e-14
-                iter:   15           residual = 4.078862e-15
-
-
-		Solution time: 0.007404 (sec.)
-		total iterations: 15
-Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0214 sec)
-6. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex27_UnitTest ... 
-		*******************************************************
-		***** Problem: Epetra::VbrRowMatrix
-		***** Preconditioned GMRES solution
-		***** ILU(0) domain decomp. with overlap = 1 
-		***** left row-sum scaling
-		***** NOTE: convergence VARIES when the total number of
-		*****       processors is changed.
-		*******************************************************
-
-                iter:    0           residual = 1.000000e+00
-
-*********************************************************************
-*****  Condition number estimate for subdomain preconditioner on PE 0 = 9.3450e+00
-*********************************************************************
-
-		*******************************************************
-		*****       Subdomain overlapping requires 1.000e+00 times
-		*****       the memory used for the nonoverlapped
-		*****       subdomain matrix.
-
-		*******************************************************
-
-                iter:    1           residual = 5.479268e-02
-                iter:    2           residual = 9.216707e-04
-                iter:    3           residual = 2.603692e-05
-                iter:    4           residual = 5.464865e-07
-                iter:    5           residual = 1.721966e-08
-                iter:    6           residual = 3.890073e-10
-                iter:    7           residual = 1.023681e-11
-                iter:    8           residual = 2.142354e-13
-                iter:    9           residual = 5.221524e-15
-
-
-		Solution time: 0.010921 (sec.)
-		total iterations: 9
-Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 5.3e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0332 sec)
-
-Total Time: 0.0993 sec
-
-Summary: total = 7, run = 7, passed = 7, failed = 0
-
-End Result: TEST PASSED
+[strallc:3180676] *** Process received signal ***
+[strallc:3180676] Signal: Floating point exception (8)
+[strallc:3180676] Signal code: Invalid floating point operation (7)
+[strallc:3180676] Failing at address: 0x7fb3fa948120
+[strallc:3180676] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fb400a42520]
+[strallc:3180676] [ 1] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T__init_native_float_types+0xbd0)[0x7fb3fa948120]
+[strallc:3180676] [ 2] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5T_init+0x4a)[0x7fb3fa8c8c1a]
+[strallc:3180676] [ 3] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5VL_init_phase2+0x143)[0x7fb3fa9683e3]
+[strallc:3180676] [ 4] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5_init_library+0x2f3)[0x7fb3fa664a13]
+[strallc:3180676] [ 5] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/hdf5-1.14.3-tfj5hb3mbivuktsa6jtyg5g5bcjnjplu/lib/libhdf5.so.310(H5Eset_auto2+0x105)[0x7fb3fa720ce5]
+[strallc:3180676] [ 6] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc4_hdf5_initialize+0x13)[0x7fb3fbaf12c3]
+[strallc:3180676] [ 7] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_HDF5_initialize+0x39)[0x7fb3fbafa7f9]
+[strallc:3180676] [ 8] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc_initialize+0x68)[0x7fb3fba9b628]
+[strallc:3180676] [ 9] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(NC_create+0xbd)[0x7fb3fba9ec2d]
+[strallc:3180676] [10] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-lfvni5fhrxaduhyidm5lh4nc73d266fc/lib/libnetcdf.so.19(nc__create+0x19)[0x7fb3fba9eea9]
+[strallc:3180676] [11] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libexodus.so.14(ex_create_int+0x83)[0x7fb401596d23]
+[strallc:3180676] [12] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG9writeMeshERNS_8MeshDataERKNS_8MeshSpecE+0x7f)[0x7fb40228248f]
+[strallc:3180676] [13] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/libBamGlib.so(_ZN4BamG8generateERKNS_8MeshSpecE+0x485)[0x7fb402291d75]
+[strallc:3180676] [14] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers22get_box_mesh_with_specERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS8_+0x125)[0x7fb40abbeda5]
+[strallc:3180676] [15] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/util/libAnalyze_UnitTestUtils.so(_ZN5Plato11TestHelpers12get_box_meshENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEiS6_+0x25)[0x7fb40abbf285]
+[strallc:3180676] [16] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/HelmholtzFilterUnitTests(_ZNK53HelmholtzFilterTests_LengthScaleKeywordError_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x73)[0x55ff3460f033]
+[strallc:3180676] [17] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7fb40ab8b1cb]
+[strallc:3180676] [18] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7fb40ab91183]
+[strallc:3180676] [19] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1873)[0x7fb40ab93093]
+[strallc:3180676] [20] /projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-6selwoia5z3efkaog4gne6sm35tefg4g/lib/libteuchoscore.so.14(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7fb40ab93c57]
+[strallc:3180676] [21] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/HelmholtzFilterUnitTests(main+0x4f)[0x55ff34606bef]
+[strallc:3180676] [22] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fb400a29d90]
+[strallc:3180676] [23] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fb400a29e40]
+[strallc:3180676] [24] /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/HelmholtzFilterUnitTests(_start+0x25)[0x55ff34606ce5]
+[strallc:3180676] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node strallc exited on signal 8 (Floating point exception).
+--------------------------------------------------------------------------
 <end of output>
-Test time =   0.34 sec
+Test time =   2.19 sec
 ----------------------------------------------------------
-Test Passed.
-"runHelmholtzFilterUnitTests" end time: Oct 30 09:35 MDT
-"runHelmholtzFilterUnitTests" time elapsed: 00:00:00
+Test Failed.
+"runHelmholtzFilterUnitTests" end time: Oct 31 09:35 MDT
+"runHelmholtzFilterUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 29/31 Testing: runTachoSolverUnitTests
 29/31 Test: runTachoSolverUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/TachoSolverUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runTachoSolverUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/TachoSolverUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runTachoSolverUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -4243,7 +3272,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.11e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.43e-06)
 
 Running unit tests ...
 
@@ -4256,20 +3285,20 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 2.116e-05
+ExternalInterface:: analyze time 3.5315e-05
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 6.494e-06
+ExternalInterface:: initialize time 8.06e-06
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000016 s
-             time for numeric factorization:                    0.000057 s
-             total time spent:                                  0.000073 s
+             time for copying A into supernodes:                0.000019 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000069 s
 
-ExternalInterface:: factorize time 8.8325e-05
+ExternalInterface:: factorize time 8.5369e-05
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
@@ -4277,7 +3306,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000005 s
              time for numeric solve:                            0.000003 s
-             total time spent:                                  0.000009 s
+             total time spent:                                  0.000008 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -4360,7 +3389,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000163833
+tacho:: solve time (10) = 0.000177322
 tacho:: relative error = 7.6391e-16
 tacho PASS 
 TachoSolver: Factorize Cholesky
@@ -4463,7 +3492,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000169184
+tacho:: solve time (10) = 0.000180312
 tacho:: relative error = 4.67673e-16
 tacho PASS 
 TachoSolver: Release
@@ -4476,29 +3505,20 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 9.711e-06
+ExternalInterface:: analyze time 1.099e-05
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 1.614e-06
+ExternalInterface:: initialize time 3.565e-06
 TachoSolver: Factorize SymLU
 ============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000001 s
-             time for numeric factorization:                    0.000052 s
-             total time spent:                                  0.000053 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000055 s
 
-ExternalInterface:: factorize time 6.6857e-05
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
-             total time spent:                                  0.000002 s
-
+ExternalInterface:: factorize time 7.2445e-05
 TachoSolver: Solve SymLU
 ========================
 Summary: NumericTools (SmallDenseSolve)
@@ -4577,10 +3597,19 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000000 s
+             time for numeric solve:                            0.000001 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000166766
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for numeric solve:                            0.000001 s
+             total time spent:                                  0.000001 s
+
+tacho:: solve time (10) = 0.000180858
 tacho:: relative error = 1.59389e-16
 tacho PASS 
 TachoSolver: Factorize SymLU
@@ -4680,34 +3709,34 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000001 s
+             time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 0.000166238
+tacho:: solve time (10) = 0.00017184
 tacho:: relative error = 2.1883e-16
 tacho PASS 
 TachoSolver: Release
 ====================
-[Passed] (0.00102 sec)
+[Passed] (0.0011 sec)
 
-Total Time: 0.00109 sec
+Total Time: 0.00118 sec
 
 Summary: total = 1, run = 1, passed = 1, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.23 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"runTachoSolverUnitTests" end time: Oct 30 09:35 MDT
+"runTachoSolverUnitTests" end time: Oct 31 09:35 MDT
 "runTachoSolverUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 30/31 Testing: runMeshMapUnitTests
 30/31 Test: runMeshMapUnitTests
-Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/MeshMapUnitTests"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests
-"runMeshMapUnitTests" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-nsqkkny5tsnhpvfbsynwrg6z2ckmidad/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/MeshMapUnitTests"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests
+"runMeshMapUnitTests" start time: Oct 31 09:35 MDT
 Output:
 ----------------------------------------------------------
 
@@ -4716,20 +3745,20 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.09e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.07e-06)
 
 Running unit tests ...
 
-0. PlatoTestMeshMap_GetBasis_Tet4_UnitTest ... [Passed] (0.0129 sec)
-1. PlatoTestMeshMap_GetBasis_Tet10_UnitTest ... [Passed] (0.00586 sec)
-2. PlatoTestMeshMap_GetBasis_Hex8_UnitTest ... [Passed] (0.00289 sec)
+0. PlatoTestMeshMap_GetBasis_Tet4_UnitTest ... [Passed] (0.0132 sec)
+1. PlatoTestMeshMap_GetBasis_Tet10_UnitTest ... [Passed] (0.00582 sec)
+2. PlatoTestMeshMap_GetBasis_Hex8_UnitTest ... [Passed] (0.00277 sec)
 3. PlatoTestMeshMap_GetBasis_Quad4_UnitTest ... [Passed] (0.00115 sec)
-4. PlatoTestMeshMap_GetBasis_Hex27_UnitTest ... [Passed] (0.00527 sec)
-5. PlatoTestMeshMap_SymmetryPlane_UnitTest ... [Passed] (5.51e-05 sec)
-6. PlatoTestMeshMap_Translation_UnitTest ... [Passed] (3.83e-05 sec)
-7. PlatoTestMeshMap_SymmetryMeshMap_Tet10_UnitTest ... [Passed] (0.00341 sec)
-8. PlatoTestMeshMap_SymmetryMeshMap_UnitTest ... [Passed] (0.00339 sec)
-9. PlatoTestMeshMap_SymmetryMeshMap_Hex8_UnitTest ... [Passed] (0.00326 sec)
+4. PlatoTestMeshMap_GetBasis_Hex27_UnitTest ... [Passed] (0.00528 sec)
+5. PlatoTestMeshMap_SymmetryPlane_UnitTest ... [Passed] (5.84e-05 sec)
+6. PlatoTestMeshMap_Translation_UnitTest ... [Passed] (3.88e-05 sec)
+7. PlatoTestMeshMap_SymmetryMeshMap_Tet10_UnitTest ... [Passed] (0.00349 sec)
+8. PlatoTestMeshMap_SymmetryMeshMap_UnitTest ... [Passed] (0.00349 sec)
+9. PlatoTestMeshMap_SymmetryMeshMap_Hex8_UnitTest ... [Passed] (0.00324 sec)
 10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... 
 
 FILE: /projects/MFNT_Morph/analyze/src/Plato_MeshMap.hpp
@@ -4765,8 +3794,8 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
           <= tol = 1e-12 : passed
  
  Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0) = 1
-          <= tol = 1e-12 : FAILED
+        = rel_err(0.6, 0.6) = 1.85037e-16
+          <= tol = 1e-12 : passed
  
  Check: rel_err(tInField_host(i), tOutField_host(i))
         = rel_err(0.6, 0.6) = 0
@@ -4821,12 +3850,12 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
           <= tol = 1e-12 : passed
  
  Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.8, 0) = 1
-          <= tol = 1e-12 : FAILED
+        = rel_err(0.8, 0.8) = 0
+          <= tol = 1e-12 : passed
  
  Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0) = 1
-          <= tol = 1e-12 : FAILED
+        = rel_err(0.6, 0.6) = 1.85037e-16
+          <= tol = 1e-12 : passed
  
  Check: rel_err(tInField_host(i), tOutField_host(i))
         = rel_err(0.6, 0.6) = 0
@@ -4845,8 +3874,8 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
           <= tol = 1e-12 : FAILED
  
  Check: rel_err(2*ry-tInField_host(i), tOutField_host(i))
-        = rel_err(0.6, 0) = 1
-          <= tol = 1e-12 : FAILED
+        = rel_err(0.6, 0.6) = 0
+          <= tol = 1e-12 : passed
  
  Check: rel_err(tInField_host(i), tOutField_host(i))
         = rel_err(0.6, 0.6) = 0
@@ -4859,178 +3888,22 @@ MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE 
  Check: rel_err(tInField_host(i), tOutField_host(i))
         = rel_err(1, 1) = 0
           <= tol = 1e-12 : passed
- [FAILED]  (0.00122 sec) PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest
+ [FAILED]  (0.00121 sec) PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest
  Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMeshMapTests.cpp:949
  
 11. PlatoTestMeshMap_SymmetryMeshMapWFilter_UnitTest ... [Passed] (0.00374 sec)
-12. PlatoTestMeshMap_SymmetryMeshMapWFilter_Hex8_UnitTest ... [Passed] (0.00349 sec)
-13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... 
-
-FILE: /projects/MFNT_Morph/analyze/src/Plato_MeshMap.hpp
-FUNCTION: void Plato::Geometry::MeshMap<ScalarT>::setMatrixValues(Plato::Mesh, Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT, Plato::Geometry::MeshMap<ScalarT>::VectorArrayT, Plato::Geometry::MeshMap<ScalarT>::SparseMatrix&) [with ElementT = Plato::Quad4; ScalarT = double; Plato::Mesh = std::shared_ptr<Plato::EngineMesh>; Plato::Geometry::MeshMap<ScalarT>::IntegerArrayT = Kokkos::View<int*, Kokkos::HostSpace>; Plato::Geometry::MeshMap<ScalarT>::VectorArrayT = Kokkos::View<double**, Kokkos::LayoutRight, Kokkos::HostSpace>]
-LINE:269
-MESSAGE: WARNING: NO PARENT ELEMENT COULD BE FOUND FOR AT LEAST ONE MAPPED NODE IN MESH MAP. TRY INCREASING SEARCH TOLERANCE 
-
-
-
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 3.33067e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 2.22045e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 0) = 1
-          <= tol = 1e-12 : FAILED
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 2.22045e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 2.22045e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 2.22045e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 1.11022e-16
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- 
- Check: rel_err(1.0, tOutField_host(i))
-        = rel_err(1, 1) = 0
-          <= tol = 1e-12 : passed
- [FAILED]  (0.00126 sec) PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest
- Location: /projects/MFNT_Morph/analyze/unit_tests/PlatoMeshMapTests.cpp:1237
- 
-14. PlatoTestMeshMap_SymmetryMeshMapWFilter_Tet4_UnitTest ... [Passed] (0.0036 sec)
-15. PlatoTestMeshMap_TransposeMatrix_UnitTest ... [Passed] (0.21 sec)
-16. PlatoTestMeshMap_TransposeMatrix_Tet10_UnitTest ... [Passed] (8.08 sec)
+12. PlatoTestMeshMap_SymmetryMeshMapWFilter_Hex8_UnitTest ... [Passed] (0.00348 sec)
+13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... [Passed] (0.00127 sec)
+14. PlatoTestMeshMap_SymmetryMeshMapWFilter_Tet4_UnitTest ... [Passed] (0.00362 sec)
+15. PlatoTestMeshMap_TransposeMatrix_UnitTest ... [Passed] (0.209 sec)
+16. PlatoTestMeshMap_TransposeMatrix_Tet10_UnitTest ... [Passed] (8.02 sec)
 
 The following tests FAILED:
     10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... 
-    13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... 
 
-Total Time: 8.37 sec
+Total Time: 8.31 sec
 
-Summary: total = 17, run = 17, passed = 15, failed = 2
+Summary: total = 17, run = 17, passed = 16, failed = 1
 
 End Result: TEST FAILED
 --------------------------------------------------------------------------
@@ -5041,22 +3914,22 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpirun detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[61748,1],0]
+  Process name: [[61875,1],0]
   Exit code:    1
 --------------------------------------------------------------------------
 <end of output>
-Test time =  10.62 sec
+Test time =  10.57 sec
 ----------------------------------------------------------
 Test Failed.
-"runMeshMapUnitTests" end time: Oct 30 09:35 MDT
+"runMeshMapUnitTests" end time: Oct 31 09:36 MDT
 "runMeshMapUnitTests" time elapsed: 00:00:10
 ----------------------------------------------------------
 
 31/31 Testing: BamG_UnitTester
 31/31 Test: BamG_UnitTester
-Command: "/projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/BamG/unittest/BamG_UnitTester"
-Directory: /projects/MFNT_Morph/analyze/spack-build-l3ftrls/unit_tests/BamG/unittest
-"BamG_UnitTester" start time: Oct 30 09:35 MDT
+Command: "/projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/unittest/BamG_UnitTester"
+Directory: /projects/MFNT_Morph/analyze/spack-build-s4uahjj/unit_tests/BamG/unittest
+"BamG_UnitTester" start time: Oct 31 09:36 MDT
 Output:
 ----------------------------------------------------------
 
@@ -5069,33 +3942,33 @@ Sorting tests by group name then by the order they were added ... (time = 6e-06)
 
 Running unit tests ...
 
-0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.6e-05 sec)
-1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1e-05 sec)
+0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.8e-05 sec)
+1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1.1e-05 sec)
 2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (5e-06 sec)
-3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (1.3e-05 sec)
-4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (5e-06 sec)
+3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (1.1e-05 sec)
+4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (4e-06 sec)
 5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (3e-06 sec)
 6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (3e-06 sec)
-7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
-8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (2e-06 sec)
+7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (4e-06 sec)
+8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (3e-06 sec)
 9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (3e-06 sec)
 10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (8e-06 sec)
 11. PlatoTestBamG_generateConnectivity_Quad4_UnitTest ... [Passed] (3e-06 sec)
-12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (4e-06 sec)
-13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (2e-06 sec)
+12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (6e-06 sec)
+13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
 14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (2e-06 sec)
-15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (1.1e-05 sec)
-16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000109 sec)
-17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (2.9e-05 sec)
-18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.3e-05 sec)
-19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (7e-06 sec)
-20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.5e-05 sec)
-21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (2.4e-05 sec)
-22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4.7e-05 sec)
-23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2e-05 sec)
-24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (1.7e-05 sec)
+15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (1.2e-05 sec)
+16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000122 sec)
+17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3.4e-05 sec)
+18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.7e-05 sec)
+19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (5e-06 sec)
+20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.8e-05 sec)
+21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.8e-05 sec)
+22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4.6e-05 sec)
+23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2.3e-05 sec)
+24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (2e-05 sec)
 
-Total Time: 0.00061 sec
+Total Time: 0.000663 sec
 
 Summary: total = 25, run = 25, passed = 25, failed = 0
 
@@ -5104,8 +3977,8 @@ End Result: TEST PASSED
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"BamG_UnitTester" end time: Oct 30 09:35 MDT
+"BamG_UnitTester" end time: Oct 31 09:36 MDT
 "BamG_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Oct 30 09:35 MDT
+End testing: Oct 31 09:36 MDT
