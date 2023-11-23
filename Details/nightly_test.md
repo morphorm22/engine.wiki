@@ -2610,3 +2610,24 @@ The following tests FAILED:
 Errors while running CTest
 Output from these tests are in: /projects/MFNT_Morph/analyze/spack-build-xr6ozah/Testing/Temporary/LastTest.log
 Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+/projects/MFNT_Morph
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/Analyze_tests.md
+	modified:   Details/Engine_tests.md
+	modified:   Details/MFAnalyze_tests.md
+	modified:   Details/MFEngine_tests.md
+	modified:   Details/nightly_test.md
+	modified:   builddate.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[master 838da45] Thu Nov 23 05:36:35 AM MST 2023
+ 6 files changed, 4354 insertions(+), 4354 deletions(-)
+To github.com:morphorm22/engine.wiki.git
+   83d52a8..838da45  master -> master
