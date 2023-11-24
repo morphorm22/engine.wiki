@@ -1486,3 +1486,28 @@ Internal ctest changing into directory: /projects/NT_Morph/analyze/spack-build-n
 Failed to change working directory to "/projects/NT_Morph/analyze/spack-build-nla45yy" : No such file or directory
 cp: cannot stat '/projects/NT_Morph/engine/spack-build-zmj7ufb/Testing/Temporary/LastTest.log': No such file or directory
 cp: cannot stat '/projects/NT_Morph/analyze/spack-build-nla45yy/Testing/Temporary/LastTest.log': No such file or directory
+/projects/NT_Morph
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/Analyze_tests.md
+	modified:   Details/Engine_tests.md
+	modified:   Details/nightly_test.md
+	modified:   build.md
+	modified:   builddate.md
+	modified:   enginebuild.md
+	modified:   morisbuild.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+fatal: pathspec 'Details/CUDAEngine_tests.md' did not match any files
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[master b5ab563] Thu Nov 23 08:15:40 PM MST 2023
+ 7 files changed, 3307 insertions(+), 2634 deletions(-)
+ rewrite Details/nightly_test.md (60%)
+To github.com:morphorm22/engine.wiki.git
+   772cb68..b5ab563  master -> master
+./nightly_test_script.sh: 284: Details: not found
