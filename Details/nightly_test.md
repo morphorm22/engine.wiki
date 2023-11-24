@@ -1,5 +1,4 @@
 Building Plato Nightly Test Suite!
-rm: cannot remove 'spack.lock': No such file or directory
 Cloning into 'spack'...
 Cloning into 'engine'...
 Updating files:  90% (1195/1319)Updating files:  91% (1201/1319)Updating files:  92% (1214/1319)Updating files:  93% (1227/1319)Updating files:  94% (1240/1319)Updating files:  95% (1254/1319)Updating files:  96% (1267/1319)Updating files:  97% (1280/1319)Updating files:  98% (1293/1319)Updating files:  99% (1306/1319)Updating files: 100% (1319/1319)Updating files: 100% (1319/1319), done.
@@ -14,6 +13,7 @@ Branch 'working' set up to track remote branch 'working' from 'origin'.
 ==>   spack env activate /projects/NT_Morph
 ==> gcc@9.5.0 has been removed
 ==> gcc@12.3.0 has been removed
+==> clang@14.0.0 has been removed
 ==> Added repo with namespace 'plato'.
 ==> Configuring spec platoengine@=develop for development at path engine
 ==> Configuring spec platoanalyze@=develop for development at path analyze
