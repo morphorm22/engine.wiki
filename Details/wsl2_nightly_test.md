@@ -6,33 +6,25 @@ From github.com:kkmaute/moris
 Already up to date.
 From github.com:Morphorm/engine
  * branch              working    -> FETCH_HEAD
-   b611fbe1..f2dc4a5e  working    -> origin/working
-Updating b611fbe1..f2dc4a5e
-Fast-forward
- README.md | 11 +++++++++++
- 1 file changed, 11 insertions(+)
+Already up to date.
 From github.com:spack/spack
-   1829dbd7b6..cba8ba0466  develop    -> origin/develop
-Updating 1829dbd7b6..cba8ba0466
+   cba8ba0466..84999b6996  develop    -> origin/develop
+Updating cba8ba0466..84999b6996
 Fast-forward
- var/spack/repos/builtin/packages/foam-extend/package.py           | 32 +++++++++++++++--
- var/spack/repos/builtin/packages/intel-parallel-studio/package.py | 88 +++++++++++++++++++++++++++++++++++++++++++++++
- var/spack/repos/builtin/packages/legion/package.py                |  8 ++---
- var/spack/repos/builtin/packages/root/package.py                  |  6 ++--
- 4 files changed, 124 insertions(+), 10 deletions(-)
-From github.com:Morphorm/analyze
-   4ad49e52..3719d96c  develop    -> origin/develop
-   3f27bd7c..ad7d0311  tmtl       -> origin/tmtl
-Updating 4ad49e52..3719d96c
-Fast-forward
- src/elliptic/mechanical/nonlinear/NeoHookeanSecondPiolaStress.hpp                 |  3 ++-
- src/elliptic/thermal/FactoryThermalConductionMaterial.hpp                         | 11 +++++++++--
- src/elliptic/thermomechanics/linear/CriterionInternalThermoelasticEnergy_decl.hpp |  5 +++++
- src/elliptic/thermomechanics/linear/CriterionInternalThermoelasticEnergy_def.hpp  | 24 ++++++++++++++++++------
- src/materials/mechanical/MaterialHyperelastic_def.hpp                             |  2 +-
- 5 files changed, 35 insertions(+), 10 deletions(-)
+ .github/workflows/audit.yaml                       |  2 +-
+ .github/workflows/bootstrap.yml                    |  2 +-
+ .github/workflows/nightly-win-builds.yml           |  2 +-
+ .github/workflows/unit_tests.yaml                  |  8 ++---
+ .github/workflows/valid-style.yml                  |  4 +--
+ .github/workflows/windows_python.yml               |  6 ++--
+ lib/spack/spack/bootstrap/status.py                |  1 -
+ .../builtin/packages/mpi-serial/install.patch      | 34 ----------------------
+ .../repos/builtin/packages/mpi-serial/package.py   | 18 +++++++++---
+ 9 files changed, 26 insertions(+), 51 deletions(-)
+ delete mode 100644 var/spack/repos/builtin/packages/mpi-serial/install.patch
+Already up to date.
 ==> Concretized platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^[virtuals=lapack] lapack ^moris+examples+tests ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+regression+stk+unit_testing+xtk
- -   aawpswj  platoanalyze@develop%gcc@11.4.0~amgx~cuda+enginemesh+epetra+esp+geometry+helmholtz~hex~ipo+meshmap+mpmd~omega-h~openmp+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=Release dev_path=/home/hansen/Codes/Morphorm/analyze generator=make arch=linux-ubuntu22.04-skylake
+[+]  aawpswj  platoanalyze@develop%gcc@11.4.0~amgx~cuda+enginemesh+epetra+esp+geometry+helmholtz~hex~ipo+meshmap+mpmd~omega-h~openmp+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=Release dev_path=/home/hansen/Codes/Morphorm/analyze generator=make arch=linux-ubuntu22.04-skylake
 [+]  wkhtuzt      ^arborx@v1.1%gcc@11.4.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=Release generator=make patches=7e2311f arch=linux-ubuntu22.04-skylake
 [+]  zihssup      ^cmake@3.27.9%gcc@11.4.0~doc+ncurses+ownlibs build_system=generic build_type=Release arch=linux-ubuntu22.04-skylake
 [+]  2kjws67          ^curl@8.4.0%gcc@11.4.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu22.04-skylake
@@ -144,61 +136,61 @@ Fast-forward
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/util-linux-uuid-2.38.1-mgwlaux2c42zcv3ohexjcgttsregogdv
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmake-4.4.1-6cieq5fsqtmx5shyipzu7zmtfkjqiuao
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/boost-1.83.0-twbfe3jlthuq5t6u2qpz6l6fnfsiwwp3
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libbsd-0.11.7-tgozebwumryy3y3flz5wy3sdcqezvw6l
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pcre2-10.42-vfjusvc5mcgn3xr2w3nf53k4mbhllrj3
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libedit-3.1-20210216-qpy4h2fd5tlm73wao3yiu4ijuskg3zq7
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/eigen-3.4.0-eympquchec57tttiwxao63woxyrnkvtm
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/snappy-1.1.10-jfhqt6ht2ad5yghlxbm7q4vi3qru7bry
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openssl-3.1.3-q6h4n7ytlwrgs4xwukkzcr6nsz32grep
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pigz-2.7-32jgkki4keryf6wiohmngnnnwvi3pdsr
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pkgconf-1.9.5-j56ljezclk5zxpaqw2at354ik2g5cjll
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libaec-1.0.6-5gwez5fk3movg632o775re7ks35rsu7i
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pigz-2.7-32jgkki4keryf6wiohmngnnnwvi3pdsr
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netlib-lapack-3.11.0-sliskwesha5w5el6vhy3wvqwg4j3v555
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numdiff-5.9.0-pfzrtdevk5xlvg7g6d6pkhre544x7wkl
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmp-6.2.1-2d2qiss6loytn5xdxfu5olkge2imawog
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/snappy-1.1.10-jfhqt6ht2ad5yghlxbm7q4vi3qru7bry
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pcre2-10.42-vfjusvc5mcgn3xr2w3nf53k4mbhllrj3
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/eigen-3.4.0-eympquchec57tttiwxao63woxyrnkvtm
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/readline-8.2-l32i52jo5adxkmxatpx4frkqnkeexocr
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numactl-2.0.14-knx7elzzhqkifedd3wacts6n6roe7ubl
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zlib-1.3-v6gur6gn23dtpqvx43jna2zrzdicflyj
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/metis-5.1.0-vj4nvcxizxqqwztneyfrmzbjc4k2uq6t
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/lz4-1.9.4-nlpdblx36rbpfw734kxgvz26ipq22q7v
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numdiff-5.9.0-pfzrtdevk5xlvg7g6d6pkhre544x7wkl
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libbsd-0.11.7-tgozebwumryy3y3flz5wy3sdcqezvw6l
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmp-6.2.1-2d2qiss6loytn5xdxfu5olkge2imawog
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/googletest-1.12.1-uztplueehfhvcwt7ajqppbikmimjhtfc
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/expat-2.5.0-j4rxj3w3m34zvbea2avgvah4v3tdmb73
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libevent-2.1.12-pubhueogw6g6tnx7hsp7u54eqafbrfuy
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/swig-4.1.1-ssaw2km7ikm2flrjxvcqtwerer3gmlxb
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libpciaccess-0.17-a24brxqzgnjoszp4fgqvwsgcpzqtalxt
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/curl-8.4.0-2kjws67f6lenmonzpw5oljf44zc6jl7t
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libxml2-2.10.3-nfvu7mcatpvjyck6veackwvlbzqcpn4k
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zlib-1.3-v6gur6gn23dtpqvx43jna2zrzdicflyj
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/lz4-1.9.4-nlpdblx36rbpfw734kxgvz26ipq22q7v
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numactl-2.0.14-knx7elzzhqkifedd3wacts6n6roe7ubl
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/metis-5.1.0-vj4nvcxizxqqwztneyfrmzbjc4k2uq6t
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openssl-3.1.3-q6h4n7ytlwrgs4xwukkzcr6nsz32grep
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netlib-lapack-3.11.0-sliskwesha5w5el6vhy3wvqwg4j3v555
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/tar-1.34-22prps5pwrknftkosi6snncjikzfw5a7
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/mpfr-4.2.0-x76pxt4ehmvwkuoo4tbhkpmkldodg2w4
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gdbm-1.23-bgilopo3bl5x4m23rjr3vt3mqmxcr7uz
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libedit-3.1-20210216-qpy4h2fd5tlm73wao3yiu4ijuskg3zq7
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libpciaccess-0.17-a24brxqzgnjoszp4fgqvwsgcpzqtalxt
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libxml2-2.10.3-nfvu7mcatpvjyck6veackwvlbzqcpn4k
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/swig-4.1.1-ssaw2km7ikm2flrjxvcqtwerer3gmlxb
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/sqlite-3.43.2-hlwfrlcwquzf5sml2ovpucbz2eidg74k
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gdbm-1.23-bgilopo3bl5x4m23rjr3vt3mqmxcr7uz
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/expat-2.5.0-j4rxj3w3m34zvbea2avgvah4v3tdmb73
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/mpfr-4.2.0-x76pxt4ehmvwkuoo4tbhkpmkldodg2w4
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/c-blosc-1.21.5-y5rgiqtuxqy2s6cf4bwntrlpcveijq6e
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/curl-8.4.0-2kjws67f6lenmonzpw5oljf44zc6jl7t
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libevent-2.1.12-pubhueogw6g6tnx7hsp7u54eqafbrfuy
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hwloc-2.9.1-r77moe5kh2aypwii7g62g57qhwoiortv
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gettext-0.22.4-fossm2q7lifvmnpvokvfd7mb45smhai5
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pmix-4.2.2-vmrrgdr5sqnrmvj7bfktmvqem7zdkivu
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/python-3.11.6-ewib5unmuw657ej52xely4sul5mrg3k2
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/krb5-1.20.1-5uk74gg4c6sjnctbxmgqczlfv3u6zotu
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/esp-121Lin-3zqi3zxgseqxcdnqdy35jlaczyv5pox3
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/amdblis-4.1-4gf2wqh3pn26rxmckgpyiyfwkl5kjbt7
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/esp-121Lin-3zqi3zxgseqxcdnqdy35jlaczyv5pox3
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openssh-9.5p1-vmpilpfopl52ppl5rhqq7h4gowvjvx6s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/amdlibflame-4.1-ihtpwoz4op4wuwnrycusgk7aqyuttabf
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/Tpmumps-3.0.4-yr2cepi5aleax6l6ndsbmxyx4bkiuqu5
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/amdlibflame-4.1-ihtpwoz4op4wuwnrycusgk7aqyuttabf
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/superlu-5.3.0-f7ml7a45escd7oqcbd7pwj5legstx5sg
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openmpi-4.1.3-aescnokywtkb75gdxcdopew5pe2zf27d
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ipopt-3.14.5-6jpugwkcbultdmzat6x6i4ewd5ufui65
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/suite-sparse-5.13.0-scst32kgxzhsqra2umohvowhztq6eyat
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-numpy-1.26.2-b24lgau7yd2kh7o6tdlkhvbriyp4zlb4
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ipopt-3.14.5-6jpugwkcbultdmzat6x6i4ewd5ufui65
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hdf5-1.14.3-7zfx6lvhbdqjn56et3mptjxanc52o3uh
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/parallel-netcdf-1.12.3-euh3jovzle3ouci5ooqwxsj2rbpqzqs4
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/parmetis-4.0.3-on2hlatrmqqjgx3j2qgcagntdfyoleta
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/arpack-ng-3.8.0-4wmizrmb762gtqmkvkkqt5mcoxpv36m6
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/parallel-netcdf-1.12.3-euh3jovzle3ouci5ooqwxsj2rbpqzqs4
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hdf5-1.14.3-7zfx6lvhbdqjn56et3mptjxanc52o3uh
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/nlopt-2.7.0-e4rdnnseh7ayaeu6qfcysl3zztxxdelw
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/matio-1.5.17-ecworrutkhcarzyo3fhmnfd3ejs5jkyg
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cgns-4.4.0-s57itnezeb7radh45kkftm4bofo7ekgm
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netcdf-c-4.9.2-l64gnsb24ci3rtsx5b6uah5ghqzlkony
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/superlu-dist-8.2.1-d7mg5pyvaflokphsyeep5cugpfsaxmzs
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/armadillo-9.800.3-7hpn5yytqytkqzafl5t3p5vp7h4bgk5o
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cgns-4.4.0-s57itnezeb7radh45kkftm4bofo7ekgm
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netcdf-c-4.9.2-l64gnsb24ci3rtsx5b6uah5ghqzlkony
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/matio-1.5.17-ecworrutkhcarzyo3fhmnfd3ejs5jkyg
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-aiunwdrs4kvbdnp27flndpeckvgfls65
 ==> Installing moris-main-fmpk6vekl3vsvj2cv7fteubleq5kkz4n [71/73]
 ==> No binary for moris-main-fmpk6vekl3vsvj2cv7fteubleq5kkz4n found: installing from source
@@ -207,7 +199,7 @@ Fast-forward
 ==> moris: Executing phase: 'build'
 ==> moris: Executing phase: 'install'
 ==> moris: Successfully installed moris-main-fmpk6vekl3vsvj2cv7fteubleq5kkz4n
-  Stage: 0.00s.  Cmake: 3.54s.  Build: 4.72s.  Install: 3.95s.  Post-install: 2.25s.  Total: 14.66s
+  Stage: 0.00s.  Cmake: 2.84s.  Build: 4.70s.  Install: 4.56s.  Post-install: 2.27s.  Total: 14.56s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-fmpk6vekl3vsvj2cv7fteubleq5kkz4n
 ==> Installing platoengine-develop-o4s2gf4eyhudgnft5igs6seqzrwvm77k [72/73]
 ==> No binary for platoengine-develop-o4s2gf4eyhudgnft5igs6seqzrwvm77k found: installing from source
@@ -216,7 +208,7 @@ Fast-forward
 ==> platoengine: Executing phase: 'build'
 ==> platoengine: Executing phase: 'install'
 ==> platoengine: Successfully installed platoengine-develop-o4s2gf4eyhudgnft5igs6seqzrwvm77k
-  Stage: 0.00s.  Cmake: 6.32s.  Build: 0.49s.  Install: 1.33s.  Post-install: 1.25s.  Total: 9.69s
+  Stage: 0.00s.  Cmake: 3.21s.  Build: 0.52s.  Install: 2.08s.  Post-install: 1.26s.  Total: 7.36s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/platoengine-develop-o4s2gf4eyhudgnft5igs6seqzrwvm77k
 ==> Installing platoanalyze-develop-aawpswjqmqtwz2mmi3u5xkr6b6z6glid [73/73]
 ==> No binary for platoanalyze-develop-aawpswjqmqtwz2mmi3u5xkr6b6z6glid found: installing from source
@@ -225,56 +217,55 @@ Fast-forward
 ==> platoanalyze: Executing phase: 'build'
 ==> platoanalyze: Executing phase: 'install'
 ==> platoanalyze: Successfully installed platoanalyze-develop-aawpswjqmqtwz2mmi3u5xkr6b6z6glid
-  Stage: 0.00s.  Cmake: 2.28s.  Build: 15m 36.19s.  Install: 0.95s.  Post-install: 0.28s.  Total: 15m 40.03s
+  Stage: 0.00s.  Cmake: 2.01s.  Build: 0.83s.  Install: 0.54s.  Post-install: 0.29s.  Total: 3.97s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/platoanalyze-develop-aawpswjqmqtwz2mmi3u5xkr6b6z6glid
-==> Updating view at /home/hansen/Codes/Morphorm/.spack-env/view
 
 Moris test location is /home/hansen/Codes/Morphorm/moris/spack-build-fmpk6ve
 
 Internal ctest changing into directory: /home/hansen/Codes/Morphorm/moris/spack-build-fmpk6ve
 Test project /home/hansen/Codes/Morphorm/moris/spack-build-fmpk6ve
       Start  1: ASR-test-1-procs
- 1/70 Test  #1: ASR-test-1-procs .................   Passed    0.12 sec
+ 1/70 Test  #1: ASR-test-1-procs .................   Passed    0.11 sec
       Start  2: ASR-test-2-procs
- 2/70 Test  #2: ASR-test-2-procs .................   Passed    0.11 sec
+ 2/70 Test  #2: ASR-test-2-procs .................   Passed    0.10 sec
       Start  3: ASR-test-4-procs
- 3/70 Test  #3: ASR-test-4-procs .................   Passed    0.12 sec
+ 3/70 Test  #3: ASR-test-4-procs .................   Passed    0.11 sec
       Start  4: CHR-test-1-procs
- 4/70 Test  #4: CHR-test-1-procs .................   Passed    1.43 sec
+ 4/70 Test  #4: CHR-test-1-procs .................   Passed    1.42 sec
       Start  5: CHR-test-2-procs
- 5/70 Test  #5: CHR-test-2-procs .................   Passed    1.45 sec
+ 5/70 Test  #5: CHR-test-2-procs .................   Passed    1.44 sec
       Start  6: CHR-test-4-procs
- 6/70 Test  #6: CHR-test-4-procs .................   Passed    1.54 sec
+ 6/70 Test  #6: CHR-test-4-procs .................   Passed    1.47 sec
       Start  7: CNT-test-1-procs
- 7/70 Test  #7: CNT-test-1-procs .................   Passed    0.12 sec
+ 7/70 Test  #7: CNT-test-1-procs .................   Passed    0.10 sec
       Start  8: CNT-test-2-procs
- 8/70 Test  #8: CNT-test-2-procs .................   Passed    0.11 sec
+ 8/70 Test  #8: CNT-test-2-procs .................   Passed    0.10 sec
       Start  9: CNT-test-4-procs
- 9/70 Test  #9: CNT-test-4-procs .................   Passed    0.12 sec
+ 9/70 Test  #9: CNT-test-4-procs .................   Passed    0.11 sec
       Start 10: EXC-test-1-procs
-10/70 Test #10: EXC-test-1-procs .................   Passed    0.11 sec
+10/70 Test #10: EXC-test-1-procs .................   Passed    0.10 sec
       Start 11: EXC-test-2-procs
 11/70 Test #11: EXC-test-2-procs .................   Passed    0.11 sec
       Start 12: EXC-test-4-procs
-12/70 Test #12: EXC-test-4-procs .................   Passed    0.12 sec
+12/70 Test #12: EXC-test-4-procs .................   Passed    0.11 sec
       Start 13: IOS-test-1-procs
-13/70 Test #13: IOS-test-1-procs .................   Passed    0.12 sec
+13/70 Test #13: IOS-test-1-procs .................   Passed    0.11 sec
       Start 14: IOS-test-2-procs
-14/70 Test #14: IOS-test-2-procs .................   Passed    0.12 sec
+14/70 Test #14: IOS-test-2-procs .................   Passed    0.11 sec
       Start 15: IOS-test-4-procs
-15/70 Test #15: IOS-test-4-procs .................   Passed    0.12 sec
+15/70 Test #15: IOS-test-4-procs .................   Passed    0.11 sec
       Start 16: ALG-test-1-procs
 16/70 Test #16: ALG-test-1-procs .................   Passed    0.11 sec
       Start 17: ALG-test-2-procs
-17/70 Test #17: ALG-test-2-procs .................   Passed    0.12 sec
+17/70 Test #17: ALG-test-2-procs .................   Passed    0.10 sec
       Start 18: ALG-test-4-procs
-18/70 Test #18: ALG-test-4-procs .................   Passed    0.12 sec
+18/70 Test #18: ALG-test-4-procs .................   Passed    0.11 sec
       Start 19: LINALG-test-1-procs
-19/70 Test #19: LINALG-test-1-procs ..............   Passed   62.04 sec
+19/70 Test #19: LINALG-test-1-procs ..............   Passed   55.62 sec
       Start 20: LINALG-test-2-procs
-20/70 Test #20: LINALG-test-2-procs ..............   Passed   70.55 sec
+20/70 Test #20: LINALG-test-2-procs ..............   Passed   69.66 sec
       Start 21: LINALG-test-4-procs
-21/70 Test #21: LINALG-test-4-procs ..............   Passed   75.00 sec
+21/70 Test #21: LINALG-test-4-procs ..............   Passed   75.17 sec
       Start 22: COM-test-1-procs
 22/70 Test #22: COM-test-1-procs .................   Passed    0.11 sec
       Start 23: COM-test-2-procs
@@ -282,105 +273,106 @@ Test project /home/hansen/Codes/Morphorm/moris/spack-build-fmpk6ve
       Start 24: COM-test-4-procs
 24/70 Test #24: COM-test-4-procs .................   Passed    0.12 sec
       Start 25: DLA-test-1-procs
-25/70 Test #25: DLA-test-1-procs .................   Passed    0.25 sec
+25/70 Test #25: DLA-test-1-procs .................   Passed    0.12 sec
       Start 26: DLA-test-2-procs
 26/70 Test #26: DLA-test-2-procs .................   Passed    0.12 sec
       Start 27: DLA-test-4-procs
 27/70 Test #27: DLA-test-4-procs .................   Passed    0.14 sec
       Start 28: MTK-test-1-procs
-28/70 Test #28: MTK-test-1-procs .................   Passed    0.60 sec
+28/70 Test #28: MTK-test-1-procs .................   Passed    0.43 sec
       Start 29: MTK-test-2-procs
-29/70 Test #29: MTK-test-2-procs .................   Passed    0.15 sec
+29/70 Test #29: MTK-test-2-procs .................   Passed    0.16 sec
       Start 30: MTK-test-4-procs
-30/70 Test #30: MTK-test-4-procs .................   Passed    0.16 sec
+30/70 Test #30: MTK-test-4-procs .................   Passed    0.17 sec
       Start 31: HMR-test-1-procs
-31/70 Test #31: HMR-test-1-procs .................   Passed   14.80 sec
+31/70 Test #31: HMR-test-1-procs .................   Passed   14.39 sec
       Start 32: HMR-test-2-procs
-32/70 Test #32: HMR-test-2-procs .................   Passed   46.04 sec
+32/70 Test #32: HMR-test-2-procs .................   Passed   43.68 sec
       Start 33: HMR-test-4-procs
-33/70 Test #33: HMR-test-4-procs .................   Passed   61.20 sec
+33/70 Test #33: HMR-test-4-procs .................   Passed   54.12 sec
       Start 34: HMR-test-12-procs
-34/70 Test #34: HMR-test-12-procs ................***Failed    0.04 sec
+34/70 Test #34: HMR-test-12-procs ................***Failed    0.03 sec
       Start 35: GEN-test-1-procs
-35/70 Test #35: GEN-test-1-procs .................   Passed    6.95 sec
+35/70 Test #35: GEN-test-1-procs .................   Passed    6.70 sec
       Start 36: GEN-test-2-procs
-36/70 Test #36: GEN-test-2-procs .................   Passed    5.18 sec
+36/70 Test #36: GEN-test-2-procs .................   Passed    7.12 sec
       Start 37: GEN-test-4-procs
-37/70 Test #37: GEN-test-4-procs .................   Passed    3.96 sec
+37/70 Test #37: GEN-test-4-procs .................   Passed    4.00 sec
       Start 38: MSI-test-1-procs
-38/70 Test #38: MSI-test-1-procs .................   Passed    0.28 sec
+38/70 Test #38: MSI-test-1-procs .................   Passed    0.20 sec
       Start 39: MSI-test-2-procs
 39/70 Test #39: MSI-test-2-procs .................   Passed    0.13 sec
       Start 40: MSI-test-4-procs
 40/70 Test #40: MSI-test-4-procs .................   Passed    0.14 sec
       Start 41: NLA-test-1-procs
-41/70 Test #41: NLA-test-1-procs .................   Passed    0.15 sec
+41/70 Test #41: NLA-test-1-procs .................   Passed    0.14 sec
       Start 42: NLA-test-2-procs
 42/70 Test #42: NLA-test-2-procs .................   Passed    0.12 sec
       Start 43: NLA-test-4-procs
-43/70 Test #43: NLA-test-4-procs .................   Passed   30.58 sec
+43/70 Test #43: NLA-test-4-procs .................   Passed   28.66 sec
       Start 44: WRK-test-1-procs
-44/70 Test #44: WRK-test-1-procs .................***Failed    2.39 sec
+44/70 Test #44: WRK-test-1-procs .................***Failed    2.19 sec
       Start 45: WRK-test-2-procs
-45/70 Test #45: WRK-test-2-procs .................   Passed    0.13 sec
+45/70 Test #45: WRK-test-2-procs .................   Passed    0.14 sec
       Start 46: WRK-test-4-procs
 46/70 Test #46: WRK-test-4-procs .................   Passed    0.14 sec
       Start 47: XTK-test-1-procs
-47/70 Test #47: XTK-test-1-procs .................   Passed    0.84 sec
+47/70 Test #47: XTK-test-1-procs .................   Passed    0.71 sec
       Start 48: XTK-test-2-procs
 48/70 Test #48: XTK-test-2-procs .................   Passed    0.39 sec
       Start 49: XTK-test-4-procs
-49/70 Test #49: XTK-test-4-procs .................   Passed    0.32 sec
+49/70 Test #49: XTK-test-4-procs .................   Passed    0.31 sec
       Start 50: TOL-test-1-procs
-50/70 Test #50: TOL-test-1-procs .................   Passed    0.13 sec
+50/70 Test #50: TOL-test-1-procs .................   Passed    0.11 sec
       Start 51: TOL-test-2-procs
 51/70 Test #51: TOL-test-2-procs .................   Passed    0.11 sec
       Start 52: TOL-test-4-procs
-52/70 Test #52: TOL-test-4-procs .................   Passed    0.12 sec
+52/70 Test #52: TOL-test-4-procs .................   Passed    0.11 sec
       Start 53: MDL-test-1-procs
-53/70 Test #53: MDL-test-1-procs .................   Passed   98.96 sec
+53/70 Test #53: MDL-test-1-procs .................   Passed   95.67 sec
       Start 54: MDL-test-2-procs
-54/70 Test #54: MDL-test-2-procs .................   Passed    1.22 sec
+54/70 Test #54: MDL-test-2-procs .................   Passed    1.21 sec
       Start 55: MDL-test-4-procs
 55/70 Test #55: MDL-test-4-procs .................   Passed    0.14 sec
       Start 56: INT-test-1-procs
-56/70 Test #56: INT-test-1-procs .................   Passed  288.92 sec
+56/70 Test #56: INT-test-1-procs .................   Passed  275.46 sec
       Start 57: INT-test-2-procs
-57/70 Test #57: INT-test-2-procs .................   Passed  299.31 sec
+57/70 Test #57: INT-test-2-procs .................   Passed  287.62 sec
       Start 58: INT-test-4-procs
-58/70 Test #58: INT-test-4-procs .................   Passed  346.45 sec
+58/70 Test #58: INT-test-4-procs .................   Passed  335.31 sec
       Start 59: TSA-test-1-procs
 59/70 Test #59: TSA-test-1-procs .................   Passed    1.68 sec
       Start 60: TSA-test-2-procs
 60/70 Test #60: TSA-test-2-procs .................   Passed    0.12 sec
       Start 61: TSA-test-4-procs
-61/70 Test #61: TSA-test-4-procs .................   Passed    0.13 sec
+61/70 Test #61: TSA-test-4-procs .................   Passed    0.12 sec
       Start 62: SDF-test-1-procs
-62/70 Test #62: SDF-test-1-procs .................   Passed    0.18 sec
+62/70 Test #62: SDF-test-1-procs .................***Failed    2.16 sec
       Start 63: SDF-test-2-procs
 63/70 Test #63: SDF-test-2-procs .................   Passed    0.12 sec
       Start 64: SDF-test-4-procs
 64/70 Test #64: SDF-test-4-procs .................   Passed    0.12 sec
       Start 65: VIS-test-1-procs
-65/70 Test #65: VIS-test-1-procs .................***Failed    2.41 sec
+65/70 Test #65: VIS-test-1-procs .................***Failed    2.28 sec
       Start 66: VIS-test-2-procs
 66/70 Test #66: VIS-test-2-procs .................   Passed    0.13 sec
       Start 67: VIS-test-4-procs
 67/70 Test #67: VIS-test-4-procs .................   Passed    0.14 sec
       Start 68: OPT-test-1-procs
-68/70 Test #68: OPT-test-1-procs .................***Failed    2.12 sec
+68/70 Test #68: OPT-test-1-procs .................***Failed    2.11 sec
       Start 69: OPT-test-2-procs
 69/70 Test #69: OPT-test-2-procs .................***Failed    2.11 sec
       Start 70: OPT-test-4-procs
-70/70 Test #70: OPT-test-4-procs .................***Failed    2.13 sec
+70/70 Test #70: OPT-test-4-procs .................***Failed    2.12 sec
 
-91% tests passed, 6 tests failed out of 70
+90% tests passed, 7 tests failed out of 70
 
-Total Test time (real) = 1436.11 sec
+Total Test time (real) = 1380.16 sec
 
 The following tests FAILED:
 	 34 - HMR-test-12-procs (Failed)
 	 44 - WRK-test-1-procs (Failed)
+	 62 - SDF-test-1-procs (Failed)
 	 65 - VIS-test-1-procs (Failed)
 	 68 - OPT-test-1-procs (Failed)
 	 69 - OPT-test-2-procs (Failed)
@@ -394,68 +386,68 @@ Engine test location is /home/hansen/Codes/Morphorm/engine/spack-build-o4s2gf4
 Internal ctest changing into directory: /home/hansen/Codes/Morphorm/engine/spack-build-o4s2gf4
 Test project /home/hansen/Codes/Morphorm/engine/spack-build-o4s2gf4
       Start  1: PlatoTools_UnitTester
- 1/27 Test  #1: PlatoTools_UnitTester .................................   Passed    0.12 sec
+ 1/27 Test  #1: PlatoTools_UnitTester .................................   Passed    0.11 sec
       Start  2: PlatoXMLGenerator_UnitTester
  2/27 Test  #2: PlatoXMLGenerator_UnitTester ..........................   Passed    0.58 sec
       Start  3: Plato_Operations_UnitTester
- 3/27 Test  #3: Plato_Operations_UnitTester ...........................   Passed    0.14 sec
+ 3/27 Test  #3: Plato_Operations_UnitTester ...........................   Passed    0.13 sec
       Start  4: PlatoSu2ToExodus_UnitTester
  4/27 Test  #4: PlatoSu2ToExodus_UnitTester ...........................   Passed    0.01 sec
       Start  5: PlatoMainUnitTester
- 5/27 Test  #5: PlatoMainUnitTester ...................................   Passed   13.77 sec
+ 5/27 Test  #5: PlatoMainUnitTester ...................................   Passed   14.15 sec
       Start  6: PlatoXTK_UnitTester
- 6/27 Test  #6: PlatoXTK_UnitTester ...................................***Failed    0.15 sec
+ 6/27 Test  #6: PlatoXTK_UnitTester ...................................***Failed    0.14 sec
       Start  7: Analyze_CompMin3D_Restart_OC
- 7/27 Test  #7: Analyze_CompMin3D_Restart_OC ..........................   Passed    7.66 sec
+ 7/27 Test  #7: Analyze_CompMin3D_Restart_OC ..........................   Passed    7.36 sec
       Start  8: Analyze_MassProp3D_MMA
- 8/27 Test  #8: Analyze_MassProp3D_MMA ................................   Passed  148.99 sec
+ 8/27 Test  #8: Analyze_MassProp3D_MMA ................................   Passed  141.71 sec
       Start  9: Analyze_CompMin2D_OC
- 9/27 Test  #9: Analyze_CompMin2D_OC ..................................   Passed    5.31 sec
+ 9/27 Test  #9: Analyze_CompMin2D_OC ..................................   Passed    5.10 sec
       Start 10: Analyze_CompMin3D_2Load_OC
-10/27 Test #10: Analyze_CompMin3D_2Load_OC ............................   Passed   43.74 sec
+10/27 Test #10: Analyze_CompMin3D_2Load_OC ............................   Passed   41.87 sec
       Start 11: Analyze_CompMin3D_MultiBlock_OC
-11/27 Test #11: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.22 sec
+11/27 Test #11: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.43 sec
       Start 12: Analyze_CompMin3D_Orthotropic_OC
-12/27 Test #12: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   45.50 sec
+12/27 Test #12: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   43.12 sec
       Start 13: Analyze_CompMin3D_2_constraints_KSAL
-13/27 Test #13: Analyze_CompMin3D_2_constraints_KSAL ..................   Passed  104.89 sec
+13/27 Test #13: Analyze_CompMin3D_2_constraints_KSAL ..................   Passed  101.64 sec
       Start 14: Analyze_CompMin3D_2Loads_1Performer_OC
-14/27 Test #14: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    6.61 sec
+14/27 Test #14: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    6.64 sec
       Start 15: Analyze_DisplacementCriterion_MMA
-15/27 Test #15: Analyze_DisplacementCriterion_MMA .....................***Failed   96.79 sec
+15/27 Test #15: Analyze_DisplacementCriterion_MMA .....................***Failed   89.14 sec
       Start 16: Analyze_FixedBlocks_NoEnforceBounds_OC
-16/27 Test #16: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  144.51 sec
+16/27 Test #16: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  135.70 sec
       Start 17: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-17/27 Test #17: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  143.65 sec
+17/27 Test #17: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  135.63 sec
       Start 18: Analyze_Helmholtz3D_Projection_OC
-18/27 Test #18: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.31 sec
+18/27 Test #18: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.32 sec
       Start 19: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-19/27 Test #19: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.38 sec
+19/27 Test #19: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.49 sec
       Start 20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-20/27 Test #20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.38 sec
+20/27 Test #20: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.42 sec
       Start 21: Analyze_Uncertain_Load_OC
-21/27 Test #21: Analyze_Uncertain_Load_OC .............................***Failed    1.36 sec
+21/27 Test #21: Analyze_Uncertain_Load_OC .............................***Failed    2.34 sec
       Start 22: Analyze_Thermal_Opt_MMA
-22/27 Test #22: Analyze_Thermal_Opt_MMA ...............................   Passed   35.02 sec
+22/27 Test #22: Analyze_Thermal_Opt_MMA ...............................   Passed   34.53 sec
       Start 23: Analyze_Tmech_Opt_MMA
-23/27 Test #23: Analyze_Tmech_Opt_MMA .................................***Failed  429.47 sec
+23/27 Test #23: Analyze_Tmech_Opt_MMA .................................***Failed  411.05 sec
       Start 24: Analyze_Tmech_PNorm_Opt_MMA
-24/27 Test #24: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  421.68 sec
+24/27 Test #24: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  436.75 sec
       Start 25: Analyze_VolAvgTensile_MMA
-25/27 Test #25: Analyze_VolAvgTensile_MMA .............................   Passed    6.30 sec
+25/27 Test #25: Analyze_VolAvgTensile_MMA .............................   Passed    6.55 sec
       Start 26: Analyze_Thermomechanics_MMA_IPOPT
-26/27 Test #26: Analyze_Thermomechanics_MMA_IPOPT .....................***Failed   69.73 sec
+26/27 Test #26: Analyze_Thermomechanics_MMA_IPOPT .....................***Failed   68.33 sec
       Start 27: Analyze_ParallelESP_MMA
-27/27 Test #27: Analyze_ParallelESP_MMA ...............................***Failed    0.18 sec
+27/27 Test #27: Analyze_ParallelESP_MMA ...............................***Failed    3.13 sec
 
 63% tests passed, 10 tests failed out of 27
 
 Label Time Summary:
-large     = 577.75 sec*proc (4 tests)
-medium    = 516.24 sec*proc (8 tests)
-small     =  19.98 sec*proc (7 tests)
+large     = 583.15 sec*proc (4 tests)
+medium    = 491.60 sec*proc (8 tests)
+small     =  20.45 sec*proc (7 tests)
 
-Total Test time (real) = 1736.50 sec
+Total Test time (real) = 1696.34 sec
 
 The following tests FAILED:
 	  6 - PlatoXTK_UnitTester (Failed)
@@ -477,9 +469,9 @@ Analyze test location is /home/hansen/Codes/Morphorm/analyze/spack-build-aawpswj
 Internal ctest changing into directory: /home/hansen/Codes/Morphorm/analyze/spack-build-aawpswj
 Test project /home/hansen/Codes/Morphorm/analyze/spack-build-aawpswj
       Start  1: runPlatoMathHelpersUnitTests
- 1/31 Test  #1: runPlatoMathHelpersUnitTests ....................***Failed    2.12 sec
+ 1/31 Test  #1: runPlatoMathHelpersUnitTests ....................***Failed    2.11 sec
       Start  2: runBLASUnitTests
- 2/31 Test  #2: runBLASUnitTests ................................***Failed    2.14 sec
+ 2/31 Test  #2: runBLASUnitTests ................................***Failed    2.12 sec
       Start  3: runElectroThermalUnitTests
  3/31 Test  #3: runElectroThermalUnitTests ......................***Failed    2.12 sec
       Start  4: runEllipticNitscheUnitTests
@@ -491,57 +483,57 @@ Test project /home/hansen/Codes/Morphorm/analyze/spack-build-aawpswj
       Start  7: runMaterialBasisUnitTests
  7/31 Test  #7: runMaterialBasisUnitTests .......................   Passed    0.11 sec
       Start  8: runReadDataUnitTests
- 8/31 Test  #8: runReadDataUnitTests ............................***Failed    2.12 sec
+ 8/31 Test  #8: runReadDataUnitTests ............................***Failed    2.11 sec
       Start  9: runPlatoSpatialModelUnitTests
  9/31 Test  #9: runPlatoSpatialModelUnitTests ...................***Failed    2.12 sec
       Start 10: runElementUnitTests
-10/31 Test #10: runElementUnitTests .............................***Failed    2.12 sec
+10/31 Test #10: runElementUnitTests .............................***Failed    2.13 sec
       Start 11: runPlatoMathTypesUnitTests
-11/31 Test #11: runPlatoMathTypesUnitTests ......................   Passed    0.10 sec
+11/31 Test #11: runPlatoMathTypesUnitTests ......................   Passed    0.11 sec
       Start 12: runTensorNormUnitTests
-12/31 Test #12: runTensorNormUnitTests ..........................   Passed    0.11 sec
+12/31 Test #12: runTensorNormUnitTests ..........................   Passed    0.10 sec
       Start 13: runCrsMatrixUtilsUnitTests
-13/31 Test #13: runCrsMatrixUtilsUnitTests ......................   Passed    0.16 sec
+13/31 Test #13: runCrsMatrixUtilsUnitTests ......................   Passed    0.15 sec
       Start 14: runThermostaticUnitTests
-14/31 Test #14: runThermostaticUnitTests ........................***Failed    2.11 sec
+14/31 Test #14: runThermostaticUnitTests ........................***Failed    2.12 sec
       Start 15: runElastostaticUnitTests
-15/31 Test #15: runElastostaticUnitTests ........................***Failed    2.12 sec
+15/31 Test #15: runElastostaticUnitTests ........................***Failed    2.11 sec
       Start 16: runElastic_Tet10UnitTests
-16/31 Test #16: runElastic_Tet10UnitTests .......................***Failed    2.21 sec
+16/31 Test #16: runElastic_Tet10UnitTests .......................***Failed    2.11 sec
       Start 17: runThermoelasticUnitTests
-17/31 Test #17: runThermoelasticUnitTests .......................***Failed    2.24 sec
+17/31 Test #17: runThermoelasticUnitTests .......................***Failed    2.11 sec
       Start 18: runAugLagStressUnitTests
-18/31 Test #18: runAugLagStressUnitTests ........................***Failed    2.23 sec
+18/31 Test #18: runAugLagStressUnitTests ........................***Failed    2.11 sec
       Start 19: runElectrostaticsUnitTests
-19/31 Test #19: runElectrostaticsUnitTests ......................***Failed    2.24 sec
+19/31 Test #19: runElectrostaticsUnitTests ......................***Failed    2.12 sec
       Start 20: runElectroelasticUnitTests
-20/31 Test #20: runElectroelasticUnitTests ......................***Failed    2.23 sec
+20/31 Test #20: runElectroelasticUnitTests ......................***Failed    2.11 sec
       Start 21: runSolutionFunctionUnitTests
-21/31 Test #21: runSolutionFunctionUnitTests ....................***Failed    2.22 sec
+21/31 Test #21: runSolutionFunctionUnitTests ....................***Failed    2.11 sec
       Start 22: runSolverInterfaceUnitTests
-22/31 Test #22: runSolverInterfaceUnitTests .....................***Failed    2.18 sec
+22/31 Test #22: runSolverInterfaceUnitTests .....................***Failed    2.12 sec
       Start 23: runAugLagStressCriterionUnitTests
-23/31 Test #23: runAugLagStressCriterionUnitTests ...............***Failed    2.19 sec
+23/31 Test #23: runAugLagStressCriterionUnitTests ...............***Failed    2.12 sec
       Start 24: runMultipointConstraintUnitTests
-24/31 Test #24: runMultipointConstraintUnitTests ................***Failed    2.22 sec
+24/31 Test #24: runMultipointConstraintUnitTests ................***Failed    2.12 sec
       Start 25: runVolumeAverageCriterionUnitTests
-25/31 Test #25: runVolumeAverageCriterionUnitTests ..............   Passed    0.33 sec
+25/31 Test #25: runVolumeAverageCriterionUnitTests ..............   Passed    0.24 sec
       Start 26: runElastostaticTotalLagrangianUnitTests
-26/31 Test #26: runElastostaticTotalLagrangianUnitTests .........***Failed    2.13 sec
+26/31 Test #26: runElastostaticTotalLagrangianUnitTests .........***Failed    2.12 sec
       Start 27: runThermoelastostaticTotalLagrangianUnitTests
-27/31 Test #27: runThermoelastostaticTotalLagrangianUnitTests ...***Failed    2.13 sec
+27/31 Test #27: runThermoelastostaticTotalLagrangianUnitTests ...***Failed    2.12 sec
       Start 28: runHelmholtzFilterUnitTests
-28/31 Test #28: runHelmholtzFilterUnitTests .....................***Failed    2.12 sec
+28/31 Test #28: runHelmholtzFilterUnitTests .....................***Failed    2.11 sec
       Start 29: runTachoSolverUnitTests
-29/31 Test #29: runTachoSolverUnitTests .........................   Passed    0.19 sec
+29/31 Test #29: runTachoSolverUnitTests .........................   Passed    0.16 sec
       Start 30: runMeshMapUnitTests
-30/31 Test #30: runMeshMapUnitTests .............................***Failed   11.70 sec
+30/31 Test #30: runMeshMapUnitTests .............................***Failed   11.28 sec
       Start 31: BamG_UnitTester
 31/31 Test #31: BamG_UnitTester .................................   Passed    0.01 sec
 
 29% tests passed, 22 tests failed out of 31
 
-Total Test time (real) =  58.48 sec
+Total Test time (real) =  56.95 sec
 
 The following tests FAILED:
 	  1 - runPlatoMathHelpersUnitTests (Failed)
