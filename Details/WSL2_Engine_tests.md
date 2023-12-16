@@ -1,10 +1,10 @@
-Start testing: Dec 13 02:24 MST
+Start testing: Dec 16 03:44 MST
 ----------------------------------------------------------
 1/27 Testing: PlatoTools_UnitTester
 1/27 Test: PlatoTools_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/tools/unittest/PlatoTools_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/tools/unittest
-"PlatoTools_UnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/tools/unittest/PlatoTools_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/tools/unittest
+"PlatoTools_UnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -42,7 +42,7 @@ Output:
 [       OK ] PlatoTestInputData.ExpandNestedWithArray (0 ms)
 [ RUN      ] PlatoTestInputData.RealValuedExpression
 [       OK ] PlatoTestInputData.RealValuedExpression (0 ms)
-[----------] 16 tests from PlatoTestInputData (1 ms total)
+[----------] 16 tests from PlatoTestInputData (2 ms total)
 
 [----------] 11 tests from ParseCSMUtilities
 [ RUN      ] ParseCSMUtilities.skipLinesWithComments
@@ -75,21 +75,21 @@ Output:
 [----------] 1 test from FreeFunctions (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 28 tests from 3 test suites ran. (1 ms total)
+[==========] 28 tests from 3 test suites ran. (2 ms total)
 [  PASSED  ] 28 tests.
 <end of output>
 Test time =   0.12 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoTools_UnitTester" end time: Dec 13 02:24 MST
+"PlatoTools_UnitTester" end time: Dec 16 03:44 MST
 "PlatoTools_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 2/27 Testing: PlatoXMLGenerator_UnitTester
 2/27 Test: PlatoXMLGenerator_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/input_generator/unittest
-"PlatoXMLGenerator_UnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/input_generator/unittest
+"PlatoXMLGenerator_UnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 598 tests from 2 test suites.
@@ -815,7 +815,7 @@ INFO: Using default value of "false" for parameter "enforce_bounds" because it w
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (18 ms)
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (19 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseOptimizationParameters_MeshMap
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -914,13 +914,13 @@ ERROR:XMLGenerator:parseMesh: Unrecognized keyword.
 [ RUN      ] PlatoTestXMLGenerator.parseBlocks
 [       OK ] PlatoTestXMLGenerator.parseBlocks (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseCriteria
-[       OK ] PlatoTestXMLGenerator.parseCriteria (0 ms)
+[       OK ] PlatoTestXMLGenerator.parseCriteria (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile
-[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (2 ms)
+[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (25 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (26 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (135 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (137 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -1045,7 +1045,7 @@ INFO: Using default value of "1000" for parameter "amgx_max_iterations" because 
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1 (3 ms)
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1 (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1076,7 +1076,7 @@ INFO: Using default value of "1000" for parameter "amgx_max_iterations" because 
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (13 ms)
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.Clean_XML_Files
 [       OK ] PlatoTestXMLGenerator.Clean_XML_Files (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers
@@ -1146,13 +1146,13 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories
 [       OK ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (0 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (0 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic
@@ -1160,7 +1160,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad_1RandomAnd1Deterministic
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad_1RandomAnd1Deterministic (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad_1RandomAnd1Deterministic (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads_1RandomAnd1Deterministic
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads_1RandomAnd1Deterministic (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded_invalidDenominator
@@ -1382,13 +1382,13 @@ INFO: Parameter "number_refines" was not set and there is no default value speci
 [ RUN      ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_SingleObjectiveMultiConstraint
 [       OK ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_SingleObjectiveMultiConstraint (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckThatDirectoryExists
-[       OK ] PlatoTestXMLGenerator.CheckThatDirectoryExists (5 ms)
+[       OK ] PlatoTestXMLGenerator.CheckThatDirectoryExists (7 ms)
 [ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver (23 ms)
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver (26 ms)
 [ RUN      ] PlatoTestXMLGenerator.WritePlatoServicesInputXmlFilesForDakotaDriver
 INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
@@ -2462,7 +2462,7 @@ INFO: Auto-determined not to normalize in aggregator.
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateLinearThermoMechanical (5 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateLinearThermoMechanical (6 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2531,7 +2531,7 @@ INFO: Using default value of "false" for parameter "enforce_bounds" because it w
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria (4 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.ReadMetaData_NewtonRaphsonBlock
 [       OK ] PlatoTestXMLGenerator.ReadMetaData_NewtonRaphsonBlock (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.AnalyzeNewtonRaphsonParamList
@@ -2545,31 +2545,31 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 [       OK ] PlatoTestXMLGenerator.AnalyzeNewtonRaphsonParamList (6 ms)
-[----------] 575 tests from PlatoTestXMLGenerator (463 ms total)
+[----------] 575 tests from PlatoTestXMLGenerator (480 ms total)
 
 [----------] Global test environment tear-down
-[==========] 598 tests from 2 test suites ran. (463 ms total)
+[==========] 598 tests from 2 test suites ran. (481 ms total)
 [  PASSED  ] 598 tests.
 <end of output>
-Test time =   0.58 sec
+Test time =   0.61 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoXMLGenerator_UnitTester" end time: Dec 13 02:24 MST
+"PlatoXMLGenerator_UnitTester" end time: Dec 16 03:44 MST
 "PlatoXMLGenerator_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 3/27 Testing: Plato_Operations_UnitTester
 3/27 Test: Plato_Operations_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/operations/unittest/Plato_Operations_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/operations/unittest
-"Plato_Operations_UnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/operations/unittest/Plato_Operations_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/operations/unittest
+"Plato_Operations_UnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 14 tests from 2 test suites.
 [----------] Global test environment set-up.
 [----------] 13 tests from LocalOperation
 [ RUN      ] LocalOperation.SystemCall_Error_InputArraySizeMismatch
-[       OK ] LocalOperation.SystemCall_Error_InputArraySizeMismatch (0 ms)
+[       OK ] LocalOperation.SystemCall_Error_InputArraySizeMismatch (1 ms)
 [ RUN      ] LocalOperation.SystemCall_Error_OptionsGreaterThanNumParam
 [       OK ] LocalOperation.SystemCall_Error_OptionsGreaterThanNumParam (0 ms)
 [ RUN      ] LocalOperation.SystemCall_InputArgumentSizeNotDefinedError
@@ -2581,7 +2581,7 @@ Output:
 [ RUN      ] LocalOperation.SystemCall_constructor
 [       OK ] LocalOperation.SystemCall_constructor (0 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete
-Current working directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/operations/unittest
+Current working directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/operations/unittest
 [       OK ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete (1 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_Constructor
 [       OK ] LocalOperation.SystemCallOperation_Constructor (0 ms)
@@ -2601,7 +2601,7 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [       OK ] LocalOperation.HarvestDataFromFile (1 ms)
-[----------] 13 tests from LocalOperation (5 ms total)
+[----------] 13 tests from LocalOperation (7 ms total)
 
 [----------] 1 test from EnforceBounds
 [ RUN      ] EnforceBounds.applyBounds
@@ -2609,21 +2609,21 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [----------] 1 test from EnforceBounds (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 14 tests from 2 test suites ran. (6 ms total)
+[==========] 14 tests from 2 test suites ran. (7 ms total)
 [  PASSED  ] 14 tests.
 <end of output>
-Test time =   0.13 sec
+Test time =   0.14 sec
 ----------------------------------------------------------
 Test Passed.
-"Plato_Operations_UnitTester" end time: Dec 13 02:24 MST
+"Plato_Operations_UnitTester" end time: Dec 16 03:44 MST
 "Plato_Operations_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 4/27 Testing: PlatoSu2ToExodus_UnitTester
 4/27 Test: PlatoSu2ToExodus_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/base/src/Su2ToExodus/unittest
-"PlatoSu2ToExodus_UnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/base/src/Su2ToExodus/unittest
+"PlatoSu2ToExodus_UnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -2646,7 +2646,7 @@ Output:
 [ RUN      ] PlatoTestSu2ToExodus.getFaceIndex
 [       OK ] PlatoTestSu2ToExodus.getFaceIndex (0 ms)
 [ RUN      ] PlatoTestSu2ToExodus.readSu2FileFromStream
-[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (0 ms)
+[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (1 ms)
 [----------] 9 tests from PlatoTestSu2ToExodus (1 ms total)
 
 [----------] Global test environment tear-down
@@ -2656,15 +2656,15 @@ Output:
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoSu2ToExodus_UnitTester" end time: Dec 13 02:24 MST
+"PlatoSu2ToExodus_UnitTester" end time: Dec 16 03:44 MST
 "PlatoSu2ToExodus_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 5/27 Testing: PlatoMainUnitTester
 5/27 Test: PlatoMainUnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/apps/services/unittest/PlatoMainUnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/apps/services/unittest
-"PlatoMainUnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/apps/services/unittest/PlatoMainUnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/apps/services/unittest
+"PlatoMainUnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 613 tests from 36 test suites.
@@ -2775,7 +2775,7 @@ OBJECTIVE: BEST = 3, MEAN = 3.0008, STDDEV = 0.00245993
 
 CONTROL[0]: BEST = 4.89683e-09, MEAN = 0.000256772, STDDEV = 0.000977146
 CONTROL[1]: BEST = -1, MEAN = -1.00029, STDDEV = 0.000899968
-[       OK ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice (3 ms)
+[       OK ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice (4 ms)
 [ RUN      ] PlatoTest.PSO_SolveBCPSO_Himmelblau
 
 NUM ITERATIONS = 170
@@ -2825,7 +2825,7 @@ OBJECTIVE: BEST = 2.3378e-11, MEAN = 0.00421394, STDDEV = 0.0115692
 
 CONTROL[0]: BEST = 0.749997, MEAN = 0.764554, STDDEV = 0.0503761
 CONTROL[1]: BEST = 0.600003, MEAN = 0.587043, STDDEV = 0.0277125
-[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (59 ms)
+[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (50 ms)
 [ RUN      ] PlatoTest.PSO_SolveBCPSO_Rocket
 NUM ITERATIONS = 53
 NUM FUNCTION EVALUATIONS = 530
@@ -3125,11 +3125,11 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne
 [       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (9 ms)
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo
-[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (9 ms)
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (8 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (550 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (556 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (702 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (688 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
 [       OK ] PlatoTest.KelleySachsBoundConstrainedRosenbrock (0 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedCircle
@@ -3147,7 +3147,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice_LBFGS
 [       OK ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice_LBFGS (0 ms)
 [ RUN      ] PlatoTest.LinearCriterionHessian
-[       OK ] PlatoTest.LinearCriterionHessian (0 ms)
+[       OK ] PlatoTest.LinearCriterionHessian (8 ms)
 [ RUN      ] PlatoTest.CentralDifferenceHessian
 [       OK ] PlatoTest.CentralDifferenceHessian (0 ms)
 [ RUN      ] PlatoTest.TrustRegionAlgorithmDataMng
@@ -3199,11 +3199,11 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.is_diagnostic_file_close
 [       OK ] PlatoTest.is_diagnostic_file_close (0 ms)
 [ RUN      ] PlatoTest.write_umma_diagnostics_header_plus_data
-[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (8 ms)
+[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (1 ms)
 [ RUN      ] PlatoTest.get_umma_stop_criterion_description
 [       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
 [ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
-[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (963 ms)
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (967 ms)
 [ RUN      ] PlatoTest.DeviceProject
 [       OK ] PlatoTest.DeviceProject (0 ms)
 [ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
@@ -3247,17 +3247,17 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ProxyVolume
 [       OK ] PlatoTest.ProxyVolume (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
-[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (401 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (412 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2236 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2234 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (722 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (726 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1165 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1151 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1178 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1184 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2351 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2321 ms)
 [ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
 [ RUN      ] PlatoTest.ReadCorrelationMatrixFile
 [       OK ] PlatoTest.ReadCorrelationMatrixFile (1 ms)
@@ -3311,7 +3311,7 @@ LINE:149
 MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (9 ms)
 [ RUN      ] PlatoTest.OutputCumulativeDistributionFunction
-[       OK ] PlatoTest.OutputCumulativeDistributionFunction (2 ms)
+[       OK ] PlatoTest.OutputCumulativeDistributionFunction (1 ms)
 [ RUN      ] PlatoTest.Uniform
 [       OK ] PlatoTest.Uniform (0 ms)
 [ RUN      ] PlatoTest.Normal
@@ -3355,9 +3355,9 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.NormalDistribution
 [       OK ] PlatoTest.NormalDistribution (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
-[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (625 ms)
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (620 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_beta
-[       OK ] PlatoTest.solve_srom_problem_beta (35 ms)
+[       OK ] PlatoTest.solve_srom_problem_beta (34 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_uniform
 [       OK ] PlatoTest.solve_srom_problem_uniform (1 ms)
 [ RUN      ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess
@@ -3380,7 +3380,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 BestObjectiveValue = 4.78997e-08
 NumFunctionEvaluations = 4573
 Best1: 0.0757576, Best2: 0.0049697
-[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (121 ms)
+[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (123 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface
 NumIterationsDone = 289
 NumFunctionEvaluations = 3558
@@ -3391,7 +3391,7 @@ StoppingCriterion =
 ****** Optimization stopping due to actual reduction tolerance being met. ******
 
 
-[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (96 ms)
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (94 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS
 NumIterationsDone = 324
 NumFunctionEvaluations = 1686
@@ -3447,7 +3447,7 @@ FILE: /home/hansen/Codes/Morphorm/engine/base/src/optimize/Plato_SromSolve.hpp
 FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
 LINE:82
 MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = 0.
-[       OK ] PlatoTest.check_input_number_samples (0 ms)
+[       OK ] PlatoTest.check_input_number_samples (8 ms)
 [ RUN      ] PlatoTest.check_input_statistics_uniform
 
 FILE: /home/hansen/Codes/Morphorm/engine/base/src/optimize/Plato_SromSolve.hpp
@@ -3574,7 +3574,7 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.define_random_samples_initial_guess_method
 [       OK ] PlatoTest.define_random_samples_initial_guess_method (0 ms)
 [ RUN      ] PlatoTest.define_distribution
-[       OK ] PlatoTest.define_distribution (0 ms)
+[       OK ] PlatoTest.define_distribution (1 ms)
 [ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
 [       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error
@@ -3582,11 +3582,11 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.random_sample_initial_guess
 [       OK ] PlatoTest.random_sample_initial_guess (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs
-[       OK ] PlatoTest.compute_sample_probability_pairs (3 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs (4 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_OneRandVar
 [       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (27 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_TwoRandVars
-[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (68 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (60 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution
 [       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set
@@ -3963,7 +3963,7 @@ LINE:935
 MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [       OK ] PlatoTest.generate_load_sroms_error (0 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (88 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (87 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_only_random_loads
 [       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (43 ms)
 [ RUN      ] PlatoTest.SROM_ToLower
@@ -3993,7 +3993,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_InitializeRandomMaterialSet
 [       OK ] PlatoTest.SROM_InitializeRandomMaterialSet (0 ms)
 [ RUN      ] PlatoTest.SROM_UpdateRandomMaterialSet
-[       OK ] PlatoTest.SROM_UpdateRandomMaterialSet (0 ms)
+[       OK ] PlatoTest.SROM_UpdateRandomMaterialSet (1 ms)
 [ RUN      ] PlatoTest.SROM_AppendRandomMaterialProperties
 [       OK ] PlatoTest.SROM_AppendRandomMaterialProperties (0 ms)
 [ RUN      ] PlatoTest.SROM_AppendDeterministicMaterialProperties
@@ -4126,7 +4126,7 @@ X(0, 4) = 2.15266691
 ****** Optimization stopping due to exceeding maximum number of iterations. ******
 
 
-[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (1016 ms)
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (1006 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
 NUMBER OF ITERATIONS = 80
 BEST OBJECTIVE VALUE = 0.04567474229
@@ -4152,7 +4152,7 @@ X(0, 1) = -3.283185663
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (307 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (292 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 74
 BEST OBJECTIVE VALUE = 30.00000018
@@ -4165,7 +4165,7 @@ X(0, 1) = -0.400013662
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (256 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (248 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
 NUMBER OF ITERATIONS = 15
 BEST OBJECTIVE VALUE = 3
@@ -4196,7 +4196,7 @@ X(0, 1) = 0.9502228127
 [       OK ] PlatoTest.WriteParameterStudyData_Constructor (1 ms)
 [ RUN      ] PlatoTest.FreeFunctions_tokenize
 [       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
-[----------] 365 tests from PlatoTest (13722 ms total)
+[----------] 365 tests from PlatoTest (13657 ms total)
 
 [----------] 2 tests from Vector3DVariations
 [ RUN      ] Vector3DVariations.strToEnum
@@ -4279,7 +4279,7 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 [ RUN      ] PlatoSubproblemLibraryRandom.randPass
 [       OK ] PlatoSubproblemLibraryRandom.randPass (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randInt
-[       OK ] PlatoSubproblemLibraryRandom.randInt (3 ms)
+[       OK ] PlatoSubproblemLibraryRandom.randInt (4 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.rand
 [       OK ] PlatoSubproblemLibraryRandom.rand (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randRange
@@ -4318,14 +4318,14 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 
 [----------] 4 tests from PlatoSubproblemLibraryParameterData
 [ RUN      ] PlatoSubproblemLibraryParameterData.kernel_basic
-[       OK ] PlatoSubproblemLibraryParameterData.kernel_basic (0 ms)
+[       OK ] PlatoSubproblemLibraryParameterData.kernel_basic (8 ms)
 [ RUN      ] PlatoSubproblemLibraryParameterData.kernel_detailed
 [       OK ] PlatoSubproblemLibraryParameterData.kernel_detailed (0 ms)
 [ RUN      ] PlatoSubproblemLibraryParameterData.neural_network_basic
 [       OK ] PlatoSubproblemLibraryParameterData.neural_network_basic (0 ms)
 [ RUN      ] PlatoSubproblemLibraryParameterData.neural_network_detailed
 [       OK ] PlatoSubproblemLibraryParameterData.neural_network_detailed (0 ms)
-[----------] 4 tests from PlatoSubproblemLibraryParameterData (0 ms total)
+[----------] 4 tests from PlatoSubproblemLibraryParameterData (8 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryParallelExchangerInterface
 [ RUN      ] PlatoSubproblemLibraryParallelExchangerInterface.test_parallel_exchanger_interface
@@ -4421,23 +4421,23 @@ test not run; must be run in parallel
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
 [       OK ] PlatoSubproblemLibraryKernelFilter.medium (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
-time-based random seed: 1702459492
+time-based random seed: 1702723465
 [       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
-k1:1.69277e-05,k2:1.3113e-05
+k1:1.78814e-05,k2:1.3113e-05
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
-k1:0.00119495,k2:0.00159907
+k1:0.00117207,k2:0.00160623
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceLinear
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceLinear (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic
-[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic (2 ms)
+[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic (3 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.consistentExchangers
 [       OK ] PlatoSubproblemLibraryKernelFilter.consistentExchangers (2 ms)
-[----------] 9 tests from PlatoSubproblemLibraryKernelFilter (12 ms total)
+[----------] 9 tests from PlatoSubproblemLibraryKernelFilter (13 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryGradientCheck
 [ RUN      ] PlatoSubproblemLibraryGradientCheck.simpleAccurate
@@ -4698,7 +4698,7 @@ a fatal message
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce
 [       OK ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce (0 ms)
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy
-[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy (6 ms)
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy (7 ms)
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce
 [       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce (10 ms)
 [----------] 4 tests from PlatoSubproblemLibraryBoundingBoxSearches (18 ms total)
@@ -4856,24 +4856,24 @@ get_string_from_partition_enum: could not match partition (7); displayed time sh
 [----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 613 tests from 36 test suites ran. (13895 ms total)
+[==========] 613 tests from 36 test suites ran. (13841 ms total)
 [  PASSED  ] 613 tests.
 
   YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =  14.02 sec
+Test time =  13.98 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoMainUnitTester" end time: Dec 13 02:24 MST
-"PlatoMainUnitTester" time elapsed: 00:00:14
+"PlatoMainUnitTester" end time: Dec 16 03:44 MST
+"PlatoMainUnitTester" time elapsed: 00:00:13
 ----------------------------------------------------------
 
 6/27 Testing: PlatoXTK_UnitTester
 6/27 Test: PlatoXTK_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/apps/xtk/unittest/PlatoXTK_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/apps/xtk/unittest
-"PlatoXTK_UnitTester" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/apps/xtk/unittest/PlatoXTK_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/apps/xtk/unittest
+"PlatoXTK_UnitTester" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 1 test from 1 test suite.
@@ -4887,37 +4887,37 @@ Processor = 0 : *** ------------------------------------------------------------
 *** Unable to complete call to function set().
 *** Reason:  Assertion it != mParamMap.end() failed.
 ***          The requested parameter isocontour_threshold can not be set because it does not exist.
-*** Where:   This error was encountered on processor 0 inside /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-w5swrznplilcucuyv5nek7k7ans76xlo/include/MRS/CNT/cl_Param_List.hpp:184 (line 184).
+*** Where:   This error was encountered on processor 0 inside /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-uistst4eqzlhxo74apr33s5gz6xbpvih/include/MRS/CNT/cl_Param_List.hpp:184 (line 184).
 ***
 *** ---------------------------------------------------------------------------
 unknown file: Failure
 C++ exception with description "The requested parameter isocontour_threshold can not be set because it does not exist.
 " thrown in the test body.
-[  FAILED  ] PlatoTestXTK.XTK (1 ms)
-[----------] 1 test from PlatoTestXTK (1 ms total)
+[  FAILED  ] PlatoTestXTK.XTK (2 ms)
+[----------] 1 test from PlatoTestXTK (2 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (1 ms total)
+[==========] 1 test from 1 test suite ran. (2 ms total)
 [  PASSED  ] 0 tests.
 [  FAILED  ] 1 test, listed below:
 [  FAILED  ] PlatoTestXTK.XTK
 
  1 FAILED TEST
-Global Clock Stopped. ElapsedTime = 0.021717 
-Global Clock Stopped. ElapsedWallTime = 0.107209 
+Global Clock Stopped. ElapsedTime = 0.022045 
+Global Clock Stopped. ElapsedWallTime = 0.113404 
 <end of output>
-Test time =   0.14 sec
+Test time =   0.15 sec
 ----------------------------------------------------------
 Test Failed.
-"PlatoXTK_UnitTester" end time: Dec 13 02:24 MST
+"PlatoXTK_UnitTester" end time: Dec 16 03:44 MST
 "PlatoXTK_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 7/27 Testing: Analyze_CompMin3D_Restart_OC
 7/27 Test: Analyze_CompMin3D_Restart_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Dec 13 02:24 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Restart_OC
+"Analyze_CompMin3D_Restart_OC" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -4962,8 +4962,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Restart_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Restart_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Restart_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Restart_OC/mpirun.source
 Mesh Name: initialguess.exo
 Reading in input Mesh...
 PerceptMesh:: opening initialguess.exo
@@ -4994,20 +4994,20 @@ Done writing output mesh..
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.ref.exo
 <end of output>
-Test time =   7.55 sec
+Test time =   7.71 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Restart_OC" end time: Dec 13 02:25 MST
+"Analyze_CompMin3D_Restart_OC" end time: Dec 16 03:44 MST
 "Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
 8/27 Testing: Analyze_MassProp3D_MMA
 8/27 Test: Analyze_MassProp3D_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Dec 13 02:25 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_MassProp3D_MMA
+"Analyze_MassProp3D_MMA" start time: Dec 16 03:44 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5042,8 +5042,8 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_MassProp3D_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_MassProp3D_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_MassProp3D_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_MassProp3D_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5068,15 +5068,15 @@ Operation: (platomain_1) Initialize Field
 Operation: (platomain_1) Compute Lower Bounds
 Operation: (platomain_1) Compute Upper Bounds
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
 Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (plato_analyze_2) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -5110,8 +5110,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 1         2        2.715894e+02   1.948398e+01  -5.944925e-02   6.000000e-01   1.618868e+02
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -5138,8 +5138,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -5152,8 +5152,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 3         4        1.896014e+02   2.690578e+01  -6.540507e-02   3.474736e-01   5.463503e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -5180,8 +5180,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -5194,8 +5194,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 5         6        8.802670e+01   9.784977e+00  -6.976071e-02   3.929420e-01   6.063569e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -5243,8 +5243,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -5257,15 +5257,15 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 8         9        2.863786e+01   1.859937e+00  -2.926975e-02   3.921919e-01   1.213296e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -5278,8 +5278,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 9        10        2.276793e+01   1.253265e+00  -1.806900e-02   3.208614e-01   5.869927e+00
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -5300,20 +5300,20 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
 <end of output>
-Test time = 152.21 sec
+Test time = 143.44 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MassProp3D_MMA" end time: Dec 13 02:27 MST
-"Analyze_MassProp3D_MMA" time elapsed: 00:02:32
+"Analyze_MassProp3D_MMA" end time: Dec 16 03:46 MST
+"Analyze_MassProp3D_MMA" time elapsed: 00:02:23
 ----------------------------------------------------------
 
 9/27 Testing: Analyze_CompMin2D_OC
 9/27 Test: Analyze_CompMin2D_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Dec 13 02:27 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin2D_OC
+"Analyze_CompMin2D_OC" start time: Dec 16 03:46 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5351,8 +5351,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin2D_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin2D_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin2D_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin2D_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5374,20 +5374,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
 <end of output>
-Test time =   5.12 sec
+Test time =   5.28 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin2D_OC" end time: Dec 13 02:27 MST
+"Analyze_CompMin2D_OC" end time: Dec 16 03:47 MST
 "Analyze_CompMin2D_OC" time elapsed: 00:00:05
 ----------------------------------------------------------
 
 10/27 Testing: Analyze_CompMin3D_2Load_OC
 10/27 Test: Analyze_CompMin3D_2Load_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Dec 13 02:27 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Load_OC
+"Analyze_CompMin3D_2Load_OC" start time: Dec 16 03:47 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5431,8 +5431,8 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Load_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Load_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Load_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Load_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5454,20 +5454,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
 <end of output>
-Test time =  46.31 sec
+Test time =  41.94 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Load_OC" end time: Dec 13 02:28 MST
-"Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:46
+"Analyze_CompMin3D_2Load_OC" end time: Dec 16 03:47 MST
+"Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:41
 ----------------------------------------------------------
 
 11/27 Testing: Analyze_CompMin3D_MultiBlock_OC
 11/27 Test: Analyze_CompMin3D_MultiBlock_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Dec 13 02:28 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_MultiBlock_OC
+"Analyze_CompMin3D_MultiBlock_OC" start time: Dec 16 03:47 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5506,8 +5506,8 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5529,20 +5529,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
 <end of output>
-Test time =   6.37 sec
+Test time =   6.41 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Dec 13 02:28 MST
+"Analyze_CompMin3D_MultiBlock_OC" end time: Dec 16 03:47 MST
 "Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:06
 ----------------------------------------------------------
 
 12/27 Testing: Analyze_CompMin3D_Orthotropic_OC
 12/27 Test: Analyze_CompMin3D_Orthotropic_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Dec 13 02:28 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Orthotropic_OC
+"Analyze_CompMin3D_Orthotropic_OC" start time: Dec 16 03:47 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5579,8 +5579,8 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5602,20 +5602,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
 <end of output>
-Test time =  45.91 sec
+Test time =  44.34 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Dec 13 02:29 MST
-"Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:45
+"Analyze_CompMin3D_Orthotropic_OC" end time: Dec 16 03:48 MST
+"Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:44
 ----------------------------------------------------------
 
 13/27 Testing: Analyze_CompMin3D_2_constraints_KSAL
 13/27 Test: Analyze_CompMin3D_2_constraints_KSAL
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2_constraints_KSAL
-"Analyze_CompMin3D_2_constraints_KSAL" start time: Dec 13 02:29 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2_constraints_KSAL
+"Analyze_CompMin3D_2_constraints_KSAL" start time: Dec 16 03:48 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5653,8 +5653,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5676,20 +5676,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
 <end of output>
-Test time = 106.36 sec
+Test time = 104.43 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2_constraints_KSAL" end time: Dec 13 02:31 MST
-"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:01:46
+"Analyze_CompMin3D_2_constraints_KSAL" end time: Dec 16 03:50 MST
+"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:01:44
 ----------------------------------------------------------
 
 14/27 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
 14/27 Test: Analyze_CompMin3D_2Loads_1Performer_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Dec 13 02:31 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Loads_1Performer_OC
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Dec 16 03:50 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5728,8 +5728,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5751,20 +5751,20 @@ source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_C
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
 <end of output>
-Test time =   6.78 sec
+Test time =   6.73 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Dec 13 02:31 MST
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Dec 16 03:50 MST
 "Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:06
 ----------------------------------------------------------
 
 15/27 Testing: Analyze_DisplacementCriterion_MMA
 15/27 Test: Analyze_DisplacementCriterion_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Dec 13 02:31 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_DisplacementCriterion_MMA
+"Analyze_DisplacementCriterion_MMA" start time: Dec 16 03:50 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5826,8 +5826,8 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_DisplacementCriterion_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_DisplacementCriterion_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_DisplacementCriterion_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_DisplacementCriterion_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5882,24 +5882,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 317.20 sec
+Test time = 302.00 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_DisplacementCriterion_MMA" end time: Dec 13 02:36 MST
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:05:17
+"Analyze_DisplacementCriterion_MMA" end time: Dec 16 03:55 MST
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:05:01
 ----------------------------------------------------------
 
 16/27 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
 16/27 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Dec 13 02:36 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_NoEnforceBounds_OC
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Dec 16 03:55 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5962,8 +5962,8 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -5994,21 +5994,6 @@ Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) Copy Value
 Operation: (platomain_1) PlatoMainOutput
@@ -6099,8 +6084,8 @@ Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Value 1
-Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) Copy Value
+Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Gradient
@@ -6116,6 +6101,21 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Value 1
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Gradient
@@ -6156,20 +6156,20 @@ Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
 <end of output>
-Test time = 142.68 sec
+Test time = 141.45 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Dec 13 02:38 MST
-"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:02:22
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Dec 16 03:57 MST
+"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:02:21
 ----------------------------------------------------------
 
 17/27 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 17/27 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Dec 13 02:38 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Dec 16 03:57 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6232,8 +6232,8 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -6437,20 +6437,20 @@ Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
 <end of output>
-Test time = 143.99 sec
+Test time = 138.44 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Dec 13 02:41 MST
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:02:23
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Dec 16 04:00 MST
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:02:18
 ----------------------------------------------------------
 
 18/27 Testing: Analyze_Helmholtz3D_Projection_OC
 18/27 Test: Analyze_Helmholtz3D_Projection_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_Projection_OC
+"Analyze_Helmholtz3D_Projection_OC" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6469,27 +6469,27 @@ FILE: /home/hansen/Codes/Morphorm/engine/base/src/input_generator/XMLGeneratorPr
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[GlenDows:22293] *** Process received signal ***
-[GlenDows:22293] Signal: Aborted (6)
-[GlenDows:22293] Signal code:  (-6)
-[GlenDows:22293] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f914fc6c520]
-[GlenDows:22293] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f914fcc09fc]
-[GlenDows:22293] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f914fc6c476]
-[GlenDows:22293] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f914fc527f3]
-[GlenDows:22293] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f914fffdb9e]
-[GlenDows:22293] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f915000920c]
-[GlenDows:22293] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f9150009277]
-[GlenDows:22293] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f91500094d8]
-[GlenDows:22293] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x5581c0345550]
-[GlenDows:22293] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x5581c04e282b]
-[GlenDows:22293] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x5581c0415b5d]
-[GlenDows:22293] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f914fc53d90]
-[GlenDows:22293] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f914fc53e40]
-[GlenDows:22293] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x5581c0417485]
-[GlenDows:22293] *** End of error message ***
+[GlenDows:137906] *** Process received signal ***
+[GlenDows:137906] Signal: Aborted (6)
+[GlenDows:137906] Signal code:  (-6)
+[GlenDows:137906] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fd4351bb520]
+[GlenDows:137906] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fd43520f9fc]
+[GlenDows:137906] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fd4351bb476]
+[GlenDows:137906] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fd4351a17f3]
+[GlenDows:137906] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7fd43554cb9e]
+[GlenDows:137906] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7fd43555820c]
+[GlenDows:137906] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7fd435558277]
+[GlenDows:137906] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7fd4355584d8]
+[GlenDows:137906] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x562b47e41550]
+[GlenDows:137906] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x562b47fde82b]
+[GlenDows:137906] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x562b47f11b5d]
+[GlenDows:137906] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fd4351a2d90]
+[GlenDows:137906] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fd4351a2e40]
+[GlenDows:137906] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x562b47f13485]
+[GlenDows:137906] *** End of error message ***
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_Projection_OC/mpirun.source
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
@@ -6498,7 +6498,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[63697,1],2]
+  Process name: [[46454,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6509,15 +6509,15 @@ CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmak
 Test time =   1.32 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Dec 13 02:41 MST
+"Analyze_Helmholtz3D_Projection_OC" end time: Dec 16 04:00 MST
 "Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 19/27 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_OC
 19/27 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6551,27 +6551,27 @@ FILE: /home/hansen/Codes/Morphorm/engine/base/src/input_generator/XMLGeneratorPr
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[GlenDows:22317] *** Process received signal ***
-[GlenDows:22317] Signal: Aborted (6)
-[GlenDows:22317] Signal code:  (-6)
-[GlenDows:22317] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f2d6fdb3520]
-[GlenDows:22317] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f2d6fe079fc]
-[GlenDows:22317] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f2d6fdb3476]
-[GlenDows:22317] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f2d6fd997f3]
-[GlenDows:22317] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f2d70144b9e]
-[GlenDows:22317] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f2d7015020c]
-[GlenDows:22317] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f2d70150277]
-[GlenDows:22317] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f2d701504d8]
-[GlenDows:22317] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x561480852550]
-[GlenDows:22317] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x5614809ef82b]
-[GlenDows:22317] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x561480922b5d]
-[GlenDows:22317] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f2d6fd9ad90]
-[GlenDows:22317] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f2d6fd9ae40]
-[GlenDows:22317] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x561480924485]
-[GlenDows:22317] *** End of error message ***
+[GlenDows:137930] *** Process received signal ***
+[GlenDows:137930] Signal: Aborted (6)
+[GlenDows:137930] Signal code:  (-6)
+[GlenDows:137930] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f8103ebd520]
+[GlenDows:137930] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f8103f119fc]
+[GlenDows:137930] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f8103ebd476]
+[GlenDows:137930] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f8103ea37f3]
+[GlenDows:137930] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f810424eb9e]
+[GlenDows:137930] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f810425a20c]
+[GlenDows:137930] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f810425a277]
+[GlenDows:137930] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f810425a4d8]
+[GlenDows:137930] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x563d19f02550]
+[GlenDows:137930] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x563d1a09f82b]
+[GlenDows:137930] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x563d19fd2b5d]
+[GlenDows:137930] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f8103ea4d90]
+[GlenDows:137930] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f8103ea4e40]
+[GlenDows:137930] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x563d19fd4485]
+[GlenDows:137930] *** End of error message ***
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
@@ -6580,7 +6580,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[63737,1],2]
+  Process name: [[46366,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6588,18 +6588,18 @@ CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmak
 
 
 <end of output>
-Test time =   1.47 sec
+Test time =   1.38 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Dec 13 02:41 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Dec 16 04:00 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 20/27 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 20/27 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6633,27 +6633,27 @@ FILE: /home/hansen/Codes/Morphorm/engine/base/src/input_generator/XMLGeneratorPr
 FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
 LINE:57
 MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
-[GlenDows:22341] *** Process received signal ***
-[GlenDows:22341] Signal: Aborted (6)
-[GlenDows:22341] Signal code:  (-6)
-[GlenDows:22341] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f72ca56a520]
-[GlenDows:22341] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f72ca5be9fc]
-[GlenDows:22341] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f72ca56a476]
-[GlenDows:22341] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f72ca5507f3]
-[GlenDows:22341] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f72ca8fbb9e]
-[GlenDows:22341] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f72ca90720c]
-[GlenDows:22341] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f72ca907277]
-[GlenDows:22341] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f72ca9074d8]
-[GlenDows:22341] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x5651357a4550]
-[GlenDows:22341] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x56513594182b]
-[GlenDows:22341] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x565135874b5d]
-[GlenDows:22341] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f72ca551d90]
-[GlenDows:22341] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f72ca551e40]
-[GlenDows:22341] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x565135876485]
-[GlenDows:22341] *** End of error message ***
+[GlenDows:137954] *** Process received signal ***
+[GlenDows:137954] Signal: Aborted (6)
+[GlenDows:137954] Signal code:  (-6)
+[GlenDows:137954] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f1288bad520]
+[GlenDows:137954] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f1288c019fc]
+[GlenDows:137954] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f1288bad476]
+[GlenDows:137954] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f1288b937f3]
+[GlenDows:137954] [ 4] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xa2b9e)[0x7f1288f3eb9e]
+[GlenDows:137954] [ 5] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae20c)[0x7f1288f4a20c]
+[GlenDows:137954] [ 6] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae277)[0x7f1288f4a277]
+[GlenDows:137954] [ 7] /lib/x86_64-linux-gnu/libstdc++.so.6(+0xae4d8)[0x7f1288f4a4d8]
+[GlenDows:137954] [ 8] ../../base/src/input_generator/XMLGenerator(+0x23550)[0x55a7145fc550]
+[GlenDows:137954] [ 9] ../../base/src/input_generator/XMLGenerator(+0x1c082b)[0x55a71479982b]
+[GlenDows:137954] [10] ../../base/src/input_generator/XMLGenerator(+0xf3b5d)[0x55a7146ccb5d]
+[GlenDows:137954] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f1288b94d90]
+[GlenDows:137954] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f1288b94e40]
+[GlenDows:137954] [13] ../../base/src/input_generator/XMLGenerator(+0xf5485)[0x55a7146ce485]
+[GlenDows:137954] *** End of error message ***
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
@@ -6662,7 +6662,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[63617,1],2]
+  Process name: [[46374,1],2]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6670,18 +6670,18 @@ CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmak
 
 
 <end of output>
-Test time =   1.36 sec
+Test time =   1.37 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Dec 13 02:41 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Dec 16 04:00 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 21/27 Testing: Analyze_Uncertain_Load_OC
 21/27 Test: Analyze_Uncertain_Load_OC
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Uncertain_Load_OC
-"Analyze_Uncertain_Load_OC" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Uncertain_Load_OC
+"Analyze_Uncertain_Load_OC" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6720,8 +6720,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Uncertain_Load_OC/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Uncertain_Load_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Uncertain_Load_OC/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Uncertain_Load_OC/mpirun.source
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
@@ -6730,7 +6730,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[63657,1],3]
+  Process name: [[46286,1],1]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:16 (message):
@@ -6738,18 +6738,18 @@ CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmak
 
 
 <end of output>
-Test time =   0.35 sec
+Test time =   2.36 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Uncertain_Load_OC" end time: Dec 13 02:41 MST
-"Analyze_Uncertain_Load_OC" time elapsed: 00:00:00
+"Analyze_Uncertain_Load_OC" end time: Dec 16 04:00 MST
+"Analyze_Uncertain_Load_OC" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 22/27 Testing: Analyze_Thermal_Opt_MMA
 22/27 Test: Analyze_Thermal_Opt_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermal_Opt_MMA
+"Analyze_Thermal_Opt_MMA" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6798,8 +6798,8 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermal_Opt_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermal_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermal_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermal_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -6914,20 +6914,20 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
 <end of output>
-Test time =  35.44 sec
+Test time =  34.86 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Opt_MMA" end time: Dec 13 02:41 MST
-"Analyze_Thermal_Opt_MMA" time elapsed: 00:00:35
+"Analyze_Thermal_Opt_MMA" end time: Dec 16 04:00 MST
+"Analyze_Thermal_Opt_MMA" time elapsed: 00:00:34
 ----------------------------------------------------------
 
 23/27 Testing: Analyze_Tmech_Opt_MMA
 23/27 Test: Analyze_Tmech_Opt_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Dec 13 02:41 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_Opt_MMA
+"Analyze_Tmech_Opt_MMA" start time: Dec 16 04:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6971,8 +6971,8 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_Opt_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -7057,25 +7057,25 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
 exodiff: ERROR: .. First file has 0 result times while the second file has 21.
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 444.78 sec
+Test time = 416.38 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_Opt_MMA" end time: Dec 13 02:49 MST
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:07:24
+"Analyze_Tmech_Opt_MMA" end time: Dec 16 04:07 MST
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:06:56
 ----------------------------------------------------------
 
 24/27 Testing: Analyze_Tmech_PNorm_Opt_MMA
 24/27 Test: Analyze_Tmech_PNorm_Opt_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_PNorm_Opt_MMA
-"Analyze_Tmech_PNorm_Opt_MMA" start time: Dec 13 02:49 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_PNorm_Opt_MMA
+"Analyze_Tmech_PNorm_Opt_MMA" start time: Dec 16 04:07 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7119,8 +7119,8 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -7205,25 +7205,25 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
 exodiff: ERROR: .. First file has 0 result times while the second file has 21.
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 440.17 sec
+Test time = 414.43 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_PNorm_Opt_MMA" end time: Dec 13 02:56 MST
-"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:07:20
+"Analyze_Tmech_PNorm_Opt_MMA" end time: Dec 16 04:14 MST
+"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:06:54
 ----------------------------------------------------------
 
 25/27 Testing: Analyze_VolAvgTensile_MMA
 25/27 Test: Analyze_VolAvgTensile_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Dec 13 02:56 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_VolAvgTensile_MMA
+"Analyze_VolAvgTensile_MMA" start time: Dec 16 04:14 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7255,8 +7255,8 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_VolAvgTensile_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_VolAvgTensile_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_VolAvgTensile_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_VolAvgTensile_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -7341,20 +7341,20 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
 <end of output>
-Test time =   7.14 sec
+Test time =   6.34 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_VolAvgTensile_MMA" end time: Dec 13 02:56 MST
-"Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
+"Analyze_VolAvgTensile_MMA" end time: Dec 16 04:14 MST
+"Analyze_VolAvgTensile_MMA" time elapsed: 00:00:06
 ----------------------------------------------------------
 
 26/27 Testing: Analyze_Thermomechanics_MMA_IPOPT
 26/27 Test: Analyze_Thermomechanics_MMA_IPOPT
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Dec 13 02:56 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/epu" "-DSEACAS_EXODIFF=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff" "-DSEACAS_DECOMP=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/decomp" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermomechanics_MMA_IPOPT
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Dec 16 04:14 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7402,8 +7402,8 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -7503,24 +7503,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-teqwn3xhxi5upenmn5d35ouir332gwqu/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
+/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-14.0.0-hsjvkdn522upz3esfzrc52ps3qbgqjhz/bin/exodiff;-i;-m;-f;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/home/hansen/Codes/Morphorm/engine/examples/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
 CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time =  70.48 sec
+Test time =  69.07 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Dec 13 02:57 MST
-"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:01:10
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Dec 16 04:15 MST
+"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:01:09
 ----------------------------------------------------------
 
 27/27 Testing: Analyze_ParallelESP_MMA
 27/27 Test: Analyze_ParallelESP_MMA
-Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numdiff-5.9.0-pfzrtdevk5xlvg7g6d6pkhre544x7wkl/bin/numdiff" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgennumdifftest.cmake"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Dec 13 02:57 MST
+Command: "/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-zihssupouzapmy4fgzjiffzvvae4ul5c/bin/cmake" "-DTEST_COMMAND=source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=../../base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/home/hansen/Codes/Morphorm/engine/examples/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=/home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numdiff-5.9.0-pfzrtdevk5xlvg7g6d6pkhre544x7wkl/bin/numdiff" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/home/hansen/Codes/Morphorm/engine/base/config/runxmlgennumdifftest.cmake"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_ParallelESP_MMA
+"Analyze_ParallelESP_MMA" start time: Dec 16 04:15 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7555,8 +7555,8 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_ParallelESP_MMA/mpirun.source
-source /home/hansen/Codes/Morphorm/engine/spack-build-tyl3vc3/examples/Analyze_ParallelESP_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_ParallelESP_MMA/mpirun.source
+source /home/hansen/Codes/Morphorm/engine/spack-build-a3syn2c/examples/Analyze_ParallelESP_MMA/mpirun.source
 param: 2.0
 command:  BEGIN{ip=0};{if($1~"despmtr"){if(ip==0){print $1, $2, val, $4, $5, $6, $7, $8, $9}else{print $0}ip++}else{print $0}}
 param: 0.25
@@ -7582,18 +7582,18 @@ CMake Error at /home/hansen/Codes/Morphorm/engine/base/config/runxmlgennumdiffte
 
 
 <end of output>
-Test time =   3.00 sec
+Test time =   3.16 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Dec 13 02:57 MST
+"Analyze_ParallelESP_MMA" end time: Dec 16 04:15 MST
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:03
 ----------------------------------------------------------
 
-End testing: Dec 13 02:57 MST
+End testing: Dec 16 04:15 MST
 
-large = 817.30 sec*proc
+large = 774.76 sec*proc
 
-medium = 517.61 sec*proc
+medium = 502.74 sec*proc
 
-small =  21.12 sec*proc
+small =  20.37 sec*proc
 
