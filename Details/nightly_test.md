@@ -2038,3 +2038,48 @@ Test location is /projects/NT_Morph/analyze/spack-build-ysjwdbt
 Internal ctest changing into directory: /projects/NT_Morph/analyze/spack-build-ysjwdbt
 Test project /projects/NT_Morph/analyze/spack-build-ysjwdbt
 No tests were found!!!
+/projects/NT_Morph
+On branch working
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/nightly_test.md
+	modified:   build.md
+	modified:   builddate.md
+	modified:   cudabuild.md
+	modified:   mfbuild.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	Details/CUDAMorphorm_tests.md
+	Details/MFMorphorm_tests.md
+	Details/Morphorm_tests.md
+	cudamorphormtests.md
+	mfmorphormtests.md
+	morphormtests.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[working 8d5bed0] Thu Dec 28 10:42:15 PM MST 2023
+ 11 files changed, 2056 insertions(+), 2523 deletions(-)
+ create mode 100644 Details/CUDAMorphorm_tests.md
+ create mode 100644 Details/MFMorphorm_tests.md
+ create mode 100644 Details/Morphorm_tests.md
+ rewrite Details/nightly_test.md (68%)
+ create mode 100644 cudamorphormtests.md
+ create mode 100644 mfmorphormtests.md
+ create mode 100644 morphormtests.md
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+From github.com:morphorm22/engine.wiki
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+Switched to branch 'working'
+Current branch working is up to date.
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+[KSuccessfully rebased and updated refs/heads/master.
+To github.com:morphorm22/engine.wiki.git
+   41932e6..8d5bed0  master -> master
+Deleted branch working (was 8d5bed0).
