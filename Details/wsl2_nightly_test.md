@@ -1,47 +1,40 @@
 Building Plato Nightly Test Suite!
 Cleaning build directory!
-rm: cannot remove 'spack/opt/spack': Directory not empty
-fatal: destination path 'spack' already exists and is not an empty directory.
+Cloning into 'spack'...
+Updating files:  80% (8941/11134)Updating files:  81% (9019/11134)Updating files:  82% (9130/11134)Updating files:  83% (9242/11134)Updating files:  84% (9353/11134)Updating files:  85% (9464/11134)Updating files:  86% (9576/11134)Updating files:  87% (9687/11134)Updating files:  88% (9798/11134)Updating files:  89% (9910/11134)Updating files:  90% (10021/11134)Updating files:  91% (10132/11134)Updating files:  92% (10244/11134)Updating files:  93% (10355/11134)Updating files:  94% (10466/11134)Updating files:  95% (10578/11134)Updating files:  96% (10689/11134)Updating files:  97% (10800/11134)Updating files:  98% (10912/11134)Updating files:  99% (11023/11134)Updating files: 100% (11134/11134)Updating files: 100% (11134/11134), done.
 Cloning into 'engine'...
 Cloning into 'analyze'...
 Cloning into 'morphormtests'...
-Updating files:  91% (743/812)Updating files:  92% (748/812)Updating files:  93% (756/812)Updating files:  94% (764/812)Updating files:  95% (772/812)Updating files:  96% (780/812)Updating files:  97% (788/812)Updating files:  98% (796/812)Updating files:  99% (804/812)Updating files: 100% (812/812)Updating files: 100% (812/812), done.
+Updating files:  91% (743/812)Updating files:  92% (748/812)Updating files:  93% (756/812)Updating files:  94% (764/812)Updating files:  95% (772/812)Updating files:  96% (780/812)Updating files:  97% (788/812)Updating files:  97% (792/812)Updating files:  98% (796/812)Updating files:  99% (804/812)Updating files: 100% (812/812)Updating files: 100% (812/812), done.
 Cloning into 'moris'...
-cp: cannot create directory '/home/hansen/Codes/Morphorm/spack/var/spack/repos/plato': No such file or directory
-/home/hansen/Codes/Morphorm/nightly_test_script: line 46: ./spack/share/spack/setup-env.sh: No such file or directory
-/home/hansen/Codes/Morphorm/nightly_test_script: line 49: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 52: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 55: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 56: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 57: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 58: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 59: spack: command not found
+==> Created environment in /home/hansen/Codes/Morphorm
+==> You can activate this environment with:
+==>   spack env activate /home/hansen/Codes/Morphorm
+==> Added repo with namespace 'plato'.
 ~/Codes/Morphorm/nightly/engine.wiki ~/Codes/Morphorm
 Already on 'master'
 Your branch is up to date with 'origin/master'.
 From github.com:morphorm22/engine.wiki
  * branch            master     -> FETCH_HEAD
-   9ad2cec..7f97131  master     -> origin/master
-Updating 9ad2cec..7f97131
+   8baa0f8..e2068d6  master     -> origin/master
+Updating 8baa0f8..e2068d6
 Fast-forward
- Details/CUDAMorphorm_tests.md |    4 +-
- Details/MFMorphorm_tests.md   |  768 +++++-----
- Details/Morphorm_tests.md     |  764 +++++-----
- Details/nightly_test.md       | 3346 +++++++++++++++++++++--------------------
- builddate.md                  |    2 +-
- cudamorphormtests.md          |    2 +-
- 6 files changed, 2447 insertions(+), 2439 deletions(-)
+ Details/nightly_test.md | 1804 ++++++++++++++++++++++-------------------------
+ build.md                |    2 +-
+ builddate.md            |    2 +-
+ cudamorphormtests.md    |    2 +-
+ enginebuild.md          |    2 +-
+ mfbuild.md              |    2 +-
+ 6 files changed, 843 insertions(+), 971 deletions(-)
 error: branch 'working' not found.
 Switched to a new branch 'working'
 ~/Codes/Morphorm
-cp: cannot stat 'spack.yaml': No such file or directory
-/home/hansen/Codes/Morphorm/nightly_test_script: line 84: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 86: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 88: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 91: spack: command not found
-/home/hansen/Codes/Morphorm/nightly_test_script: line 155: spack: command not found
+==> Adding morphormtests@main ^lapack ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+regression+stk+unit_testing+xtk to environment /home/hansen/Codes/Morphorm
+==> Error: trying to set variant "regression" in package "platoengine", but the package has no such variant [happened when validating 'morphormtests@main ^lapack ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+regression+stk+unit_testing+xtk']
+==> Error: trying to set variant "regression" in package "platoengine", but the package has no such variant [happened when validating 'morphormtests@main ^lapack ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+regression+stk+unit_testing+xtk']
 
-Test location is 
+Test location is /home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3
 
-CMake Error: '--test-dir' requires an argument
-cp: cannot stat '/Testing/Temporary/LastTest.log': No such file or directory
+Internal ctest changing into directory: /home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3
+Failed to change working directory to "/home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3" : No such file or directory
+cp: cannot stat '/home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3/Testing/Temporary/LastTest.log': No such file or directory
