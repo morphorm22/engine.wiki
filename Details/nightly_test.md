@@ -56,3 +56,35 @@ Test location is /projects/NT_Morph/morphormtests/spack-build-cxmcgne
 Internal ctest changing into directory: /projects/NT_Morph/morphormtests/spack-build-cxmcgne
 Failed to change working directory to "/projects/NT_Morph/morphormtests/spack-build-cxmcgne" : No such file or directory
 cp: cannot stat '/projects/NT_Morph/morphormtests/spack-build-cxmcgne/Testing/Temporary/LastTest.log': No such file or directory
+/projects/NT_Morph
+On branch working
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/nightly_test.md
+	modified:   builddate.md
+	modified:   morisbuild.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[working 710375b] Tue Jan  2 02:04:26 AM MST 2024
+ 3 files changed, 60 insertions(+), 1967 deletions(-)
+ rewrite Details/nightly_test.md (98%)
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+From github.com:morphorm22/engine.wiki
+ * branch            master     -> FETCH_HEAD
+   e2068d6..a949176  master     -> origin/master
+Updating e2068d6..a949176
+Fast-forward
+ Details/wsl2_nightly_test.md | 53 +++++++++++++++++++-------------------------
+ 1 file changed, 23 insertions(+), 30 deletions(-)
+Switched to branch 'working'
+Rebasing (1/1)                                                                                Successfully rebased and updated refs/heads/working.
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+                                                                                Successfully rebased and updated refs/heads/master.
+To github.com:morphorm22/engine.wiki.git
+   a949176..cb237f5  master -> master
+Deleted branch working (was cb237f5).
