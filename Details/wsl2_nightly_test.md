@@ -38,3 +38,34 @@ Test location is /home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3
 Internal ctest changing into directory: /home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3
 Failed to change working directory to "/home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3" : No such file or directory
 cp: cannot stat '/home/hansen/Codes/Morphorm/morphormtests/spack-build-fimqxx3/Testing/Temporary/LastTest.log': No such file or directory
+/home/hansen/Codes/Morphorm
+On branch working
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/wsl2_nightly_test.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	Details/WSL2_Mophorm_tests.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+fatal: pathspec 'Details/WSL2_Morphorm_tests.md' did not match any files
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[working a949176] Tue Jan  2 02:03:03 MST 2024
+ 1 file changed, 40 insertions(+), 47 deletions(-)
+ rewrite Details/wsl2_nightly_test.md (75%)
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+From github.com:morphorm22/engine.wiki
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+Switched to branch 'working'
+Current branch working is up to date.
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+                                                                                Successfully rebased and updated refs/heads/master.
+To github.com:morphorm22/engine.wiki.git
+   e2068d6..a949176  master -> master
+Deleted branch working (was a949176).
