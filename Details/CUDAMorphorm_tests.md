@@ -1,17 +1,17 @@
-Start testing: Jan 03 06:22 MST
+Start testing: Jan 04 05:40 MST
 ----------------------------------------------------------
 1/37 Testing: AD_Elastic_Tet4_timing
 1/37 Test: AD_Elastic_Tet4_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-st74m4jz5dwlo4xn2l5hmrzyayimd6nu/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/AD_Elastic_Tet4
-"AD_Elastic_Tet4_timing" start time: Jan 03 06:22 MST
+"AD_Elastic_Tet4_timing" start time: Jan 04 05:40 MST
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_timing" end time: Jan 03 06:22 MST
+"AD_Elastic_Tet4_timing" end time: Jan 04 05:40 MST
 "AD_Elastic_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19,7 +19,7 @@ Test Passed.
 2/37 Test: AD_Elastic_Tet4_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-st74m4jz5dwlo4xn2l5hmrzyayimd6nu/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DOUTPUT_DATA=output_data.exo" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/AD_Elastic_Tet4
-"AD_Elastic_Tet4_regression" start time: Jan 03 06:22 MST
+"AD_Elastic_Tet4_regression" start time: Jan 04 05:40 MST
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -40,17 +40,17 @@ Warning: Using default value (3.0)
 Summary: GraphTools (Metis)
 ===========================
   Time
-             time for reordering:   0.435984 s
+             time for reordering:   0.437136 s
 
 TachoSolver: Analyze Linear System
 ==================================
 Summary: SymbolicFactorize
 ==========================
   Time
-             time for symbolic factorization:                   0.022168 s
-             time for allocation of supernode data structure:   0.662054 s
-             time for additional calculations:                  0.000661 s
-             total time spent:                                  0.684883 s
+             time for symbolic factorization:                   0.022281 s
+             time for allocation of supernode data structure:   0.659632 s
+             time for additional calculations:                  0.000666 s
+             total time spent:                                  0.682579 s
 
   Linear system A
              number of equations:                                 111042
@@ -75,9 +75,9 @@ TachoSolver: Initialize
 Summary: LevelSetTools-Variant-2 (InitializeCholesky)
 ======================================================
   Time
-             time for initialization:                           0.048234 s
-             time for compute mode classification:              0.000358 s
-             total time spent:                                  0.048592 s
+             time for initialization:                           0.048104 s
+             time for compute mode classification:              0.000331 s
+             total time spent:                                  0.048435 s
 
   Memory
              workspace allocated for solve:                      640.140 MB
@@ -100,9 +100,9 @@ TachoSolver: Factorize Cholesky
 Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
 =====================================================
   Time
-             time for copying A into supernodes:                0.001800 s
-             time for numeric factorization:                    1.056318 s
-             total time spent:                                  1.058117 s
+             time for copying A into supernodes:                0.002050 s
+             time for numeric factorization:                    1.103124 s
+             total time spent:                                  1.105174 s
 
   Memory
              memory used in factorization:                       640.140 MB
@@ -110,7 +110,7 @@ Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
 
   FLOPs
              gflop   for numeric factorization:                  149.194 GFLOP
-             gflop/s for numeric factorization:                  141.240 GFLOP/s
+             gflop/s for numeric factorization:                  135.247 GFLOP/s
 
   Kernels
              # of kernels launching:                              78
@@ -120,9 +120,9 @@ TachoSolver: Solve Cholesky
 Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
 =======================================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000907 s
-             time for numeric solve:                            0.009253 s
-             total time spent:                                  0.010159 s
+             time for extra work e.g.,copy rhs:                 0.000882 s
+             time for numeric solve:                            0.009233 s
+             total time spent:                                  0.010116 s
   Memory
              memory used in solve:                               641.162 MB
 
@@ -134,7 +134,7 @@ Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
  
 *** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
 
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.400847e-14
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.402661e-14
 
 
 
@@ -152,7 +152,7 @@ Summary: LevelSetTools-Variant-2 (Release)
               EXODIFF	(Version: 3.25) Modified: 2023-01-13
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2024/01/03   06:22:50 MST
+              Run on    2024/01/04   05:41:04 MST
    *****************************************************************
 
 Reading first file ... 
@@ -200,10 +200,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =   5.13 sec
+Test time =   5.10 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_regression" end time: Jan 03 06:22 MST
+"AD_Elastic_Tet4_regression" end time: Jan 04 05:41 MST
 "AD_Elastic_Tet4_regression" time elapsed: 00:00:05
 ----------------------------------------------------------
 
@@ -211,7 +211,7 @@ Test Passed.
 3/37 Test: Analyze_CompMin3D_Restart_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Jan 03 06:22 MST
+"Analyze_CompMin3D_Restart_OC" start time: Jan 04 05:41 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -262,42 +262,42 @@ PerceptMesh:: opening initialguess.exo
 Kokkos::Cuda::Cuda instance constructor : ERROR device not initialized
 
 Backtrace:
-                                                                                                                                                                                                                                                                                                                                 Kokkos::Impl::save_stacktrace() [0x7f92006a3d79]
-                                                                                                                                                                                                                                                                                                                Kokkos::Impl::traceback_callstack(std::ostream&) [0x7f920069a51e]
-                                                                                                                                                                                                                                                                                                                           Kokkos::Impl::host_abort(char const*) [0x7f920069a54f]
-                                                                                                                                                                                                                                                                                            Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const [0x7f92006ab9ad]
-                                                                                                                                                                                                                                                                                                                                            Kokkos::Cuda::Cuda() [0x7f92006adea3]
-stk::mesh::Field<double, stk::mesh::Cartesian3d, void, void, void, void, void, void>& stk::mesh::MetaData::declare_field<stk::mesh::Field<double, stk::mesh::Cartesian3d, void, void, void, void, void, void>, 0>(stk::topology::rank_t, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, char const*, int) [0x556246ca4183]
-                                                                                                                                                                                                                                                                                                stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&) [0x7f91fe8ede84]
-                                                                                                                                                                                                                                                                                                                   stk::io::StkMeshIoBroker::create_input_mesh() [0x7f91fe91329a]
-                                                                                                                                     percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [0x7f9201e98ab0]
-                                                                                                                                                      percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [0x7f9201ec48af]
-                                                                                                                                                                                                                                                                                                                                                                 [0x556246ca74a9]
-                                                                                                                                                                                                                                                                                                                                                                 [0x556246c9f53e]
-                                                                                                                                                                                                                                                                                                                                                                 [0x7f91ffa29d90]
-                                                                                                                                                                                                                                                                                                                                               __libc_start_main [0x7f91ffa29e40]
-                                                                                                                                                                                                                                                                                                                                                                 [0x556246ca1005]
-[strallc:2392175] *** Process received signal ***
-[strallc:2392175] Signal: Aborted (6)
-[strallc:2392175] Signal code:  (-6)
-[strallc:2392175] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f91ffa42520]
-[strallc:2392175] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f91ffa969fc]
-[strallc:2392175] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f91ffa42476]
-[strallc:2392175] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f91ffa287f3]
-[strallc:2392175] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(+0x53554)[0x7f920069a554]
-[strallc:2392175] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7f92006ab9ad]
-[strallc:2392175] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(_ZN6Kokkos4CudaC1Ev+0x73)[0x7f92006adea3]
-[strallc:2392175] [ 7] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(_ZN3stk4mesh8MetaData13declare_fieldINS0_5FieldIdNS0_11Cartesian3dEvvvvvvEELi0EEERT_NS_8topology6rank_tERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEjPKci+0x1c83)[0x556246ca4183]
-[strallc:2392175] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libstk_io.so.14(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x124)[0x7f91fe8ede84]
-[strallc:2392175] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libstk_io.so.14(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x1da)[0x7f91fe91329a]
-[strallc:2392175] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libpercept.so.14(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x11b0)[0x7f9201e98ab0]
-[strallc:2392175] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libpercept.so.14(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2af)[0x7f9201ec48af]
-[strallc:2392175] [12] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x374a9)[0x556246ca74a9]
-[strallc:2392175] [13] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x2f53e)[0x556246c9f53e]
-[strallc:2392175] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f91ffa29d90]
-[strallc:2392175] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f91ffa29e40]
-[strallc:2392175] [16] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x31005)[0x556246ca1005]
-[strallc:2392175] *** End of error message ***
+                                                                                                                                                                                                                                                                                                                                 Kokkos::Impl::save_stacktrace() [0x7f91242a3d79]
+                                                                                                                                                                                                                                                                                                                Kokkos::Impl::traceback_callstack(std::ostream&) [0x7f912429a51e]
+                                                                                                                                                                                                                                                                                                                           Kokkos::Impl::host_abort(char const*) [0x7f912429a54f]
+                                                                                                                                                                                                                                                                                            Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const [0x7f91242ab9ad]
+                                                                                                                                                                                                                                                                                                                                            Kokkos::Cuda::Cuda() [0x7f91242adea3]
+stk::mesh::Field<double, stk::mesh::Cartesian3d, void, void, void, void, void, void>& stk::mesh::MetaData::declare_field<stk::mesh::Field<double, stk::mesh::Cartesian3d, void, void, void, void, void, void>, 0>(stk::topology::rank_t, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, char const*, int) [0x564bffef6183]
+                                                                                                                                                                                                                                                                                                stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&) [0x7f91224ede84]
+                                                                                                                                                                                                                                                                                                                   stk::io::StkMeshIoBroker::create_input_mesh() [0x7f912251329a]
+                                                                                                                                     percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [0x7f9125a98ab0]
+                                                                                                                                                      percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [0x7f9125ac48af]
+                                                                                                                                                                                                                                                                                                                                                                 [0x564bffef94a9]
+                                                                                                                                                                                                                                                                                                                                                                 [0x564bffef153e]
+                                                                                                                                                                                                                                                                                                                                                                 [0x7f9123629d90]
+                                                                                                                                                                                                                                                                                                                                               __libc_start_main [0x7f9123629e40]
+                                                                                                                                                                                                                                                                                                                                                                 [0x564bffef3005]
+[strallc:4004285] *** Process received signal ***
+[strallc:4004285] Signal: Aborted (6)
+[strallc:4004285] Signal code:  (-6)
+[strallc:4004285] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f9123642520]
+[strallc:4004285] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f91236969fc]
+[strallc:4004285] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f9123642476]
+[strallc:4004285] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f91236287f3]
+[strallc:4004285] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(+0x53554)[0x7f912429a554]
+[strallc:4004285] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7f91242ab9ad]
+[strallc:4004285] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libkokkoscore.so.14(_ZN6Kokkos4CudaC1Ev+0x73)[0x7f91242adea3]
+[strallc:4004285] [ 7] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(_ZN3stk4mesh8MetaData13declare_fieldINS0_5FieldIdNS0_11Cartesian3dEvvvvvvEELi0EEERT_NS_8topology6rank_tERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEjPKci+0x1c83)[0x564bffef6183]
+[strallc:4004285] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libstk_io.so.14(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x124)[0x7f91224ede84]
+[strallc:4004285] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libstk_io.so.14(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x1da)[0x7f912251329a]
+[strallc:4004285] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libpercept.so.14(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x11b0)[0x7f9125a98ab0]
+[strallc:4004285] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/lib/libpercept.so.14(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2af)[0x7f9125ac48af]
+[strallc:4004285] [12] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x374a9)[0x564bffef94a9]
+[strallc:4004285] [13] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x2f53e)[0x564bffef153e]
+[strallc:4004285] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f9123629d90]
+[strallc:4004285] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f9123629e40]
+[strallc:4004285] [16] /projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/prune/prune_and_refine(+0x31005)[0x564bffef3005]
+[strallc:4004285] *** End of error message ***
 --------------------------------------------------------------------------
 Primary job  terminated normally, but 1 process returned
 a non-zero exit code. Per user-direction, the job has been aborted.
@@ -313,7 +313,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[63833,1],1]
+  Process name: [[24818,1],1]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
@@ -321,10 +321,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   5.72 sec
+Test time =   5.69 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_CompMin3D_Restart_OC" end time: Jan 03 06:22 MST
+"Analyze_CompMin3D_Restart_OC" end time: Jan 04 05:41 MST
 "Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:05
 ----------------------------------------------------------
 
@@ -332,7 +332,7 @@ Test Failed.
 4/37 Test: Analyze_MassProp3D_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Jan 03 06:22 MST
+"Analyze_MassProp3D_MMA" start time: Jan 04 05:41 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -398,8 +398,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -433,15 +433,15 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 1         2        2.715894e+02   1.948398e+01  -5.944925e-02   6.000000e-01   1.618868e+02
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
 Operation: (plato_analyze_3) Compute Objective Gradient
+Operation: (plato_analyze_2) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -482,8 +482,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -587,8 +587,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -625,10 +625,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
 <end of output>
-Test time = 101.83 sec
+Test time = 101.72 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MassProp3D_MMA" end time: Jan 03 06:24 MST
+"Analyze_MassProp3D_MMA" end time: Jan 04 05:42 MST
 "Analyze_MassProp3D_MMA" time elapsed: 00:01:41
 ----------------------------------------------------------
 
@@ -636,7 +636,7 @@ Test Passed.
 5/37 Test: Analyze_CompMin2D_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Jan 03 06:24 MST
+"Analyze_CompMin2D_OC" start time: Jan 04 05:42 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -697,10 +697,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
 <end of output>
-Test time =   7.27 sec
+Test time =   7.31 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin2D_OC" end time: Jan 03 06:24 MST
+"Analyze_CompMin2D_OC" end time: Jan 04 05:42 MST
 "Analyze_CompMin2D_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -708,7 +708,7 @@ Test Passed.
 6/37 Test: Analyze_CompMin3D_2Load_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Jan 03 06:24 MST
+"Analyze_CompMin3D_2Load_OC" start time: Jan 04 05:42 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -775,10 +775,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
 <end of output>
-Test time =  34.47 sec
+Test time =  34.52 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Load_OC" end time: Jan 03 06:25 MST
+"Analyze_CompMin3D_2Load_OC" end time: Jan 04 05:43 MST
 "Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:34
 ----------------------------------------------------------
 
@@ -786,7 +786,7 @@ Test Passed.
 7/37 Test: Analyze_CompMin3D_MultiBlock_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Jan 03 06:25 MST
+"Analyze_CompMin3D_MultiBlock_OC" start time: Jan 04 05:43 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -848,10 +848,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
 <end of output>
-Test time =   7.07 sec
+Test time =   7.10 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Jan 03 06:25 MST
+"Analyze_CompMin3D_MultiBlock_OC" end time: Jan 04 05:43 MST
 "Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -859,7 +859,7 @@ Test Passed.
 8/37 Test: Analyze_CompMin3D_Orthotropic_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Jan 03 06:25 MST
+"Analyze_CompMin3D_Orthotropic_OC" start time: Jan 04 05:43 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -919,10 +919,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
 <end of output>
-Test time =  32.10 sec
+Test time =  32.07 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Jan 03 06:25 MST
+"Analyze_CompMin3D_Orthotropic_OC" end time: Jan 04 05:44 MST
 "Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:32
 ----------------------------------------------------------
 
@@ -930,7 +930,7 @@ Test Passed.
 9/37 Test: Analyze_CompMin3D_2_constraints_KSAL
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2_constraints_KSAL
-"Analyze_CompMin3D_2_constraints_KSAL" start time: Jan 03 06:25 MST
+"Analyze_CompMin3D_2_constraints_KSAL" start time: Jan 04 05:44 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -991,18 +991,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
 <end of output>
-Test time =  59.22 sec
+Test time =  58.96 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2_constraints_KSAL" end time: Jan 03 06:26 MST
-"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:00:59
+"Analyze_CompMin3D_2_constraints_KSAL" end time: Jan 04 05:45 MST
+"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:00:58
 ----------------------------------------------------------
 
 10/37 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
 10/37 Test: Analyze_CompMin3D_2Loads_1Performer_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Jan 03 06:26 MST
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Jan 04 05:45 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1064,10 +1064,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
 <end of output>
-Test time =   7.33 sec
+Test time =   7.35 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Jan 03 06:27 MST
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Jan 04 05:45 MST
 "Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -1075,7 +1075,7 @@ Test Passed.
 11/37 Test: Analyze_DisplacementCriterion_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Jan 03 06:27 MST
+"Analyze_DisplacementCriterion_MMA" start time: Jan 04 05:45 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1160,34 +1160,34 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 0         1        3.000000e+01   3.505672e-01   7.192815e-01   5.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        2.721870e+01   3.505672e-01   1.348906e-01   2.836893e-01   2.781300e+00
+1         2        2.721871e+01   3.505672e-01   1.348899e-01   2.837988e-01   2.781290e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        2.565379e+01   3.505672e-01  -7.654558e-03   2.336730e-01   1.564915e+00
+2         3        2.565374e+01   3.505672e-01  -7.654401e-03   2.336743e-01   1.564972e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        2.411326e+01   3.505672e-01  -2.120851e-02   2.590891e-01   1.540529e+00
+3         4        2.411316e+01   3.505672e-01  -2.120772e-02   2.590645e-01   1.540574e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        2.315291e+01   3.505672e-01  -1.402774e-02   2.130551e-01   9.603488e-01
+4         5        2.315289e+01   3.505672e-01  -1.402744e-02   2.130439e-01   9.602771e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        2.247316e+01   3.505672e-01  -1.331607e-02   2.098258e-01   6.797501e-01
+5         6        2.247313e+01   3.505672e-01  -1.331632e-02   2.098252e-01   6.797582e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        2.192518e+01   3.505672e-01  -1.244455e-02   2.172325e-01   5.479800e-01
+6         7        2.192506e+01   3.505672e-01  -1.243841e-02   2.172439e-01   5.480693e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        2.142542e+01   3.505672e-01  -1.920095e-02   1.907219e-01   4.997574e-01
+7         8        2.142518e+01   3.505672e-01  -1.920111e-02   1.907236e-01   4.998827e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        2.071652e+01   3.505672e-01  -2.628526e-02   1.791852e-01   7.088982e-01
+8         9        2.068306e+01   3.505672e-01  -3.185743e-02   2.216441e-01   7.421166e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        1.991604e+01   3.505672e-01  -2.158798e-02   1.692161e-01   8.004854e-01
+9        10        1.976188e+01   3.505672e-01  -3.073643e-02   2.321269e-01   9.211795e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.916345e+01   3.505672e-01  -1.483942e-02   1.408970e-01   7.525834e-01
+10        11        1.886737e+01   3.505672e-01  -1.990706e-02   1.743921e-01   8.945071e-01
 
 EPU was skipped becasue there is only one file part.
 Running the command:
@@ -1197,18 +1197,18 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time = 833.02 sec
+Test time = 764.95 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_DisplacementCriterion_MMA" end time: Jan 03 06:40 MST
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:13:53
+"Analyze_DisplacementCriterion_MMA" end time: Jan 04 05:58 MST
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:12:44
 ----------------------------------------------------------
 
 12/37 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
 12/37 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Jan 03 06:40 MST
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Jan 04 05:58 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1316,38 +1316,8 @@ Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) Copy Value
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Gradient
@@ -1378,6 +1348,36 @@ Operation: (platomain_1) Filter Control
 Operation: (platomain_1) Compute Constraint Value 1
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (plato_analyze_2) Write Output
+Operation: (platomain_1) Copy Value
+Operation: (platomain_1) PlatoMainOutput
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Gradient 1
+Operation: (platomain_1) Filter Gradient
+Operation: (platomain_1) Filter Control
+Operation: (plato_analyze_2) Compute Objective Value
+Operation: (platomain_1) Aggregate Data
+Operation: (platomain_1) Filter Control
+Operation: (platomain_1) Compute Constraint Value 1
+Operation: (platomain_1) Copy Value
+Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
 Operation: (plato_analyze_2) Compute Objective Gradient
@@ -1465,10 +1465,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
 <end of output>
-Test time =  73.87 sec
+Test time =  73.76 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Jan 03 06:42 MST
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Jan 04 05:59 MST
 "Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:01:13
 ----------------------------------------------------------
 
@@ -1476,7 +1476,7 @@ Test Passed.
 13/37 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Jan 03 06:42 MST
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Jan 04 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1744,18 +1744,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
 <end of output>
-Test time =  73.98 sec
+Test time =  74.03 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Jan 03 06:43 MST
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:01:13
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Jan 04 06:00 MST
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:01:14
 ----------------------------------------------------------
 
 14/37 Testing: Analyze_Helmholtz3D_Projection_OC
 14/37 Test: Analyze_Helmholtz3D_Projection_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_Projection_OC" start time: Jan 04 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1815,10 +1815,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   2.76 sec
+Test time =   2.81 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_Projection_OC" end time: Jan 04 06:00 MST
 "Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:02
 ----------------------------------------------------------
 
@@ -1826,7 +1826,7 @@ Test Failed.
 15/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Jan 04 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1901,10 +1901,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   3.80 sec
+Test time =   3.72 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Jan 04 06:00 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:03
 ----------------------------------------------------------
 
@@ -1912,7 +1912,7 @@ Test Failed.
 16/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Jan 04 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -1987,10 +1987,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   3.56 sec
+Test time =   3.55 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Jan 03 06:43 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Jan 04 06:00 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:03
 ----------------------------------------------------------
 
@@ -1998,7 +1998,7 @@ Test Failed.
 17/37 Test: Analyze_Uncertain_Load_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Uncertain_Load_OC
-"Analyze_Uncertain_Load_OC" start time: Jan 03 06:43 MST
+"Analyze_Uncertain_Load_OC" start time: Jan 04 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2045,7 +2045,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[64147,1],2]
+  Process name: [[25331,1],1]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
@@ -2053,10 +2053,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.81 sec
+Test time =   1.92 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Uncertain_Load_OC" end time: Jan 03 06:43 MST
+"Analyze_Uncertain_Load_OC" end time: Jan 04 06:00 MST
 "Analyze_Uncertain_Load_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -2064,7 +2064,7 @@ Test Failed.
 18/37 Test: Analyze_Thermal_Opt_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Jan 03 06:43 MST
+"Analyze_Thermal_Opt_MMA" start time: Jan 04 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2229,10 +2229,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
 <end of output>
-Test time =  64.63 sec
+Test time =  64.72 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Opt_MMA" end time: Jan 03 06:44 MST
+"Analyze_Thermal_Opt_MMA" end time: Jan 04 06:01 MST
 "Analyze_Thermal_Opt_MMA" time elapsed: 00:01:04
 ----------------------------------------------------------
 
@@ -2240,7 +2240,7 @@ Test Passed.
 19/37 Test: Analyze_Tmech_Opt_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Jan 03 06:44 MST
+"Analyze_Tmech_Opt_MMA" start time: Jan 04 06:01 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2375,18 +2375,18 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time = 170.38 sec
+Test time = 171.10 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_Opt_MMA" end time: Jan 03 06:47 MST
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:02:50
+"Analyze_Tmech_Opt_MMA" end time: Jan 04 06:04 MST
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:02:51
 ----------------------------------------------------------
 
 20/37 Testing: Analyze_Tmech_PNorm_Opt_MMA
 20/37 Test: Analyze_Tmech_PNorm_Opt_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Tmech_PNorm_Opt_MMA
-"Analyze_Tmech_PNorm_Opt_MMA" start time: Jan 03 06:47 MST
+"Analyze_Tmech_PNorm_Opt_MMA" start time: Jan 04 06:04 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2495,7 +2495,7 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 14        15        8.352002e+05   4.187702e+04  -4.928934e-03   3.199146e-01   7.772905e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        7.702146e+05   3.790022e+04  -3.673275e-03   3.464397e-01   6.498566e+04
+15        16        7.702146e+05   3.790022e+04  -3.673275e-03   3.464396e-01   6.498566e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
 16        17        7.162438e+05   3.570091e+04  -2.997389e-03   2.357279e-01   5.397079e+04
@@ -2504,7 +2504,7 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 17        18        6.731025e+05   3.445660e+04  -2.582731e-03   2.739563e-01   4.314123e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        6.377044e+05   3.320348e+04  -2.366808e-03   3.687935e-01   3.539814e+04
+18        19        6.377044e+05   3.320348e+04  -2.366808e-03   3.687934e-01   3.539814e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
 19        20        6.069367e+05   3.172858e+04  -2.232783e-03   3.223945e-01   3.076768e+04
@@ -2521,10 +2521,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time = 172.50 sec
+Test time = 172.04 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Tmech_PNorm_Opt_MMA" end time: Jan 03 06:50 MST
+"Analyze_Tmech_PNorm_Opt_MMA" end time: Jan 04 06:07 MST
 "Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:02:52
 ----------------------------------------------------------
 
@@ -2532,7 +2532,7 @@ Test Failed.
 21/37 Test: Analyze_VolAvgTensile_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Jan 03 06:50 MST
+"Analyze_VolAvgTensile_MMA" start time: Jan 04 06:07 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2650,10 +2650,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
 <end of output>
-Test time =   7.34 sec
+Test time =   7.35 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_VolAvgTensile_MMA" end time: Jan 03 06:50 MST
+"Analyze_VolAvgTensile_MMA" end time: Jan 04 06:07 MST
 "Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -2661,7 +2661,7 @@ Test Passed.
 22/37 Test: Analyze_Thermomechanics_MMA_IPOPT
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-14.0.0-t772vsm6qbibymwjep6uzj5k2sxb7x2t/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Jan 03 06:50 MST
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Jan 04 06:07 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2814,10 +2814,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =  42.41 sec
+Test time =  42.42 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Jan 03 06:51 MST
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Jan 04 06:08 MST
 "Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:00:42
 ----------------------------------------------------------
 
@@ -2825,7 +2825,7 @@ Test Failed.
 23/37 Test: Analyze_ParallelESP_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-4kyoie5o2nsb3gswiu3qch2px3ze4fba/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-cfvpvez/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=NUMDIFF_COMMAND-NOTFOUND" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/enginetests/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Jan 03 06:51 MST
+"Analyze_ParallelESP_MMA" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -2880,7 +2880,7 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpiexec detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[64946,1],1]
+  Process name: [[26002,1],1]
   Exit code:    1
 --------------------------------------------------------------------------
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake:16 (message):
@@ -2888,10 +2888,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest
 
 
 <end of output>
-Test time =   4.10 sec
+Test time =   4.09 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Jan 03 06:51 MST
+"Analyze_ParallelESP_MMA" end time: Jan 04 06:08 MST
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:04
 ----------------------------------------------------------
 
@@ -2899,7 +2899,7 @@ Test Failed.
 24/37 Test: runPlatoMathHelpersUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/PlatoMathHelpersUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runPlatoMathHelpersUnitTests" start time: Jan 03 06:51 MST
+"runPlatoMathHelpersUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -2908,41 +2908,41 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.38e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.52e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.0107 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.00028 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.000492 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.000245 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00127 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.0105 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.000297 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.000503 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.000248 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00129 sec)
 5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (0.0011 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00578 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.0164 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00573 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00555 sec)
 8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
  pth::is_same(tMatrixAB->rowMap(), tSlowDumbMatrixAB->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:428
- [FAILED]  (0.0185 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
+ [FAILED]  (0.0128 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
  Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:412
  
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00534 sec)
-10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (0.000198 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000106 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000115 sec)
-13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (0.000111 sec)
-14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (0.000262 sec)
+9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.0053 sec)
+10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (0.000181 sec)
+11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000105 sec)
+12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000113 sec)
+13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (0.00011 sec)
+14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (0.000258 sec)
 15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (0.000188 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.00214 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000377 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000379 sec)
-19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (0.00016 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000609 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (0.000102 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (4.11e-05 sec)
-23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00829 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.00327 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.00362 sec)
+16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.00213 sec)
+17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000381 sec)
+18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000359 sec)
+19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (0.000156 sec)
+20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000598 sec)
+21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (0.0001 sec)
+22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (3.97e-05 sec)
+23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00833 sec)
+24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.0032 sec)
+25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.0036 sec)
 26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
  pth::is_same(tMatrixB1A1->rowMap(), tSlowDumbMatrixB1A1->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixB1A1->rowMap(), tMatrixB1A1->columnIndices(), tMatrixB1A1->entries(), tSlowDumbMatrixB1A1->columnIndices(), tSlowDumbMatrixB1A1->entries()) = 1 == true : passed
@@ -2950,20 +2950,20 @@ Running unit tests ...
  pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1615
  pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1619
  pth::is_equivalent(tMatrixA2B3->rowMap(), tMatrixA2B3->columnIndices(), tMatrixA2B3->entries(), tSlowDumbMatrixA2B3->columnIndices(), tSlowDumbMatrixA2B3->entries()) = 1 == true : passed
- [FAILED]  (0.00152 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
+ [FAILED]  (0.00153 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
  Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1415
  
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.000687 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.00037 sec)
-29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.000257 sec)
-30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0209 sec)
-31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00655 sec)
+27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.000688 sec)
+28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.000364 sec)
+29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.000258 sec)
+30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0214 sec)
+31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00659 sec)
 
 The following tests FAILED:
     8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
     26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
 
-Total Time: 0.111 sec
+Total Time: 0.0945 sec
 
 Summary: total = 32, run = 32, passed = 30, failed = 2
 
@@ -2976,14 +2976,14 @@ a non-zero exit code. Per user-direction, the job has been aborted.
 mpirun detected that one or more processes exited with non-zero status, thus causing
 the job to be terminated. The first process to do so was:
 
-  Process name: [[64918,1],0]
+  Process name: [[26102,1],0]
   Exit code:    1
 --------------------------------------------------------------------------
 <end of output>
-Test time =   3.27 sec
+Test time =   3.26 sec
 ----------------------------------------------------------
 Test Failed.
-"runPlatoMathHelpersUnitTests" end time: Jan 03 06:51 MST
+"runPlatoMathHelpersUnitTests" end time: Jan 04 06:08 MST
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:03
 ----------------------------------------------------------
 
@@ -2991,7 +2991,7 @@ Test Failed.
 25/37 Test: runBLASUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/BLASUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runBLASUnitTests" start time: Jan 03 06:51 MST
+"runBLASUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3000,29 +3000,29 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.07e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.35e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.000192 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (8.59e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.66 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.64e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00438 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.00754 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00225 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00246 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.000235 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (8.31e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.659 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.49e-05 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00439 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0108 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00492 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00446 sec)
 
-Total Time: 0.677 sec
+Total Time: 0.684 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.88 sec
+Test time =   1.89 sec
 ----------------------------------------------------------
 Test Passed.
-"runBLASUnitTests" end time: Jan 03 06:51 MST
+"runBLASUnitTests" end time: Jan 04 06:08 MST
 "runBLASUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3030,7 +3030,7 @@ Test Passed.
 26/37 Test: runElectroThermalUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/ElectroThermalUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runElectroThermalUnitTests" start time: Jan 03 06:51 MST
+"runElectroThermalUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3039,19 +3039,19 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.09e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00443 sec)
-1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.0119 sec)
+0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.0111 sec)
+1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00326 sec)
 2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
 ====================
 TachoSolver: Release
 ====================
-[Passed] (0.0158 sec)
+[Passed] (0.00865 sec)
 
-Total Time: 0.0322 sec
+Total Time: 0.0232 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -3060,7 +3060,7 @@ End Result: TEST PASSED
 Test time =   1.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectroThermalUnitTests" end time: Jan 03 06:51 MST
+"runElectroThermalUnitTests" end time: Jan 04 06:08 MST
 "runElectroThermalUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3068,7 +3068,7 @@ Test Passed.
 27/37 Test: runEllipticNitscheUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/EllipticNitscheUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runEllipticNitscheUnitTests" start time: Jan 03 06:51 MST
+"runEllipticNitscheUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3077,43 +3077,43 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.59e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.72e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000248 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00441 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00806 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00251 sec)
-4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00254 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00258 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00273 sec)
-7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00253 sec)
-8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00256 sec)
-9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00266 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00244 sec)
-11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00247 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00256 sec)
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000245 sec)
+1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00443 sec)
+2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00976 sec)
+3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00497 sec)
+4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00496 sec)
+5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00416 sec)
+6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00374 sec)
+7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00377 sec)
+8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00283 sec)
+9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00302 sec)
+10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00264 sec)
+11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00264 sec)
+12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00257 sec)
 13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00256 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00261 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00251 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00252 sec)
-17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.0026 sec)
-18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00257 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00269 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00283 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.0028 sec)
+14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00258 sec)
+15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00244 sec)
+16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00254 sec)
+17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00259 sec)
+18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00254 sec)
+19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00271 sec)
+20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00281 sec)
+21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00283 sec)
 
-Total Time: 0.0624 sec
+Total Time: 0.0738 sec
 
 Summary: total = 22, run = 22, passed = 22, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.18 sec
+Test time =   1.19 sec
 ----------------------------------------------------------
 Test Passed.
-"runEllipticNitscheUnitTests" end time: Jan 03 06:51 MST
+"runEllipticNitscheUnitTests" end time: Jan 04 06:08 MST
 "runEllipticNitscheUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3121,7 +3121,7 @@ Test Passed.
 28/37 Test: runLinearMaterialModelUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/LinearMaterialModelUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runLinearMaterialModelUnitTests" start time: Jan 03 06:51 MST
+"runLinearMaterialModelUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3130,40 +3130,40 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.75e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.88e-06)
 
 Running unit tests ...
 
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000161 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000104 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (1.86e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.77e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.39e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.24e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.26e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.35e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.75e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.25e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (3e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000107 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.09e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.74e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.59e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.71e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.7e-05 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000162 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000107 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (1.85e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.59e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.3e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.21e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.23e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.29e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.69e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.21e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (3.01e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000109 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.81e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.61e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.74e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.71e-05 sec)
 17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.47e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.77e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.46e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.36e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.34e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.29e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.29e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.31e-05 sec)
-26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.3e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.33e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.31e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.76e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (4.01e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (5.07e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.43e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.41e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.4e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.38e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.4e-05 sec)
+26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.4e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.4e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.37e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.38e-05 sec)
 
 Total Time: 0.0015 sec
 
@@ -3171,10 +3171,10 @@ Summary: total = 30, run = 30, passed = 30, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.10 sec
+Test time =   1.11 sec
 ----------------------------------------------------------
 Test Passed.
-"runLinearMaterialModelUnitTests" end time: Jan 03 06:51 MST
+"runLinearMaterialModelUnitTests" end time: Jan 04 06:08 MST
 "runLinearMaterialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3182,7 +3182,7 @@ Test Passed.
 29/37 Test: runPlatoMaterialModelUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/PlatoMaterialModelUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runPlatoMaterialModelUnitTests" start time: Jan 03 06:51 MST
+"runPlatoMaterialModelUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3191,20 +3191,20 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.63e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.45e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000367 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (7.43e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000244 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000962 sec)
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000362 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (7.32e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000243 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000976 sec)
 4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000156 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000993 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000117 sec)
-7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000453 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000952 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000115 sec)
+7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000438 sec)
 
-Total Time: 0.00352 sec
+Total Time: 0.00347 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
@@ -3213,7 +3213,7 @@ End Result: TEST PASSED
 Test time =   1.11 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Jan 03 06:51 MST
+"runPlatoMaterialModelUnitTests" end time: Jan 04 06:08 MST
 "runPlatoMaterialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3221,7 +3221,7 @@ Test Passed.
 30/37 Test: runMaterialBasisUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/MaterialBasisUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runMaterialBasisUnitTests" start time: Jan 03 06:51 MST
+"runMaterialBasisUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3230,7 +3230,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.28e-06)
+Sorting tests by group name then by the order they were added ... (time = 2e-06)
 
 Running unit tests ...
 
@@ -3244,26 +3244,26 @@ Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000
 REPORT: Reading basis
 Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
 
-[Passed] (0.00023 sec)
+[Passed] (0.000236 sec)
 1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
 
 REPORT: Reading basis
 Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
 
-[Passed] (5.42e-05 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000135 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000116 sec)
+[Passed] (5.55e-05 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000138 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000117 sec)
 
-Total Time: 0.00062 sec
+Total Time: 0.000647 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.30 sec
+Test time =   0.31 sec
 ----------------------------------------------------------
 Test Passed.
-"runMaterialBasisUnitTests" end time: Jan 03 06:51 MST
+"runMaterialBasisUnitTests" end time: Jan 04 06:08 MST
 "runMaterialBasisUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3271,7 +3271,7 @@ Test Passed.
 31/37 Test: runReadDataUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/ReadDataUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runReadDataUnitTests" start time: Jan 03 06:51 MST
+"runReadDataUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3280,15 +3280,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.76e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.88e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (6.05e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.63e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.29e-05 sec)
-3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00697 sec)
-4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00879 sec)
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.94e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.39e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.35e-05 sec)
+3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00708 sec)
+4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00869 sec)
 
 Total Time: 0.0159 sec
 
@@ -3296,10 +3296,10 @@ Summary: total = 5, run = 5, passed = 5, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.18 sec
+Test time =   1.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadDataUnitTests" end time: Jan 03 06:51 MST
+"runReadDataUnitTests" end time: Jan 04 06:08 MST
 "runReadDataUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3307,7 +3307,7 @@ Test Passed.
 32/37 Test: runPlatoSpatialModelUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/PlatoSpatialModelUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runPlatoSpatialModelUnitTests" start time: Jan 03 06:51 MST
+"runPlatoSpatialModelUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3316,27 +3316,27 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.75e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.5e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00662 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00885 sec)
-2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.0044 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00442 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00481 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00475 sec)
+0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00663 sec)
+1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.0139 sec)
+2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00835 sec)
+3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00588 sec)
+4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00585 sec)
+5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00505 sec)
 
-Total Time: 0.034 sec
+Total Time: 0.0459 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.14 sec
+Test time =   1.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Jan 03 06:51 MST
+"runPlatoSpatialModelUnitTests" end time: Jan 04 06:08 MST
 "runPlatoSpatialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3344,7 +3344,7 @@ Test Passed.
 33/37 Test: runElementUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/ElementUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runElementUnitTests" start time: Jan 03 06:51 MST
+"runElementUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3353,72 +3353,72 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.01e-05)
+Sorting tests by group name then by the order they were added ... (time = 1.02e-05)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (8.03e-06 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (1.9e-05 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (0.000103 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (4.24e-05 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.11e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (1.95e-06 sec)
-6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (3.92e-05 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (4.06e-05 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.42e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (1.92e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.01e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (7.75e-05 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (4.12e-05 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000198 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.00017 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.22e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.54e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.42e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.56e-05 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.73e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000131 sec)
-21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (7.43e-05 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (6.55e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.21e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (1.93e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (3.82e-05 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (8.47e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.73e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (0.000101 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (5.94e-05 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (1.92e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.01e-06 sec)
+6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (4.03e-05 sec)
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (3.98e-05 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.49e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.23e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.06e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (8.38e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (3.67e-05 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000195 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000172 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.25e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.79e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.36e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.49e-05 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.69e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000132 sec)
+21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (8.58e-05 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (8.57e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.42e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (1.97e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (3.8e-05 sec)
 26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.36e-05 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (3.52e-05 sec)
-28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (4.88e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (2.45e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (3.84e-05 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.37e-05 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.18e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.18e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (6.4e-05 sec)
-35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.07e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (4.05e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.39e-05 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.08e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.59e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.36e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (7.9e-05 sec)
-42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00734 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.56e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (0.000107 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.79e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.11e-05 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.59e-05 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.74e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.08e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (3.79e-05 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (3.57e-05 sec)
+28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (4.77e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.97e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (3.8e-05 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.32e-05 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.5e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.05e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (6.38e-05 sec)
+35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.13e-06 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (4.07e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.37e-05 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.19e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.56e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.35e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (8.02e-05 sec)
+42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00732 sec)
+43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.73e-05 sec)
+44. Tet10_SurfaceArea_UnitTest ... [Passed] (9.04e-05 sec)
+45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.87e-06 sec)
+46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.09e-05 sec)
+47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.65e-05 sec)
+48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.82e-06 sec)
+49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.22e-06 sec)
+50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (3.87e-05 sec)
 51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (3.5e-05 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.12e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.71e-05 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (4.59e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.21e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (3.93e-05 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.51e-05 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.15e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000105 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (8.22e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (5.81e-05 sec)
+52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.14e-06 sec)
+53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.63e-05 sec)
+54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (4.61e-05 sec)
+55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.2e-06 sec)
+56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (3.89e-05 sec)
+57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.49e-05 sec)
+58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.17e-06 sec)
+59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000103 sec)
+60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (5.5e-05 sec)
+61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (6.06e-05 sec)
 
 Total Time: 0.0102 sec
 
@@ -3426,10 +3426,10 @@ Summary: total = 62, run = 62, passed = 62, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.13 sec
+Test time =   1.12 sec
 ----------------------------------------------------------
 Test Passed.
-"runElementUnitTests" end time: Jan 03 06:51 MST
+"runElementUnitTests" end time: Jan 04 06:08 MST
 "runElementUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
@@ -3437,7 +3437,7 @@ Test Passed.
 34/37 Test: runPlatoMathTypesUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/PlatoMathTypesUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runPlatoMathTypesUnitTests" start time: Jan 03 06:51 MST
+"runPlatoMathTypesUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3446,16 +3446,16 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.74e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.88e-06)
 
 Running unit tests ...
 
-0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000253 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.83e-05 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (2.92e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (4.59e-06 sec)
+0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000267 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.84e-05 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.86e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (4.81e-06 sec)
 
-Total Time: 0.000432 sec
+Total Time: 0.000443 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
@@ -3464,7 +3464,7 @@ End Result: TEST PASSED
 Test time =   0.29 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Jan 03 06:51 MST
+"runPlatoMathTypesUnitTests" end time: Jan 04 06:08 MST
 "runPlatoMathTypesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3472,7 +3472,7 @@ Test Passed.
 35/37 Test: runTensorNormUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/TensorNormUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runTensorNormUnitTests" start time: Jan 03 06:51 MST
+"runTensorNormUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3481,15 +3481,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.97e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.08e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000343 sec)
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000338 sec)
 1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (0.000168 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.000154 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.000205 sec)
 
-Total Time: 0.000759 sec
+Total Time: 0.000802 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -3498,7 +3498,7 @@ End Result: TEST PASSED
 Test time =   0.31 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Jan 03 06:51 MST
+"runTensorNormUnitTests" end time: Jan 04 06:08 MST
 "runTensorNormUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3506,7 +3506,7 @@ Test Passed.
 36/37 Test: runCrsMatrixUtilsUnitTests
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-4.1.6-zol4fld547x7dr7i2yutiqtnip27kj3o/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/CrsMatrixUtilsUnitTests"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests
-"runCrsMatrixUtilsUnitTests" start time: Jan 03 06:51 MST
+"runCrsMatrixUtilsUnitTests" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3515,26 +3515,26 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.85e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.88e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (6.73e-05 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.61e-05 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.47e-05 sec)
-3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.47e-05 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (7.79e-05 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (6.85e-05 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.59e-05 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.46e-05 sec)
+3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.45e-05 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (7.84e-05 sec)
 
-Total Time: 0.000278 sec
+Total Time: 0.000283 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.31 sec
+Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Jan 03 06:51 MST
+"runCrsMatrixUtilsUnitTests" end time: Jan 04 06:08 MST
 "runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3542,7 +3542,7 @@ Test Passed.
 37/37 Test: BamG_UnitTester
 Command: "/projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/BamG/unittest/BamG_UnitTester"
 Directory: /projects/NT_Morph/morphormtests/spack-build-cfvpvez/analyzetests/BamG/unittest
-"BamG_UnitTester" start time: Jan 03 06:51 MST
+"BamG_UnitTester" start time: Jan 04 06:08 MST
 Output:
 ----------------------------------------------------------
 
@@ -3551,37 +3551,37 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 5e-06)
+Sorting tests by group name then by the order they were added ... (time = 6e-06)
 
 Running unit tests ...
 
 0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.2e-05 sec)
-1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1.1e-05 sec)
+1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1.6e-05 sec)
 2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (5e-06 sec)
 3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (4e-06 sec)
 4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (3e-06 sec)
 5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (3e-06 sec)
 6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (3e-06 sec)
 7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
-8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (3e-06 sec)
+8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (2e-06 sec)
 9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (2e-06 sec)
 10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (3e-06 sec)
 11. PlatoTestBamG_generateConnectivity_Quad4_UnitTest ... [Passed] (2e-06 sec)
-12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (3e-06 sec)
+12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (2e-06 sec)
 13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (2e-06 sec)
 14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (2e-06 sec)
-15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (1e-05 sec)
-16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000116 sec)
-17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3.2e-05 sec)
+15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (8e-06 sec)
+16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000108 sec)
+17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3e-05 sec)
 18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.6e-05 sec)
-19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (5e-06 sec)
-20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.1e-05 sec)
+19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (4e-06 sec)
+20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.2e-05 sec)
 21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.7e-05 sec)
-22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4e-05 sec)
-23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2e-05 sec)
-24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (1.9e-05 sec)
+22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4.1e-05 sec)
+23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2.1e-05 sec)
+24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (2e-05 sec)
 
-Total Time: 0.000582 sec
+Total Time: 0.000586 sec
 
 Summary: total = 25, run = 25, passed = 25, failed = 0
 
@@ -3590,15 +3590,15 @@ End Result: TEST PASSED
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"BamG_UnitTester" end time: Jan 03 06:51 MST
+"BamG_UnitTester" end time: Jan 04 06:08 MST
 "BamG_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Jan 03 06:51 MST
+End testing: Jan 04 06:08 MST
 
-large = 1037.63 sec*proc
+large = 969.06 sec*proc
 
-medium = 307.73 sec*proc
+medium = 307.70 sec*proc
 
-small =  21.74 sec*proc
+small =  21.80 sec*proc
 
