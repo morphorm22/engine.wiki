@@ -1,7 +1,7 @@
 Building Plato Nightly Test Suite!
 Cleaning build directory!
 Cloning into 'spack'...
-Updating files:  81% (9113/11137)Updating files:  82% (9133/11137)Updating files:  83% (9244/11137)Updating files:  84% (9356/11137)Updating files:  85% (9467/11137)Updating files:  86% (9578/11137)Updating files:  87% (9690/11137)Updating files:  88% (9801/11137)Updating files:  89% (9912/11137)Updating files:  90% (10024/11137)Updating files:  91% (10135/11137)Updating files:  92% (10247/11137)Updating files:  93% (10358/11137)Updating files:  94% (10469/11137)Updating files:  95% (10581/11137)Updating files:  96% (10692/11137)Updating files:  97% (10803/11137)Updating files:  98% (10915/11137)Updating files:  99% (11026/11137)Updating files: 100% (11137/11137)Updating files: 100% (11137/11137), done.
+Updating files:  81% (9090/11137)Updating files:  82% (9133/11137)Updating files:  83% (9244/11137)Updating files:  84% (9356/11137)Updating files:  85% (9467/11137)Updating files:  86% (9578/11137)Updating files:  87% (9690/11137)Updating files:  88% (9801/11137)Updating files:  89% (9912/11137)Updating files:  90% (10024/11137)Updating files:  91% (10135/11137)Updating files:  92% (10247/11137)Updating files:  93% (10358/11137)Updating files:  94% (10469/11137)Updating files:  95% (10581/11137)Updating files:  96% (10692/11137)Updating files:  97% (10803/11137)Updating files:  98% (10915/11137)Updating files:  99% (11026/11137)Updating files: 100% (11137/11137)Updating files: 100% (11137/11137), done.
 Cloning into 'engine'...
 Cloning into 'analyze'...
 Cloning into 'morphormtests'...
@@ -16,14 +16,19 @@ Already on 'master'
 Your branch is up to date with 'origin/master'.
 From github.com:morphorm22/engine.wiki
  * branch            master     -> FETCH_HEAD
-   4622d9f..fc5faf8  master     -> origin/master
-Updating 4622d9f..fc5faf8
+   53ce1a4..797dcdf  master     -> origin/master
+Updating 53ce1a4..797dcdf
 Fast-forward
- Details/CUDAMorphorm_tests.md |  836 ++++++++++++-------------
- Details/MFMorphorm_tests.md   |  780 +++++++++++------------
- Details/nightly_test.md       | 1364 ++++++++++++++++++++---------------------
+ Details/CUDAMorphorm_tests.md | 1269 ++++++++++-----------
+ Details/MFMorphorm_tests.md   | 1052 ++++++++---------
+ Details/Morphorm_tests.md     | 1046 ++++++++---------
+ Details/nightly_test.md       | 2535 ++++++++++++++++-------------------------
+ build.md                      |    2 +-
  builddate.md                  |    2 +-
- 4 files changed, 1491 insertions(+), 1491 deletions(-)
+ cudabuild.md                  |    2 +-
+ enginebuild.md                |    2 +-
+ morisbuild.md                 |    2 +-
+ 9 files changed, 2608 insertions(+), 3304 deletions(-)
 error: branch 'working' not found.
 Switched to a new branch 'working'
 ~/Codes/Morphorm
@@ -133,18 +138,34 @@ Switched to a new branch 'working'
 ==> No patches needed for gcc-runtime
 ==> gcc-runtime: Executing phase: 'install'
 ==> gcc-runtime: Successfully installed gcc-runtime-11.4.0-vfbxhvvvqok2icbiykzq3fupmz4oizzz
-  Stage: 0.00s.  Install: 0.04s.  Post-install: 0.06s.  Total: 0.11s
+  Stage: 0.00s.  Install: 0.10s.  Post-install: 0.06s.  Total: 0.17s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gcc-runtime-11.4.0-vfbxhvvvqok2icbiykzq3fupmz4oizzz
-==> Installing boost-1.83.0-o4tzxhoytetjgbvmvcntwmlwxfcogroa [2/98]
+==> Installing ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt [2/98]
+==> No binary for ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
+==> No patches needed for ca-certificates-mozilla
+==> ca-certificates-mozilla: Executing phase: 'install'
+==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt
+  Stage: 0.56s.  Install: 0.00s.  Post-install: 0.03s.  Total: 0.61s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt
+==> Installing boost-1.83.0-o4tzxhoytetjgbvmvcntwmlwxfcogroa [3/98]
 ==> No binary for boost-1.83.0-o4tzxhoytetjgbvmvcntwmlwxfcogroa found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/64/6478edfe2f3305127cffe8caf73ea0176c53769f4bf1585be237eb30798c3b8e.tar.bz2
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/boost/bootstrap-compiler.patch
 ==> Ran patch() for boost
 ==> boost: Executing phase: 'install'
 ==> boost: Successfully installed boost-1.83.0-o4tzxhoytetjgbvmvcntwmlwxfcogroa
-  Stage: 20.15s.  Install: 1m 50.56s.  Post-install: 2.34s.  Total: 2m 13.06s
+  Stage: 20.32s.  Install: 1m 51.78s.  Post-install: 2.35s.  Total: 2m 14.48s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/boost-1.83.0-o4tzxhoytetjgbvmvcntwmlwxfcogroa
-==> Installing re2c-2.2-hq3ydqr7ftb35krk2cat4a4tbver6etr [3/98]
+==> Installing gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo [4/98]
+==> No binary for gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
+==> No patches needed for gmake
+==> gmake: Executing phase: 'install'
+==> gmake: Successfully installed gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo
+  Stage: 0.59s.  Install: 9.87s.  Post-install: 0.03s.  Total: 10.51s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo
+==> Installing re2c-2.2-hq3ydqr7ftb35krk2cat4a4tbver6etr [5/98]
 ==> No binary for re2c-2.2-hq3ydqr7ftb35krk2cat4a4tbver6etr found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0f/0fc45e4130a8a555d68e230d1795de0216dfe99096b61b28e67c86dfd7d86bda.tar.xz
 ==> No patches needed for re2c
@@ -152,36 +173,9 @@ Switched to a new branch 'working'
 ==> re2c: Executing phase: 'build'
 ==> re2c: Executing phase: 'install'
 ==> re2c: Successfully installed re2c-2.2-hq3ydqr7ftb35krk2cat4a4tbver6etr
-  Stage: 1.01s.  Configure: 3.18s.  Build: 14.49s.  Install: 0.07s.  Post-install: 0.06s.  Total: 18.83s
+  Stage: 0.62s.  Configure: 3.30s.  Build: 14.68s.  Install: 0.07s.  Post-install: 0.06s.  Total: 18.76s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/re2c-2.2-hq3ydqr7ftb35krk2cat4a4tbver6etr
-==> Installing gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo [4/98]
-==> No binary for gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
-==> No patches needed for gmake
-==> gmake: Executing phase: 'install'
-==> gmake: Successfully installed gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo
-  Stage: 0.44s.  Install: 9.77s.  Post-install: 0.03s.  Total: 10.26s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmake-4.4.1-echlqtvk7cd6yqexjoly3zqwtpogvsqo
-==> Installing ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt [5/98]
-==> No binary for ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
-==> No patches needed for ca-certificates-mozilla
-==> ca-certificates-mozilla: Executing phase: 'install'
-==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt
-  Stage: 0.23s.  Install: 0.00s.  Post-install: 0.03s.  Total: 0.27s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-763uln2mtitcw6na72x7df2375r7xmmt
-==> Installing libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa [6/98]
-==> No binary for libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
-==> No patches needed for libiconv
-==> libiconv: Executing phase: 'autoreconf'
-==> libiconv: Executing phase: 'configure'
-==> libiconv: Executing phase: 'build'
-==> libiconv: Executing phase: 'install'
-==> libiconv: Successfully installed libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa
-  Stage: 0.80s.  Autoreconf: 0.00s.  Configure: 9.60s.  Build: 7.37s.  Install: 0.48s.  Post-install: 0.06s.  Total: 18.32s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa
-==> Installing zlib-1.3-5scpb5gvxq7yh5hugfbkfdevsukh7ooe [7/98]
+==> Installing zlib-1.3-5scpb5gvxq7yh5hugfbkfdevsukh7ooe [6/98]
 ==> No binary for zlib-1.3-5scpb5gvxq7yh5hugfbkfdevsukh7ooe found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/ff/ff0ba4c292013dbc27530b3a81e1f9a813cd39de01ca5e0f8bf355702efa593e.tar.gz
 ==> No patches needed for zlib
@@ -189,9 +183,31 @@ Switched to a new branch 'working'
 ==> zlib: Executing phase: 'build'
 ==> zlib: Executing phase: 'install'
 ==> zlib: Successfully installed zlib-1.3-5scpb5gvxq7yh5hugfbkfdevsukh7ooe
-  Stage: 1.14s.  Edit: 0.28s.  Build: 0.73s.  Install: 0.06s.  Post-install: 0.03s.  Total: 2.27s
+  Stage: 0.74s.  Edit: 0.28s.  Build: 0.77s.  Install: 0.44s.  Post-install: 0.03s.  Total: 2.29s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zlib-1.3-5scpb5gvxq7yh5hugfbkfdevsukh7ooe
-==> Installing berkeley-db-18.1.40-adse6jtz2xcv4ce6ti6kekvylheabvg5 [8/98]
+==> Installing zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq [7/98]
+==> No binary for zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/98/98e9c3d949d1b924e28e01eccb7deed865eefebf25c2f21c702e5cd5b63b85e1.tar.gz
+==> No patches needed for zstd
+==> zstd: Executing phase: 'edit'
+==> zstd: Executing phase: 'build'
+==> zstd: Executing phase: 'install'
+==> zstd: Successfully installed zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq
+  Stage: 0.37s.  Edit: 0.00s.  Build: 0.00s.  Install: 20.62s.  Post-install: 0.04s.  Total: 21.05s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq
+==> Installing libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz [8/98]
+==> No binary for libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/d6/d66c56ad259a82cf2a9dfc408b32bf5da52371500b84745f7fb8b645712df676.tar.gz
+==> Fetching https://github.com/libffi/libffi/commit/ce077e5565366171aa1b4438749b0922fce887a4.patch?full_index=1
+==> Applied patch https://github.com/libffi/libffi/commit/ce077e5565366171aa1b4438749b0922fce887a4.patch?full_index=1
+==> libffi: Executing phase: 'autoreconf'
+==> libffi: Executing phase: 'configure'
+==> libffi: Executing phase: 'build'
+==> libffi: Executing phase: 'install'
+==> libffi: Successfully installed libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz
+  Stage: 1.40s.  Autoreconf: 0.00s.  Configure: 3.65s.  Build: 1.00s.  Install: 0.18s.  Post-install: 0.04s.  Total: 6.30s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz
+==> Installing berkeley-db-18.1.40-adse6jtz2xcv4ce6ti6kekvylheabvg5 [9/98]
 ==> No binary for berkeley-db-18.1.40-adse6jtz2xcv4ce6ti6kekvylheabvg5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
@@ -202,41 +218,30 @@ Switched to a new branch 'working'
 ==> berkeley-db: Executing phase: 'build'
 ==> berkeley-db: Executing phase: 'install'
 ==> berkeley-db: Successfully installed berkeley-db-18.1.40-adse6jtz2xcv4ce6ti6kekvylheabvg5
-  Stage: 2.77s.  Autoreconf: 0.00s.  Configure: 9.23s.  Build: 11.42s.  Install: 0.33s.  Post-install: 0.05s.  Total: 23.83s
+  Stage: 1.93s.  Autoreconf: 0.00s.  Configure: 9.25s.  Build: 11.57s.  Install: 0.34s.  Post-install: 0.05s.  Total: 23.18s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/berkeley-db-18.1.40-adse6jtz2xcv4ce6ti6kekvylheabvg5
-==> Installing zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq [9/98]
-==> No binary for zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/98/98e9c3d949d1b924e28e01eccb7deed865eefebf25c2f21c702e5cd5b63b85e1.tar.gz
-==> No patches needed for zstd
-==> zstd: Executing phase: 'edit'
-==> zstd: Executing phase: 'build'
-==> zstd: Executing phase: 'install'
-==> zstd: Successfully installed zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq
-  Stage: 0.61s.  Edit: 0.00s.  Build: 0.00s.  Install: 19.97s.  Post-install: 0.04s.  Total: 20.64s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zstd-1.5.5-fkspl7nljnx73w4mocpgfvkkot73lghq
-==> Installing libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz [10/98]
-==> No binary for libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/d6/d66c56ad259a82cf2a9dfc408b32bf5da52371500b84745f7fb8b645712df676.tar.gz
-==> Fetching https://github.com/libffi/libffi/commit/ce077e5565366171aa1b4438749b0922fce887a4.patch?full_index=1
-==> Applied patch https://github.com/libffi/libffi/commit/ce077e5565366171aa1b4438749b0922fce887a4.patch?full_index=1
-==> libffi: Executing phase: 'autoreconf'
-==> libffi: Executing phase: 'configure'
-==> libffi: Executing phase: 'build'
-==> libffi: Executing phase: 'install'
-==> libffi: Successfully installed libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz
-  Stage: 1.60s.  Autoreconf: 0.00s.  Configure: 3.62s.  Build: 1.03s.  Install: 0.17s.  Post-install: 0.04s.  Total: 6.50s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libffi-3.4.4-jdwuxp47pq4xx7tyf7kad2fpquiuvjfz
-==> Installing autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2 [11/98]
-==> No binary for autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/71/71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33.tar.xz
-==> No patches needed for autoconf-archive
-==> autoconf-archive: Executing phase: 'autoreconf'
-==> autoconf-archive: Executing phase: 'configure'
-==> autoconf-archive: Executing phase: 'build'
-==> autoconf-archive: Executing phase: 'install'
-==> autoconf-archive: Successfully installed autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2
-  Stage: 0.44s.  Autoreconf: 0.00s.  Configure: 1.27s.  Build: 0.01s.  Install: 0.09s.  Post-install: 0.11s.  Total: 1.96s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2
+==> Installing pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s [10/98]
+==> No binary for pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/1a/1ac1656debb27497563036f7bffc281490f83f9b8457c0d60bcfb638fb6b6171.tar.xz
+==> No patches needed for pkgconf
+==> pkgconf: Executing phase: 'autoreconf'
+==> pkgconf: Executing phase: 'configure'
+==> pkgconf: Executing phase: 'build'
+==> pkgconf: Executing phase: 'install'
+==> pkgconf: Successfully installed pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s
+  Stage: 0.34s.  Autoreconf: 0.00s.  Configure: 2.44s.  Build: 1.05s.  Install: 0.15s.  Post-install: 0.04s.  Total: 4.05s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s
+==> Installing pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb [11/98]
+==> No binary for pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8d/8d36cd8cb6ea2a4c2bb358ff6411b0c788633a2a45dabbf1aeb4b701d1b5e840.tar.bz2
+==> No patches needed for pcre2
+==> pcre2: Executing phase: 'autoreconf'
+==> pcre2: Executing phase: 'configure'
+==> pcre2: Executing phase: 'build'
+==> pcre2: Executing phase: 'install'
+==> pcre2: Successfully installed pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb
+  Stage: 0.64s.  Autoreconf: 0.00s.  Configure: 2.85s.  Build: 18.44s.  Install: 0.35s.  Post-install: 0.07s.  Total: 22.38s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb
 ==> Installing findutils-4.9.0-wen3lwdyqtnn2f6a5y6t4xtw6nf4r2yw [12/98]
 ==> No binary for findutils-4.9.0-wen3lwdyqtnn2f6a5y6t4xtw6nf4r2yw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a2/a2bfb8c09d436770edc59f50fa483e785b161a3b7b9d547573cb08065fd462fe.tar.xz
@@ -246,52 +251,9 @@ Switched to a new branch 'working'
 ==> findutils: Executing phase: 'build'
 ==> findutils: Executing phase: 'install'
 ==> findutils: Successfully installed findutils-4.9.0-wen3lwdyqtnn2f6a5y6t4xtw6nf4r2yw
-  Stage: 0.48s.  Autoreconf: 0.00s.  Configure: 28.29s.  Build: 3.20s.  Install: 0.90s.  Post-install: 0.06s.  Total: 32.95s
+  Stage: 0.48s.  Autoreconf: 0.00s.  Configure: 28.37s.  Build: 3.25s.  Install: 0.89s.  Post-install: 0.06s.  Total: 33.07s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/findutils-4.9.0-wen3lwdyqtnn2f6a5y6t4xtw6nf4r2yw
-==> Installing pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s [13/98]
-==> No binary for pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/1a/1ac1656debb27497563036f7bffc281490f83f9b8457c0d60bcfb638fb6b6171.tar.xz
-==> No patches needed for pkgconf
-==> pkgconf: Executing phase: 'autoreconf'
-==> pkgconf: Executing phase: 'configure'
-==> pkgconf: Executing phase: 'build'
-==> pkgconf: Executing phase: 'install'
-==> pkgconf: Successfully installed pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s
-  Stage: 0.47s.  Autoreconf: 0.00s.  Configure: 2.41s.  Build: 1.02s.  Install: 0.15s.  Post-install: 0.04s.  Total: 4.11s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pkgconf-1.9.5-5hn7d25trya2akggievqvypmeg4tfc5s
-==> Installing lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj [14/98]
-==> No binary for lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/0b/0b0e3aa07c8c063ddf40b082bdf7e37a1562bda40a0ff5272957f3e987e0e54b.tar.gz
-==> Ran patch() for lz4
-==> lz4: Executing phase: 'edit'
-==> lz4: Executing phase: 'build'
-==> lz4: Executing phase: 'install'
-==> lz4: Successfully installed lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj
-  Stage: 0.26s.  Edit: 0.00s.  Build: 1.29s.  Install: 0.06s.  Post-install: 0.04s.  Total: 1.68s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj
-==> Installing pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb [15/98]
-==> No binary for pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8d/8d36cd8cb6ea2a4c2bb358ff6411b0c788633a2a45dabbf1aeb4b701d1b5e840.tar.bz2
-==> No patches needed for pcre2
-==> pcre2: Executing phase: 'autoreconf'
-==> pcre2: Executing phase: 'configure'
-==> pcre2: Executing phase: 'build'
-==> pcre2: Executing phase: 'install'
-==> pcre2: Successfully installed pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb
-  Stage: 0.84s.  Autoreconf: 0.00s.  Configure: 2.81s.  Build: 17.90s.  Install: 0.36s.  Post-install: 0.07s.  Total: 22.01s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pcre2-10.42-35ivl2off2hjoluoalox45ltnrga7ocb
-==> Installing zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue [16/98]
-==> No binary for zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue found: installing from source
-==> Fetching https://github.com/zlib-ng/zlib-ng/archive/2.1.5.tar.gz
-==> No patches needed for zlib-ng
-==> zlib-ng: Executing phase: 'autoreconf'
-==> zlib-ng: Executing phase: 'configure'
-==> zlib-ng: Executing phase: 'build'
-==> zlib-ng: Executing phase: 'install'
-==> zlib-ng: Successfully installed zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue
-  Stage: 1.67s.  Autoreconf: 0.00s.  Configure: 2.71s.  Build: 2.09s.  Install: 0.05s.  Post-install: 0.04s.  Total: 6.58s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue
-==> Installing xz-5.4.1-6uhkvnlw2vrccq5arinbsyvtof2m6fns [17/98]
+==> Installing xz-5.4.1-6uhkvnlw2vrccq5arinbsyvtof2m6fns [13/98]
 ==> No binary for xz-5.4.1-6uhkvnlw2vrccq5arinbsyvtof2m6fns found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/dd/dd172acb53867a68012f94c17389401b2f274a1aa5ae8f84cbfb8b7e383ea8d3.tar.bz2
 ==> No patches needed for xz
@@ -300,20 +262,19 @@ Switched to a new branch 'working'
 ==> xz: Executing phase: 'build'
 ==> xz: Executing phase: 'install'
 ==> xz: Successfully installed xz-5.4.1-6uhkvnlw2vrccq5arinbsyvtof2m6fns
-  Stage: 0.56s.  Autoreconf: 0.00s.  Configure: 5.43s.  Build: 4.35s.  Install: 0.93s.  Post-install: 0.07s.  Total: 11.36s
+  Stage: 0.81s.  Autoreconf: 0.00s.  Configure: 5.50s.  Build: 4.40s.  Install: 0.94s.  Post-install: 0.07s.  Total: 11.75s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/xz-5.4.1-6uhkvnlw2vrccq5arinbsyvtof2m6fns
-==> Installing libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op [18/98]
-==> No binary for libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
-==> No patches needed for libsigsegv
-==> libsigsegv: Executing phase: 'autoreconf'
-==> libsigsegv: Executing phase: 'configure'
-==> libsigsegv: Executing phase: 'build'
-==> libsigsegv: Executing phase: 'install'
-==> libsigsegv: Successfully installed libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op
-  Stage: 0.28s.  Autoreconf: 0.00s.  Configure: 3.13s.  Build: 0.46s.  Install: 0.08s.  Post-install: 0.04s.  Total: 4.01s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op
-==> Installing libmd-1.0.4-rkykfcgworcwi2s3hlmlicf3elbsz5ib [19/98]
+==> Installing lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj [14/98]
+==> No binary for lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/0b/0b0e3aa07c8c063ddf40b082bdf7e37a1562bda40a0ff5272957f3e987e0e54b.tar.gz
+==> Ran patch() for lz4
+==> lz4: Executing phase: 'edit'
+==> lz4: Executing phase: 'build'
+==> lz4: Executing phase: 'install'
+==> lz4: Successfully installed lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj
+  Stage: 0.51s.  Edit: 0.00s.  Build: 1.27s.  Install: 0.06s.  Post-install: 0.04s.  Total: 1.90s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/lz4-1.9.4-k67nvhe2hsanynndpxo3drq7gs3eiwtj
+==> Installing libmd-1.0.4-rkykfcgworcwi2s3hlmlicf3elbsz5ib [15/98]
 ==> No binary for libmd-1.0.4-rkykfcgworcwi2s3hlmlicf3elbsz5ib found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
 ==> No patches needed for libmd
@@ -322,9 +283,20 @@ Switched to a new branch 'working'
 ==> libmd: Executing phase: 'build'
 ==> libmd: Executing phase: 'install'
 ==> libmd: Successfully installed libmd-1.0.4-rkykfcgworcwi2s3hlmlicf3elbsz5ib
-  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 0.64s.  Install: 0.14s.  Post-install: 0.04s.  Total: 4.02s
+  Stage: 0.47s.  Autoreconf: 0.00s.  Configure: 2.69s.  Build: 0.65s.  Install: 0.13s.  Post-install: 0.04s.  Total: 4.00s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libmd-1.0.4-rkykfcgworcwi2s3hlmlicf3elbsz5ib
-==> Installing util-macros-1.19.3-nuamkzlrjfhlxafks7p5zab7utxbyh3v [20/98]
+==> Installing libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa [16/98]
+==> No binary for libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
+==> No patches needed for libiconv
+==> libiconv: Executing phase: 'autoreconf'
+==> libiconv: Executing phase: 'configure'
+==> libiconv: Executing phase: 'build'
+==> libiconv: Executing phase: 'install'
+==> libiconv: Successfully installed libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa
+  Stage: 0.65s.  Autoreconf: 0.00s.  Configure: 9.61s.  Build: 7.39s.  Install: 0.48s.  Post-install: 0.06s.  Total: 18.23s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libiconv-1.17-xvvr34ffol76epxa5arrgy3uchubanwa
+==> Installing util-macros-1.19.3-nuamkzlrjfhlxafks7p5zab7utxbyh3v [17/98]
 ==> No binary for util-macros-1.19.3-nuamkzlrjfhlxafks7p5zab7utxbyh3v found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0f/0f812e6e9d2786ba8f54b960ee563c0663ddbe2434bf24ff193f5feab1f31971.tar.bz2
 ==> No patches needed for util-macros
@@ -333,42 +305,42 @@ Switched to a new branch 'working'
 ==> util-macros: Executing phase: 'build'
 ==> util-macros: Executing phase: 'install'
 ==> util-macros: Successfully installed util-macros-1.19.3-nuamkzlrjfhlxafks7p5zab7utxbyh3v
-  Stage: 0.23s.  Autoreconf: 0.00s.  Configure: 1.22s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.03s.  Total: 1.53s
+  Stage: 0.49s.  Autoreconf: 0.00s.  Configure: 1.21s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.03s.  Total: 1.78s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/util-macros-1.19.3-nuamkzlrjfhlxafks7p5zab7utxbyh3v
-==> Installing diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7 [21/98]
-==> No binary for diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/d8/d80d3be90a201868de83d78dad3413ad88160cc53bcc36eb9eaf7c20dbf023f1.tar.xz
-==> No patches needed for diffutils
-==> diffutils: Executing phase: 'autoreconf'
-==> diffutils: Executing phase: 'configure'
-==> diffutils: Executing phase: 'build'
-==> diffutils: Executing phase: 'install'
-==> diffutils: Successfully installed diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 19.74s.  Build: 1.81s.  Install: 0.44s.  Post-install: 0.05s.  Total: 22.74s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7
-==> Installing util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw [22/98]
-==> No binary for util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/08/0820eb8eea90408047e3715424bc6be771417047f683950fecb4bdd2e2cbbc6e.tar.gz
-==> No patches needed for util-linux-uuid
-==> util-linux-uuid: Executing phase: 'autoreconf'
-==> util-linux-uuid: Executing phase: 'configure'
-==> util-linux-uuid: Executing phase: 'build'
-==> util-linux-uuid: Executing phase: 'install'
-==> util-linux-uuid: Successfully installed util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw
-  Stage: 1.47s.  Autoreconf: 0.00s.  Configure: 10.98s.  Build: 0.70s.  Install: 0.29s.  Post-install: 0.06s.  Total: 13.53s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw
-==> Installing nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m [23/98]
-==> No binary for nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/1e/1e3258453784d3b7e6cc48d0be087b168f8360b5d588c66bfeda05d07ad39ffd.tar.gz
-==> No patches needed for nghttp2
-==> nghttp2: Executing phase: 'autoreconf'
-==> nghttp2: Executing phase: 'configure'
-==> nghttp2: Executing phase: 'build'
-==> nghttp2: Executing phase: 'install'
-==> nghttp2: Successfully installed nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m
-  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 6.74s.  Build: 2.94s.  Install: 0.21s.  Post-install: 0.04s.  Total: 10.39s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m
-==> Installing ncurses-6.4-6mh657cxth45nv553pzrz6ayspfags3s [24/98]
+==> Installing autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2 [18/98]
+==> No binary for autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/71/71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33.tar.xz
+==> No patches needed for autoconf-archive
+==> autoconf-archive: Executing phase: 'autoreconf'
+==> autoconf-archive: Executing phase: 'configure'
+==> autoconf-archive: Executing phase: 'build'
+==> autoconf-archive: Executing phase: 'install'
+==> autoconf-archive: Successfully installed autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2
+  Stage: 0.51s.  Autoreconf: 0.00s.  Configure: 1.28s.  Build: 0.02s.  Install: 0.09s.  Post-install: 0.11s.  Total: 2.03s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/autoconf-archive-2023.02.20-z3srkmox3sb2q3ouyccta73nzigzqvq2
+==> Installing libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op [19/98]
+==> No binary for libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
+==> No patches needed for libsigsegv
+==> libsigsegv: Executing phase: 'autoreconf'
+==> libsigsegv: Executing phase: 'configure'
+==> libsigsegv: Executing phase: 'build'
+==> libsigsegv: Executing phase: 'install'
+==> libsigsegv: Successfully installed libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op
+  Stage: 0.34s.  Autoreconf: 0.00s.  Configure: 3.16s.  Build: 0.47s.  Install: 0.08s.  Post-install: 0.04s.  Total: 4.12s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libsigsegv-2.14-lllyktv5wpj2d2m23krpevx7bxoml6op
+==> Installing zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue [20/98]
+==> No binary for zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue found: installing from source
+==> Fetching https://github.com/zlib-ng/zlib-ng/archive/2.1.5.tar.gz
+==> No patches needed for zlib-ng
+==> zlib-ng: Executing phase: 'autoreconf'
+==> zlib-ng: Executing phase: 'configure'
+==> zlib-ng: Executing phase: 'build'
+==> zlib-ng: Executing phase: 'install'
+==> zlib-ng: Successfully installed zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue
+  Stage: 2.15s.  Autoreconf: 0.00s.  Configure: 2.71s.  Build: 2.06s.  Install: 0.06s.  Post-install: 0.04s.  Total: 7.04s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/zlib-ng-2.1.5-xa7ucpzwvnunrt6naeitvgc67m2vhlue
+==> Installing ncurses-6.4-6mh657cxth45nv553pzrz6ayspfags3s [21/98]
 ==> No binary for ncurses-6.4-6mh657cxth45nv553pzrz6ayspfags3s found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/69/6931283d9ac87c5073f30b6290c4c75f21632bb4fc3603ac8100812bed248159.tar.gz
 ==> No patches needed for ncurses
@@ -377,19 +349,52 @@ Switched to a new branch 'working'
 ==> ncurses: Executing phase: 'build'
 ==> ncurses: Executing phase: 'install'
 ==> ncurses: Successfully installed ncurses-6.4-6mh657cxth45nv553pzrz6ayspfags3s
-  Stage: 0.52s.  Autoreconf: 0.00s.  Configure: 20.84s.  Build: 25.09s.  Install: 3.49s.  Post-install: 0.42s.  Total: 50.39s
+  Stage: 0.49s.  Autoreconf: 0.00s.  Configure: 20.93s.  Build: 25.19s.  Install: 3.47s.  Post-install: 0.41s.  Total: 50.53s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ncurses-6.4-6mh657cxth45nv553pzrz6ayspfags3s
-==> Installing swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c [25/98]
-==> No binary for swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
-==> No patches needed for swig
-==> swig: Executing phase: 'autoreconf'
-==> swig: Executing phase: 'configure'
-==> swig: Executing phase: 'build'
-==> swig: Executing phase: 'install'
-==> swig: Successfully installed swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c
-  Stage: 1.02s.  Autoreconf: 0.00s.  Configure: 5.05s.  Build: 7.14s.  Install: 2.88s.  Post-install: 0.15s.  Total: 16.27s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c
+==> Installing nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m [22/98]
+==> No binary for nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/1e/1e3258453784d3b7e6cc48d0be087b168f8360b5d588c66bfeda05d07ad39ffd.tar.gz
+==> No patches needed for nghttp2
+==> nghttp2: Executing phase: 'autoreconf'
+==> nghttp2: Executing phase: 'configure'
+==> nghttp2: Executing phase: 'build'
+==> nghttp2: Executing phase: 'install'
+==> nghttp2: Successfully installed nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m
+  Stage: 0.75s.  Autoreconf: 0.00s.  Configure: 6.78s.  Build: 2.95s.  Install: 0.21s.  Post-install: 0.04s.  Total: 10.76s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/nghttp2-1.57.0-25g474kpy6wfl4hayd4q7quoagxgzm2m
+==> Installing util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw [23/98]
+==> No binary for util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/08/0820eb8eea90408047e3715424bc6be771417047f683950fecb4bdd2e2cbbc6e.tar.gz
+==> No patches needed for util-linux-uuid
+==> util-linux-uuid: Executing phase: 'autoreconf'
+==> util-linux-uuid: Executing phase: 'configure'
+==> util-linux-uuid: Executing phase: 'build'
+==> util-linux-uuid: Executing phase: 'install'
+==> util-linux-uuid: Successfully installed util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw
+  Stage: 1.46s.  Autoreconf: 0.00s.  Configure: 11.07s.  Build: 0.73s.  Install: 0.29s.  Post-install: 0.06s.  Total: 13.64s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/util-linux-uuid-2.38.1-iopd3wuloimklziogwqz762ldithtkmw
+==> Installing libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru [24/98]
+==> No binary for libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/9b/9baa186059ebbf25c06308e9f991fda31f7183c0f24931826d83aa6abd8a0261.tar.xz
+==> No patches needed for libbsd
+==> libbsd: Executing phase: 'autoreconf'
+==> libbsd: Executing phase: 'configure'
+==> libbsd: Executing phase: 'build'
+==> libbsd: Executing phase: 'install'
+==> libbsd: Successfully installed libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru
+  Stage: 0.32s.  Autoreconf: 0.00s.  Configure: 4.04s.  Build: 1.55s.  Install: 0.22s.  Post-install: 0.07s.  Total: 6.24s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru
+==> Installing diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7 [25/98]
+==> No binary for diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/d8/d80d3be90a201868de83d78dad3413ad88160cc53bcc36eb9eaf7c20dbf023f1.tar.xz
+==> No patches needed for diffutils
+==> diffutils: Executing phase: 'autoreconf'
+==> diffutils: Executing phase: 'configure'
+==> diffutils: Executing phase: 'build'
+==> diffutils: Executing phase: 'install'
+==> diffutils: Successfully installed diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7
+  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 19.78s.  Build: 1.81s.  Install: 0.44s.  Post-install: 0.05s.  Total: 22.59s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/diffutils-3.9-vivs6dto4hd2lx4jb4t6fldqwl5nogc7
 ==> Installing pigz-2.7-2mv4skbu4rbdi4jfiwfjbgca6iap4tta [26/98]
 ==> No binary for pigz-2.7-2mv4skbu4rbdi4jfiwfjbgca6iap4tta found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/d2/d2045087dae5e9482158f1f1c0f21c7d3de6f7cdc7cc5848bdabda544e69aa58.tar.gz
@@ -398,9 +403,20 @@ Switched to a new branch 'working'
 ==> pigz: Executing phase: 'build'
 ==> pigz: Executing phase: 'install'
 ==> pigz: Successfully installed pigz-2.7-2mv4skbu4rbdi4jfiwfjbgca6iap4tta
-  Stage: 0.25s.  Edit: 0.00s.  Build: 1.28s.  Install: 0.00s.  Post-install: 0.03s.  Total: 1.59s
+  Stage: 0.35s.  Edit: 0.00s.  Build: 1.28s.  Install: 0.00s.  Post-install: 0.03s.  Total: 1.70s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pigz-2.7-2mv4skbu4rbdi4jfiwfjbgca6iap4tta
-==> Installing libxml2-2.10.3-r57cguzu6ds7b6sx6pvd4xgrb3f6lk7i [27/98]
+==> Installing swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c [27/98]
+==> No binary for swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
+==> No patches needed for swig
+==> swig: Executing phase: 'autoreconf'
+==> swig: Executing phase: 'configure'
+==> swig: Executing phase: 'build'
+==> swig: Executing phase: 'install'
+==> swig: Successfully installed swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c
+  Stage: 1.10s.  Autoreconf: 0.00s.  Configure: 5.22s.  Build: 7.41s.  Install: 2.89s.  Post-install: 0.15s.  Total: 16.80s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/swig-4.1.1-hrc5tjgudlubrmcj2iroq3lwzh34yw7c
+==> Installing libxml2-2.10.3-r57cguzu6ds7b6sx6pvd4xgrb3f6lk7i [28/98]
 ==> No binary for libxml2-2.10.3-r57cguzu6ds7b6sx6pvd4xgrb3f6lk7i found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/5d/5d2cc3d78bec3dbe212a9d7fa629ada25a7da928af432c93060ff5c17ee28a9c.tar.xz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
@@ -413,20 +429,43 @@ Switched to a new branch 'working'
 ==> libxml2: Executing phase: 'build'
 ==> libxml2: Executing phase: 'install'
 ==> libxml2: Successfully installed libxml2-2.10.3-r57cguzu6ds7b6sx6pvd4xgrb3f6lk7i
-  Stage: 1.85s.  Autoreconf: 0.00s.  Configure: 3.62s.  Build: 7.09s.  Install: 0.21s.  Post-install: 0.07s.  Total: 12.88s
+  Stage: 1.75s.  Autoreconf: 0.00s.  Configure: 3.64s.  Build: 7.23s.  Install: 0.22s.  Post-install: 0.07s.  Total: 12.95s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libxml2-2.10.3-r57cguzu6ds7b6sx6pvd4xgrb3f6lk7i
-==> Installing libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru [28/98]
-==> No binary for libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/9b/9baa186059ebbf25c06308e9f991fda31f7183c0f24931826d83aa6abd8a0261.tar.xz
-==> No patches needed for libbsd
-==> libbsd: Executing phase: 'autoreconf'
-==> libbsd: Executing phase: 'configure'
-==> libbsd: Executing phase: 'build'
-==> libbsd: Executing phase: 'install'
-==> libbsd: Successfully installed libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru
-  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 4.01s.  Build: 1.54s.  Install: 0.22s.  Post-install: 0.07s.  Total: 6.45s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libbsd-0.11.7-kd5ysuvivbdwnoqvw7jzap7ehiyrlyru
-==> Installing m4-1.4.19-issmteb345hhl7jficjb46e2wifa4v7f [29/98]
+==> Installing libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3 [29/98]
+==> No binary for libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/22/2283f741d2aab935c8c52c04b57bf952d02c2c02e651172f8ac811f77b1fc77a.tar.gz
+==> No patches needed for libedit
+==> libedit: Executing phase: 'autoreconf'
+==> libedit: Executing phase: 'configure'
+==> libedit: Executing phase: 'build'
+==> libedit: Executing phase: 'install'
+==> libedit: Successfully installed libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3
+  Stage: 0.31s.  Autoreconf: 0.00s.  Configure: 4.39s.  Build: 2.24s.  Install: 0.14s.  Post-install: 0.04s.  Total: 7.16s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3
+==> Installing readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw [30/98]
+==> No binary for readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
+==> Fetching https://mirror.spack.io/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
+==> Applied patch https://ftpmirror.gnu.org/readline/readline-8.2-patches/readline82-001
+==> readline: Executing phase: 'autoreconf'
+==> readline: Executing phase: 'configure'
+==> readline: Executing phase: 'build'
+==> readline: Executing phase: 'install'
+==> readline: Successfully installed readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw
+  Stage: 0.93s.  Autoreconf: 0.00s.  Configure: 4.05s.  Build: 2.08s.  Install: 0.07s.  Post-install: 0.05s.  Total: 7.21s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw
+==> Installing expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5 [31/98]
+==> No binary for expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/6f/6f0e6e01f7b30025fa05c85fdad1e5d0ec7fd35d9f61b22f34998de11969ff67.tar.bz2
+==> No patches needed for expat
+==> expat: Executing phase: 'autoreconf'
+==> expat: Executing phase: 'configure'
+==> expat: Executing phase: 'build'
+==> expat: Executing phase: 'install'
+==> expat: Successfully installed expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5
+  Stage: 0.68s.  Autoreconf: 0.00s.  Configure: 3.60s.  Build: 4.09s.  Install: 0.18s.  Post-install: 0.04s.  Total: 8.63s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5
+==> Installing m4-1.4.19-issmteb345hhl7jficjb46e2wifa4v7f [32/98]
 ==> No binary for m4-1.4.19-issmteb345hhl7jficjb46e2wifa4v7f found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
@@ -437,84 +476,17 @@ Switched to a new branch 'working'
 ==> m4: Executing phase: 'build'
 ==> m4: Executing phase: 'install'
 ==> m4: Successfully installed m4-1.4.19-issmteb345hhl7jficjb46e2wifa4v7f
-  Stage: 0.71s.  Autoreconf: 0.00s.  Configure: 24.57s.  Build: 3.79s.  Install: 0.50s.  Post-install: 0.05s.  Total: 29.66s
+  Stage: 0.61s.  Autoreconf: 0.00s.  Configure: 24.71s.  Build: 3.78s.  Install: 0.50s.  Post-install: 0.05s.  Total: 29.70s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/m4-1.4.19-issmteb345hhl7jficjb46e2wifa4v7f
-==> Installing bzip2-1.0.8-zjctsiftp4xmbzz2yd7hc2hbwk4452y3 [30/98]
+==> Installing bzip2-1.0.8-zjctsiftp4xmbzz2yd7hc2hbwk4452y3 [33/98]
 ==> No binary for bzip2-1.0.8-zjctsiftp4xmbzz2yd7hc2hbwk4452y3 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
 ==> Ran patch() for bzip2
 ==> bzip2: Executing phase: 'install'
 ==> bzip2: Successfully installed bzip2-1.0.8-zjctsiftp4xmbzz2yd7hc2hbwk4452y3
-  Stage: 0.53s.  Install: 1.76s.  Post-install: 0.04s.  Total: 2.34s
+  Stage: 0.41s.  Install: 1.78s.  Post-install: 0.04s.  Total: 2.24s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/bzip2-1.0.8-zjctsiftp4xmbzz2yd7hc2hbwk4452y3
-==> Installing readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw [31/98]
-==> No binary for readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
-==> Fetching https://mirror.spack.io/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
-==> Applied patch https://ftpmirror.gnu.org/readline/readline-8.2-patches/readline82-001
-==> readline: Executing phase: 'autoreconf'
-==> readline: Executing phase: 'configure'
-==> readline: Executing phase: 'build'
-==> readline: Executing phase: 'install'
-==> readline: Successfully installed readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw
-  Stage: 0.53s.  Autoreconf: 0.00s.  Configure: 4.01s.  Build: 2.05s.  Install: 0.07s.  Post-install: 0.05s.  Total: 6.74s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/readline-8.2-aiy5tbpnx6englcetlclz5i3zi4q7jgw
-==> Installing libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3 [32/98]
-==> No binary for libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/22/2283f741d2aab935c8c52c04b57bf952d02c2c02e651172f8ac811f77b1fc77a.tar.gz
-==> No patches needed for libedit
-==> libedit: Executing phase: 'autoreconf'
-==> libedit: Executing phase: 'configure'
-==> libedit: Executing phase: 'build'
-==> libedit: Executing phase: 'install'
-==> libedit: Successfully installed libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3
-  Stage: 0.27s.  Autoreconf: 0.00s.  Configure: 4.34s.  Build: 2.24s.  Install: 0.14s.  Post-install: 0.04s.  Total: 7.07s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libedit-3.1-20210216-hsvhubozw7jncia4wn6lehjcm3yxa6k3
-==> Installing expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5 [33/98]
-==> No binary for expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/6f/6f0e6e01f7b30025fa05c85fdad1e5d0ec7fd35d9f61b22f34998de11969ff67.tar.bz2
-==> No patches needed for expat
-==> expat: Executing phase: 'autoreconf'
-==> expat: Executing phase: 'configure'
-==> expat: Executing phase: 'build'
-==> expat: Executing phase: 'install'
-==> expat: Successfully installed expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5
-  Stage: 0.38s.  Autoreconf: 0.00s.  Configure: 3.59s.  Build: 4.08s.  Install: 0.18s.  Post-install: 0.04s.  Total: 8.31s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/expat-2.5.0-dc4f5atzc26rtbdg7gbiybosbgu2a3z5
-==> Installing libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq [34/98]
-==> No binary for libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
-==> Ran patch() for libtool
-==> libtool: Executing phase: 'autoreconf'
-==> libtool: Executing phase: 'configure'
-==> libtool: Executing phase: 'build'
-==> libtool: Executing phase: 'install'
-==> libtool: Successfully installed libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq
-  Stage: 0.61s.  Autoreconf: 0.00s.  Configure: 4.71s.  Build: 1.04s.  Install: 0.32s.  Post-install: 0.05s.  Total: 6.77s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq
-==> Installing tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3 [35/98]
-==> No binary for tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
-==> No patches needed for tar
-==> tar: Executing phase: 'autoreconf'
-==> tar: Executing phase: 'configure'
-==> tar: Executing phase: 'build'
-==> tar: Executing phase: 'install'
-==> tar: Successfully installed tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3
-  Stage: 0.67s.  Autoreconf: 0.00s.  Configure: 22.81s.  Build: 4.64s.  Install: 0.46s.  Post-install: 0.06s.  Total: 28.69s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3
-==> Installing sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua [36/98]
-==> No binary for sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/6d/6d422b6f62c4de2ca80d61860e3a3fb693554d2f75bb1aaca743ccc4d6f609f0.tar.gz
-==> No patches needed for sqlite
-==> sqlite: Executing phase: 'autoreconf'
-==> sqlite: Executing phase: 'configure'
-==> sqlite: Executing phase: 'build'
-==> sqlite: Executing phase: 'install'
-==> sqlite: Successfully installed sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua
-  Stage: 0.69s.  Autoreconf: 0.00s.  Configure: 2.66s.  Build: 1m 5.86s.  Install: 0.13s.  Post-install: 0.07s.  Total: 1m 9.45s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua
-==> Installing gdbm-1.23-26yykawq2gbjaslq2tsmn7ub4dbhoshl [37/98]
+==> Installing gdbm-1.23-26yykawq2gbjaslq2tsmn7ub4dbhoshl [34/98]
 ==> No binary for gdbm-1.23-26yykawq2gbjaslq2tsmn7ub4dbhoshl found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
 ==> No patches needed for gdbm
@@ -523,31 +495,42 @@ Switched to a new branch 'working'
 ==> gdbm: Executing phase: 'build'
 ==> gdbm: Executing phase: 'install'
 ==> gdbm: Successfully installed gdbm-1.23-26yykawq2gbjaslq2tsmn7ub4dbhoshl
-  Stage: 0.35s.  Autoreconf: 0.00s.  Configure: 3.40s.  Build: 2.23s.  Install: 0.41s.  Post-install: 0.05s.  Total: 6.46s
+  Stage: 0.32s.  Autoreconf: 0.00s.  Configure: 3.41s.  Build: 2.24s.  Install: 0.41s.  Post-install: 0.05s.  Total: 6.48s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gdbm-1.23-26yykawq2gbjaslq2tsmn7ub4dbhoshl
-==> Installing libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l [38/98]
-==> No binary for libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
-==> No patches needed for libpciaccess
-==> libpciaccess: Executing phase: 'autoreconf'
-==> libpciaccess: Executing phase: 'configure'
-==> libpciaccess: Executing phase: 'build'
-==> libpciaccess: Executing phase: 'install'
-==> libpciaccess: Successfully installed libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l
-  Stage: 0.29s.  Autoreconf: 0.00s.  Configure: 3.18s.  Build: 0.79s.  Install: 0.12s.  Post-install: 0.04s.  Total: 4.47s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l
-==> Installing gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g [39/98]
-==> No binary for gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g found: installing from source
-==> Fetching https://ftpmirror.gnu.org/gettext/gettext-0.22.4.tar.xz
-==> No patches needed for gettext
-==> gettext: Executing phase: 'autoreconf'
-==> gettext: Executing phase: 'configure'
-==> gettext: Executing phase: 'build'
-==> gettext: Executing phase: 'install'
-==> gettext: Successfully installed gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g
-  Stage: 4.85s.  Autoreconf: 0.00s.  Configure: 1m 16.18s.  Build: 1m 29.85s.  Install: 10.68s.  Post-install: 0.37s.  Total: 3m 1.99s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g
-==> Installing perl-5.38.0-p53ebpcn5fazc3l2tamkvrjhy5jwep2q [40/98]
+==> Installing sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua [35/98]
+==> No binary for sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/6d/6d422b6f62c4de2ca80d61860e3a3fb693554d2f75bb1aaca743ccc4d6f609f0.tar.gz
+==> No patches needed for sqlite
+==> sqlite: Executing phase: 'autoreconf'
+==> sqlite: Executing phase: 'configure'
+==> sqlite: Executing phase: 'build'
+==> sqlite: Executing phase: 'install'
+==> sqlite: Successfully installed sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua
+  Stage: 1.01s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 1m 5.71s.  Install: 0.12s.  Post-install: 0.07s.  Total: 1m 9.63s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/sqlite-3.43.2-oipdbfy4ssd66y2ulvc7b6lhc2snmiua
+==> Installing libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq [36/98]
+==> No binary for libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
+==> Ran patch() for libtool
+==> libtool: Executing phase: 'autoreconf'
+==> libtool: Executing phase: 'configure'
+==> libtool: Executing phase: 'build'
+==> libtool: Executing phase: 'install'
+==> libtool: Successfully installed libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq
+  Stage: 0.55s.  Autoreconf: 0.00s.  Configure: 4.87s.  Build: 1.03s.  Install: 0.32s.  Post-install: 0.05s.  Total: 6.86s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libtool-2.4.7-bbi2r4os5dum6qd6ntydzpwk5mzlt6yq
+==> Installing tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3 [37/98]
+==> No binary for tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
+==> No patches needed for tar
+==> tar: Executing phase: 'autoreconf'
+==> tar: Executing phase: 'configure'
+==> tar: Executing phase: 'build'
+==> tar: Executing phase: 'install'
+==> tar: Successfully installed tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3
+  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 22.91s.  Build: 4.66s.  Install: 0.46s.  Post-install: 0.06s.  Total: 28.63s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/tar-1.34-bviessrru4k3sobv7pk2jwbik7nsfue3
+==> Installing perl-5.38.0-p53ebpcn5fazc3l2tamkvrjhy5jwep2q [38/98]
 ==> No binary for perl-5.38.0-p53ebpcn5fazc3l2tamkvrjhy5jwep2q found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/21/213ef58089d2f2c972ea353517dc60ec3656f050dcc027666e118b508423e517.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
@@ -560,20 +543,31 @@ Switched to a new branch 'working'
 ==> perl: Executing phase: 'build'
 ==> perl: Executing phase: 'install'
 ==> perl: Successfully installed perl-5.38.0-p53ebpcn5fazc3l2tamkvrjhy5jwep2q
-  Stage: 1.64s.  Configure: 37.25s.  Build: 41.95s.  Install: 18.32s.  Post-install: 0.46s.  Total: 1m 39.68s
+  Stage: 1.67s.  Configure: 38.20s.  Build: 41.50s.  Install: 18.13s.  Post-install: 0.47s.  Total: 1m 40.01s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/perl-5.38.0-p53ebpcn5fazc3l2tamkvrjhy5jwep2q
-==> Installing hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid [41/98]
-==> No binary for hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/a4/a440e2299f7451dc10a57ddbfa3f116c2a6c4be1bb97c663edd3b9c7b3b3b4cf.tar.gz
-==> No patches needed for hwloc
-==> hwloc: Executing phase: 'autoreconf'
-==> hwloc: Executing phase: 'configure'
-==> hwloc: Executing phase: 'build'
-==> hwloc: Executing phase: 'install'
-==> hwloc: Successfully installed hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid
-  Stage: 0.89s.  Autoreconf: 0.00s.  Configure: 9.21s.  Build: 6.73s.  Install: 0.57s.  Post-install: 0.13s.  Total: 17.59s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid
-==> Installing libxcrypt-4.4.35-3aez4lqp6t5r5jxtamh5a4ch4s3rdodg [42/98]
+==> Installing libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l [39/98]
+==> No binary for libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
+==> No patches needed for libpciaccess
+==> libpciaccess: Executing phase: 'autoreconf'
+==> libpciaccess: Executing phase: 'configure'
+==> libpciaccess: Executing phase: 'build'
+==> libpciaccess: Executing phase: 'install'
+==> libpciaccess: Successfully installed libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l
+  Stage: 0.32s.  Autoreconf: 0.00s.  Configure: 3.21s.  Build: 0.80s.  Install: 0.12s.  Post-install: 0.04s.  Total: 4.53s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libpciaccess-0.17-mpclmkt5nz7cnzijjuclodzdqymxgx7l
+==> Installing gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g [40/98]
+==> No binary for gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g found: installing from source
+==> Fetching https://ftpmirror.gnu.org/gettext/gettext-0.22.4.tar.xz
+==> No patches needed for gettext
+==> gettext: Executing phase: 'autoreconf'
+==> gettext: Executing phase: 'configure'
+==> gettext: Executing phase: 'build'
+==> gettext: Executing phase: 'install'
+==> gettext: Successfully installed gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g
+  Stage: 17.67s.  Autoreconf: 0.00s.  Configure: 1m 16.39s.  Build: 1m 29.96s.  Install: 10.75s.  Post-install: 0.38s.  Total: 3m 15.21s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gettext-0.22.4-cz3wvp3zxmyhvv3wxoifemiiy2wnvv7g
+==> Installing libxcrypt-4.4.35-3aez4lqp6t5r5jxtamh5a4ch4s3rdodg [41/98]
 ==> No binary for libxcrypt-4.4.35-3aez4lqp6t5r5jxtamh5a4ch4s3rdodg found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
@@ -582,28 +576,17 @@ Switched to a new branch 'working'
 ==> libxcrypt: Executing phase: 'build'
 ==> libxcrypt: Executing phase: 'install'
 ==> libxcrypt: Successfully installed libxcrypt-4.4.35-3aez4lqp6t5r5jxtamh5a4ch4s3rdodg
-  Stage: 0.33s.  Autoreconf: 0.00s.  Configure: 3.75s.  Build: 2.33s.  Install: 0.13s.  Post-install: 0.04s.  Total: 6.65s
+  Stage: 0.41s.  Autoreconf: 0.00s.  Configure: 3.78s.  Build: 2.29s.  Install: 0.13s.  Post-install: 0.05s.  Total: 6.71s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libxcrypt-4.4.35-3aez4lqp6t5r5jxtamh5a4ch4s3rdodg
-==> Installing texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo [43/98]
-==> No binary for texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3c/3cc5706fb086b895e1dc2b407aade9f95a3a233ff856273e2b659b089f117683.tar.gz
-==> No patches needed for texinfo
-==> texinfo: Executing phase: 'autoreconf'
-==> texinfo: Executing phase: 'configure'
-==> texinfo: Executing phase: 'build'
-==> texinfo: Executing phase: 'install'
-==> texinfo: Successfully installed texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo
-  Stage: 1.30s.  Autoreconf: 0.00s.  Configure: 15.40s.  Build: 3.59s.  Install: 0.67s.  Post-install: 0.18s.  Total: 21.21s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo
-==> Installing openssl-3.1.3-5vqn5um2as5dzz3mbutal63q4nz5owpb [44/98]
+==> Installing openssl-3.1.3-5vqn5um2as5dzz3mbutal63q4nz5owpb [42/98]
 ==> No binary for openssl-3.1.3-5vqn5um2as5dzz3mbutal63q4nz5owpb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f0/f0316a2ebd89e7f2352976445458689f80302093788c466692fb2a188b2eacf6.tar.gz
 ==> Ran patch() for openssl
 ==> openssl: Executing phase: 'install'
 ==> openssl: Successfully installed openssl-3.1.3-5vqn5um2as5dzz3mbutal63q4nz5owpb
-  Stage: 1.37s.  Install: 1m 1.20s.  Post-install: 0.09s.  Total: 1m 2.70s
+  Stage: 1.03s.  Install: 1m 1.31s.  Post-install: 0.09s.  Total: 1m 2.47s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openssl-3.1.3-5vqn5um2as5dzz3mbutal63q4nz5owpb
-==> Installing autoconf-2.72-tfif4jtyz6o4ajoyq55bte7t7autosks [45/98]
+==> Installing autoconf-2.72-tfif4jtyz6o4ajoyq55bte7t7autosks [43/98]
 ==> No binary for autoconf-2.72-tfif4jtyz6o4ajoyq55bte7t7autosks found: installing from source
 ==> Fetching https://ftpmirror.gnu.org/autoconf/autoconf-2.72.tar.gz
 ==> Ran patch() for autoconf
@@ -612,9 +595,20 @@ Switched to a new branch 'working'
 ==> autoconf: Executing phase: 'build'
 ==> autoconf: Executing phase: 'install'
 ==> autoconf: Successfully installed autoconf-2.72-tfif4jtyz6o4ajoyq55bte7t7autosks
-  Stage: 3.23s.  Autoreconf: 0.00s.  Configure: 1.22s.  Build: 0.17s.  Install: 0.09s.  Post-install: 0.06s.  Total: 4.82s
+  Stage: 2.58s.  Autoreconf: 0.00s.  Configure: 1.20s.  Build: 0.18s.  Install: 0.09s.  Post-install: 0.06s.  Total: 4.17s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/autoconf-2.72-tfif4jtyz6o4ajoyq55bte7t7autosks
-==> Installing bison-3.8.2-7x4v2rimzrgh7uglprve2ty3dy34r5v5 [46/98]
+==> Installing hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid [44/98]
+==> No binary for hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/a4/a440e2299f7451dc10a57ddbfa3f116c2a6c4be1bb97c663edd3b9c7b3b3b4cf.tar.gz
+==> No patches needed for hwloc
+==> hwloc: Executing phase: 'autoreconf'
+==> hwloc: Executing phase: 'configure'
+==> hwloc: Executing phase: 'build'
+==> hwloc: Executing phase: 'install'
+==> hwloc: Successfully installed hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid
+  Stage: 0.81s.  Autoreconf: 0.00s.  Configure: 9.22s.  Build: 6.91s.  Install: 0.56s.  Post-install: 0.13s.  Total: 17.68s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hwloc-2.9.1-ucpcgwgq5ugmjvbjseni7iqazxxtfqid
+==> Installing bison-3.8.2-7x4v2rimzrgh7uglprve2ty3dy34r5v5 [45/98]
 ==> No binary for bison-3.8.2-7x4v2rimzrgh7uglprve2ty3dy34r5v5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
 ==> No patches needed for bison
@@ -623,8 +617,19 @@ Switched to a new branch 'working'
 ==> bison: Executing phase: 'build'
 ==> bison: Executing phase: 'install'
 ==> bison: Successfully installed bison-3.8.2-7x4v2rimzrgh7uglprve2ty3dy34r5v5
-  Stage: 0.90s.  Autoreconf: 0.00s.  Configure: 21.02s.  Build: 3.12s.  Install: 0.83s.  Post-install: 0.10s.  Total: 26.04s
+  Stage: 0.74s.  Autoreconf: 0.00s.  Configure: 21.21s.  Build: 3.12s.  Install: 0.83s.  Post-install: 0.10s.  Total: 26.08s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/bison-3.8.2-7x4v2rimzrgh7uglprve2ty3dy34r5v5
+==> Installing texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo [46/98]
+==> No binary for texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3c/3cc5706fb086b895e1dc2b407aade9f95a3a233ff856273e2b659b089f117683.tar.gz
+==> No patches needed for texinfo
+==> texinfo: Executing phase: 'autoreconf'
+==> texinfo: Executing phase: 'configure'
+==> texinfo: Executing phase: 'build'
+==> texinfo: Executing phase: 'install'
+==> texinfo: Successfully installed texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo
+  Stage: 1.29s.  Autoreconf: 0.00s.  Configure: 15.47s.  Build: 3.65s.  Install: 0.68s.  Post-install: 0.13s.  Total: 21.28s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/texinfo-7.0.3-sxmuqlskvgdcq46a3sgp2yk4j6yuhczo
 ==> Installing curl-8.4.0-ctocybdtyudjdq2wz6ziqabab5u6iv2p [47/98]
 ==> No binary for curl-8.4.0-ctocybdtyudjdq2wz6ziqabab5u6iv2p found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/e5/e5250581a9c032b1b6ed3cf2f9c114c811fc41881069e9892d115cc73f9e88c6.tar.bz2
@@ -634,7 +639,7 @@ Switched to a new branch 'working'
 ==> curl: Executing phase: 'build'
 ==> curl: Executing phase: 'install'
 ==> curl: Successfully installed curl-8.4.0-ctocybdtyudjdq2wz6ziqabab5u6iv2p
-  Stage: 0.88s.  Autoreconf: 0.00s.  Configure: 14.82s.  Build: 9.06s.  Install: 0.49s.  Post-install: 0.11s.  Total: 25.42s
+  Stage: 1.15s.  Autoreconf: 0.00s.  Configure: 14.87s.  Build: 9.18s.  Install: 0.49s.  Post-install: 0.11s.  Total: 25.86s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/curl-8.4.0-ctocybdtyudjdq2wz6ziqabab5u6iv2p
 ==> Installing python-3.11.6-uxejg4bfqhglfm27wtvyvdr4z4i6srfk [48/98]
 ==> No binary for python-3.11.6-uxejg4bfqhglfm27wtvyvdr4z4i6srfk found: installing from source
@@ -648,7 +653,7 @@ Switched to a new branch 'working'
 ==> python: Executing phase: 'build'
 ==> python: Executing phase: 'install'
 ==> python: Successfully installed python-3.11.6-uxejg4bfqhglfm27wtvyvdr4z4i6srfk
-  Stage: 1.81s.  Configure: 24.75s.  Build: 31.83s.  Install: 9.66s.  Post-install: 1.34s.  Total: 1m 9.53s
+  Stage: 2.07s.  Configure: 24.83s.  Build: 31.60s.  Install: 9.70s.  Post-install: 1.32s.  Total: 1m 9.66s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/python-3.11.6-uxejg4bfqhglfm27wtvyvdr4z4i6srfk
 ==> Installing automake-1.16.5-hjuwrysusvg2mmf3vlg2wie73z7o7wux [49/98]
 ==> No binary for automake-1.16.5-hjuwrysusvg2mmf3vlg2wie73z7o7wux found: installing from source
@@ -659,7 +664,7 @@ Switched to a new branch 'working'
 ==> automake: Executing phase: 'build'
 ==> automake: Executing phase: 'install'
 ==> automake: Successfully installed automake-1.16.5-hjuwrysusvg2mmf3vlg2wie73z7o7wux
-  Stage: 0.73s.  Autoreconf: 0.00s.  Configure: 1.47s.  Build: 0.27s.  Install: 0.12s.  Post-install: 0.11s.  Total: 2.76s
+  Stage: 0.54s.  Autoreconf: 0.00s.  Configure: 1.47s.  Build: 0.28s.  Install: 0.12s.  Post-install: 0.11s.  Total: 2.58s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/automake-1.16.5-hjuwrysusvg2mmf3vlg2wie73z7o7wux
 ==> Installing krb5-1.20.1-tjtl5nxyusamnmrjrf7bwqrt2xwlzfxm [50/98]
 ==> No binary for krb5-1.20.1-tjtl5nxyusamnmrjrf7bwqrt2xwlzfxm found: installing from source
@@ -670,7 +675,7 @@ Switched to a new branch 'working'
 ==> krb5: Executing phase: 'build'
 ==> krb5: Executing phase: 'install'
 ==> krb5: Successfully installed krb5-1.20.1-tjtl5nxyusamnmrjrf7bwqrt2xwlzfxm
-  Stage: 0.93s.  Autoreconf: 0.00s.  Configure: 11.00s.  Build: 14.16s.  Install: 0.87s.  Post-install: 0.08s.  Total: 27.18s
+  Stage: 0.74s.  Autoreconf: 0.00s.  Configure: 11.09s.  Build: 14.37s.  Install: 0.86s.  Post-install: 0.08s.  Total: 27.26s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/krb5-1.20.1-tjtl5nxyusamnmrjrf7bwqrt2xwlzfxm
 ==> Installing cmake-3.27.9-hlso7rvucd4pfygrg2ps2xqjahqufqbt [51/98]
 ==> No binary for cmake-3.27.9-hlso7rvucd4pfygrg2ps2xqjahqufqbt found: installing from source
@@ -680,17 +685,25 @@ Switched to a new branch 'working'
 ==> cmake: Executing phase: 'build'
 ==> cmake: Executing phase: 'install'
 ==> cmake: Successfully installed cmake-3.27.9-hlso7rvucd4pfygrg2ps2xqjahqufqbt
-  Stage: 2.74s.  Bootstrap: 1m 10.17s.  Build: 2m 50.71s.  Install: 1.92s.  Post-install: 0.59s.  Total: 4m 6.18s
+  Stage: 2.87s.  Bootstrap: 1m 10.57s.  Build: 2m 52.18s.  Install: 1.91s.  Post-install: 0.59s.  Total: 4m 8.18s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cmake-3.27.9-hlso7rvucd4pfygrg2ps2xqjahqufqbt
-==> Installing esp-121Lin-j3ctyis36gweojw7ols7m65c5ppk5ymw [52/98]
+==> Installing py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil [52/98]
+==> No binary for py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18
+==> No patches needed for py-pip
+==> py-pip: Executing phase: 'install'
+==> py-pip: Successfully installed py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil
+  Stage: 0.52s.  Install: 2.43s.  Post-install: 0.26s.  Total: 3.27s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil
+==> Installing esp-121Lin-j3ctyis36gweojw7ols7m65c5ppk5ymw [53/98]
 ==> No binary for esp-121Lin-j3ctyis36gweojw7ols7m65c5ppk5ymw found: installing from source
 ==> Fetching https://acdl.mit.edu/ESP/archive/ESP121Lin.tgz
 ==> No patches needed for esp
 ==> esp: Executing phase: 'install'
 ==> esp: Successfully installed esp-121Lin-j3ctyis36gweojw7ols7m65c5ppk5ymw
-  Stage: 19.57s.  Install: 0.51s.  Post-install: 0.98s.  Total: 21.13s
+  Stage: 22.18s.  Install: 0.52s.  Post-install: 0.97s.  Total: 23.74s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/esp-121Lin-j3ctyis36gweojw7ols7m65c5ppk5ymw
-==> Installing amdblis-4.1-3h6juq7nrwf2uuhjxwcoe6r72n2zhcho [53/98]
+==> Installing amdblis-4.1-3h6juq7nrwf2uuhjxwcoe6r72n2zhcho [54/98]
 ==> No binary for amdblis-4.1-3h6juq7nrwf2uuhjxwcoe6r72n2zhcho found: installing from source
 ==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a0/a05c6c7d359232580d1d599696053ad0beeedf50f3b88d5d22ee7d34375ab577.tar.gz
@@ -699,26 +712,29 @@ Switched to a new branch 'working'
 ==> amdblis: Executing phase: 'build'
 ==> amdblis: Executing phase: 'install'
 ==> amdblis: Successfully installed amdblis-4.1-3h6juq7nrwf2uuhjxwcoe6r72n2zhcho
-  Stage: 1.20s.  Edit: 2.01s.  Build: 34.84s.  Install: 0.11s.  Post-install: 0.12s.  Total: 38.34s
+  Stage: 1.29s.  Edit: 2.02s.  Build: 35.01s.  Install: 0.11s.  Post-install: 0.06s.  Total: 38.62s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/amdblis-4.1-3h6juq7nrwf2uuhjxwcoe6r72n2zhcho
-==> Installing ninja-1.11.1-pc4xtvlhoycichdizmzhz373b2zk7svb [54/98]
+==> Installing ninja-1.11.1-pc4xtvlhoycichdizmzhz373b2zk7svb [55/98]
 ==> No binary for ninja-1.11.1-pc4xtvlhoycichdizmzhz373b2zk7svb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/31/31747ae633213f1eda3842686f83c2aa1412e0f5691d1c14dbbcc67fe7400cea.tar.gz
 ==> No patches needed for ninja
 ==> ninja: Executing phase: 'configure'
 ==> ninja: Executing phase: 'install'
 ==> ninja: Successfully installed ninja-1.11.1-pc4xtvlhoycichdizmzhz373b2zk7svb
-  Stage: 0.49s.  Configure: 23.43s.  Install: 0.01s.  Post-install: 0.07s.  Total: 24.12s
+  Stage: 0.49s.  Configure: 23.43s.  Install: 0.01s.  Post-install: 0.11s.  Total: 24.13s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ninja-1.11.1-pc4xtvlhoycichdizmzhz373b2zk7svb
-==> Installing py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil [55/98]
-==> No binary for py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18
-==> No patches needed for py-pip
-==> py-pip: Executing phase: 'install'
-==> py-pip: Successfully installed py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil
-  Stage: 0.32s.  Install: 2.37s.  Post-install: 0.26s.  Total: 3.03s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-pip-23.1.2-fg33gubhxjdh4w7usisrusrabzqpltil
-==> Installing numactl-2.0.14-2qjicz6h5svh6dz4tz3nggqhteb3hvlu [56/98]
+==> Installing gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju [56/98]
+==> No binary for gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ea/eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c.tar.bz2
+==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/gmp/avoid-x18.diff
+==> gmp: Executing phase: 'autoreconf'
+==> gmp: Executing phase: 'configure'
+==> gmp: Executing phase: 'build'
+==> gmp: Executing phase: 'install'
+==> gmp: Successfully installed gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju
+  Stage: 1.02s.  Autoreconf: 4.94s.  Configure: 11.01s.  Build: 13.16s.  Install: 0.44s.  Post-install: 0.10s.  Total: 30.74s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju
+==> Installing numactl-2.0.14-2qjicz6h5svh6dz4tz3nggqhteb3hvlu [57/98]
 ==> No binary for numactl-2.0.14-2qjicz6h5svh6dz4tz3nggqhteb3hvlu found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/1e/1ee27abd07ff6ba140aaf9bc6379b37825e54496e01d6f7343330cf1a4487035.tar.gz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/numactl/numactl-2.0.14-symver.patch
@@ -729,9 +745,9 @@ Switched to a new branch 'working'
 ==> numactl: Executing phase: 'build'
 ==> numactl: Executing phase: 'install'
 ==> numactl: Successfully installed numactl-2.0.14-2qjicz6h5svh6dz4tz3nggqhteb3hvlu
-  Stage: 0.43s.  Autoreconf: 3.48s.  Configure: 1.88s.  Build: 1.31s.  Install: 0.19s.  Post-install: 0.10s.  Total: 7.46s
+  Stage: 0.39s.  Autoreconf: 3.49s.  Configure: 1.90s.  Build: 1.35s.  Install: 0.19s.  Post-install: 0.05s.  Total: 7.48s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/numactl-2.0.14-2qjicz6h5svh6dz4tz3nggqhteb3hvlu
-==> Installing libevent-2.1.12-s5lpl5mnqjbpn65dnx7v5fdierkzdxwv [57/98]
+==> Installing libevent-2.1.12-s5lpl5mnqjbpn65dnx7v5fdierkzdxwv [58/98]
 ==> No binary for libevent-2.1.12-s5lpl5mnqjbpn65dnx7v5fdierkzdxwv found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
 ==> Ran patch() for libevent
@@ -740,19 +756,8 @@ Switched to a new branch 'working'
 ==> libevent: Executing phase: 'build'
 ==> libevent: Executing phase: 'install'
 ==> libevent: Successfully installed libevent-2.1.12-s5lpl5mnqjbpn65dnx7v5fdierkzdxwv
-  Stage: 0.53s.  Autoreconf: 4.16s.  Configure: 6.93s.  Build: 5.82s.  Install: 0.27s.  Post-install: 0.06s.  Total: 17.89s
+  Stage: 0.46s.  Autoreconf: 4.15s.  Configure: 6.97s.  Build: 5.85s.  Install: 0.27s.  Post-install: 0.06s.  Total: 17.87s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libevent-2.1.12-s5lpl5mnqjbpn65dnx7v5fdierkzdxwv
-==> Installing gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju [58/98]
-==> No binary for gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ea/eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c.tar.bz2
-==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/gmp/avoid-x18.diff
-==> gmp: Executing phase: 'autoreconf'
-==> gmp: Executing phase: 'configure'
-==> gmp: Executing phase: 'build'
-==> gmp: Executing phase: 'install'
-==> gmp: Successfully installed gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju
-  Stage: 0.98s.  Autoreconf: 4.99s.  Configure: 11.03s.  Build: 12.91s.  Install: 0.44s.  Post-install: 0.05s.  Total: 30.56s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/gmp-6.2.1-yv3fu6b2ayrnm2cmio3ab46obxhiz4ju
 ==> Installing openssh-9.5p1-rix3wsd6vb3zpznnlygekly3n55ot3lq [59/98]
 ==> No binary for openssh-9.5p1-rix3wsd6vb3zpznnlygekly3n55ot3lq found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f0/f026e7b79ba7fb540f75182af96dc8a8f1db395f922bbc9f6ca603672686086b.tar.gz
@@ -762,50 +767,9 @@ Switched to a new branch 'working'
 ==> openssh: Executing phase: 'build'
 ==> openssh: Executing phase: 'install'
 ==> openssh: Successfully installed openssh-9.5p1-rix3wsd6vb3zpznnlygekly3n55ot3lq
-  Stage: 0.55s.  Autoreconf: 0.00s.  Configure: 21.66s.  Build: 6.42s.  Install: 0.23s.  Post-install: 0.06s.  Total: 29.02s
+  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 21.77s.  Build: 6.58s.  Install: 0.37s.  Post-install: 0.07s.  Total: 29.27s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openssh-9.5p1-rix3wsd6vb3zpznnlygekly3n55ot3lq
-==> Installing libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6 [60/98]
-==> No binary for libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
-==> No patches needed for libaec
-==> libaec: Executing phase: 'cmake'
-==> libaec: Executing phase: 'build'
-==> libaec: Executing phase: 'install'
-==> libaec: Successfully installed libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6
-  Stage: 0.64s.  Cmake: 0.34s.  Build: 0.64s.  Install: 0.06s.  Post-install: 0.09s.  Total: 1.83s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6
-==> Installing snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c [61/98]
-==> No binary for snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/49/49d831bffcc5f3d01482340fe5af59852ca2fe76c3e05df0e67203ebbe0f1d90.tar.gz
-==> No patches needed for snappy
-==> snappy: Executing phase: 'cmake'
-==> snappy: Executing phase: 'build'
-==> snappy: Executing phase: 'install'
-==> snappy: Successfully installed snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c
-  Stage: 0.49s.  Cmake: 1.94s.  Build: 1.28s.  Install: 0.04s.  Post-install: 0.09s.  Total: 3.91s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c
-==> Installing aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq [62/98]
-==> No binary for aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq found: installing from source
-==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
-==> Fetching https://mirror.spack.io/_source-cache/archive/a2/a2f271f5eef07da366dae421af3c89286ebb6239047a31a46451758d4a06bc85.tar.gz
-==> No patches needed for aocl-utils
-==> aocl-utils: Executing phase: 'cmake'
-==> aocl-utils: Executing phase: 'build'
-==> aocl-utils: Executing phase: 'install'
-==> aocl-utils: Successfully installed aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq
-  Stage: 0.47s.  Cmake: 0.26s.  Build: 0.86s.  Install: 0.04s.  Post-install: 0.04s.  Total: 1.78s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq
-==> Installing arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n [63/98]
-==> No binary for arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
-==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/plato/packages/arborx/v1.1-header_only.patch
-==> arborx: Executing phase: 'cmake'
-==> arborx: Executing phase: 'build'
-==> arborx: Executing phase: 'install'
-==> arborx: Successfully installed arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n
-  Stage: 0.52s.  Cmake: 0.15s.  Build: 0.03s.  Install: 0.04s.  Post-install: 0.05s.  Total: 0.84s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n
-==> Installing metis-5.1.0-ixnbb3hgbgleidiuyiwrfhsnhc22gbe5 [64/98]
+==> Installing metis-5.1.0-ixnbb3hgbgleidiuyiwrfhsnhc22gbe5 [60/98]
 ==> No binary for metis-5.1.0-ixnbb3hgbgleidiuyiwrfhsnhc22gbe5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
@@ -816,9 +780,9 @@ Switched to a new branch 'working'
 ==> metis: Executing phase: 'build'
 ==> metis: Executing phase: 'install'
 ==> metis: Successfully installed metis-5.1.0-ixnbb3hgbgleidiuyiwrfhsnhc22gbe5
-  Stage: 0.76s.  Cmake: 0.45s.  Build: 2.47s.  Install: 0.09s.  Post-install: 0.05s.  Total: 3.88s
+  Stage: 0.75s.  Cmake: 0.46s.  Build: 2.52s.  Install: 0.10s.  Post-install: 0.10s.  Total: 3.98s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/metis-5.1.0-ixnbb3hgbgleidiuyiwrfhsnhc22gbe5
-==> Installing googletest-1.12.1-jjubphinvo2jdrjkwtumawpo4h2ppcqv [65/98]
+==> Installing googletest-1.12.1-jjubphinvo2jdrjkwtumawpo4h2ppcqv [61/98]
 ==> No binary for googletest-1.12.1-jjubphinvo2jdrjkwtumawpo4h2ppcqv found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
 ==> No patches needed for googletest
@@ -826,9 +790,9 @@ Switched to a new branch 'working'
 ==> googletest: Executing phase: 'build'
 ==> googletest: Executing phase: 'install'
 ==> googletest: Successfully installed googletest-1.12.1-jjubphinvo2jdrjkwtumawpo4h2ppcqv
-  Stage: 0.54s.  Cmake: 0.59s.  Build: 9.44s.  Install: 0.07s.  Post-install: 0.05s.  Total: 10.75s
+  Stage: 0.55s.  Cmake: 0.59s.  Build: 9.39s.  Install: 0.07s.  Post-install: 0.10s.  Total: 10.76s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/googletest-1.12.1-jjubphinvo2jdrjkwtumawpo4h2ppcqv
-==> Installing netlib-lapack-3.11.0-4ghchisnyb2gbqnwtmgddc22xi7c4hzo [66/98]
+==> Installing netlib-lapack-3.11.0-4ghchisnyb2gbqnwtmgddc22xi7c4hzo [62/98]
 ==> No binary for netlib-lapack-3.11.0-4ghchisnyb2gbqnwtmgddc22xi7c4hzo found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/4b/4b9ba79bfd4921ca820e83979db76ab3363155709444a787979e81c22285ffa9.tar.gz
 ==> Ran patch() for netlib-lapack
@@ -836,9 +800,29 @@ Switched to a new branch 'working'
 ==> netlib-lapack: Executing phase: 'build'
 ==> netlib-lapack: Executing phase: 'install'
 ==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-4ghchisnyb2gbqnwtmgddc22xi7c4hzo
-  Stage: 1.04s.  Cmake: 2.56s.  Build: 1m 20.35s.  Install: 0.96s.  Post-install: 0.07s.  Total: 1m 25.03s
+  Stage: 1.12s.  Cmake: 2.58s.  Build: 1m 20.60s.  Install: 0.96s.  Post-install: 0.07s.  Total: 1m 25.44s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netlib-lapack-3.11.0-4ghchisnyb2gbqnwtmgddc22xi7c4hzo
-==> Installing eigen-3.4.0-v2dvjywvcgndvwgu4boqrvpap7xxhgvh [67/98]
+==> Installing arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n [63/98]
+==> No binary for arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
+==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/plato/packages/arborx/v1.1-header_only.patch
+==> arborx: Executing phase: 'cmake'
+==> arborx: Executing phase: 'build'
+==> arborx: Executing phase: 'install'
+==> arborx: Successfully installed arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n
+  Stage: 0.53s.  Cmake: 0.15s.  Build: 0.03s.  Install: 0.04s.  Post-install: 0.05s.  Total: 0.85s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/arborx-v1.1-rqzhj2undhycvwj7tyahtgeizvtkkm3n
+==> Installing snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c [64/98]
+==> No binary for snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/49/49d831bffcc5f3d01482340fe5af59852ca2fe76c3e05df0e67203ebbe0f1d90.tar.gz
+==> No patches needed for snappy
+==> snappy: Executing phase: 'cmake'
+==> snappy: Executing phase: 'build'
+==> snappy: Executing phase: 'install'
+==> snappy: Successfully installed snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c
+  Stage: 0.53s.  Cmake: 1.93s.  Build: 1.28s.  Install: 0.04s.  Post-install: 0.04s.  Total: 3.87s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/snappy-1.1.10-wo3d22pcfkouhobf6qzoupps4baubh7c
+==> Installing eigen-3.4.0-v2dvjywvcgndvwgu4boqrvpap7xxhgvh [65/98]
 ==> No binary for eigen-3.4.0-v2dvjywvcgndvwgu4boqrvpap7xxhgvh found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/85/8586084f71f9bde545ee7fa6d00288b264a2b7ac3607b974e54d13e7162c1c72.tar.gz
 ==> No patches needed for eigen
@@ -846,9 +830,46 @@ Switched to a new branch 'working'
 ==> eigen: Executing phase: 'build'
 ==> eigen: Executing phase: 'install'
 ==> eigen: Successfully installed eigen-3.4.0-v2dvjywvcgndvwgu4boqrvpap7xxhgvh
-  Stage: 1.07s.  Cmake: 4.62s.  Build: 0.25s.  Install: 0.53s.  Post-install: 0.13s.  Total: 6.67s
+  Stage: 0.73s.  Cmake: 4.68s.  Build: 0.25s.  Install: 0.55s.  Post-install: 0.13s.  Total: 6.39s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/eigen-3.4.0-v2dvjywvcgndvwgu4boqrvpap7xxhgvh
-==> Installing superlu-5.3.0-a3vtk77zlr2k4eco7ddxx6rrjub344h2 [68/98]
+==> Installing aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq [66/98]
+==> No binary for aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq found: installing from source
+==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
+==> Fetching https://mirror.spack.io/_source-cache/archive/a2/a2f271f5eef07da366dae421af3c89286ebb6239047a31a46451758d4a06bc85.tar.gz
+==> No patches needed for aocl-utils
+==> aocl-utils: Executing phase: 'cmake'
+==> aocl-utils: Executing phase: 'build'
+==> aocl-utils: Executing phase: 'install'
+==> aocl-utils: Successfully installed aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq
+  Stage: 0.51s.  Cmake: 0.26s.  Build: 0.99s.  Install: 0.04s.  Post-install: 0.04s.  Total: 1.90s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/aocl-utils-4.1-flg3bmdmqgpqfntkenhdufotqmuulrbq
+==> Installing libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6 [67/98]
+==> No binary for libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
+==> No patches needed for libaec
+==> libaec: Executing phase: 'cmake'
+==> libaec: Executing phase: 'build'
+==> libaec: Executing phase: 'install'
+==> libaec: Successfully installed libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6
+  Stage: 0.72s.  Cmake: 0.33s.  Build: 0.65s.  Install: 0.06s.  Post-install: 0.05s.  Total: 1.87s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/libaec-1.0.6-43tvi57krf6jmg4fticdamosaztlgox6
+==> Installing py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg [68/98]
+==> No binary for py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/11/11e52c67415a381d10d6b462ced9cfb97066179f0e871399e006c4ab101fc85f
+==> No patches needed for py-setuptools
+==> py-setuptools: Executing phase: 'install'
+==> py-setuptools: Successfully installed py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg
+  Stage: 0.57s.  Install: 0.79s.  Post-install: 0.12s.  Total: 1.55s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg
+==> Installing py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls [69/98]
+==> No binary for py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8
+==> No patches needed for py-wheel
+==> py-wheel: Executing phase: 'install'
+==> py-wheel: Successfully installed py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls
+  Stage: 0.42s.  Install: 0.44s.  Post-install: 0.06s.  Total: 0.99s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls
+==> Installing superlu-5.3.0-a3vtk77zlr2k4eco7ddxx6rrjub344h2 [70/98]
 ==> No binary for superlu-5.3.0-a3vtk77zlr2k4eco7ddxx6rrjub344h2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3e464afa77335de200aeb739074a11e96d9bef6d0b519950cfa6684c4be1f350.tar.gz
 ==> No patches needed for superlu
@@ -856,36 +877,9 @@ Switched to a new branch 'working'
 ==> superlu: Executing phase: 'build'
 ==> superlu: Executing phase: 'install'
 ==> superlu: Successfully installed superlu-5.3.0-a3vtk77zlr2k4eco7ddxx6rrjub344h2
-  Stage: 0.65s.  Cmake: 0.55s.  Build: 3.05s.  Install: 0.12s.  Post-install: 0.06s.  Total: 4.52s
+  Stage: 0.66s.  Cmake: 0.56s.  Build: 3.06s.  Install: 0.12s.  Post-install: 0.06s.  Total: 4.55s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/superlu-5.3.0-a3vtk77zlr2k4eco7ddxx6rrjub344h2
-==> Installing py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls [69/98]
-==> No binary for py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8
-==> No patches needed for py-wheel
-==> py-wheel: Executing phase: 'install'
-==> py-wheel: Successfully installed py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls
-  Stage: 0.40s.  Install: 0.43s.  Post-install: 0.06s.  Total: 0.96s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-wheel-0.41.2-jro5j5dqpnxheynpxtetjchyofwwp4ls
-==> Installing py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg [70/98]
-==> No binary for py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/11/11e52c67415a381d10d6b462ced9cfb97066179f0e871399e006c4ab101fc85f
-==> No patches needed for py-setuptools
-==> py-setuptools: Executing phase: 'install'
-==> py-setuptools: Successfully installed py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg
-  Stage: 0.50s.  Install: 0.79s.  Post-install: 0.12s.  Total: 1.48s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-setuptools-68.0.0-tfi2ygmnl3gg7trtn6i7zqiltfhmj2sg
-==> Installing pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm [71/98]
-==> No binary for pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/93/935b2f492e4bc409017f1425a83366aa72a7039605ea187c9fac7bb1371cd73c.tar.bz2
-==> No patches needed for pmix
-==> pmix: Executing phase: 'autoreconf'
-==> pmix: Executing phase: 'configure'
-==> pmix: Executing phase: 'build'
-==> pmix: Executing phase: 'install'
-==> pmix: Successfully installed pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm
-  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 16.40s.  Build: 46.38s.  Install: 2.09s.  Post-install: 0.09s.  Total: 1m 5.91s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm
-==> Installing mpfr-4.2.0-66x7vnygbcyq64nbm4yuprlaebohemds [72/98]
+==> Installing mpfr-4.2.0-66x7vnygbcyq64nbm4yuprlaebohemds [71/98]
 ==> No binary for mpfr-4.2.0-66x7vnygbcyq64nbm4yuprlaebohemds found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/69/691db39178e36fc460c046591e4b0f2a52c8f2b3ee6d750cc2eab25f1eaa999d.tar.bz2
 ==> No patches needed for mpfr
@@ -894,9 +888,30 @@ Switched to a new branch 'working'
 ==> mpfr: Executing phase: 'build'
 ==> mpfr: Executing phase: 'install'
 ==> mpfr: Successfully installed mpfr-4.2.0-66x7vnygbcyq64nbm4yuprlaebohemds
-  Stage: 0.79s.  Autoreconf: 7.10s.  Configure: 5.72s.  Build: 10.31s.  Install: 0.29s.  Post-install: 0.06s.  Total: 24.37s
+  Stage: 0.79s.  Autoreconf: 7.20s.  Configure: 5.76s.  Build: 10.42s.  Install: 0.29s.  Post-install: 0.06s.  Total: 24.61s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/mpfr-4.2.0-66x7vnygbcyq64nbm4yuprlaebohemds
-==> Installing c-blosc-1.21.5-kq6dgwvtq23iobtatgxh4nmksggzrpz6 [73/98]
+==> Installing pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm [72/98]
+==> No binary for pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/93/935b2f492e4bc409017f1425a83366aa72a7039605ea187c9fac7bb1371cd73c.tar.bz2
+==> No patches needed for pmix
+==> pmix: Executing phase: 'autoreconf'
+==> pmix: Executing phase: 'configure'
+==> pmix: Executing phase: 'build'
+==> pmix: Executing phase: 'install'
+==> pmix: Successfully installed pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm
+  Stage: 0.82s.  Autoreconf: 0.00s.  Configure: 16.46s.  Build: 46.20s.  Install: 2.08s.  Post-install: 0.09s.  Total: 1m 5.74s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/pmix-4.2.2-i7mcyxwu4mqejbbuxwpec3npxxos5ksm
+==> Installing Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie [73/98]
+==> No binary for Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie found: installing from source
+==> No patches needed for Tpmumps
+==> Tpmumps: Executing phase: 'autoreconf'
+==> Tpmumps: Executing phase: 'configure'
+==> Tpmumps: Executing phase: 'build'
+==> Tpmumps: Executing phase: 'install'
+==> Tpmumps: Successfully installed Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie
+  Stage: 1.40s.  Autoreconf: 0.97s.  Configure: 2.87s.  Build: 18.50s.  Install: 0.11s.  Post-install: 0.06s.  Total: 24.01s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie
+==> Installing c-blosc-1.21.5-kq6dgwvtq23iobtatgxh4nmksggzrpz6 [74/98]
 ==> No binary for c-blosc-1.21.5-kq6dgwvtq23iobtatgxh4nmksggzrpz6 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
 ==> No patches needed for c-blosc
@@ -904,9 +919,9 @@ Switched to a new branch 'working'
 ==> c-blosc: Executing phase: 'build'
 ==> c-blosc: Executing phase: 'install'
 ==> c-blosc: Successfully installed c-blosc-1.21.5-kq6dgwvtq23iobtatgxh4nmksggzrpz6
-  Stage: 0.69s.  Cmake: 0.25s.  Build: 1.33s.  Install: 0.05s.  Post-install: 0.04s.  Total: 2.43s
+  Stage: 0.66s.  Cmake: 0.25s.  Build: 1.41s.  Install: 0.05s.  Post-install: 0.05s.  Total: 2.48s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/c-blosc-1.21.5-kq6dgwvtq23iobtatgxh4nmksggzrpz6
-==> Installing amdlibflame-4.1-l62bwx2rb3pgvf4nsdliysupu55gvh3k [74/98]
+==> Installing amdlibflame-4.1-l62bwx2rb3pgvf4nsdliysupu55gvh3k [75/98]
 ==> No binary for amdlibflame-4.1-l62bwx2rb3pgvf4nsdliysupu55gvh3k found: installing from source
 ==> Warning: AOCL has been tested to work with the following compilers                    versions - gcc@12.2:13.1, aocc@3.2:4.1, and clang@15:16                    see the following aocl userguide for details:                     https://www.amd.com/content/dam/amd/en/documents/developer/version-4-1-documents/aocl/aocl-4-1-user-guide.pdf
 ==> Fetching https://mirror.spack.io/_source-cache/archive/8a/8aed69c60d11cc17e058cabcb8a931cee4f343064ade3e73d3392b7214624b61.tar.gz
@@ -916,34 +931,24 @@ Switched to a new branch 'working'
 ==> amdlibflame: Executing phase: 'build'
 ==> amdlibflame: Executing phase: 'install'
 ==> amdlibflame: Successfully installed amdlibflame-4.1-l62bwx2rb3pgvf4nsdliysupu55gvh3k
-  Stage: 2.79s.  Autoreconf: 0.00s.  Configure: 9.02s.  Build: 4m 39.26s.  Install: 0.87s.  Post-install: 0.13s.  Total: 4m 52.17s
+  Stage: 2.66s.  Autoreconf: 0.00s.  Configure: 9.06s.  Build: 4m 40.18s.  Install: 0.85s.  Post-install: 0.13s.  Total: 4m 53.00s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/amdlibflame-4.1-l62bwx2rb3pgvf4nsdliysupu55gvh3k
-==> Installing Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie [75/98]
-==> No binary for Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie found: installing from source
-==> No patches needed for Tpmumps
-==> Tpmumps: Executing phase: 'autoreconf'
-==> Tpmumps: Executing phase: 'configure'
-==> Tpmumps: Executing phase: 'build'
-==> Tpmumps: Executing phase: 'install'
-==> Tpmumps: Successfully installed Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie
-  Stage: 1.30s.  Autoreconf: 1.11s.  Configure: 2.84s.  Build: 17.82s.  Install: 0.11s.  Post-install: 0.06s.  Total: 23.34s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/Tpmumps-3.0.4-unlcbtwkirpnnykh6zu4klsptu7vusie
-==> Installing py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v [76/98]
-==> No binary for py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
-==> No patches needed for py-flit-core
-==> py-flit-core: Executing phase: 'install'
-==> py-flit-core: Successfully installed py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v
-  Stage: 0.46s.  Install: 0.61s.  Post-install: 0.07s.  Total: 1.22s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v
-==> Installing py-cython-3.0.4-5vy7qui3bqt23jfxdhqysfgpd5gpg6vr [77/98]
+==> Installing py-cython-3.0.4-5vy7qui3bqt23jfxdhqysfgpd5gpg6vr [76/98]
 ==> No binary for py-cython-3.0.4-5vy7qui3bqt23jfxdhqysfgpd5gpg6vr found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/2e/2e379b491ee985d31e5faaf050f79f4a8f59f482835906efe4477b33b4fbe9ff.tar.gz
 ==> No patches needed for py-cython
 ==> py-cython: Executing phase: 'install'
 ==> py-cython: Successfully installed py-cython-3.0.4-5vy7qui3bqt23jfxdhqysfgpd5gpg6vr
-  Stage: 0.70s.  Install: 2m 45.11s.  Post-install: 0.16s.  Total: 2m 46.04s
+  Stage: 0.85s.  Install: 2m 45.22s.  Post-install: 0.16s.  Total: 2m 46.31s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-cython-3.0.4-5vy7qui3bqt23jfxdhqysfgpd5gpg6vr
+==> Installing py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v [77/98]
+==> No binary for py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
+==> No patches needed for py-flit-core
+==> py-flit-core: Executing phase: 'install'
+==> py-flit-core: Successfully installed py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v
+  Stage: 0.41s.  Install: 0.62s.  Post-install: 0.07s.  Total: 1.18s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-flit-core-3.9.0-3uvb3nrpqo4fb7ijv2npr4odqowzbb3v
 ==> Installing openmpi-4.1.3-z5p7254khrd6t72m32wdhcstzcyw2lep [78/98]
 ==> No binary for openmpi-4.1.3-z5p7254khrd6t72m32wdhcstzcyw2lep found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3d/3d81d04c54efb55d3871a465ffb098d8d72c1f48ff1cbaf2580eb058567c0a3b.tar.bz2
@@ -953,17 +958,9 @@ Switched to a new branch 'working'
 ==> openmpi: Executing phase: 'build'
 ==> openmpi: Executing phase: 'install'
 ==> openmpi: Successfully installed openmpi-4.1.3-z5p7254khrd6t72m32wdhcstzcyw2lep
-  Stage: 2.50s.  Autoreconf: 0.00s.  Configure: 1m 32.36s.  Build: 3m 15.60s.  Install: 15.27s.  Post-install: 0.16s.  Total: 5m 6.10s
+  Stage: 2.59s.  Autoreconf: 0.00s.  Configure: 1m 32.73s.  Build: 3m 15.71s.  Install: 15.31s.  Post-install: 0.16s.  Total: 5m 6.70s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/openmpi-4.1.3-z5p7254khrd6t72m32wdhcstzcyw2lep
-==> Installing suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el [79/98]
-==> No binary for suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/59/59c6ca2959623f0c69226cf9afb9a018d12a37fab3a8869db5f6d7f83b6b147d.tar.gz
-==> No patches needed for suite-sparse
-==> suite-sparse: Executing phase: 'install'
-==> suite-sparse: Successfully installed suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el
-  Stage: 2.68s.  Install: 23.34s.  Post-install: 0.08s.  Total: 26.21s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el
-==> Installing ipopt-3.14.5-xmzfnuias5dvxbyi73nmj6oa5hvqmdbf [80/98]
+==> Installing ipopt-3.14.5-xmzfnuias5dvxbyi73nmj6oa5hvqmdbf [79/98]
 ==> No binary for ipopt-3.14.5-xmzfnuias5dvxbyi73nmj6oa5hvqmdbf found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
 ==> No patches needed for ipopt
@@ -972,26 +969,34 @@ Switched to a new branch 'working'
 ==> ipopt: Executing phase: 'build'
 ==> ipopt: Executing phase: 'install'
 ==> ipopt: Successfully installed ipopt-3.14.5-xmzfnuias5dvxbyi73nmj6oa5hvqmdbf
-  Stage: 0.56s.  Autoreconf: 0.00s.  Configure: 5.79s.  Build: 1m 49.01s.  Install: 0.54s.  Post-install: 0.07s.  Total: 1m 56.08s
+  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 5.84s.  Build: 1m 49.14s.  Install: 0.55s.  Post-install: 0.07s.  Total: 1m 56.29s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/ipopt-3.14.5-xmzfnuias5dvxbyi73nmj6oa5hvqmdbf
+==> Installing suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el [80/98]
+==> No binary for suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/59/59c6ca2959623f0c69226cf9afb9a018d12a37fab3a8869db5f6d7f83b6b147d.tar.gz
+==> No patches needed for suite-sparse
+==> suite-sparse: Executing phase: 'install'
+==> suite-sparse: Successfully installed suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el
+  Stage: 2.88s.  Install: 23.32s.  Post-install: 0.08s.  Total: 26.39s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/suite-sparse-5.13.0-mmkxi46pz5pkt4bkntlg5ex2sgqxq3el
 ==> Installing py-packaging-23.1-zkbwga6q32jzhw333k5sz36n2o7l5mpc [81/98]
 ==> No binary for py-packaging-23.1-zkbwga6q32jzhw333k5sz36n2o7l5mpc found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a3/a392980d2b6cffa644431898be54b0045151319d1e7ec34f0cfed48767dd334f.tar.gz
 ==> No patches needed for py-packaging
 ==> py-packaging: Executing phase: 'install'
 ==> py-packaging: Successfully installed py-packaging-23.1-zkbwga6q32jzhw333k5sz36n2o7l5mpc
-  Stage: 0.46s.  Install: 0.58s.  Post-install: 0.05s.  Total: 1.17s
+  Stage: 0.53s.  Install: 0.58s.  Post-install: 0.05s.  Total: 1.24s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-packaging-23.1-zkbwga6q32jzhw333k5sz36n2o7l5mpc
-==> Installing hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js [82/98]
-==> No binary for hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
-==> Ran patch() for hdf5
-==> hdf5: Executing phase: 'cmake'
-==> hdf5: Executing phase: 'build'
-==> hdf5: Executing phase: 'install'
-==> hdf5: Successfully installed hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js
-  Stage: 1.19s.  Cmake: 11.32s.  Build: 44.16s.  Install: 0.64s.  Post-install: 0.19s.  Total: 57.62s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js
+==> Installing arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw [82/98]
+==> No binary for arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ad/ada5aeb3878874383307239c9235b716a8a170c6d096a6625bfd529844df003d.tar.gz
+==> No patches needed for arpack-ng
+==> arpack-ng: Executing phase: 'cmake'
+==> arpack-ng: Executing phase: 'build'
+==> arpack-ng: Executing phase: 'install'
+==> arpack-ng: Successfully installed arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw
+  Stage: 0.33s.  Cmake: 2.76s.  Build: 9.82s.  Install: 0.17s.  Post-install: 0.07s.  Total: 13.29s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw
 ==> Installing parmetis-4.0.3-uz7slwpefgiwpcmpojgzwtjd2gwxu4pb [83/98]
 ==> No binary for parmetis-4.0.3-uz7slwpefgiwpcmpojgzwtjd2gwxu4pb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
@@ -1002,19 +1007,9 @@ Switched to a new branch 'working'
 ==> parmetis: Executing phase: 'build'
 ==> parmetis: Executing phase: 'install'
 ==> parmetis: Successfully installed parmetis-4.0.3-uz7slwpefgiwpcmpojgzwtjd2gwxu4pb
-  Stage: 0.57s.  Cmake: 0.37s.  Build: 2.22s.  Install: 0.08s.  Post-install: 0.06s.  Total: 3.40s
+  Stage: 0.59s.  Cmake: 0.37s.  Build: 2.46s.  Install: 0.08s.  Post-install: 0.06s.  Total: 3.66s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/parmetis-4.0.3-uz7slwpefgiwpcmpojgzwtjd2gwxu4pb
-==> Installing arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw [84/98]
-==> No binary for arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ad/ada5aeb3878874383307239c9235b716a8a170c6d096a6625bfd529844df003d.tar.gz
-==> No patches needed for arpack-ng
-==> arpack-ng: Executing phase: 'cmake'
-==> arpack-ng: Executing phase: 'build'
-==> arpack-ng: Executing phase: 'install'
-==> arpack-ng: Successfully installed arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw
-  Stage: 0.35s.  Cmake: 2.76s.  Build: 9.99s.  Install: 0.18s.  Post-install: 0.07s.  Total: 13.48s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/arpack-ng-3.8.0-tfouaekqvdvk2qwxjihaiejtfaljiasw
-==> Installing parallel-netcdf-1.12.3-pxvdfkshewt3zdrqmpqjctfrber2j7df [85/98]
+==> Installing parallel-netcdf-1.12.3-pxvdfkshewt3zdrqmpqjctfrber2j7df [84/98]
 ==> No binary for parallel-netcdf-1.12.3-pxvdfkshewt3zdrqmpqjctfrber2j7df found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/43/439e359d09bb93d0e58a6e3f928f39c2eae965b6c97f64e67cd42220d6034f77.tar.gz
 ==> No patches needed for parallel-netcdf
@@ -1023,8 +1018,18 @@ Switched to a new branch 'working'
 ==> parallel-netcdf: Executing phase: 'build'
 ==> parallel-netcdf: Executing phase: 'install'
 ==> parallel-netcdf: Successfully installed parallel-netcdf-1.12.3-pxvdfkshewt3zdrqmpqjctfrber2j7df
-  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 12.87s.  Build: 34.09s.  Install: 0.62s.  Post-install: 0.08s.  Total: 48.24s
+  Stage: 0.42s.  Autoreconf: 0.00s.  Configure: 12.96s.  Build: 34.17s.  Install: 0.62s.  Post-install: 0.08s.  Total: 48.36s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/parallel-netcdf-1.12.3-pxvdfkshewt3zdrqmpqjctfrber2j7df
+==> Installing hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js [85/98]
+==> No binary for hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
+==> Ran patch() for hdf5
+==> hdf5: Executing phase: 'cmake'
+==> hdf5: Executing phase: 'build'
+==> hdf5: Executing phase: 'install'
+==> hdf5: Successfully installed hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js
+  Stage: 1.20s.  Cmake: 11.44s.  Build: 46.35s.  Install: 0.64s.  Post-install: 0.20s.  Total: 59.95s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/hdf5-1.12.2-zt2qywieanyoiiv5kfr5jk6mtieam2js
 ==> Installing py-pyproject-metadata-0.7.1-jnaxyw7eo2b52isiyb4slr33gfqbem2w [86/98]
 ==> No binary for py-pyproject-metadata-0.7.1-jnaxyw7eo2b52isiyb4slr33gfqbem2w found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
@@ -1033,38 +1038,7 @@ Switched to a new branch 'working'
 ==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-jnaxyw7eo2b52isiyb4slr33gfqbem2w
   Stage: 0.41s.  Install: 0.75s.  Post-install: 0.05s.  Total: 1.29s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-pyproject-metadata-0.7.1-jnaxyw7eo2b52isiyb4slr33gfqbem2w
-==> Installing cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm [87/98]
-==> No binary for cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
-==> No patches needed for cgns
-==> cgns: Executing phase: 'cmake'
-==> cgns: Executing phase: 'build'
-==> cgns: Executing phase: 'install'
-==> cgns: Successfully installed cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm
-  Stage: 0.36s.  Cmake: 1.12s.  Build: 27.26s.  Install: 0.12s.  Post-install: 0.06s.  Total: 29.03s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm
-==> Installing matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5 [88/98]
-==> No binary for matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/5e/5e455527d370ab297c4abe5a2ab4d599c93ac7c1a0c85d841cc5c22f8221c400.tar.gz
-==> Ran patch() for matio
-==> matio: Executing phase: 'autoreconf'
-==> matio: Executing phase: 'configure'
-==> matio: Executing phase: 'build'
-==> matio: Executing phase: 'install'
-==> matio: Successfully installed matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5
-  Stage: 0.69s.  Autoreconf: 0.00s.  Configure: 4.12s.  Build: 16.70s.  Install: 0.13s.  Post-install: 0.07s.  Total: 21.83s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5
-==> Installing superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke [89/98]
-==> No binary for superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke found: installing from source
-==> Fetching https://github.com/xiaoyeli/superlu_dist/archive/v8.2.1.tar.gz
-==> No patches needed for superlu-dist
-==> superlu-dist: Executing phase: 'cmake'
-==> superlu-dist: Executing phase: 'build'
-==> superlu-dist: Executing phase: 'install'
-==> superlu-dist: Successfully installed superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke
-  Stage: 2.02s.  Cmake: 3.24s.  Build: 21.16s.  Install: 0.25s.  Post-install: 0.10s.  Total: 26.91s
-[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke
-==> Installing armadillo-9.800.3-buf32p4uw5ubdbqwksn7f6u5wcucnw5p [90/98]
+==> Installing armadillo-9.800.3-buf32p4uw5ubdbqwksn7f6u5wcucnw5p [87/98]
 ==> No binary for armadillo-9.800.3-buf32p4uw5ubdbqwksn7f6u5wcucnw5p found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a4/a481e1dc880b7cb352f8a28b67fe005dc1117d4341277f12999a2355d40d7599.tar.xz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/armadillo/undef_linux.patch
@@ -1073,9 +1047,29 @@ Switched to a new branch 'working'
 ==> armadillo: Executing phase: 'build'
 ==> armadillo: Executing phase: 'install'
 ==> armadillo: Successfully installed armadillo-9.800.3-buf32p4uw5ubdbqwksn7f6u5wcucnw5p
-  Stage: 0.74s.  Cmake: 0.38s.  Build: 0.66s.  Install: 0.11s.  Post-install: 0.14s.  Total: 2.18s
+  Stage: 0.70s.  Cmake: 0.38s.  Build: 0.66s.  Install: 0.11s.  Post-install: 0.13s.  Total: 2.13s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/armadillo-9.800.3-buf32p4uw5ubdbqwksn7f6u5wcucnw5p
-==> Installing netcdf-c-4.9.2-wsq53zotmf2g44qxby5tinsyyepjtwfw [91/98]
+==> Installing superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke [88/98]
+==> No binary for superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke found: installing from source
+==> Fetching https://github.com/xiaoyeli/superlu_dist/archive/v8.2.1.tar.gz
+==> No patches needed for superlu-dist
+==> superlu-dist: Executing phase: 'cmake'
+==> superlu-dist: Executing phase: 'build'
+==> superlu-dist: Executing phase: 'install'
+==> superlu-dist: Successfully installed superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke
+  Stage: 2.03s.  Cmake: 3.25s.  Build: 22.40s.  Install: 0.25s.  Post-install: 0.10s.  Total: 28.17s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/superlu-dist-8.2.1-syvoffub3hufcjudxakfshduovfwxuke
+==> Installing cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm [89/98]
+==> No binary for cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm
+  Stage: 0.39s.  Cmake: 1.11s.  Build: 27.23s.  Install: 0.13s.  Post-install: 0.06s.  Total: 29.05s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/cgns-4.4.0-d7jlorsulrjbydgsj2ro7emggx2skwxm
+==> Installing netcdf-c-4.9.2-wsq53zotmf2g44qxby5tinsyyepjtwfw [90/98]
 ==> No binary for netcdf-c-4.9.2-wsq53zotmf2g44qxby5tinsyyepjtwfw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
@@ -1085,15 +1079,26 @@ Switched to a new branch 'working'
 ==> netcdf-c: Executing phase: 'build'
 ==> netcdf-c: Executing phase: 'install'
 ==> netcdf-c: Successfully installed netcdf-c-4.9.2-wsq53zotmf2g44qxby5tinsyyepjtwfw
-  Stage: 1.38s.  Autoreconf: 0.00s.  Configure: 12.19s.  Build: 15.07s.  Install: 0.75s.  Post-install: 0.07s.  Total: 29.59s
+  Stage: 1.48s.  Autoreconf: 0.00s.  Configure: 12.24s.  Build: 15.30s.  Install: 0.76s.  Post-install: 0.08s.  Total: 29.98s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/netcdf-c-4.9.2-wsq53zotmf2g44qxby5tinsyyepjtwfw
+==> Installing matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5 [91/98]
+==> No binary for matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/5e/5e455527d370ab297c4abe5a2ab4d599c93ac7c1a0c85d841cc5c22f8221c400.tar.gz
+==> Ran patch() for matio
+==> matio: Executing phase: 'autoreconf'
+==> matio: Executing phase: 'configure'
+==> matio: Executing phase: 'build'
+==> matio: Executing phase: 'install'
+==> matio: Successfully installed matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5
+  Stage: 0.95s.  Autoreconf: 0.00s.  Configure: 4.15s.  Build: 18.55s.  Install: 0.13s.  Post-install: 0.07s.  Total: 23.97s
+[+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/matio-1.5.17-hrdpbaitohq3ywr3tqtufkqzlogmv4s5
 ==> Installing py-numpy-1.26.2-uw6qo4hphcbgttqucv73qi6kfrkoolbu [92/98]
 ==> No binary for py-numpy-1.26.2-uw6qo4hphcbgttqucv73qi6kfrkoolbu found: installing from source
 ==> Fetching https://files.pythonhosted.org/packages/source/n/numpy/numpy-1.26.2.tar.gz
 ==> Applied patch /home/hansen/Codes/Morphorm/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
 ==> py-numpy: Executing phase: 'install'
 ==> py-numpy: Successfully installed py-numpy-1.26.2-uw6qo4hphcbgttqucv73qi6kfrkoolbu
-  Stage: 2.15s.  Install: 1m 26.39s.  Post-install: 0.30s.  Total: 1m 28.95s
+  Stage: 2.21s.  Install: 1m 25.85s.  Post-install: 0.30s.  Total: 1m 28.47s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/py-numpy-1.26.2-uw6qo4hphcbgttqucv73qi6kfrkoolbu
 ==> Installing trilinos-15.0.0-esdaq6na6e5wc7dqzc63baoienj43wqk [93/98]
 ==> No binary for trilinos-15.0.0-esdaq6na6e5wc7dqzc63baoienj43wqk found: installing from source
@@ -1103,7 +1108,7 @@ Switched to a new branch 'working'
 ==> trilinos: Executing phase: 'build'
 ==> trilinos: Executing phase: 'install'
 ==> trilinos: Successfully installed trilinos-15.0.0-esdaq6na6e5wc7dqzc63baoienj43wqk
-  Stage: 32.46s.  Cmake: 13.38s.  Build: 26m 26.74s.  Install: 4.12s.  Post-install: 1.44s.  Total: 27m 18.83s
+  Stage: 12.50s.  Cmake: 13.55s.  Build: 26m 48.48s.  Install: 4.11s.  Post-install: 1.43s.  Total: 27m 20.81s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/trilinos-15.0.0-esdaq6na6e5wc7dqzc63baoienj43wqk
 ==> Installing nlopt-2.7.0-xga4rxadvjx3xccyylpgjjgjepmzt5wm [94/98]
 ==> No binary for nlopt-2.7.0-xga4rxadvjx3xccyylpgjjgjepmzt5wm found: installing from source
@@ -1113,7 +1118,7 @@ Switched to a new branch 'working'
 ==> nlopt: Executing phase: 'build'
 ==> nlopt: Executing phase: 'install'
 ==> nlopt: Successfully installed nlopt-2.7.0-xga4rxadvjx3xccyylpgjjgjepmzt5wm
-  Stage: 0.35s.  Cmake: 2.37s.  Build: 10.19s.  Install: 0.08s.  Post-install: 0.06s.  Total: 13.18s
+  Stage: 0.42s.  Cmake: 2.34s.  Build: 10.56s.  Install: 0.08s.  Post-install: 0.12s.  Total: 13.65s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/nlopt-2.7.0-xga4rxadvjx3xccyylpgjjgjepmzt5wm
 ==> Installing moris-main-6ufdfhqvfumzolikym6k62iaza6q7dzq [95/98]
 ==> No binary for moris-main-6ufdfhqvfumzolikym6k62iaza6q7dzq found: installing from source
@@ -1122,7 +1127,7 @@ Switched to a new branch 'working'
 ==> moris: Executing phase: 'build'
 ==> moris: Executing phase: 'install'
 ==> moris: Successfully installed moris-main-6ufdfhqvfumzolikym6k62iaza6q7dzq
-  Stage: 0.00s.  Cmake: 4.05s.  Build: 9m 3.04s.  Install: 6.44s.  Post-install: 2.71s.  Total: 9m 16.49s
+  Stage: 0.00s.  Cmake: 4.06s.  Build: 9m 13.93s.  Install: 6.51s.  Post-install: 2.67s.  Total: 9m 27.37s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-6ufdfhqvfumzolikym6k62iaza6q7dzq
 ==> Installing platoengine-develop-dqmh27mlcbnflzbz7z4d5ponbe3lvvdh [96/98]
 ==> No binary for platoengine-develop-dqmh27mlcbnflzbz7z4d5ponbe3lvvdh found: installing from source
@@ -1131,7 +1136,7 @@ Switched to a new branch 'working'
 ==> platoengine: Executing phase: 'build'
 ==> platoengine: Executing phase: 'install'
 ==> platoengine: Successfully installed platoengine-develop-dqmh27mlcbnflzbz7z4d5ponbe3lvvdh
-  Stage: 0.00s.  Cmake: 4.90s.  Build: 6m 23.27s.  Install: 1.58s.  Post-install: 1.31s.  Total: 6m 31.30s
+  Stage: 0.00s.  Cmake: 4.89s.  Build: 6m 36.94s.  Install: 1.63s.  Post-install: 1.31s.  Total: 6m 45.01s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/platoengine-develop-dqmh27mlcbnflzbz7z4d5ponbe3lvvdh
 ==> Installing platoanalyze-develop-r3yscqduxbscpccgythw5jdntoxy3st3 [97/98]
 ==> No binary for platoanalyze-develop-r3yscqduxbscpccgythw5jdntoxy3st3 found: installing from source
@@ -1140,7 +1145,7 @@ Switched to a new branch 'working'
 ==> platoanalyze: Executing phase: 'build'
 ==> platoanalyze: Executing phase: 'install'
 ==> platoanalyze: Successfully installed platoanalyze-develop-r3yscqduxbscpccgythw5jdntoxy3st3
-  Stage: 0.00s.  Cmake: 2.68s.  Build: 18m 3.69s.  Install: 0.90s.  Post-install: 0.30s.  Total: 18m 7.88s
+  Stage: 0.00s.  Cmake: 2.68s.  Build: 18m 45.97s.  Install: 0.89s.  Post-install: 0.28s.  Total: 18m 50.08s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/platoanalyze-develop-r3yscqduxbscpccgythw5jdntoxy3st3
 ==> Installing morphormtests-main-tlcpnnmatxwe5xollmqbzuefwlhrq3ox [98/98]
 ==> No binary for morphormtests-main-tlcpnnmatxwe5xollmqbzuefwlhrq3ox found: installing from source
@@ -1149,9 +1154,46 @@ Switched to a new branch 'working'
 ==> morphormtests: Executing phase: 'build'
 ==> morphormtests: Executing phase: 'install'
 ==> morphormtests: Successfully installed morphormtests-main-tlcpnnmatxwe5xollmqbzuefwlhrq3ox
-  Stage: 0.00s.  Cmake: 2.45s.  Build: 3m 50.65s.  Install: 0.25s.  Post-install: 0.10s.  Total: 3m 53.71s
+  Stage: 0.00s.  Cmake: 2.45s.  Build: 3m 56.24s.  Install: 0.25s.  Post-install: 0.11s.  Total: 3m 59.30s
 [+] /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/morphormtests-main-tlcpnnmatxwe5xollmqbzuefwlhrq3ox
 ==> Updating view at /home/hansen/Codes/Morphorm/.spack-env/view
+
+Moris test location is /home/hansen/Codes/Morphorm/moris/spack-build-6ufdfhq
+
+Internal ctest changing into directory: /home/hansen/Codes/Morphorm/moris/spack-build-6ufdfhq
+Test project /home/hansen/Codes/Morphorm/moris/spack-build-6ufdfhq
+No tests were found!!!
+
+Engine test location is /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m
+
+Internal ctest changing into directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m
+Test project /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m
+    Start 1: PlatoTools_UnitTester
+1/6 Test #1: PlatoTools_UnitTester ............   Passed    0.15 sec
+    Start 2: PlatoXMLGenerator_UnitTester
+2/6 Test #2: PlatoXMLGenerator_UnitTester .....   Passed    0.62 sec
+    Start 3: Plato_Operations_UnitTester
+3/6 Test #3: Plato_Operations_UnitTester ......   Passed    0.23 sec
+    Start 4: PlatoSu2ToExodus_UnitTester
+4/6 Test #4: PlatoSu2ToExodus_UnitTester ......   Passed    0.01 sec
+    Start 5: PlatoMainUnitTester
+5/6 Test #5: PlatoMainUnitTester ..............   Passed   14.16 sec
+    Start 6: PlatoXTK_UnitTester
+6/6 Test #6: PlatoXTK_UnitTester ..............***Failed    0.20 sec
+
+83% tests passed, 1 tests failed out of 6
+
+Label Time Summary:
+large    =  14.16 sec*proc (1 test)
+small    =   1.00 sec*proc (4 tests)
+
+Total Test time (real) =  15.37 sec
+
+The following tests FAILED:
+	  6 - PlatoXTK_UnitTester (Failed)
+Errors while running CTest
+Output from these tests are in: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
 
 Test location is /home/hansen/Codes/Morphorm/morphormtests/spack-build-tlcpnnm
 
@@ -1160,53 +1202,53 @@ Test project /home/hansen/Codes/Morphorm/morphormtests/spack-build-tlcpnnm
       Start  1: AD_Elastic_Tet4_timing
  1/37 Test  #1: AD_Elastic_Tet4_timing ................................   Passed    0.00 sec
       Start  2: AD_Elastic_Tet4_regression
- 2/37 Test  #2: AD_Elastic_Tet4_regression ............................   Passed    8.32 sec
+ 2/37 Test  #2: AD_Elastic_Tet4_regression ............................   Passed    8.57 sec
       Start  3: Analyze_CompMin3D_Restart_OC
- 3/37 Test  #3: Analyze_CompMin3D_Restart_OC ..........................   Passed    7.79 sec
+ 3/37 Test  #3: Analyze_CompMin3D_Restart_OC ..........................   Passed    7.89 sec
       Start  4: Analyze_MassProp3D_MMA
- 4/37 Test  #4: Analyze_MassProp3D_MMA ................................   Passed  149.89 sec
+ 4/37 Test  #4: Analyze_MassProp3D_MMA ................................   Passed  150.10 sec
       Start  5: Analyze_CompMin2D_OC
- 5/37 Test  #5: Analyze_CompMin2D_OC ..................................   Passed    5.35 sec
+ 5/37 Test  #5: Analyze_CompMin2D_OC ..................................   Passed    5.20 sec
       Start  6: Analyze_CompMin3D_2Load_OC
- 6/37 Test  #6: Analyze_CompMin3D_2Load_OC ............................   Passed   42.96 sec
+ 6/37 Test  #6: Analyze_CompMin3D_2Load_OC ............................   Passed   43.36 sec
       Start  7: Analyze_CompMin3D_MultiBlock_OC
- 7/37 Test  #7: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.40 sec
+ 7/37 Test  #7: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.41 sec
       Start  8: Analyze_CompMin3D_Orthotropic_OC
- 8/37 Test  #8: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   44.66 sec
+ 8/37 Test  #8: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   45.04 sec
       Start  9: Analyze_CompMin3D_2_constraints_KSAL
- 9/37 Test  #9: Analyze_CompMin3D_2_constraints_KSAL ..................   Passed  105.03 sec
+ 9/37 Test  #9: Analyze_CompMin3D_2_constraints_KSAL ..................   Passed  105.62 sec
       Start 10: Analyze_CompMin3D_2Loads_1Performer_OC
-10/37 Test #10: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    6.73 sec
+10/37 Test #10: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    6.88 sec
       Start 11: Analyze_DisplacementCriterion_MMA
-11/37 Test #11: Analyze_DisplacementCriterion_MMA .....................***Failed  307.63 sec
+11/37 Test #11: Analyze_DisplacementCriterion_MMA .....................***Failed  307.01 sec
       Start 12: Analyze_FixedBlocks_NoEnforceBounds_OC
-12/37 Test #12: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  141.96 sec
+12/37 Test #12: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  145.21 sec
       Start 13: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-13/37 Test #13: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  141.10 sec
+13/37 Test #13: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  142.48 sec
       Start 14: Analyze_Helmholtz3D_Projection_OC
-14/37 Test #14: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.34 sec
+14/37 Test #14: Analyze_Helmholtz3D_Projection_OC .....................***Failed    1.36 sec
       Start 15: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-15/37 Test #15: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.65 sec
+15/37 Test #15: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............***Failed    1.72 sec
       Start 16: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-16/37 Test #16: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.82 sec
+16/37 Test #16: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...***Failed    1.71 sec
       Start 17: Analyze_Uncertain_Load_OC
-17/37 Test #17: Analyze_Uncertain_Load_OC .............................***Failed    2.36 sec
+17/37 Test #17: Analyze_Uncertain_Load_OC .............................***Failed    1.34 sec
       Start 18: Analyze_Thermal_Opt_MMA
-18/37 Test #18: Analyze_Thermal_Opt_MMA ...............................   Passed   35.50 sec
+18/37 Test #18: Analyze_Thermal_Opt_MMA ...............................   Passed   36.44 sec
       Start 19: Analyze_Tmech_Opt_MMA
-19/37 Test #19: Analyze_Tmech_Opt_MMA .................................***Failed  421.74 sec
+19/37 Test #19: Analyze_Tmech_Opt_MMA .................................***Failed  435.29 sec
       Start 20: Analyze_Tmech_PNorm_Opt_MMA
-20/37 Test #20: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  417.40 sec
+20/37 Test #20: Analyze_Tmech_PNorm_Opt_MMA ...........................***Failed  436.08 sec
       Start 21: Analyze_VolAvgTensile_MMA
-21/37 Test #21: Analyze_VolAvgTensile_MMA .............................   Passed    6.38 sec
+21/37 Test #21: Analyze_VolAvgTensile_MMA .............................   Passed    6.42 sec
       Start 22: Analyze_Thermomechanics_MMA_IPOPT
-22/37 Test #22: Analyze_Thermomechanics_MMA_IPOPT .....................***Failed   70.77 sec
+22/37 Test #22: Analyze_Thermomechanics_MMA_IPOPT .....................***Failed   74.60 sec
       Start 23: Analyze_ParallelESP_MMA
-23/37 Test #23: Analyze_ParallelESP_MMA ...............................***Failed    1.80 sec
+23/37 Test #23: Analyze_ParallelESP_MMA ...............................***Failed    2.78 sec
       Start 24: runPlatoMathHelpersUnitTests
-24/37 Test #24: runPlatoMathHelpersUnitTests ..........................***Failed    2.22 sec
+24/37 Test #24: runPlatoMathHelpersUnitTests ..........................***Failed    2.24 sec
       Start 25: runBLASUnitTests
-25/37 Test #25: runBLASUnitTests ......................................   Passed    0.19 sec
+25/37 Test #25: runBLASUnitTests ......................................   Passed    0.18 sec
       Start 26: runElectroThermalUnitTests
 26/37 Test #26: runElectroThermalUnitTests ............................   Passed    0.17 sec
       Start 27: runEllipticNitscheUnitTests
@@ -1214,7 +1256,7 @@ Test project /home/hansen/Codes/Morphorm/morphormtests/spack-build-tlcpnnm
       Start 28: runLinearMaterialModelUnitTests
 28/37 Test #28: runLinearMaterialModelUnitTests .......................   Passed    0.17 sec
       Start 29: runPlatoMaterialModelUnitTests
-29/37 Test #29: runPlatoMaterialModelUnitTests ........................   Passed    0.16 sec
+29/37 Test #29: runPlatoMaterialModelUnitTests ........................   Passed    0.17 sec
       Start 30: runMaterialBasisUnitTests
 30/37 Test #30: runMaterialBasisUnitTests .............................   Passed    0.11 sec
       Start 31: runReadDataUnitTests
@@ -1226,7 +1268,7 @@ Test project /home/hansen/Codes/Morphorm/morphormtests/spack-build-tlcpnnm
       Start 34: runPlatoMathTypesUnitTests
 34/37 Test #34: runPlatoMathTypesUnitTests ............................   Passed    0.11 sec
       Start 35: runTensorNormUnitTests
-35/37 Test #35: runTensorNormUnitTests ................................   Passed    0.10 sec
+35/37 Test #35: runTensorNormUnitTests ................................   Passed    0.11 sec
       Start 36: runCrsMatrixUtilsUnitTests
 36/37 Test #36: runCrsMatrixUtilsUnitTests ............................   Passed    0.10 sec
       Start 37: BamG_UnitTester
@@ -1235,11 +1277,11 @@ Test project /home/hansen/Codes/Morphorm/morphormtests/spack-build-tlcpnnm
 73% tests passed, 10 tests failed out of 37
 
 Label Time Summary:
-large     = 769.68 sec*proc (3 tests)
-medium    = 514.42 sec*proc (8 tests)
-small     =  19.52 sec*proc (3 tests)
+large     = 788.13 sec*proc (3 tests)
+medium    = 522.01 sec*proc (8 tests)
+small     =  19.71 sec*proc (3 tests)
 
-Total Test time (real) = 1932.65 sec
+Total Test time (real) = 1975.61 sec
 
 The following tests FAILED:
 	 11 - Analyze_DisplacementCriterion_MMA (Failed)
