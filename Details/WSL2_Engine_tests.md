@@ -1,10 +1,10 @@
-Start testing: Jan 08 04:00 MST
+Start testing: Jan 09 04:02 MST
 ----------------------------------------------------------
 1/6 Testing: PlatoTools_UnitTester
 1/6 Test: PlatoTools_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/tools/unittest/PlatoTools_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/tools/unittest
-"PlatoTools_UnitTester" start time: Jan 08 04:00 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/tools/unittest/PlatoTools_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/tools/unittest
+"PlatoTools_UnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -75,21 +75,21 @@ Output:
 [----------] 1 test from FreeFunctions (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 28 tests from 3 test suites ran. (1 ms total)
+[==========] 28 tests from 3 test suites ran. (2 ms total)
 [  PASSED  ] 28 tests.
 <end of output>
-Test time =   0.15 sec
+Test time =   0.18 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoTools_UnitTester" end time: Jan 08 04:00 MST
+"PlatoTools_UnitTester" end time: Jan 09 04:02 MST
 "PlatoTools_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 2/6 Testing: PlatoXMLGenerator_UnitTester
 2/6 Test: PlatoXMLGenerator_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/input_generator/unittest
-"PlatoXMLGenerator_UnitTester" start time: Jan 08 04:00 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/input_generator/unittest
+"PlatoXMLGenerator_UnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 603 tests from 2 test suites.
@@ -815,7 +815,7 @@ INFO: Using default value of "false" for parameter "enforce_bounds" because it w
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (21 ms)
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (20 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseOptimizationParameters_MeshMap
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -914,13 +914,13 @@ ERROR:XMLGenerator:parseMesh: Unrecognized keyword.
 [ RUN      ] PlatoTestXMLGenerator.parseBlocks
 [       OK ] PlatoTestXMLGenerator.parseBlocks (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseCriteria
-[       OK ] PlatoTestXMLGenerator.parseCriteria (1 ms)
+[       OK ] PlatoTestXMLGenerator.parseCriteria (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile
-[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (4 ms)
+[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (3 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
 [       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (25 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (139 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (136 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -1042,7 +1042,7 @@ INFO: Using default value of "1000" for parameter "amgx_max_iterations" because 
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1 (5 ms)
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1 (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1145,7 +1145,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error
 [       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
@@ -1183,7 +1183,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLine
 [       OK ] PlatoTestXMLGenerator.appendDecompLine (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer
-[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer (2 ms)
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyMeshName
 [       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyMeshName (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_invalidNumProcessors
@@ -1387,7 +1387,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver (26 ms)
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver (22 ms)
 [ RUN      ] PlatoTestXMLGenerator.WritePlatoServicesInputXmlFilesForDakotaDriver
 INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
@@ -2593,24 +2593,24 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 [       OK ] PlatoTestXMLGenerator.AnalyzeStateResponseCriterion_DofError (4 ms)
-[----------] 580 tests from PlatoTestXMLGenerator (502 ms total)
+[----------] 580 tests from PlatoTestXMLGenerator (486 ms total)
 
 [----------] Global test environment tear-down
-[==========] 603 tests from 2 test suites ran. (503 ms total)
+[==========] 603 tests from 2 test suites ran. (486 ms total)
 [  PASSED  ] 603 tests.
 <end of output>
-Test time =   0.62 sec
+Test time =   0.61 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoXMLGenerator_UnitTester" end time: Jan 08 04:01 MST
+"PlatoXMLGenerator_UnitTester" end time: Jan 09 04:02 MST
 "PlatoXMLGenerator_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 3/6 Testing: Plato_Operations_UnitTester
 3/6 Test: Plato_Operations_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/operations/unittest/Plato_Operations_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/operations/unittest
-"Plato_Operations_UnitTester" start time: Jan 08 04:01 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/operations/unittest/Plato_Operations_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/operations/unittest
+"Plato_Operations_UnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 14 tests from 2 test suites.
@@ -2629,7 +2629,7 @@ Output:
 [ RUN      ] LocalOperation.SystemCall_constructor
 [       OK ] LocalOperation.SystemCall_constructor (0 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete
-Current working directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/operations/unittest
+Current working directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/operations/unittest
 [       OK ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete (1 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_Constructor
 [       OK ] LocalOperation.SystemCallOperation_Constructor (0 ms)
@@ -2660,18 +2660,18 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [==========] 14 tests from 2 test suites ran. (8 ms total)
 [  PASSED  ] 14 tests.
 <end of output>
-Test time =   0.23 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Passed.
-"Plato_Operations_UnitTester" end time: Jan 08 04:01 MST
+"Plato_Operations_UnitTester" end time: Jan 09 04:02 MST
 "Plato_Operations_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 4/6 Testing: PlatoSu2ToExodus_UnitTester
 4/6 Test: PlatoSu2ToExodus_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/base/src/Su2ToExodus/unittest
-"PlatoSu2ToExodus_UnitTester" start time: Jan 08 04:01 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/base/src/Su2ToExodus/unittest
+"PlatoSu2ToExodus_UnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -2694,7 +2694,7 @@ Output:
 [ RUN      ] PlatoTestSu2ToExodus.getFaceIndex
 [       OK ] PlatoTestSu2ToExodus.getFaceIndex (0 ms)
 [ RUN      ] PlatoTestSu2ToExodus.readSu2FileFromStream
-[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (1 ms)
+[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (0 ms)
 [----------] 9 tests from PlatoTestSu2ToExodus (1 ms total)
 
 [----------] Global test environment tear-down
@@ -2704,15 +2704,15 @@ Output:
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoSu2ToExodus_UnitTester" end time: Jan 08 04:01 MST
+"PlatoSu2ToExodus_UnitTester" end time: Jan 09 04:02 MST
 "PlatoSu2ToExodus_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 5/6 Testing: PlatoMainUnitTester
 5/6 Test: PlatoMainUnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/apps/services/unittest/PlatoMainUnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/apps/services/unittest
-"PlatoMainUnitTester" start time: Jan 08 04:01 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/apps/services/unittest/PlatoMainUnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/apps/services/unittest
+"PlatoMainUnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 613 tests from 36 test suites.
@@ -2789,7 +2789,7 @@ Output:
 [ RUN      ] PlatoTest.PSO_BoundConstrainedStageMng
 [       OK ] PlatoTest.PSO_BoundConstrainedStageMng (0 ms)
 [ RUN      ] PlatoTest.PSO_AugmentedLagrangianStageMng
-[       OK ] PlatoTest.PSO_AugmentedLagrangianStageMng (1 ms)
+[       OK ] PlatoTest.PSO_AugmentedLagrangianStageMng (0 ms)
 [ RUN      ] PlatoTest.PSO_ParserBCPSO
 [       OK ] PlatoTest.PSO_ParserBCPSO (0 ms)
 [ RUN      ] PlatoTest.PSO_ParserALPSO
@@ -2873,7 +2873,7 @@ OBJECTIVE: BEST = 2.3378e-11, MEAN = 0.00421394, STDDEV = 0.0115692
 
 CONTROL[0]: BEST = 0.749997, MEAN = 0.764554, STDDEV = 0.0503761
 CONTROL[1]: BEST = 0.600003, MEAN = 0.587043, STDDEV = 0.0277125
-[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (62 ms)
+[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (72 ms)
 [ RUN      ] PlatoTest.PSO_SolveBCPSO_Rocket
 NUM ITERATIONS = 53
 NUM FUNCTION EVALUATIONS = 530
@@ -2915,7 +2915,7 @@ CONSTRAINT #0: BEST = -0.201026, MEAN = -0.199011, STDDEV = 0.00126585
 
 CONTROL[0]: BEST = -3.77929, MEAN = -3.78, STDDEV = 0.00141036
 CONTROL[1]: BEST = -3.28318, MEAN = -3.28287, STDDEV = 0.00272672
-[       OK ] PlatoTest.PSO_SolveALPSO_HimmelblauObj_ShiftedEllipseConstr (11 ms)
+[       OK ] PlatoTest.PSO_SolveALPSO_HimmelblauObj_ShiftedEllipseConstr (12 ms)
 [ RUN      ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusConstr
 
 NUM ITERATIONS = 36
@@ -3171,13 +3171,13 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ControlDataFactory
 [       OK ] PlatoTest.ControlDataFactory (0 ms)
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne
-[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (21 ms)
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (23 ms)
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo
-[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (8 ms)
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (9 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (570 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (554 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (695 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (709 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
 [       OK ] PlatoTest.KelleySachsBoundConstrainedRosenbrock (0 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedCircle
@@ -3197,7 +3197,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.LinearCriterionHessian
 [       OK ] PlatoTest.LinearCriterionHessian (0 ms)
 [ RUN      ] PlatoTest.CentralDifferenceHessian
-[       OK ] PlatoTest.CentralDifferenceHessian (8 ms)
+[       OK ] PlatoTest.CentralDifferenceHessian (0 ms)
 [ RUN      ] PlatoTest.TrustRegionAlgorithmDataMng
 [       OK ] PlatoTest.TrustRegionAlgorithmDataMng (0 ms)
 [ RUN      ] PlatoTest.RosenbrockCriterion
@@ -3251,7 +3251,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.get_umma_stop_criterion_description
 [       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
 [ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
-[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (979 ms)
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (960 ms)
 [ RUN      ] PlatoTest.DeviceProject
 [       OK ] PlatoTest.DeviceProject (0 ms)
 [ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
@@ -3295,17 +3295,17 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ProxyVolume
 [       OK ] PlatoTest.ProxyVolume (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
-[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (420 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (423 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2246 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2280 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (724 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (737 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1157 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1182 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1193 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1230 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2352 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2306 ms)
 [ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
 [ RUN      ] PlatoTest.ReadCorrelationMatrixFile
 [       OK ] PlatoTest.ReadCorrelationMatrixFile (1 ms)
@@ -3357,9 +3357,9 @@ FILE: /home/hansen/Codes/Morphorm/engine/base/src/optimize/Plato_ErrorChecks.hpp
 FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
 LINE:149
 MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
-[       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (1 ms)
+[       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (9 ms)
 [ RUN      ] PlatoTest.OutputCumulativeDistributionFunction
-[       OK ] PlatoTest.OutputCumulativeDistributionFunction (1 ms)
+[       OK ] PlatoTest.OutputCumulativeDistributionFunction (2 ms)
 [ RUN      ] PlatoTest.Uniform
 [       OK ] PlatoTest.Uniform (0 ms)
 [ RUN      ] PlatoTest.Normal
@@ -3389,7 +3389,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.BetaCDF2
 [       OK ] PlatoTest.BetaCDF2 (2 ms)
 [ RUN      ] PlatoTest.PERF_PlotBetaCDF
-[       OK ] PlatoTest.PERF_PlotBetaCDF (158 ms)
+[       OK ] PlatoTest.PERF_PlotBetaCDF (156 ms)
 [ RUN      ] PlatoTest.BetaDistribution
 [       OK ] PlatoTest.BetaDistribution (0 ms)
 [ RUN      ] PlatoTest.SromObjectiveTestOne
@@ -3403,9 +3403,9 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.NormalDistribution
 [       OK ] PlatoTest.NormalDistribution (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
-[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (628 ms)
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (624 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_beta
-[       OK ] PlatoTest.solve_srom_problem_beta (42 ms)
+[       OK ] PlatoTest.solve_srom_problem_beta (34 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_uniform
 [       OK ] PlatoTest.solve_srom_problem_uniform (1 ms)
 [ RUN      ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess
@@ -3428,7 +3428,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 BestObjectiveValue = 4.78997e-08
 NumFunctionEvaluations = 4573
 Best1: 0.0757576, Best2: 0.0049697
-[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (123 ms)
+[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (132 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface
 NumIterationsDone = 289
 NumFunctionEvaluations = 3558
@@ -3439,7 +3439,7 @@ StoppingCriterion =
 ****** Optimization stopping due to actual reduction tolerance being met. ******
 
 
-[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (95 ms)
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (97 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS
 NumIterationsDone = 324
 NumFunctionEvaluations = 1686
@@ -3450,7 +3450,7 @@ StoppingCriterion =
 ****** Optimization stopping due to actual reduction tolerance being met. ******
 
 
-[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS (48 ms)
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS (50 ms)
 [ RUN      ] PlatoTest.check_input_mean
 
 FILE: /home/hansen/Codes/Morphorm/engine/base/src/optimize/Plato_SromSolve.hpp
@@ -3622,11 +3622,11 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.define_random_samples_initial_guess_method
 [       OK ] PlatoTest.define_random_samples_initial_guess_method (0 ms)
 [ RUN      ] PlatoTest.define_distribution
-[       OK ] PlatoTest.define_distribution (8 ms)
+[       OK ] PlatoTest.define_distribution (9 ms)
 [ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
 [       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error
-[       OK ] PlatoTest.compute_sample_probability_pairs_error (4 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_error (3 ms)
 [ RUN      ] PlatoTest.random_sample_initial_guess
 [       OK ] PlatoTest.random_sample_initial_guess (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs
@@ -4031,7 +4031,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_ReadSampleProbabilityPairs
 [       OK ] PlatoTest.SROM_ReadSampleProbabilityPairs (1 ms)
 [ RUN      ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta
-[       OK ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta (32 ms)
+[       OK ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta (33 ms)
 [ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error
 [       OK ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials
@@ -4073,7 +4073,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms_Error
 [       OK ] PlatoTest.SROM_BuildMaterialSroms_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms
-[       OK ] PlatoTest.SROM_BuildMaterialSroms (65 ms)
+[       OK ] PlatoTest.SROM_BuildMaterialSroms (64 ms)
 [ RUN      ] PlatoTest.SROM_ToString
 [       OK ] PlatoTest.SROM_ToString (0 ms)
 [ RUN      ] PlatoTest.SROM_CheckMaterialSet
@@ -4081,7 +4081,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_ToString_ErrorAndDefaultValues
 [       OK ] PlatoTest.SROM_ToString_ErrorAndDefaultValues (0 ms)
 [ RUN      ] PlatoTest.SROM_BuildSrom_Material
-[       OK ] PlatoTest.SROM_BuildSrom_Material (65 ms)
+[       OK ] PlatoTest.SROM_BuildSrom_Material (64 ms)
 [ RUN      ] PlatoTest.IsZero
 [       OK ] PlatoTest.IsZero (0 ms)
 [ RUN      ] PlatoTest.MeanPlusVarianceMeasure
@@ -4174,7 +4174,7 @@ X(0, 4) = 2.15266691
 ****** Optimization stopping due to exceeding maximum number of iterations. ******
 
 
-[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (1027 ms)
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (1091 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
 NUMBER OF ITERATIONS = 80
 BEST OBJECTIVE VALUE = 0.04567474229
@@ -4187,7 +4187,7 @@ X(0, 1) = 0.6176985009
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (46 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (44 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 70
 BEST OBJECTIVE VALUE = 5.43887587e-12
@@ -4200,7 +4200,7 @@ X(0, 1) = -3.283185663
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (306 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (292 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 74
 BEST OBJECTIVE VALUE = 30.00000018
@@ -4213,7 +4213,7 @@ X(0, 1) = -0.400013662
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (251 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (245 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
 NUMBER OF ITERATIONS = 15
 BEST OBJECTIVE VALUE = 3
@@ -4244,7 +4244,7 @@ X(0, 1) = 0.9502228127
 [       OK ] PlatoTest.WriteParameterStudyData_Constructor (1 ms)
 [ RUN      ] PlatoTest.FreeFunctions_tokenize
 [       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
-[----------] 365 tests from PlatoTest (13827 ms total)
+[----------] 365 tests from PlatoTest (13928 ms total)
 
 [----------] 2 tests from Vector3DVariations
 [ RUN      ] Vector3DVariations.strToEnum
@@ -4270,7 +4270,7 @@ X(0, 1) = 0.9502228127
 [       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (9 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.gradientCheck
 [       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (6 ms)
-[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (25 ms total)
+[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (24 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter
 [ RUN      ] PlatoSubproblemLibraryKernelThenHeavisideFilter.applySmall
@@ -4469,13 +4469,13 @@ test not run; must be run in parallel
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
 [       OK ] PlatoSubproblemLibraryKernelFilter.medium (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
-time-based random seed: 1704711674
+time-based random seed: 1704798153
 [       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
-k1:2.00272e-05,k2:1.28746e-05
+k1:2.09808e-05,k2:1.28746e-05
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
-k1:0.00120497,k2:0.00159311
+k1:0.00116897,k2:0.00156212
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (0 ms)
@@ -4775,8 +4775,8 @@ a fatal message
 [ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective
 [       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective (0 ms)
 [ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass
-[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass (105 ms)
-[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective (105 ms total)
+[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass (103 ms)
+[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective (103 ms total)
 
 [----------] 4 tests from PlatoSubproblemLibraryBasicDenseVectorOperations
 [ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.dot
@@ -4904,24 +4904,24 @@ get_string_from_partition_enum: could not match partition (7); displayed time sh
 [----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 613 tests from 36 test suites ran. (14015 ms total)
+[==========] 613 tests from 36 test suites ran. (14113 ms total)
 [  PASSED  ] 613 tests.
 
   YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =  14.16 sec
+Test time =  14.26 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoMainUnitTester" end time: Jan 08 04:01 MST
+"PlatoMainUnitTester" end time: Jan 09 04:02 MST
 "PlatoMainUnitTester" time elapsed: 00:00:14
 ----------------------------------------------------------
 
 6/6 Testing: PlatoXTK_UnitTester
 6/6 Test: PlatoXTK_UnitTester
-Command: "/home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/apps/xtk/unittest/PlatoXTK_UnitTester"
-Directory: /home/hansen/Codes/Morphorm/engine/spack-build-dqmh27m/apps/xtk/unittest
-"PlatoXTK_UnitTester" start time: Jan 08 04:01 MST
+Command: "/home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/apps/xtk/unittest/PlatoXTK_UnitTester"
+Directory: /home/hansen/Codes/Morphorm/engine/spack-build-ubzoocj/apps/xtk/unittest
+"PlatoXTK_UnitTester" start time: Jan 09 04:02 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 1 test from 1 test suite.
@@ -4935,7 +4935,7 @@ Processor = 0 : *** ------------------------------------------------------------
 *** Unable to complete call to function set().
 *** Reason:  Assertion it != mParamMap.end() failed.
 ***          The requested parameter isocontour_threshold can not be set because it does not exist.
-*** Where:   This error was encountered on processor 0 inside /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-6ufdfhqvfumzolikym6k62iaza6q7dzq/include/MRS/CNT/cl_Param_List.hpp:184 (line 184).
+*** Where:   This error was encountered on processor 0 inside /home/hansen/Codes/Morphorm/spack/opt/spack/linux-ubuntu22.04-skylake/gcc-11.4.0/moris-main-mfbfxtgcntyaozo4ghvmmjxlkjrz3obj/include/MRS/CNT/cl_Param_List.hpp:184 (line 184).
 ***
 *** ---------------------------------------------------------------------------
 unknown file: Failure
@@ -4951,19 +4951,19 @@ C++ exception with description "The requested parameter isocontour_threshold can
 [  FAILED  ] PlatoTestXTK.XTK
 
  1 FAILED TEST
-Global Clock Stopped. ElapsedTime = 0.022129 
-Global Clock Stopped. ElapsedWallTime = 0.113684 
+Global Clock Stopped. ElapsedTime = 0.031054 
+Global Clock Stopped. ElapsedWallTime = 0.12059 
 <end of output>
 Test time =   0.20 sec
 ----------------------------------------------------------
 Test Failed.
-"PlatoXTK_UnitTester" end time: Jan 08 04:01 MST
+"PlatoXTK_UnitTester" end time: Jan 09 04:02 MST
 "PlatoXTK_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Jan 08 04:01 MST
+End testing: Jan 09 04:02 MST
 
-large =  14.16 sec*proc
+large =  14.26 sec*proc
 
-small =   1.00 sec*proc
+small =   1.04 sec*proc
 
