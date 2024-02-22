@@ -1,25 +1,25 @@
-Start testing: Feb 21 05:39 MST
+Start testing: Feb 22 05:39 MST
 ----------------------------------------------------------
 1/37 Testing: AD_Elastic_Tet4_timing
 1/37 Test: AD_Elastic_Tet4_timing
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-n7cf4a4hxwbrleflnugagglj3n3q3oh4/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/AD_Elastic_Tet4
-"AD_Elastic_Tet4_timing" start time: Feb 21 05:39 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-uerw2cvamu23kobsolqxdqq3nxar4rvj/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/AD_Elastic_Tet4
+"AD_Elastic_Tet4_timing" start time: Feb 22 05:39 MST
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.01 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_timing" end time: Feb 21 05:39 MST
+"AD_Elastic_Tet4_timing" end time: Feb 22 05:39 MST
 "AD_Elastic_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 2/37 Testing: AD_Elastic_Tet4_regression
 2/37 Test: AD_Elastic_Tet4_regression
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-n7cf4a4hxwbrleflnugagglj3n3q3oh4/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DOUTPUT_DATA=output_data.exo" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/AD_Elastic_Tet4
-"AD_Elastic_Tet4_regression" start time: Feb 21 05:39 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-uerw2cvamu23kobsolqxdqq3nxar4rvj/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DOUTPUT_DATA=output_data.exo" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/AD_Elastic_Tet4
+"AD_Elastic_Tet4_regression" start time: Feb 22 05:39 MST
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -40,17 +40,17 @@ Warning: Using default value (3.0)
 Summary: GraphTools (Metis)
 ===========================
   Time
-             time for reordering:   0.435213 s
+             time for reordering:   0.438200 s
 
 TachoSolver: Analyze Linear System
 ==================================
 Summary: SymbolicFactorize
 ==========================
   Time
-             time for symbolic factorization:                   0.022308 s
-             time for allocation of supernode data structure:   0.653554 s
-             time for additional calculations:                  0.000607 s
-             total time spent:                                  0.676469 s
+             time for symbolic factorization:                   0.022256 s
+             time for allocation of supernode data structure:   0.663136 s
+             time for additional calculations:                  0.000602 s
+             total time spent:                                  0.685994 s
 
   Linear system A
              number of equations:                                 111042
@@ -75,9 +75,9 @@ TachoSolver: Initialize
 Summary: LevelSetTools-Variant-2 (InitializeCholesky)
 ======================================================
   Time
-             time for initialization:                           0.047779 s
-             time for compute mode classification:              0.000339 s
-             total time spent:                                  0.048119 s
+             time for initialization:                           0.048193 s
+             time for compute mode classification:              0.000356 s
+             total time spent:                                  0.048549 s
 
   Memory
              workspace allocated for solve:                      640.140 MB
@@ -100,9 +100,9 @@ TachoSolver: Factorize Cholesky
 Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
 =====================================================
   Time
-             time for copying A into supernodes:                0.001772 s
-             time for numeric factorization:                    1.047194 s
-             total time spent:                                  1.048966 s
+             time for copying A into supernodes:                0.001744 s
+             time for numeric factorization:                    1.050257 s
+             total time spent:                                  1.052001 s
 
   Memory
              memory used in factorization:                       640.140 MB
@@ -110,7 +110,7 @@ Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
 
   FLOPs
              gflop   for numeric factorization:                  149.194 GFLOP
-             gflop/s for numeric factorization:                  142.470 GFLOP/s
+             gflop/s for numeric factorization:                  142.055 GFLOP/s
 
   Kernels
              # of kernels launching:                              78
@@ -120,9 +120,9 @@ TachoSolver: Solve Cholesky
 Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
 =======================================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000913 s
-             time for numeric solve:                            0.009204 s
-             total time spent:                                  0.010116 s
+             time for extra work e.g.,copy rhs:                 0.000890 s
+             time for numeric solve:                            0.009223 s
+             total time spent:                                  0.010113 s
   Memory
              memory used in solve:                               641.162 MB
 
@@ -134,7 +134,7 @@ Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
  
 *** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
 
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.402305e-14
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.400166e-14
 
 
 
@@ -152,12 +152,12 @@ Summary: LevelSetTools-Variant-2 (Release)
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2024/02/21   05:39:19 MST
+              Run on    2024/02/22   05:40:02 MST
    *****************************************************************
 
 Reading first file ... 
 Reading second file ... 
-  FILE 1: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/AD_Elastic_Tet4/output_data.exo
+  FILE 1: /projects/NT_Morph/morphormtests/spack-build-xfypnue/AD_Elastic_Tet4/output_data.exo
    Title: Analyze output
           Dim = 3, Nodes = 37014, Elements = 202560, Faces = 0, Edges = 0
           Element Blocks = 1, Face Blocks = 0, Edge Blocks = 0, Nodesets = 1, Sidesets = 1
@@ -200,22 +200,22 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =   4.96 sec
+Test time =   5.02 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_regression" end time: Feb 21 05:39 MST
-"AD_Elastic_Tet4_regression" time elapsed: 00:00:04
+"AD_Elastic_Tet4_regression" end time: Feb 22 05:40 MST
+"AD_Elastic_Tet4_regression" time elapsed: 00:00:05
 ----------------------------------------------------------
 
 3/37 Testing: Analyze_CompMin3D_Restart_OC
 3/37 Test: Analyze_CompMin3D_Restart_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Feb 21 05:39 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Restart_OC
+"Analyze_CompMin3D_Restart_OC" start time: Feb 22 05:40 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -255,51 +255,51 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source
 Mesh Name: initialguess.exo
 Reading in input Mesh...
 PerceptMesh:: opening initialguess.exo
 Kokkos::Cuda::Cuda instance constructor : ERROR device not initialized
 
 Backtrace:
-[0x7f2fe7cf48e9] Kokkos::Impl::save_stacktrace()
-[0x7f2fe7ceb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
-[0x7f2fe7ceb1bf] Kokkos::Impl::host_abort(char const*)
-[0x7f2fe7cfcb4d] Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const
-[0x7f2fe7cff033] Kokkos::Cuda::Cuda()
-[0x7f2fe5ef02d8] 
-[0x7f2fe5ef0e50] stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&)
-[0x7f2fe5f11acd] stk::io::StkMeshIoBroker::create_input_mesh()
-[0x7f2fe94a475a] percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
-[0x7f2fe94c4a38] percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
-[0x564a4273d2d9] 
-[0x564a427369ae] 
-[0x7f2fe7029d90] 
-[0x7f2fe7029e40] __libc_start_main
-[0x564a427382f5] 
-[strallc:2606640] *** Process received signal ***
-[strallc:2606640] Signal: Aborted (6)
-[strallc:2606640] Signal code:  (-6)
-[strallc:2606640] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f2fe7042520]
-[strallc:2606640] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f2fe70969fc]
-[strallc:2606640] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f2fe7042476]
-[strallc:2606640] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f2fe70287f3]
-[strallc:2606640] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libkokkoscore.so.15(+0x541c4)[0x7f2fe7ceb1c4]
-[strallc:2606640] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libkokkoscore.so.15(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7f2fe7cfcb4d]
-[strallc:2606640] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libkokkoscore.so.15(_ZN6Kokkos4CudaC1Ev+0x73)[0x7f2fe7cff033]
-[strallc:2606640] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libstk_io.so.15(+0xf02d8)[0x7f2fe5ef02d8]
-[strallc:2606640] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libstk_io.so.15(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x50)[0x7f2fe5ef0e50]
-[strallc:2606640] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libstk_io.so.15(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x22d)[0x7f2fe5f11acd]
-[strallc:2606640] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libpercept.so.15(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x115a)[0x7f2fe94a475a]
-[strallc:2606640] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/lib/libpercept.so.15(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2b8)[0x7f2fe94c4a38]
-[strallc:2606640] [12] /projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/prune/prune_and_refine(+0x362d9)[0x564a4273d2d9]
-[strallc:2606640] [13] /projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/prune/prune_and_refine(+0x2f9ae)[0x564a427369ae]
-[strallc:2606640] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f2fe7029d90]
-[strallc:2606640] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f2fe7029e40]
-[strallc:2606640] [16] /projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/prune/prune_and_refine(+0x312f5)[0x564a427382f5]
-[strallc:2606640] *** End of error message ***
+[0x7f70d76f48e9] Kokkos::Impl::save_stacktrace()
+[0x7f70d76eb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
+[0x7f70d76eb1bf] Kokkos::Impl::host_abort(char const*)
+[0x7f70d76fcb4d] Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const
+[0x7f70d76ff033] Kokkos::Cuda::Cuda()
+[0x7f70d58f02d8] 
+[0x7f70d58f0e50] stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&)
+[0x7f70d5911acd] stk::io::StkMeshIoBroker::create_input_mesh()
+[0x7f70d8ea475a] percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x7f70d8ec4a38] percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x55d75a9d82d9] 
+[0x55d75a9d19ae] 
+[0x7f70d6a29d90] 
+[0x7f70d6a29e40] __libc_start_main
+[0x55d75a9d32f5] 
+[strallc:351958] *** Process received signal ***
+[strallc:351958] Signal: Aborted (6)
+[strallc:351958] Signal code:  (-6)
+[strallc:351958] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f70d6a42520]
+[strallc:351958] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f70d6a969fc]
+[strallc:351958] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f70d6a42476]
+[strallc:351958] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f70d6a287f3]
+[strallc:351958] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libkokkoscore.so.15(+0x541c4)[0x7f70d76eb1c4]
+[strallc:351958] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libkokkoscore.so.15(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7f70d76fcb4d]
+[strallc:351958] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libkokkoscore.so.15(_ZN6Kokkos4CudaC1Ev+0x73)[0x7f70d76ff033]
+[strallc:351958] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libstk_io.so.15(+0xf02d8)[0x7f70d58f02d8]
+[strallc:351958] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libstk_io.so.15(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x50)[0x7f70d58f0e50]
+[strallc:351958] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libstk_io.so.15(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x22d)[0x7f70d5911acd]
+[strallc:351958] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libpercept.so.15(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x115a)[0x7f70d8ea475a]
+[strallc:351958] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/lib/libpercept.so.15(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2b8)[0x7f70d8ec4a38]
+[strallc:351958] [12] /projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/prune/prune_and_refine(+0x362d9)[0x55d75a9d82d9]
+[strallc:351958] [13] /projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/prune/prune_and_refine(+0x2f9ae)[0x55d75a9d19ae]
+[strallc:351958] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f70d6a29d90]
+[strallc:351958] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f70d6a29e40]
+[strallc:351958] [16] /projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/prune/prune_and_refine(+0x312f5)[0x55d75a9d32f5]
+[strallc:351958] *** End of error message ***
 --------------------------------------------------------------------------
-prterun noticed that process rank 0 with PID 2606640 on node strallc exited on
+prterun noticed that process rank 0 with PID 351958 on node strallc exited on
 signal 6 (Aborted).
 --------------------------------------------------------------------------
 
@@ -308,22 +308,22 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.60 sec
+Test time =   1.50 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_CompMin3D_Restart_OC" end time: Feb 21 05:39 MST
+"Analyze_CompMin3D_Restart_OC" end time: Feb 22 05:40 MST
 "Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 4/37 Testing: Analyze_MassProp3D_MMA
 4/37 Test: Analyze_MassProp3D_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Feb 21 05:39 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_MassProp3D_MMA
+"Analyze_MassProp3D_MMA" start time: Feb 22 05:40 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
@@ -353,7 +353,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_MassProp3D_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_MassProp3D_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -399,8 +399,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 0         1        4.334762e+02   1.395703e+01   5.000000e-02   4.000000e-01  1.797693e+308
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -462,8 +462,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 3         4        1.896014e+02   2.690578e+01  -6.540507e-02   3.474736e-01   5.463503e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -504,8 +504,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 5         6        8.802670e+01   9.784977e+00  -6.976071e-02   3.929420e-01   6.063569e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -546,8 +546,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 7         8        4.077081e+01   2.667861e+00  -4.805996e-02   4.469290e-01   2.751362e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -567,8 +567,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 8         9        2.863786e+01   1.859937e+00  -2.926975e-02   3.921919e-01   1.213296e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -588,8 +588,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 9        10        2.276793e+01   1.253265e+00  -1.806900e-02   3.208614e-01   5.869927e+00
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -610,24 +610,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
 <end of output>
-Test time = 100.41 sec
+Test time = 102.38 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MassProp3D_MMA" end time: Feb 21 05:41 MST
-"Analyze_MassProp3D_MMA" time elapsed: 00:01:40
+"Analyze_MassProp3D_MMA" end time: Feb 22 05:41 MST
+"Analyze_MassProp3D_MMA" time elapsed: 00:01:42
 ----------------------------------------------------------
 
 5/37 Testing: Analyze_CompMin2D_OC
 5/37 Test: Analyze_CompMin2D_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Feb 21 05:41 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin2D_OC
+"Analyze_CompMin2D_OC" start time: Feb 22 05:41 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -660,7 +660,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin2D_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin2D_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -682,24 +682,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
 <end of output>
-Test time =   7.14 sec
+Test time =   7.19 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin2D_OC" end time: Feb 21 05:41 MST
+"Analyze_CompMin2D_OC" end time: Feb 22 05:41 MST
 "Analyze_CompMin2D_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
 6/37 Testing: Analyze_CompMin3D_2Load_OC
 6/37 Test: Analyze_CompMin3D_2Load_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Feb 21 05:41 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Load_OC
+"Analyze_CompMin3D_2Load_OC" start time: Feb 22 05:41 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -738,7 +738,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -760,24 +760,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
 <end of output>
-Test time =  33.93 sec
+Test time =  33.92 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Load_OC" end time: Feb 21 05:41 MST
+"Analyze_CompMin3D_2Load_OC" end time: Feb 22 05:42 MST
 "Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:33
 ----------------------------------------------------------
 
 7/37 Testing: Analyze_CompMin3D_MultiBlock_OC
 7/37 Test: Analyze_CompMin3D_MultiBlock_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Feb 21 05:41 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_MultiBlock_OC
+"Analyze_CompMin3D_MultiBlock_OC" start time: Feb 22 05:42 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -811,7 +811,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -833,24 +833,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
 <end of output>
-Test time =   6.93 sec
+Test time =   6.96 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Feb 21 05:41 MST
+"Analyze_CompMin3D_MultiBlock_OC" end time: Feb 22 05:42 MST
 "Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:06
 ----------------------------------------------------------
 
 8/37 Testing: Analyze_CompMin3D_Orthotropic_OC
 8/37 Test: Analyze_CompMin3D_Orthotropic_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Feb 21 05:41 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Orthotropic_OC
+"Analyze_CompMin3D_Orthotropic_OC" start time: Feb 22 05:42 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -882,7 +882,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -904,24 +904,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
 <end of output>
-Test time =  31.65 sec
+Test time =  31.70 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Feb 21 05:42 MST
+"Analyze_CompMin3D_Orthotropic_OC" end time: Feb 22 05:43 MST
 "Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:31
 ----------------------------------------------------------
 
 9/37 Testing: Analyze_CompMin3D_2_constraints_KSAL
 9/37 Test: Analyze_CompMin3D_2_constraints_KSAL
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2_constraints_KSAL
-"Analyze_CompMin3D_2_constraints_KSAL" start time: Feb 21 05:42 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2_constraints_KSAL
+"Analyze_CompMin3D_2_constraints_KSAL" start time: Feb 22 05:43 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Parameter "ks_trust_region_expansion_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
@@ -953,7 +953,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -975,24 +975,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
 <end of output>
-Test time =  59.02 sec
+Test time =  58.84 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2_constraints_KSAL" end time: Feb 21 05:43 MST
-"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:00:59
+"Analyze_CompMin3D_2_constraints_KSAL" end time: Feb 22 05:44 MST
+"Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:00:58
 ----------------------------------------------------------
 
 10/37 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
 10/37 Test: Analyze_CompMin3D_2Loads_1Performer_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Feb 21 05:43 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Feb 22 05:44 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1026,7 +1026,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1048,24 +1048,24 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
 <end of output>
-Test time =   7.21 sec
+Test time =   7.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Feb 21 05:43 MST
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Feb 22 05:44 MST
 "Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
 11/37 Testing: Analyze_DisplacementCriterion_MMA
 11/37 Test: Analyze_DisplacementCriterion_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Feb 21 05:43 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_DisplacementCriterion_MMA
+"Analyze_DisplacementCriterion_MMA" start time: Feb 22 05:44 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -1122,7 +1122,7 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1146,59 +1146,59 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 0         1        3.000000e+01   3.505672e-01   7.192815e-01   5.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        2.721870e+01   3.505672e-01   1.348906e-01   2.837322e-01   2.781304e+00
+1         2        2.721866e+01   3.505672e-01   1.348913e-01   2.836818e-01   2.781340e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        2.565374e+01   3.505672e-01  -7.655026e-03   2.336743e-01   1.564952e+00
+2         3        2.565380e+01   3.505672e-01  -7.655039e-03   2.336730e-01   1.564857e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        2.411321e+01   3.505672e-01  -2.120636e-02   2.590968e-01   1.540533e+00
+3         4        2.411327e+01   3.505672e-01  -2.120904e-02   2.590936e-01   1.540529e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        2.315293e+01   3.505672e-01  -1.402693e-02   2.130464e-01   9.602826e-01
+4         5        2.315292e+01   3.505672e-01  -1.402746e-02   2.130544e-01   9.603524e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        2.247315e+01   3.505672e-01  -1.331232e-02   2.098248e-01   6.797798e-01
+5         6        2.247316e+01   3.505672e-01  -1.331464e-02   2.098258e-01   6.797604e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        2.192501e+01   3.505672e-01  -1.243196e-02   2.171991e-01   5.481344e-01
+6         7        2.192536e+01   3.505672e-01  -1.246097e-02   2.172642e-01   5.477992e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        2.142536e+01   3.505672e-01  -1.923132e-02   1.907184e-01   4.996493e-01
+7         8        2.142553e+01   3.505672e-01  -1.919911e-02   1.907229e-01   4.998297e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        2.069569e+01   3.505672e-01  -2.953321e-02   1.913494e-01   7.296764e-01
+8         9        2.070030e+01   3.505672e-01  -2.913262e-02   1.891574e-01   7.252284e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        1.982921e+01   3.505672e-01  -2.590787e-02   2.032898e-01   8.664812e-01
+9        10        1.982491e+01   3.505672e-01  -2.700100e-02   2.055568e-01   8.753942e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.898258e+01   3.505672e-01  -1.920815e-02   1.624885e-01   8.466225e-01
+10        11        1.888121e+01   3.505672e-01  -2.729022e-02   1.976054e-01   9.437042e-01
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 788.57 sec
+Test time = 761.69 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_DisplacementCriterion_MMA" end time: Feb 21 05:56 MST
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:13:08
+"Analyze_DisplacementCriterion_MMA" end time: Feb 22 05:56 MST
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:12:41
 ----------------------------------------------------------
 
 12/37 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
 12/37 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Feb 21 05:56 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Feb 22 05:56 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator FixedBlocks.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator FixedBlocks.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1256,7 +1256,7 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1449,24 +1449,24 @@ Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
 <end of output>
-Test time =  73.38 sec
+Test time =  73.13 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Feb 21 05:57 MST
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Feb 22 05:58 MST
 "Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:01:13
 ----------------------------------------------------------
 
 13/37 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 13/37 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Feb 21 05:57 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Feb 22 05:58 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator FixedBlocks.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator FixedBlocks.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1524,7 +1524,7 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1728,24 +1728,24 @@ Operation: (platomain_1) Compute Constraint Gradient 1
 Operation: (platomain_1) Filter Gradient
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
 <end of output>
-Test time =  73.39 sec
+Test time =  73.72 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Feb 21 05:59 MST
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Feb 22 05:59 MST
 "Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:01:13
 ----------------------------------------------------------
 
 14/37 Testing: Analyze_Helmholtz3D_Projection_OC
 14/37 Test: Analyze_Helmholtz3D_Projection_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Feb 21 05:59 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_Projection_OC
+"Analyze_Helmholtz3D_Projection_OC" start time: Feb 22 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -1768,7 +1768,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1789,7 +1789,7 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 ####################################################################################
 
 --------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2606954 on node strallc exited on
+prterun noticed that process rank 2 with PID 352272 on node strallc exited on
 signal 11 (Segmentation fault).
 --------------------------------------------------------------------------
 
@@ -1798,22 +1798,22 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.95 sec
+Test time =   2.00 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Feb 21 05:59 MST
+"Analyze_Helmholtz3D_Projection_OC" end time: Feb 22 05:59 MST
 "Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 15/37 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_OC
 15/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Feb 21 05:59 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Feb 22 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -1852,7 +1852,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1873,7 +1873,7 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 ####################################################################################
 
 --------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2606983 on node strallc exited on
+prterun noticed that process rank 2 with PID 352301 on node strallc exited on
 signal 11 (Segmentation fault).
 --------------------------------------------------------------------------
 
@@ -1882,22 +1882,22 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   2.85 sec
+Test time =   2.92 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Feb 21 05:59 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Feb 22 05:59 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 16/37 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 16/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Feb 21 05:59 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Feb 22 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -1936,7 +1936,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1957,7 +1957,7 @@ source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_
 ####################################################################################
 
 --------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2607012 on node strallc exited on
+prterun noticed that process rank 2 with PID 352330 on node strallc exited on
 signal 11 (Segmentation fault).
 --------------------------------------------------------------------------
 
@@ -1969,19 +1969,19 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 Test time =   2.69 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Feb 21 05:59 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Feb 22 05:59 MST
 "Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 17/37 Testing: Analyze_Uncertain_Load_OC
 17/37 Test: Analyze_Uncertain_Load_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Uncertain_Load_OC
-"Analyze_Uncertain_Load_OC" start time: Feb 21 05:59 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Uncertain_Load_OC
+"Analyze_Uncertain_Load_OC" start time: Feb 22 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2015,12 +2015,12 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Uncertain_Load_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Uncertain_Load_OC/mpirun.source
 --------------------------------------------------------------------------
 prterun detected that one or more processes exited with non-zero status,
 thus causing the job to be terminated. The first process to do so was:
 
-   Process name: [prterun-strallc-2607033@1,3] Exit code:    1
+   Process name: [prterun-strallc-352351@1,1] Exit code:    1
 --------------------------------------------------------------------------
 
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
@@ -2028,22 +2028,22 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.72 sec
+Test time =   1.69 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Uncertain_Load_OC" end time: Feb 21 05:59 MST
+"Analyze_Uncertain_Load_OC" end time: Feb 22 05:59 MST
 "Analyze_Uncertain_Load_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 18/37 Testing: Analyze_Thermal_Opt_MMA
 18/37 Test: Analyze_Thermal_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Feb 21 05:59 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermal_Opt_MMA
+"Analyze_Thermal_Opt_MMA" start time: Feb 22 05:59 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2087,7 +2087,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2202,24 +2202,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
 <end of output>
-Test time =  63.69 sec
+Test time =  63.78 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Opt_MMA" end time: Feb 21 06:00 MST
+"Analyze_Thermal_Opt_MMA" end time: Feb 22 06:00 MST
 "Analyze_Thermal_Opt_MMA" time elapsed: 00:01:03
 ----------------------------------------------------------
 
 19/37 Testing: Analyze_Tmech_Opt_MMA
 19/37 Test: Analyze_Tmech_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Feb 21 06:00 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_Opt_MMA
+"Analyze_Tmech_Opt_MMA" start time: Feb 22 06:00 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2258,7 +2258,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2402,55 +2402,55 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 40        41        8.134895e-01   4.751995e-02  -1.087071e-07   1.023199e-01   6.198124e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-41        42        8.134917e-01   4.752123e-02  -8.866239e-08   1.314437e-01   2.200533e-06
+41        42        8.134917e-01   4.752123e-02  -8.866237e-08   1.314437e-01   2.200533e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-42        43        8.134852e-01   4.752172e-02  -8.970256e-08   1.489853e-01   6.521125e-06
+42        43        8.134852e-01   4.752172e-02  -8.970255e-08   1.489853e-01   6.521125e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-43        44        8.134795e-01   4.752202e-02  -6.682772e-08   1.502139e-01   5.628855e-06
+43        44        8.134795e-01   4.752202e-02  -6.682772e-08   1.502139e-01   5.628856e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-44        45        8.134769e-01   4.752242e-02  -4.525469e-08   1.354510e-01   2.635216e-06
+44        45        8.134769e-01   4.752242e-02  -4.525470e-08   1.354510e-01   2.635215e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-45        46        8.134760e-01   4.752276e-02  -2.289942e-08   9.280778e-02   8.518990e-07
+45        46        8.134760e-01   4.752276e-02  -2.289943e-08   9.280778e-02   8.518994e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-46        47        8.134762e-01   4.752305e-02  -1.017436e-08   6.847209e-02   1.617714e-07
+46        47        8.134762e-01   4.752305e-02  -1.017436e-08   6.847209e-02   1.617719e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-47        48        8.134765e-01   4.752310e-02  -4.135286e-09   5.347517e-02   2.860843e-07
+47        48        8.134765e-01   4.752310e-02  -4.135291e-09   5.347517e-02   2.860830e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-48        49        8.134777e-01   4.752335e-02   3.170309e-10   3.677633e-02   1.209587e-06
+48        49        8.134777e-01   4.752335e-02   3.170490e-10   3.677643e-02   1.209589e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-49        50        8.134773e-01   4.752327e-02  -4.765981e-10   3.054151e-02   3.970275e-07
+49        50        8.134773e-01   4.752327e-02  -4.766005e-10   3.054159e-02   3.970286e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-50        51        8.134772e-01   4.752323e-02   3.236470e-09   2.256219e-02   7.709912e-08
+50        51        8.134772e-01   4.752323e-02   3.236467e-09   2.256225e-02   7.710016e-08
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
 <end of output>
-Test time = 404.18 sec
+Test time = 403.98 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Tmech_Opt_MMA" end time: Feb 21 06:06 MST
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:06:44
+"Analyze_Tmech_Opt_MMA" end time: Feb 22 06:07 MST
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:06:43
 ----------------------------------------------------------
 
 20/37 Testing: Analyze_Tmech_PNorm_Opt_MMA
 20/37 Test: Analyze_Tmech_PNorm_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_PNorm_Opt_MMA
-"Analyze_Tmech_PNorm_Opt_MMA" start time: Feb 21 06:06 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_PNorm_Opt_MMA
+"Analyze_Tmech_PNorm_Opt_MMA" start time: Feb 22 06:07 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2489,7 +2489,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2522,316 +2522,316 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 3         4        2.234248e+06   1.174167e+05  -5.186014e-02   4.999868e-01   4.318800e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        2.180890e+06   1.986125e+05  -5.675114e-02   4.999907e-01   5.335744e+04
+4         5        2.180890e+06   1.986125e+05  -5.675114e-02   4.999907e-01   5.335745e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        1.971564e+06   1.463163e+05  -4.259225e-02   4.998827e-01   2.093257e+05
+5         6        1.971564e+06   1.463164e+05  -4.259225e-02   4.998827e-01   2.093256e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        1.900071e+06   1.907524e+05  -3.439452e-02   4.999955e-01   7.149345e+04
+6         7        1.900071e+06   1.907529e+05  -3.439453e-02   4.999955e-01   7.149350e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        1.706878e+06   1.196238e+05  -2.939303e-02   4.999908e-01   1.931933e+05
+7         8        1.706877e+06   1.196236e+05  -2.939301e-02   4.999908e-01   1.931937e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        1.675256e+06   1.856269e+05  -2.293480e-02   4.999871e-01   3.162198e+04
+8         9        1.675255e+06   1.856268e+05  -2.293478e-02   4.999871e-01   3.162196e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        1.618024e+06   1.434898e+05  -2.641957e-02   4.999906e-01   5.723173e+04
+9        10        1.618025e+06   1.434905e+05  -2.641963e-02   4.999906e-01   5.723080e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.563298e+06   1.106750e+05  -2.183240e-02   4.999934e-01   5.472584e+04
+10        11        1.563301e+06   1.106754e+05  -2.183247e-02   4.999934e-01   5.472401e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        1.441059e+06   9.268880e+04  -1.803524e-02   4.999783e-01   1.222387e+05
+11        12        1.441060e+06   9.268540e+04  -1.803535e-02   4.999783e-01   1.222408e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        1.366132e+06   8.608103e+04  -1.317549e-02   4.999907e-01   7.492690e+04
+12        13        1.366133e+06   8.608269e+04  -1.317536e-02   4.999907e-01   7.492625e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        1.306750e+06   7.538936e+04  -1.003893e-02   4.999878e-01   5.938209e+04
+13        14        1.306756e+06   7.539221e+04  -1.003926e-02   4.999878e-01   5.937779e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        1.268547e+06   1.046488e+05  -9.156368e-03   4.999882e-01   3.820291e+04
+14        15        1.268550e+06   1.046484e+05  -9.156761e-03   4.999882e-01   3.820600e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        1.231627e+06   8.230992e+04  -9.527364e-03   4.999941e-01   3.692000e+04
+15        16        1.231630e+06   8.230983e+04  -9.527424e-03   4.999941e-01   3.691992e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        1.163303e+06   7.102468e+04  -1.001402e-02   4.999826e-01   6.832484e+04
+16        17        1.163305e+06   7.102539e+04  -1.001376e-02   4.999826e-01   6.832487e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        1.086143e+06   5.282947e+04  -5.924554e-03   4.999295e-01   7.715952e+04
+17        18        1.086147e+06   5.283166e+04  -5.924942e-03   4.999306e-01   7.715736e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        1.029391e+06   5.200945e+04  -4.292451e-03   4.550929e-01   5.675214e+04
+18        19        1.029390e+06   5.200977e+04  -4.292672e-03   4.551031e-01   5.675757e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        9.782587e+05   4.478803e+04  -3.627695e-03   4.998878e-01   5.113219e+04
+19        20        9.782417e+05   4.479663e+04  -3.628908e-03   4.998879e-01   5.114823e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        9.270051e+05   4.335285e+04  -3.123075e-03   3.802382e-01   5.125357e+04
+20        21        9.269887e+05   4.335275e+04  -3.122385e-03   3.798935e-01   5.125304e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-21        22        8.787617e+05   4.128552e+04  -2.671149e-03   4.140110e-01   4.824344e+04
+21        22        8.787538e+05   4.128567e+04  -2.670042e-03   4.140201e-01   4.823486e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-22        23        8.332220e+05   3.958143e+04  -2.497761e-03   4.765477e-01   4.553966e+04
+22        23        8.332196e+05   3.958195e+04  -2.498223e-03   4.765793e-01   4.553421e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-23        24        7.917621e+05   3.796650e+04  -2.224585e-03   3.872824e-01   4.145993e+04
+23        24        7.917573e+05   3.796428e+04  -2.224846e-03   3.871003e-01   4.146231e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-24        25        7.551860e+05   3.667164e+04  -2.016557e-03   4.999376e-01   3.657609e+04
+24        25        7.551875e+05   3.667506e+04  -2.016741e-03   4.999381e-01   3.656977e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-25        26        7.229917e+05   3.514657e+04  -1.795807e-03   4.455915e-01   3.219435e+04
+25        26        7.229946e+05   3.515039e+04  -1.794819e-03   4.344438e-01   3.219295e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-26        27        6.925754e+05   3.366086e+04  -1.720549e-03   4.093456e-01   3.041622e+04
+26        27        6.925807e+05   3.366156e+04  -1.720961e-03   4.101184e-01   3.041388e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-27        28        6.638892e+05   3.255217e+04  -1.676677e-03   4.998856e-01   2.868629e+04
+27        28        6.638935e+05   3.255214e+04  -1.677602e-03   4.998859e-01   2.868714e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-28        29        6.373480e+05   3.130047e+04  -1.636599e-03   4.088538e-01   2.654112e+04
+28        29        6.373637e+05   3.130002e+04  -1.637179e-03   4.088003e-01   2.652980e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-29        30        6.169912e+05   3.505589e+04  -1.778852e-03   4.999426e-01   2.035686e+04
+29        30        6.171841e+05   3.527126e+04  -1.785529e-03   4.999427e-01   2.017968e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-30        31        6.190009e+05   5.381917e+04  -3.682989e-03   4.999915e-01   2.009743e+03
+30        31        6.193071e+05   5.377487e+04  -3.736798e-03   4.999920e-01   2.123011e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-31        32        6.446873e+05   8.207077e+04  -8.339470e-03   4.999978e-01   2.568642e+04
+31        32        6.400428e+05   7.193115e+04  -8.334942e-03   4.999978e-01   2.073573e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-32        33        6.190888e+05   4.742034e+04  -1.124007e-02   4.999992e-01   2.559852e+04
+32        33        6.097454e+05   4.470329e+04  -1.046295e-02   4.999989e-01   3.029735e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-33        34        5.938266e+05   5.602203e+04  -9.227723e-03   4.999974e-01   2.526219e+04
+33        34        5.959504e+05   6.973094e+04  -8.716776e-03   4.999972e-01   1.379507e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-34        35        6.191934e+05   1.968899e+05  -9.181157e-03   4.999989e-01   2.536673e+04
+34        35        6.261229e+05   1.852344e+05  -9.556596e-03   4.999993e-01   3.017256e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-35        36        5.344748e+05   3.329904e+04  -9.593410e-03   4.999998e-01   8.471860e+04
+35        36        5.381781e+05   3.455935e+04  -9.514653e-03   4.999998e-01   8.794483e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-36        37        5.000590e+05   4.472032e+04  -5.519755e-03   4.999844e-01   3.441581e+04
+36        37        5.057413e+05   5.309522e+04  -6.191944e-03   4.999878e-01   3.243685e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-37        38        4.779752e+05   3.039626e+04  -4.911794e-03   4.999988e-01   2.208379e+04
+37        38        4.850057e+05   3.706827e+04  -5.298090e-03   4.999995e-01   2.073552e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-38        39        4.549872e+05   2.596800e+04  -2.881035e-03   4.999831e-01   2.298794e+04
+38        39        4.609289e+05   2.731437e+04  -3.586191e-03   4.999986e-01   2.407688e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-39        40        4.386784e+05   2.474851e+04  -1.969874e-03   4.999693e-01   1.630879e+04
+39        40        4.429763e+05   2.588410e+04  -2.480349e-03   4.999884e-01   1.795257e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-40        41        4.255493e+05   2.371905e+04  -1.287197e-03   4.997754e-01   1.312912e+04
+40        41        4.293842e+05   2.461817e+04  -1.694257e-03   4.999924e-01   1.359210e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-41        42        4.148149e+05   2.265101e+04  -1.013942e-03   3.581237e-01   1.073441e+04
+41        42        4.178678e+05   2.319423e+04  -1.391218e-03   4.999524e-01   1.151637e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-42        43        4.056914e+05   2.207840e+04  -7.884103e-04   3.741052e-01   9.123510e+03
+42        43        4.077527e+05   2.265565e+04  -1.020100e-03   4.999391e-01   1.011513e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-43        44        3.978005e+05   2.155839e+04  -7.109678e-04   4.153923e-01   7.890861e+03
+43        44        3.991335e+05   2.170427e+04  -8.039554e-04   2.905673e-01   8.619167e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-44        45        3.904696e+05   2.109750e+04  -6.984796e-04   3.871328e-01   7.330890e+03
+44        45        3.916355e+05   2.124755e+04  -6.991665e-04   3.227926e-01   7.498002e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-45        46        3.836061e+05   2.067169e+04  -6.672508e-04   3.089291e-01   6.863502e+03
+45        46        3.848984e+05   2.083045e+04  -6.511609e-04   3.406918e-01   6.737155e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-46        47        3.768967e+05   2.027382e+04  -6.919381e-04   3.288794e-01   6.709455e+03
+46        47        3.783794e+05   2.044100e+04  -6.607346e-04   3.196514e-01   6.518916e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-47        48        3.700228e+05   1.987281e+04  -6.998679e-04   3.890104e-01   6.873867e+03
+47        48        3.718436e+05   2.006241e+04  -6.505674e-04   3.537585e-01   6.535875e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-48        49        3.631725e+05   1.949147e+04  -6.966634e-04   3.482325e-01   6.850278e+03
+48        49        3.653269e+05   1.971487e+04  -6.576353e-04   3.639787e-01   6.516719e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-49        50        3.567461e+05   1.914625e+04  -6.621996e-04   4.564406e-01   6.426483e+03
+49        50        3.590955e+05   1.938324e+04  -6.389318e-04   3.910807e-01   6.231361e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-50        51        3.507478e+05   1.881171e+04  -6.526318e-04   3.526194e-01   5.998252e+03
+50        51        3.533553e+05   1.906099e+04  -6.103047e-04   3.263548e-01   5.740171e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-51        52        3.451741e+05   1.849985e+04  -6.312649e-04   4.479972e-01   5.573678e+03
+51        52        3.482093e+05   1.874737e+04  -5.835591e-04   3.477748e-01   5.146046e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-52        53        3.399573e+05   1.819218e+04  -6.577955e-04   4.997735e-01   5.216782e+03
+52        53        3.432182e+05   1.843204e+04  -6.254862e-04   4.996612e-01   4.991035e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-53        54        3.343699e+05   1.779622e+04  -6.851756e-04   4.730429e-01   5.587485e+03
+53        54        3.378794e+05   1.802218e+04  -6.503818e-04   4.463530e-01   5.338849e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-54        55        3.289327e+05   1.742201e+04  -6.434567e-04   4.422222e-01   5.437190e+03
+54        55        3.324155e+05   1.761063e+04  -6.545207e-04   3.883043e-01   5.463917e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-55        56        3.239452e+05   1.713077e+04  -6.281882e-04   4.992942e-01   4.987418e+03
+55        56        3.271403e+05   1.726513e+04  -6.480790e-04   4.982245e-01   5.275204e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-56        57        3.195784e+05   1.693794e+04  -6.430404e-04   4.989715e-01   4.366802e+03
+56        57        3.222748e+05   1.699612e+04  -6.372727e-04   4.965953e-01   4.865472e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-57        58        3.148631e+05   1.653900e+04  -6.498540e-04   4.999654e-01   4.715305e+03
+57        58        3.176938e+05   1.669577e+04  -6.555148e-04   4.999420e-01   4.580997e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-58        59        3.100128e+05   1.621925e+04  -6.160814e-04   4.995825e-01   4.850335e+03
+58        59        3.127051e+05   1.634057e+04  -6.511554e-04   4.922617e-01   4.988689e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-59        60        3.049962e+05   1.592401e+04  -6.184054e-04   4.997795e-01   5.016563e+03
+59        60        3.077318e+05   1.603564e+04  -6.039900e-04   4.995454e-01   4.973332e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-60        61        2.998179e+05   1.559339e+04  -6.355041e-04   4.997339e-01   5.178374e+03
+60        61        3.027531e+05   1.571387e+04  -6.059584e-04   4.997233e-01   4.978647e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-61        62        2.950346e+05   1.536900e+04  -5.692850e-04   4.998133e-01   4.783260e+03
+61        62        2.979234e+05   1.545842e+04  -5.649661e-04   4.996685e-01   4.829754e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-62        63        2.905580e+05   1.511609e+04  -5.742680e-04   4.997243e-01   4.476578e+03
+62        63        2.936330e+05   1.521816e+04  -5.363333e-04   4.998263e-01   4.290341e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-63        64        2.862546e+05   1.489065e+04  -5.577109e-04   4.997971e-01   4.303412e+03
+63        64        2.896055e+05   1.502614e+04  -5.269793e-04   4.996146e-01   4.027525e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-64        65        2.818992e+05   1.463054e+04  -5.628293e-04   4.997449e-01   4.355446e+03
+64        65        2.857340e+05   1.479177e+04  -5.029198e-04   4.997093e-01   3.871472e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-65        66        2.773392e+05   1.438273e+04  -5.898412e-04   4.998846e-01   4.559981e+03
+65        66        2.819595e+05   1.463349e+04  -5.097285e-04   4.997805e-01   3.774500e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-66        67        2.725540e+05   1.415313e+04  -6.168578e-04   4.998740e-01   4.785197e+03
+66        67        2.780629e+05   1.442393e+04  -5.213277e-04   4.999018e-01   3.896603e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-67        68        2.678677e+05   1.392585e+04  -6.169702e-04   4.999339e-01   4.686263e+03
+67        68        2.743394e+05   1.426995e+04  -5.214719e-04   4.998360e-01   3.723533e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-68        69        2.631877e+05   1.378647e+04  -6.348187e-04   4.998419e-01   4.680043e+03
+68        69        2.704053e+05   1.405800e+04  -5.547715e-04   4.997327e-01   3.934110e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-69        70        2.585119e+05   1.354845e+04  -6.527550e-04   4.999525e-01   4.675814e+03
+69        70        2.665633e+05   1.383088e+04  -5.323190e-04   4.998581e-01   3.842036e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-70        71        2.535094e+05   1.347697e+04  -7.577848e-04   4.999656e-01   5.002463e+03
+70        71        2.626305e+05   1.363155e+04  -5.630019e-04   4.998528e-01   3.932781e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-71        72        2.481894e+05   1.308504e+04  -8.239012e-04   4.999782e-01   5.320015e+03
+71        72        2.586109e+05   1.348745e+04  -5.923282e-04   4.998304e-01   4.019577e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-72        73        2.439419e+05   1.327890e+04  -8.690177e-04   4.999787e-01   4.247506e+03
+72        73        2.546651e+05   1.335732e+04  -5.745668e-04   4.998077e-01   3.945799e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-73        74        2.421700e+05   1.323503e+04  -9.577297e-04   4.999734e-01   1.771934e+03
+73        74        2.509644e+05   1.324854e+04  -5.761565e-04   4.998406e-01   3.700655e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-74        75        2.389676e+05   1.338496e+04  -1.271838e-03   4.999927e-01   3.202373e+03
+74        75        2.471879e+05   1.308529e+04  -6.214743e-04   4.998782e-01   3.776537e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-75        76        2.428083e+05   1.387637e+04  -1.575779e-03   4.999921e-01   3.840710e+03
+75        76        2.434583e+05   1.292807e+04  -6.597729e-04   4.999625e-01   3.729635e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-76        77        2.342669e+05   1.285103e+04  -1.883494e-03   4.999967e-01   8.541408e+03
+76        77        2.395768e+05   1.266440e+04  -7.041806e-04   4.999580e-01   3.881469e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-77        78        2.391319e+05   1.686351e+04  -1.461672e-03   4.999885e-01   4.865008e+03
+77        78        2.356838e+05   1.252550e+04  -7.520242e-04   4.999447e-01   3.893055e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-78        79        2.349854e+05   1.335913e+04  -2.456467e-03   4.999984e-01   4.146443e+03
+78        79        2.318471e+05   1.226966e+04  -7.194307e-04   4.999772e-01   3.836689e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-79        80        2.494431e+05   2.602718e+04  -2.271958e-03   4.999910e-01   1.445761e+04
+79        80        2.289898e+05   1.223044e+04  -6.580415e-04   4.999744e-01   2.857291e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-80        81        2.516629e+05   1.850650e+04  -5.038012e-03   4.999991e-01   2.219810e+03
+80        81        2.273279e+05   1.237960e+04  -7.954787e-04   4.999661e-01   1.661855e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-81        82        2.421474e+05   1.643469e+04  -4.472882e-03   4.999957e-01   9.515516e+03
+81        82        2.313472e+05   1.281451e+04  -1.321383e-03   4.999936e-01   4.019280e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-82        83        2.339860e+05   1.328257e+04  -2.922693e-03   4.999965e-01   8.161320e+03
+82        83        2.235292e+05   1.211097e+04  -1.657006e-03   4.999908e-01   7.818009e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-83        84        2.292345e+05   1.290629e+04  -1.854109e-03   4.999889e-01   4.751569e+03
+83        84        2.243651e+05   1.241047e+04  -1.260930e-03   4.999902e-01   8.358950e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-84        85        2.244146e+05   1.194119e+04  -1.267226e-03   4.999753e-01   4.819902e+03
+84        85        2.179604e+05   1.168774e+04  -1.420506e-03   4.999842e-01   6.404654e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-85        86        2.211801e+05   1.172487e+04  -6.066065e-04   4.999605e-01   3.234449e+03
+85        86        2.161795e+05   1.157600e+04  -7.845421e-04   4.999824e-01   1.780979e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-86        87        2.190992e+05   1.157903e+04  -4.847567e-04   4.998621e-01   2.080950e+03
+86        87        2.132316e+05   1.139486e+04  -8.750398e-04   4.999770e-01   2.947829e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-87        88        2.173687e+05   1.150734e+04  -3.446717e-04   4.997240e-01   1.730515e+03
+87        88        2.117097e+05   1.131837e+04  -5.781532e-04   4.999792e-01   1.521934e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-88        89        2.158243e+05   1.142431e+04  -3.150529e-04   3.453454e-01   1.544369e+03
+88        89        2.096824e+05   1.123869e+04  -6.321459e-04   4.999697e-01   2.027241e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-89        90        2.143858e+05   1.135507e+04  -2.779375e-04   2.574160e-01   1.438455e+03
+89        90        2.081383e+05   1.118398e+04  -3.521934e-04   4.999350e-01   1.544184e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-90        91        2.130811e+05   1.130176e+04  -2.626560e-04   2.514535e-01   1.304739e+03
+90        91        2.068359e+05   1.114759e+04  -3.398579e-04   4.998832e-01   1.302389e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-91        92        2.118770e+05   1.124487e+04  -2.464352e-04   2.784035e-01   1.204108e+03
+91        92        2.057086e+05   1.112315e+04  -2.411461e-04   3.356213e-01   1.127305e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-92        93        2.107490e+05   1.118177e+04  -2.365510e-04   3.082755e-01   1.127934e+03
+92        93        2.047786e+05   1.109211e+04  -2.140410e-04   2.821122e-01   9.299686e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-93        94        2.096870e+05   1.113216e+04  -2.253436e-04   3.464101e-01   1.062083e+03
+93        94        2.038843e+05   1.105773e+04  -2.176613e-04   3.552515e-01   8.942568e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-94        95        2.086581e+05   1.109285e+04  -2.238179e-04   2.576360e-01   1.028864e+03
+94        95        2.029736e+05   1.102112e+04  -2.219659e-04   2.671118e-01   9.107257e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-95        96        2.076402e+05   1.105591e+04  -2.240380e-04   2.647951e-01   1.017936e+03
+95        96        2.020688e+05   1.099299e+04  -2.171963e-04   2.447854e-01   9.048647e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-96        97        2.066734e+05   1.103178e+04  -2.164462e-04   2.488926e-01   9.667527e+02
+96        97        2.012277e+05   1.097617e+04  -2.008820e-04   2.408701e-01   8.410879e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-97        98        2.057460e+05   1.100360e+04  -2.085376e-04   2.407779e-01   9.274117e+02
+97        98        2.004382e+05   1.095485e+04  -1.849424e-04   2.481186e-01   7.895081e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-98        99        2.048541e+05   1.098811e+04  -2.037604e-04   2.510463e-01   8.919467e+02
+98        99        1.996521e+05   1.093073e+04  -1.904981e-04   2.516024e-01   7.860440e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-99       100        2.039589e+05   1.097042e+04  -2.075397e-04   2.266790e-01   8.951437e+02
+99       100        1.988194e+05   1.089432e+04  -2.119795e-04   2.327932e-01   8.326742e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-100       101        2.030684e+05   1.094165e+04  -2.172643e-04   3.440826e-01   8.905217e+02
+100       101        1.978963e+05   1.085536e+04  -2.394569e-04   2.423012e-01   9.231487e+02
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
 <end of output>
-Test time = 784.93 sec
+Test time = 782.02 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Tmech_PNorm_Opt_MMA" end time: Feb 21 06:20 MST
-"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:13:04
+"Analyze_Tmech_PNorm_Opt_MMA" end time: Feb 22 06:20 MST
+"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:13:02
 ----------------------------------------------------------
 
 21/37 Testing: Analyze_VolAvgTensile_MMA
 21/37 Test: Analyze_VolAvgTensile_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_VolAvgTensile_MMA
+"Analyze_VolAvgTensile_MMA" start time: Feb 22 06:20 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
@@ -2857,7 +2857,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2942,24 +2942,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
 <end of output>
 Test time =   7.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_VolAvgTensile_MMA" end time: Feb 21 06:20 MST
+"Analyze_VolAvgTensile_MMA" end time: Feb 22 06:20 MST
 "Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
 ----------------------------------------------------------
 
 22/37 Testing: Analyze_Thermomechanics_MMA_IPOPT
 22/37 Test: Analyze_Thermomechanics_MMA_IPOPT
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermomechanics_MMA_IPOPT
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Feb 22 06:20 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -3002,7 +3002,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -3102,25 +3102,25 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-er6dg23f3o46qqcjlqhfzarmwiw6mez3/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-bnymcdl7n7qycymynxlqa6wygozghsry/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
 <end of output>
-Test time =  41.91 sec
+Test time =  42.06 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Feb 21 06:20 MST
-"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:00:41
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Feb 22 06:21 MST
+"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:00:42
 ----------------------------------------------------------
 
 23/37 Testing: Analyze_ParallelESP_MMA
 23/37 Test: Analyze_ParallelESP_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=NUMDIFF_COMMAND-NOTFOUND" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-6p4fia5gcb2kzwubdr5q2porb5fjncz3/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=NUMDIFF_COMMAND-NOTFOUND" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_ParallelESP_MMA
+"Analyze_ParallelESP_MMA" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
-/projects/NT_Morph/morphormtests/spack-build-rvrfryi/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/morphormtests/spack-build-xfypnue/base/src/input_generator/XMLGenerator plato_input_deck.i
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -3150,12 +3150,12 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_ParallelESP_MMA/mpirun.source
-source /projects/NT_Morph/morphormtests/spack-build-rvrfryi/enginetests/Analyze_ParallelESP_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_ParallelESP_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-xfypnue/enginetests/Analyze_ParallelESP_MMA/mpirun.source
 Traceback (most recent call last):
-  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-3t6w2at5fk35xglmfq53zvbrrw4odstj/etc/esp/mesh.py", line 1, in <module>
+  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-ieztneazdzqz22l3isa4ykfj7dzvj57e/etc/esp/mesh.py", line 1, in <module>
     import ESPtools
-  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-3t6w2at5fk35xglmfq53zvbrrw4odstj/etc/esp/ESPtools.py", line 5, in <module>
+  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-ieztneazdzqz22l3isa4ykfj7dzvj57e/etc/esp/ESPtools.py", line 5, in <module>
     from pyCAPS import capsProblem
 ModuleNotFoundError: No module named 'pyCAPS'
  Plato CLI: Generating exodus mesh from csm model
@@ -3167,18 +3167,18 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest
 
 
 <end of output>
-Test time =   2.01 sec
+Test time =   2.00 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Feb 21 06:20 MST
+"Analyze_ParallelESP_MMA" end time: Feb 22 06:21 MST
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 24/37 Testing: runPlatoMathHelpersUnitTests
 24/37 Test: runPlatoMathHelpersUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/PlatoMathHelpersUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runPlatoMathHelpersUnitTests" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/PlatoMathHelpersUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runPlatoMathHelpersUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3187,41 +3187,41 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.06e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.47e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00949 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.000293 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.000509 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.000235 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00145 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.0106 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.000262 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.000494 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.000229 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00124 sec)
 5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (0.00111 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00572 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00552 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00577 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00551 sec)
 8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
  pth::is_same(tMatrixAB->rowMap(), tSlowDumbMatrixAB->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:428
  [FAILED]  (0.0128 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
  Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:412
  
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00533 sec)
+9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00534 sec)
 10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (0.000183 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000104 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000114 sec)
+11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000119 sec)
+12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000115 sec)
 13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (0.000111 sec)
 14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (0.000261 sec)
-15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (0.00018 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.00214 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000405 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000363 sec)
+15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (0.000179 sec)
+16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.00217 sec)
+17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000381 sec)
+18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000361 sec)
 19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (0.000159 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000609 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (0.0001 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (3.96e-05 sec)
-23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00827 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.00228 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.0031 sec)
+20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000606 sec)
+21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (0.000101 sec)
+22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (4.06e-05 sec)
+23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00825 sec)
+24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.0023 sec)
+25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.00308 sec)
 26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
  pth::is_same(tMatrixB1A1->rowMap(), tSlowDumbMatrixB1A1->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixB1A1->rowMap(), tMatrixB1A1->columnIndices(), tMatrixB1A1->entries(), tSlowDumbMatrixB1A1->columnIndices(), tSlowDumbMatrixB1A1->entries()) = 1 == true : passed
@@ -3232,34 +3232,34 @@ Running unit tests ...
  [FAILED]  (0.00133 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
  Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1415
  
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.000698 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.000388 sec)
-29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.000263 sec)
+27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.000688 sec)
+28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.000368 sec)
+29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.00026 sec)
 30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0207 sec)
-31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00647 sec)
+31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00656 sec)
 
 The following tests FAILED:
     8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
     26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
 
-Total Time: 0.0911 sec
+Total Time: 0.0921 sec
 
 Summary: total = 32, run = 32, passed = 30, failed = 2
 
 End Result: TEST FAILED
 <end of output>
-Test time =   1.27 sec
+Test time =   1.26 sec
 ----------------------------------------------------------
 Test Failed.
-"runPlatoMathHelpersUnitTests" end time: Feb 21 06:20 MST
+"runPlatoMathHelpersUnitTests" end time: Feb 22 06:21 MST
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 25/37 Testing: runBLASUnitTests
 25/37 Test: runBLASUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/BLASUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runBLASUnitTests" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/BLASUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runBLASUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3268,37 +3268,37 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.58e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.47e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.00019 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (8.61e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.649 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.21e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.0044 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0109 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00525 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00474 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.00018 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (9.63e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.66 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (7.22e-05 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00441 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.00757 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00226 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.0025 sec)
 
-Total Time: 0.675 sec
+Total Time: 0.677 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.88 sec
+Test time =   1.89 sec
 ----------------------------------------------------------
 Test Passed.
-"runBLASUnitTests" end time: Feb 21 06:20 MST
+"runBLASUnitTests" end time: Feb 22 06:21 MST
 "runBLASUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 26/37 Testing: runElectroThermalUnitTests
 26/37 Test: runElectroThermalUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/ElectroThermalUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runElectroThermalUnitTests" start time: Feb 21 06:20 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/ElectroThermalUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runElectroThermalUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3307,36 +3307,36 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.03e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00458 sec)
-1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00855 sec)
+0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00453 sec)
+1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00795 sec)
 2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
 ====================
 TachoSolver: Release
 ====================
-[Passed] (0.00827 sec)
+[Passed] (0.00809 sec)
 
-Total Time: 0.0215 sec
+Total Time: 0.0207 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.18 sec
+Test time =   1.19 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectroThermalUnitTests" end time: Feb 21 06:21 MST
+"runElectroThermalUnitTests" end time: Feb 22 06:21 MST
 "runElectroThermalUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 27/37 Testing: runEllipticNitscheUnitTests
 27/37 Test: runEllipticNitscheUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/EllipticNitscheUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runEllipticNitscheUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/EllipticNitscheUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runEllipticNitscheUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3345,51 +3345,51 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.86e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.29e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000264 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00447 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.0118 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00606 sec)
-4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00494 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00446 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00374 sec)
-7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00376 sec)
-8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00306 sec)
-9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00292 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00266 sec)
-11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.0027 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.0026 sec)
-13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.0025 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00257 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00251 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00245 sec)
-17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00258 sec)
-18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00257 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00267 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00279 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00281 sec)
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000263 sec)
+1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00443 sec)
+2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00743 sec)
+3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00248 sec)
+4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00259 sec)
+5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00272 sec)
+6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.0028 sec)
+7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00268 sec)
+8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00255 sec)
+9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00268 sec)
+10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00245 sec)
+11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00244 sec)
+12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00256 sec)
+13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00257 sec)
+14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00255 sec)
+15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.0025 sec)
+16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00252 sec)
+17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00256 sec)
+18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00258 sec)
+19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00272 sec)
+20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00277 sec)
+21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00284 sec)
 
-Total Time: 0.0773 sec
+Total Time: 0.0621 sec
 
 Summary: total = 22, run = 22, passed = 22, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.24 sec
+Test time =   1.22 sec
 ----------------------------------------------------------
 Test Passed.
-"runEllipticNitscheUnitTests" end time: Feb 21 06:21 MST
+"runEllipticNitscheUnitTests" end time: Feb 22 06:21 MST
 "runEllipticNitscheUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 28/37 Testing: runLinearMaterialModelUnitTests
 28/37 Test: runLinearMaterialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/LinearMaterialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runLinearMaterialModelUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/LinearMaterialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runLinearMaterialModelUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3398,42 +3398,42 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.77e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.89e-06)
 
 Running unit tests ...
 
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000166 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000107 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.56e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (6.07e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.51e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.78e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.63e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.24e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.48e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.65e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (4.26e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.00011 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.36e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.82e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.71e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.98e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (4e-05 sec)
-17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.48e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (4.13e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.57e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.5e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.4e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.41e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.36e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.38e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.34e-05 sec)
-26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.45e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.39e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (4.07e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (6.63e-05 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000162 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000103 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (1.82e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (6.54e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.43e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.21e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.23e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.28e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.31e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.18e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (2.97e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000107 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.06e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.71e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.57e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.74e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.72e-05 sec)
+17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.44e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.73e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.44e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.38e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.29e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.29e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.29e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.28e-05 sec)
+26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.86e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.3e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
 
-Total Time: 0.00164 sec
+Total Time: 0.00147 sec
 
 Summary: total = 30, run = 30, passed = 30, failed = 0
 
@@ -3442,15 +3442,15 @@ End Result: TEST PASSED
 Test time =   1.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runLinearMaterialModelUnitTests" end time: Feb 21 06:21 MST
+"runLinearMaterialModelUnitTests" end time: Feb 22 06:21 MST
 "runLinearMaterialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 29/37 Testing: runPlatoMaterialModelUnitTests
 29/37 Test: runPlatoMaterialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/PlatoMaterialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runPlatoMaterialModelUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/PlatoMaterialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runPlatoMaterialModelUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3459,20 +3459,20 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.2e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.01e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000395 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (9.03e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000261 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000992 sec)
-4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000179 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.00103 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.00013 sec)
-7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000464 sec)
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000377 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (7.49e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000245 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.001 sec)
+4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000159 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000972 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000116 sec)
+7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000432 sec)
 
-Total Time: 0.0037 sec
+Total Time: 0.00353 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
@@ -3481,15 +3481,15 @@ End Result: TEST PASSED
 Test time =   1.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Feb 21 06:21 MST
+"runPlatoMaterialModelUnitTests" end time: Feb 22 06:21 MST
 "runPlatoMaterialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 30/37 Testing: runMaterialBasisUnitTests
 30/37 Test: runMaterialBasisUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/MaterialBasisUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runMaterialBasisUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/MaterialBasisUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runMaterialBasisUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3498,7 +3498,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.3e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.85e-06)
 
 Running unit tests ...
 
@@ -3512,34 +3512,34 @@ Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000
 REPORT: Reading basis
 Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
 
-[Passed] (0.000239 sec)
+[Passed] (0.000234 sec)
 1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
 
 REPORT: Reading basis
 Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
 
-[Passed] (5.72e-05 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000153 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000122 sec)
+[Passed] (5.34e-05 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000146 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.00011 sec)
 
-Total Time: 0.000664 sec
+Total Time: 0.000626 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   0.27 sec
 ----------------------------------------------------------
 Test Passed.
-"runMaterialBasisUnitTests" end time: Feb 21 06:21 MST
+"runMaterialBasisUnitTests" end time: Feb 22 06:21 MST
 "runMaterialBasisUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 31/37 Testing: runReadDataUnitTests
 31/37 Test: runReadDataUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/ReadDataUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runReadDataUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/ReadDataUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runReadDataUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3548,34 +3548,34 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.96e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.05e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.64e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.63e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (2.91e-05 sec)
-3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00707 sec)
-4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00867 sec)
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (4.96e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.65e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.27e-05 sec)
+3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00697 sec)
+4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.0153 sec)
 
-Total Time: 0.0159 sec
+Total Time: 0.0225 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.17 sec
+Test time =   1.18 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadDataUnitTests" end time: Feb 21 06:21 MST
+"runReadDataUnitTests" end time: Feb 22 06:21 MST
 "runReadDataUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 32/37 Testing: runPlatoSpatialModelUnitTests
 32/37 Test: runPlatoSpatialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/PlatoSpatialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runPlatoSpatialModelUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/PlatoSpatialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runPlatoSpatialModelUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3584,35 +3584,35 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.51e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.39e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00668 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00887 sec)
+0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00676 sec)
+1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00882 sec)
 2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00437 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.0044 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00471 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00479 sec)
+3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00439 sec)
+4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00473 sec)
+5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00492 sec)
 
-Total Time: 0.034 sec
+Total Time: 0.0342 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.19 sec
+Test time =   1.18 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Feb 21 06:21 MST
+"runPlatoSpatialModelUnitTests" end time: Feb 22 06:21 MST
 "runPlatoSpatialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 33/37 Testing: runElementUnitTests
 33/37 Test: runElementUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/ElementUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runElementUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/ElementUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runElementUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3621,74 +3621,74 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.04e-05)
+Sorting tests by group name then by the order they were added ... (time = 9.66e-06)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (7.78e-06 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.84e-06 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (9.52e-05 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (5.99e-05 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.26e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.46e-06 sec)
-6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (4.37e-05 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (5e-05 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (3.02e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (3.59e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (4.1e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (9.1e-05 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (3.88e-05 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000203 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000182 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.32e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.72e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.89e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.98e-05 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (3.1e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000138 sec)
-21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (8.35e-05 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (7.13e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.59e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.12e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (4.45e-05 sec)
-26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.87e-05 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (4.09e-05 sec)
-28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (5.49e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.89e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (4.39e-05 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.53e-05 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.29e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.53e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (7.06e-05 sec)
-35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.11e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (4.55e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.61e-05 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.36e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.75e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.71e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (9.87e-05 sec)
-42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00727 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.47e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (0.000104 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.78e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.64e-05 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.97e-05 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (3.1e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.33e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (4.24e-05 sec)
-51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (3.69e-05 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (3.3e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.89e-05 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (5.32e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.37e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (4.58e-05 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.75e-05 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.54e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000127 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (6.41e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (6.34e-05 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (7.75e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.75e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (9.89e-05 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (4.75e-05 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (1.97e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (1.96e-06 sec)
+6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (5.16e-05 sec)
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (3.93e-05 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.45e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.3e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (3.23e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (8.1e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (3.67e-05 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.0002 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000177 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.27e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.6e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.52e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.55e-05 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.84e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000134 sec)
+21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (7.76e-05 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (6.75e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.25e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.04e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (3.96e-05 sec)
+26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.47e-05 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (3.71e-05 sec)
+28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (4.85e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.82e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (4.52e-05 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.4e-05 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.15e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.25e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (6.63e-05 sec)
+35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.1e-06 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (4.07e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.37e-05 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.22e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.6e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.35e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (8.14e-05 sec)
+42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00738 sec)
+43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.85e-05 sec)
+44. Tet10_SurfaceArea_UnitTest ... [Passed] (0.000101 sec)
+45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.99e-06 sec)
+46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.06e-05 sec)
+47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.63e-05 sec)
+48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.72e-06 sec)
+49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.18e-06 sec)
+50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (3.85e-05 sec)
+51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (3.57e-05 sec)
+52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.14e-06 sec)
+53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.68e-05 sec)
+54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (4.71e-05 sec)
+55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.28e-06 sec)
+56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (3.95e-05 sec)
+57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.56e-05 sec)
+58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.17e-06 sec)
+59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000104 sec)
+60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (5.67e-05 sec)
+61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (5.97e-05 sec)
 
-Total Time: 0.0104 sec
+Total Time: 0.0102 sec
 
 Summary: total = 62, run = 62, passed = 62, failed = 0
 
@@ -3697,15 +3697,15 @@ End Result: TEST PASSED
 Test time =   1.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runElementUnitTests" end time: Feb 21 06:21 MST
+"runElementUnitTests" end time: Feb 22 06:21 MST
 "runElementUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
 34/37 Testing: runPlatoMathTypesUnitTests
 34/37 Test: runPlatoMathTypesUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/PlatoMathTypesUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runPlatoMathTypesUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/PlatoMathTypesUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runPlatoMathTypesUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3714,16 +3714,16 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.83e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.32e-06)
 
 Running unit tests ...
 
 0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000251 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (6.4e-05 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (2.81e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (4.81e-06 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (6.32e-05 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.97e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (4.92e-06 sec)
 
-Total Time: 0.00043 sec
+Total Time: 0.000421 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
@@ -3732,15 +3732,15 @@ End Result: TEST PASSED
 Test time =   0.25 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Feb 21 06:21 MST
+"runPlatoMathTypesUnitTests" end time: Feb 22 06:21 MST
 "runPlatoMathTypesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 35/37 Testing: runTensorNormUnitTests
 35/37 Test: runTensorNormUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/TensorNormUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runTensorNormUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/TensorNormUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runTensorNormUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3749,15 +3749,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.89e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.2e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000357 sec)
-1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (0.000189 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.00016 sec)
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000351 sec)
+1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (0.000168 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.000155 sec)
 
-Total Time: 0.000815 sec
+Total Time: 0.000765 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -3766,15 +3766,15 @@ End Result: TEST PASSED
 Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Feb 21 06:21 MST
+"runTensorNormUnitTests" end time: Feb 22 06:21 MST
 "runTensorNormUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 36/37 Testing: runCrsMatrixUtilsUnitTests
 36/37 Test: runCrsMatrixUtilsUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/CrsMatrixUtilsUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests
-"runCrsMatrixUtilsUnitTests" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-czy33k2ssvofcdqr3ozjelimoop2i7p6/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/CrsMatrixUtilsUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests
+"runCrsMatrixUtilsUnitTests" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3783,17 +3783,17 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.99e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.05e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (4.92e-05 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.58e-05 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.46e-05 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (6.33e-05 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.59e-05 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.43e-05 sec)
 3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.45e-05 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (8.14e-05 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (7.7e-05 sec)
 
-Total Time: 0.000283 sec
+Total Time: 0.000276 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
@@ -3802,15 +3802,15 @@ End Result: TEST PASSED
 Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Feb 21 06:21 MST
+"runCrsMatrixUtilsUnitTests" end time: Feb 22 06:21 MST
 "runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 37/37 Testing: BamG_UnitTester
 37/37 Test: BamG_UnitTester
-Command: "/projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/BamG/unittest/BamG_UnitTester"
-Directory: /projects/NT_Morph/morphormtests/spack-build-rvrfryi/analyzetests/BamG/unittest
-"BamG_UnitTester" start time: Feb 21 06:21 MST
+Command: "/projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/BamG/unittest/BamG_UnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-xfypnue/analyzetests/BamG/unittest
+"BamG_UnitTester" start time: Feb 22 06:21 MST
 Output:
 ----------------------------------------------------------
 
@@ -3819,37 +3819,37 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 5e-06)
+Sorting tests by group name then by the order they were added ... (time = 6e-06)
 
 Running unit tests ...
 
-0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.2e-05 sec)
-1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1e-05 sec)
+0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.8e-05 sec)
+1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1.6e-05 sec)
 2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (5e-06 sec)
-3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (4e-06 sec)
+3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (5e-06 sec)
 4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (3e-06 sec)
-5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (2e-06 sec)
-6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (3e-06 sec)
+5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (3e-06 sec)
+6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (4e-06 sec)
 7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
 8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (2e-06 sec)
-9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (2e-06 sec)
-10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (6e-06 sec)
+9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (3e-06 sec)
+10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (7e-06 sec)
 11. PlatoTestBamG_generateConnectivity_Quad4_UnitTest ... [Passed] (2e-06 sec)
 12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (3e-06 sec)
-13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (2e-06 sec)
-14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (2e-06 sec)
+13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
+14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (1e-06 sec)
 15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (8e-06 sec)
-16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000106 sec)
-17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (2.9e-05 sec)
-18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (3.1e-05 sec)
-19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (4e-06 sec)
-20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (2.9e-05 sec)
-21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.6e-05 sec)
-22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (3.8e-05 sec)
-23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2e-05 sec)
-24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (2e-05 sec)
+16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000114 sec)
+17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3.3e-05 sec)
+18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.7e-05 sec)
+19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (5e-06 sec)
+20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.2e-05 sec)
+21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.8e-05 sec)
+22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (4.1e-05 sec)
+23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2.2e-05 sec)
+24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (2.2e-05 sec)
 
-Total Time: 0.000561 sec
+Total Time: 0.000617 sec
 
 Summary: total = 25, run = 25, passed = 25, failed = 0
 
@@ -3858,15 +3858,15 @@ End Result: TEST PASSED
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"BamG_UnitTester" end time: Feb 21 06:21 MST
+"BamG_UnitTester" end time: Feb 22 06:21 MST
 "BamG_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Feb 21 06:21 MST
+End testing: Feb 22 06:21 MST
 
-large = 1605.15 sec*proc
+large = 1575.42 sec*proc
 
-medium = 302.76 sec*proc
+medium = 305.08 sec*proc
 
 small =  21.31 sec*proc
 
