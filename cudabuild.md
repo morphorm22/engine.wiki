@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"CUDA Build","message":"Failed","color":"red"}
+{"schemaVersion":1,"label":"CUDA Build","message":"Passing","color":"green"}
