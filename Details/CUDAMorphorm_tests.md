@@ -1,221 +1,5151 @@
-Start testing: Mar 05 05:40 MST
+Start testing: Mar 07 05:30 MST
 ----------------------------------------------------------
-1/37 Testing: AD_Elastic_Tet4_timing
-1/37 Test: AD_Elastic_Tet4_timing
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-bazgcllrutlc3n5wddrtyh6hm3ok4emv/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/AD_Elastic_Tet4
-"AD_Elastic_Tet4_timing" start time: Mar 05 05:40 MST
+1/60 Testing: runPlatoXMLGeneratorUnitTester
+1/60 Test: runPlatoXMLGeneratorUnitTester
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests/PlatoXMLGenerator_UnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+"runPlatoXMLGeneratorUnitTester" start time: Mar 07 05:30 MST
 Output:
 ----------------------------------------------------------
+[==========] Running 623 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 23 tests from UnitTesterUtilities
+[ RUN      ] UnitTesterUtilities.TestChildrenABXY
+[       OK ] UnitTesterUtilities.TestChildrenABXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenAAXY
+[       OK ] UnitTesterUtilities.TestChildrenAAXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenABXX
+[       OK ] UnitTesterUtilities.TestChildrenABXX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenABAXYZ
+[       OK ] UnitTesterUtilities.TestChildrenABAXYZ (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassABXX
+Did not find child at index 0.
+Child  = "File"
+Gold  = "File2"
+Array[0] = ( File2 , test) 
+Array[1] = ( File , test) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassABXX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassAAXY
+Did not find child value at index 0.
+Child Value = "test2"
+Gold Value = "test"
+Gold children values are:
+Array[0] = ( File , test) 
+Array[1] = ( File , test2) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassAAXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassABAXYY
+Did not find child value at index 2.
+Child Value = "test"
+Gold Value = "test3"
+Gold children values are:
+Array[0] = ( File , test) 
+Array[1] = ( File2 , test2) 
+Array[2] = ( File , test3) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassABAXYY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassABCXYX
+Did not find child value at index 2.
+Child Value = "test3"
+Gold Value = "test"
+Gold children values are:
+Array[0] = ( File , test) 
+Array[1] = ( File2 , test2) 
+Array[2] = ( File3 , test) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassABCXYX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassTooManyKeyValues
+Too many key-value pairs.
+Golden pairs are:
+Array[0] = ( File , test) 
+Array[1] = ( File2 , test2) 
+Array[2] = ( File3 , test3) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassTooManyKeyValues (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassTooFewKeyValues
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassTooFewKeyValues (0 ms)
+[ RUN      ] UnitTesterUtilities.TestChildrenExpectFailToPassEmptyNode
+Empty children (so sad).
+These were the golden values you thought you were testing:
+Array[0] = ( File , test) 
+1
+[       OK ] UnitTesterUtilities.TestChildrenExpectFailToPassEmptyNode (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesABXY
+[       OK ] UnitTesterUtilities.TestAttributesABXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesAAXY
+[       OK ] UnitTesterUtilities.TestAttributesAAXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesABXX
+[       OK ] UnitTesterUtilities.TestAttributesABXX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesAAXX
+[       OK ] UnitTesterUtilities.TestAttributesAAXX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesABAXYZ
+[       OK ] UnitTesterUtilities.TestAttributesABAXYZ (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassABXY
+Did not find child value at index 0.
+Child Value = "list"
+Gold Value = "E"
+Gold children values are:
+Array[0] = ( var , E) 
+Array[1] = ( in , list) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassABXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassAAXY
+Did not find child value at index 0.
+Child Value = "list"
+Gold Value = "E"
+Gold children values are:
+Array[0] = ( in , E) 
+Array[1] = ( in , list) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassAAXY (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassABXX
+Did not find child at index 0.
+Child  = "param"
+Gold  = "in"
+Array[0] = ( in , E) 
+Array[1] = ( param , E) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassABXX (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassABAXYZ
+Did not find child value at index 2.
+Child Value = "X"
+Gold Value = "Z"
+Gold children values are:
+Array[0] = ( param , X) 
+Array[1] = ( in , Y) 
+Array[2] = ( param , Z) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassABAXYZ (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassNoAttributes
+Empty attributes.
+These were the golden values you thought you were testing:
+Array[0] = ( param , X) 
+Array[1] = ( in , Y) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassNoAttributes (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassTooManyAttributes
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassTooManyAttributes (0 ms)
+[ RUN      ] UnitTesterUtilities.TestAttributesExpectFailToPassTooManyGoldPairs
+Too many key-value pairs.
+Golden pairs are:
+Array[0] = ( param , X) 
+Array[1] = ( in , Y) 
+Array[2] = ( param , Z) 
+1
+[       OK ] UnitTesterUtilities.TestAttributesExpectFailToPassTooManyGoldPairs (0 ms)
+[----------] 23 tests from UnitTesterUtilities (0 ms total)
+
+[----------] 600 tests from PlatoTestXMLGenerator
+[ RUN      ] PlatoTestXMLGenerator.ComputeGreatestDivisor
+[       OK ] PlatoTestXMLGenerator.ComputeGreatestDivisor (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TransformTokens
+[       OK ] PlatoTestXMLGenerator.TransformTokens (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseTagValues
+[       OK ] PlatoTestXMLGenerator.ParseTagValues (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseUncertainty_ErrorInvalidMean
+[       OK ] PlatoTestXMLGenerator.ParseUncertainty_ErrorInvalidMean (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseUncertainty_ErrorMeanMinusStdLesserThanLowerBound
+[       OK ] PlatoTestXMLGenerator.ParseUncertainty_ErrorMeanMinusStdLesserThanLowerBound (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseUncertainty_ErrorMeanPlusStdGreaterThanUpperBound
+[       OK ] PlatoTestXMLGenerator.ParseUncertainty_ErrorMeanPlusStdGreaterThanUpperBound (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseUncertainty_OneRandomVar
+[       OK ] PlatoTestXMLGenerator.ParseUncertainty_OneRandomVar (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseUncertainty_TwoRandomVar
+[       OK ] PlatoTestXMLGenerator.ParseUncertainty_TwoRandomVar (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseSingleValue
+[       OK ] PlatoTestXMLGenerator.parseSingleValue (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseSingleUnLoweredValue
+[       OK ] PlatoTestXMLGenerator.parseSingleUnLoweredValue (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseTokens
+[       OK ] PlatoTestXMLGenerator.parseTokens (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseCommentTokens
+[       OK ] PlatoTestXMLGenerator.parseCommentTokens (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseOptimizationParametersDakotaVectorEntries
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParametersDakotaVectorEntries (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseOptimizationParameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.526" for parameter "filter_heaviside_min" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.526" for parameter "filter_heaviside_max" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "filter_heaviside_min" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "filter_heaviside_max" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters (57 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseOptimizationParameters_MeshMap
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.parseOptimizationParameters_MeshMap (7 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseMesh
+ERROR: No value specified after "name" keyword.
+Did not recognize: bad_keyword 
+ERROR: Unrecognized keyword.
+[       OK ] PlatoTestXMLGenerator.parseMesh (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseBlocks
+[       OK ] PlatoTestXMLGenerator.parseBlocks (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.parseCriteria
+[       OK ] PlatoTestXMLGenerator.parseCriteria (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile
+[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (4 ms)
+[ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (71 ms)
+[ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (165 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-6" for parameter "mma_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "100" for parameter "max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-6" for parameter "mma_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendMMAOptions_topology (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_shape
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Setting the mma_control_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Setting the mma_objective_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "100" for parameter "max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendMMAOptions_shape (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendUMMAOptions_shape
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Parameter "asymptote_expansion" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "asymptote_contraction" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendUMMAOptions_shape (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Setting the mma_control_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Setting the mma_objective_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "output_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_1 (15 ms)
+[ RUN      ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Setting the mma_control_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Setting the mma_objective_stagnation_tolerance parameter to -1. Explicitly set this value to something else if desired.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.5" for parameter "mma_move_limit" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.2" for parameter "mma_asymptote_expansion" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.7" for parameter "mma_asymptote_contraction" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "50" for parameter "mma_max_sub_problem_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_output_subproblem_diagnostics" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0.0015" for parameter "mma_sub_problem_initial_penalty" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1.025" for parameter "mma_sub_problem_penalty_multiplier" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "mma_sub_problem_feasibility_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "mma_use_ipopt_sub_problem_solver" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "output_frequency" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (17 ms)
+[ RUN      ] PlatoTestXMLGenerator.Clean_XML_Files
+[       OK ] PlatoTestXMLGenerator.Clean_XML_Files (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers
+[       OK ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckOutputMaterialSetType_Error
+[       OK ] PlatoTestXMLGenerator.CheckOutputMaterialSetType_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckOutputLoadSetType_Error
+[       OK ] PlatoTestXMLGenerator.CheckOutputLoadSetType_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckOutputLoadSetSize_Error
+[       OK ] PlatoTestXMLGenerator.CheckOutputLoadSetSize_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckOutputLoadSetApplicationName_Error
+[       OK ] PlatoTestXMLGenerator.CheckOutputLoadSetApplicationName_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PostprocessMaterialOutputs_ErrorEmptyRandomMaterialCases
+[       OK ] PlatoTestXMLGenerator.PostprocessMaterialOutputs_ErrorEmptyRandomMaterialCases (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildMaterialSet_ErrorEmptyMaterialList
+[       OK ] PlatoTestXMLGenerator.BuildMaterialSet_ErrorEmptyMaterialList (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildMaterialSet
+[       OK ] PlatoTestXMLGenerator.BuildMaterialSet (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PostprocessMaterialOutputs
+[       OK ] PlatoTestXMLGenerator.PostprocessMaterialOutputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.RandomMetaData_Set_ErrorUndefinedLoadCaseID
+[       OK ] PlatoTestXMLGenerator.RandomMetaData_Set_ErrorUndefinedLoadCaseID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedBlockID
+[       OK ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedBlockID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedMaterialID
+[       OK ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedMaterialID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedCategory
+[       OK ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedCategory (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedProperties
+[       OK ] PlatoTestXMLGenerator.RandomMetaData_Append_ErrorUndefinedProperties (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error1
+[       OK ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error2
+[       OK ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error3
+[       OK ] PlatoTestXMLGenerator.SetBlockIdentificationNumber_Error3 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetBlockIdentificationNumber1
+[       OK ] PlatoTestXMLGenerator.SetBlockIdentificationNumber1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetBlockIdentificationNumber2
+[       OK ] PlatoTestXMLGenerator.SetBlockIdentificationNumber2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap_Error1
+[       OK ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap_Error1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap_Error2
+[       OK ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap_Error2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap
+[       OK ] PlatoTestXMLGenerator.BuildBlockIDtoMaterialIDmap (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs_Error1
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs_Error1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs_Error2
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs_Error2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicMaterialInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendRandomMaterial_Error
+[       OK ] PlatoTestXMLGenerator.AppendRandomMaterial_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendRandomMaterial_DeterministicMaterialCase
+[       OK ] PlatoTestXMLGenerator.AppendRandomMaterial_DeterministicMaterialCase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendRandomMaterial_RandomMaterialCase
+[       OK ] PlatoTestXMLGenerator.AppendRandomMaterial_RandomMaterialCase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildMaterialIdToRandomMaterialMap_Error
+[       OK ] PlatoTestXMLGenerator.BuildMaterialIdToRandomMaterialMap_Error (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.BuildMaterialIdToRandomMaterialMap
+[       OK ] PlatoTestXMLGenerator.BuildMaterialIdToRandomMaterialMap (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories_Error1
+[       OK ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories_Error1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories_Error2
+[       OK ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories_Error2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories
+[       OK ] PlatoTestXMLGenerator.SplitUncertaintiesIntoCategories (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (4 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (4 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic (4 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad_1RandomAnd1Deterministic
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_MaterialsPlusLoad_1RandomAnd1Deterministic (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads_1RandomAnd1Deterministic
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads_1RandomAnd1Deterministic (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded_invalidDenominator
+[       OK ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded_invalidDenominator (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded
+[       OK ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.generateBatchScript
+[       OK ] PlatoTestXMLGenerator.generateBatchScript (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.generateJSRunScript
+[       OK ] PlatoTestXMLGenerator.generateJSRunScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.generateEngineBashScript
+[       OK ] PlatoTestXMLGenerator.generateEngineBashScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumOptProcs_numProcsNotSpecified
+[       OK ] PlatoTestXMLGenerator.getNumOptProcs_numProcsNotSpecified (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumOptProcs_numProcsSpecified
+[       OK ] PlatoTestXMLGenerator.getNumOptProcs_numProcsSpecified (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.determineMPIEnvAndSeparationStrings
+[       OK ] PlatoTestXMLGenerator.determineMPIEnvAndSeparationStrings (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.determineMPILaunchStrings_useLaunch
+[       OK ] PlatoTestXMLGenerator.determineMPILaunchStrings_useLaunch (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.determineMPILaunchStrings_dontUseLaunch
+[       OK ] PlatoTestXMLGenerator.determineMPILaunchStrings_dontUseLaunch (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLine
+[       OK ] PlatoTestXMLGenerator.appendDecompLine (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyMeshName
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyMeshName (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_invalidNumProcessors
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_invalidNumProcessors (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyInitialGuess
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyInitialGuess (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_noNeedToDecompose
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_noNeedToDecompose (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_hasBeenDecomped
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_hasBeenDecomped (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_emptyMeshName
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_emptyMeshName (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noObjectives
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noObjectives (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noNeedToDecompose
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_noNeedToDecompose (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_multipleObjectivesSameNumProcs
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_multipleObjectivesSameNumProcs (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_hasBeenDecomposed
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPerformers_hasBeenDecomposed (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesToMPILaunchScript
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesToMPILaunchScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendEngineMPIRunLines
+[       OK ] PlatoTestXMLGenerator.appendEngineMPIRunLines (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumBufferLayers
+[       OK ] PlatoTestXMLGenerator.getNumBufferLayers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumBufferLayers_invalidInput
+[       OK ] PlatoTestXMLGenerator.getNumBufferLayers_invalidInput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumBufferLayers_emptyInput
+INFO: Parameter "number_buffer_layers" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.getNumBufferLayers_emptyInput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getPruneString
+[       OK ] PlatoTestXMLGenerator.getPruneString (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendConcatenateMeshFileLines
+[       OK ] PlatoTestXMLGenerator.appendConcatenateMeshFileLines (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendConcatenateMeshFileLines_runMeshNameNotSet
+[       OK ] PlatoTestXMLGenerator.appendConcatenateMeshFileLines_runMeshNameNotSet (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.getExtensionString
+[       OK ] PlatoTestXMLGenerator.getExtensionString (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumberOfRefines_invalidInput
+[       OK ] PlatoTestXMLGenerator.getNumberOfRefines_invalidInput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumberOfRefines
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.getNumberOfRefines (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getMaxNumberOfObjectiveProcs
+[       OK ] PlatoTestXMLGenerator.getMaxNumberOfObjectiveProcs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumberOfPruneAndRefineProcs
+INFO: Parameter "number_prune_and_refine_processors" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.getNumberOfPruneAndRefineProcs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.getNumberOfPruneAndRefineProcs_invalidInput
+[       OK ] PlatoTestXMLGenerator.getNumberOfPruneAndRefineProcs_invalidInput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendPruneAndRefineCommand
+INFO: Parameter "prune_threshold" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "prune_threshold" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_buffer_layers" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_prune_and_refine_processors" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "prune_and_refine_path" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendPruneAndRefineCommand (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendPruneThresholdCommand
+INFO: Parameter "prune_mesh" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_buffer_layers" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "number_prune_and_refine_processors" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "prune_and_refine_path" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendPruneThresholdCommand (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendPruneAndRefineCommand_invalidInput
+[       OK ] PlatoTestXMLGenerator.appendPruneAndRefineCommand_invalidInput (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPruneAndRefine
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPruneAndRefine (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForPruneAndRefine_missingMeshName
+[       OK ] PlatoTestXMLGenerator.appendDecompLinesForPruneAndRefine_missingMeshName (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendPruneAndRefineLinesToMPIRunLaunchScript
+INFO: Parameter "prune_threshold" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.appendPruneAndRefineLinesToMPIRunLaunchScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendPruneAndRefineThresholdLinesToMPIRunLaunchScript
+[       OK ] PlatoTestXMLGenerator.appendPruneAndRefineThresholdLinesToMPIRunLaunchScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.Test
+[       OK ] PlatoTestXMLGenerator.Test (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteDefineXmlFile_Loads
+[       OK ] PlatoTestXMLGenerator.WriteDefineXmlFile_Loads (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareProbabilitiesForDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.PrepareProbabilitiesForDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_1LoadPerLoadCase_3Dim
+[       OK ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_1LoadPerLoadCase_3Dim (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_2LoadPerLoadCase_3Dim
+[       OK ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_2LoadPerLoadCase_3Dim (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_2RandomLoadsAnd1DeterministicLoadPerLoadCase_3Dim
+[       OK ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_2RandomLoadsAnd1DeterministicLoadPerLoadCase_3Dim (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_2LoadPerLoadCase_2Dim
+[       OK ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_AllRandomLoads_2LoadPerLoadCase_2Dim (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_2RandomLoadsAnd1DeterministicLoadPerLoadCase_2Dim
+[       OK ] PlatoTestXMLGenerator.PrepareRandomTractionsForDefineXmlFile_2RandomLoadsAnd1DeterministicLoadPerLoadCase_2Dim (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendProbabilitiesToDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.AppendProbabilitiesToDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMaterialPropertiesToDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.AppendMaterialPropertiesToDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnMaterialPropertiesTagsForDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.ReturnMaterialPropertiesTagsForDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnRandomTractionsTags
+[       OK ] PlatoTestXMLGenerator.ReturnRandomTractionsTags (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendRandomTractionsToDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.AppendRandomTractionsToDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.PrepareRandomMaterialPropertiesForDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.PrepareRandomMaterialPropertiesForDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile_ErrorZeroNumSamples
+[       OK ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile_ErrorZeroNumSamples (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile_ErrorZeroPerformers
+[       OK ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile_ErrorZeroPerformers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile
+[       OK ] PlatoTestXMLGenerator.AppendBasicAttributesToDefineXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertMogaInputs
+[       OK ] PlatoTestXMLGenerator.InsertMogaInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertMultiDimParamStudyInputs
+[       OK ] PlatoTestXMLGenerator.InsertMultiDimParamStudyInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertDakotaInputs
+[       OK ] PlatoTestXMLGenerator.InsertDakotaInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertInputsMMA
+[       OK ] PlatoTestXMLGenerator.InsertInputsMMA (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertInputsUMMA
+[       OK ] PlatoTestXMLGenerator.InsertInputsUMMA (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertLevelsetBasedShapeOptimizationInputs
+[       OK ] PlatoTestXMLGenerator.InsertLevelsetBasedShapeOptimizationInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertKelleySachsTrustRegionInputs
+[       OK ] PlatoTestXMLGenerator.InsertKelleySachsTrustRegionInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertProjectionFilterInputs
+[       OK ] PlatoTestXMLGenerator.InsertProjectionFilterInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertSymmetryFilterInputs
+[       OK ] PlatoTestXMLGenerator.InsertSymmetryFilterInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertPlatoFilterInputs
+[       OK ] PlatoTestXMLGenerator.InsertPlatoFilterInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertFixedBlocksInputs
+[       OK ] PlatoTestXMLGenerator.InsertFixedBlocksInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertPruneAndRefineInputs
+[       OK ] PlatoTestXMLGenerator.InsertPruneAndRefineInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertOptimalityCriteriaInputs
+[       OK ] PlatoTestXMLGenerator.InsertOptimalityCriteriaInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertRestartInputs
+[       OK ] PlatoTestXMLGenerator.InsertRestartInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertDerivativeCheckerInputs
+[       OK ] PlatoTestXMLGenerator.InsertDerivativeCheckerInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertGeneralOptimizationInputs
+[       OK ] PlatoTestXMLGenerator.InsertGeneralOptimizationInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertShapeOptimizationInputs
+[       OK ] PlatoTestXMLGenerator.InsertShapeOptimizationInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.InsertTopologyOptimizationInputs
+[       OK ] PlatoTestXMLGenerator.InsertTopologyOptimizationInputs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDefinesFileToInterfaceFile
+[       OK ] PlatoTestXMLGenerator.AppendDefinesFileToInterfaceFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPerformersToInterfaceFile_SingleObjective
+[       OK ] PlatoTestXMLGenerator.AppendPerformersToInterfaceFile_SingleObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSharedDataToInterfaceFile_SingleObjective
+[       OK ] PlatoTestXMLGenerator.AppendSharedDataToInterfaceFile_SingleObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSharedDataToInterfaceFile_MultiObjective
+[       OK ] PlatoTestXMLGenerator.AppendSharedDataToInterfaceFile_MultiObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeMeshesStageToInterfaceFile_MultiPhysicsPerformers
+[       OK ] PlatoTestXMLGenerator.AppendInitializeMeshesStageToInterfaceFile_MultiPhysicsPerformers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeCriteriaStagesToInterfaceFile_SingleObjective
+[       OK ] PlatoTestXMLGenerator.AppendComputeCriteriaStagesToInterfaceFile_SingleObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeCriteriaStagesToInterfaceFile_MultiObjective
+[       OK ] PlatoTestXMLGenerator.AppendComputeCriteriaStagesToInterfaceFile_MultiObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_SingleObjective
+[       OK ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_SingleObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_MultiObjective
+[       OK ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_MultiObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_SingleObjectiveSingleConstraint
+[       OK ] PlatoTestXMLGenerator.AppendDakotaDriverOptionsToInterfaceFile_SingleObjectiveSingleConstraint (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateGeometryOnChangeToPlatoMainOperationsFile
+[       OK ] PlatoTestXMLGenerator.AppendUpdateGeometryOnChangeToPlatoMainOperationsFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendReinitializeToPlatoMainOperationsFile
+[       OK ] PlatoTestXMLGenerator.AppendReinitializeToPlatoMainOperationsFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeCriterionValueToPlatoMainOperationsFile
+[       OK ] PlatoTestXMLGenerator.AppendComputeCriterionValueToPlatoMainOperationsFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConcurrentEvaluationsToDefinesFile
+[       OK ] PlatoTestXMLGenerator.AppendConcurrentEvaluationsToDefinesFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMPIRunLinesToLaunchScript_PAPerformer
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendMPIRunLinesToLaunchScript_PAPerformer (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFileForDakotaDriver_MultiObjective
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFileForDakotaDriver_MultiObjective (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_MultiObjective
+[       OK ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_MultiObjective (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFileForDakotaDriver_SingleObjectiveSingleConstraint
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFileForDakotaDriver_SingleObjectiveSingleConstraint (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_SingleObjectiveMultiConstraint
+[       OK ] PlatoTestXMLGenerator.WriteOnlyFirstOfMultiPlatoAnalyzeServiceOperationsXmlFilesForDakotaDriver_SingleObjectiveMultiConstraint (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckThatDirectoryExists
+[       OK ] PlatoTestXMLGenerator.CheckThatDirectoryExists (10 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFilesForDakotaDriver (54 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoServicesInputXmlFilesForDakotaDriver
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WritePlatoServicesInputXmlFilesForDakotaDriver (36 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckDakotaWorkflow_ErrorEmpty
+INFO: Parameter "dakota_workflow" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.CheckDakotaWorkflow_ErrorEmpty (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckDakotaWorkflow_ErrorNotSupported
+INFO: Parameter "dakota_workflow" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.CheckDakotaWorkflow_ErrorNotSupported (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckDakotaWorkflow_MDPS
+[       OK ] PlatoTestXMLGenerator.CheckDakotaWorkflow_MDPS (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckDakotaWorkflow_SBGO
+[       OK ] PlatoTestXMLGenerator.CheckDakotaWorkflow_SBGO (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTitleToDakotaDriverInputFile_MDPS
+[       OK ] PlatoTestXMLGenerator.AppendTitleToDakotaDriverInputFile_MDPS (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTitleToDakotaDriverInputFile_SBGO
+[       OK ] PlatoTestXMLGenerator.AppendTitleToDakotaDriverInputFile_SBGO (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendEnvironmentToDakotaDriverInputFile_MDPS
+[       OK ] PlatoTestXMLGenerator.AppendEnvironmentToDakotaDriverInputFile_MDPS (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendEnvironmentToDakotaDriverInputFile_SBGO
+[       OK ] PlatoTestXMLGenerator.AppendEnvironmentToDakotaDriverInputFile_SBGO (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMethodsToDakotaDriverInputFile_MDPS
+[       OK ] PlatoTestXMLGenerator.AppendMethodsToDakotaDriverInputFile_MDPS (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMethodsToDakotaDriverInputFile_SBGO
+[       OK ] PlatoTestXMLGenerator.AppendMethodsToDakotaDriverInputFile_SBGO (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendModelsToDakotaDriverInputFile_SBGO
+INFO: Parameter "sbgo_surrogate_output_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendModelsToDakotaDriverInputFile_SBGO (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendModelsToDakotaDriverInputFile_SBGO_OutputSurrogate
+[       OK ] PlatoTestXMLGenerator.AppendModelsToDakotaDriverInputFile_SBGO_OutputSurrogate (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFile_ErrorNumberDesignVariablesDontMatchCsm
+[       OK ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFile_ErrorNumberDesignVariablesDontMatchCsm (5 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFile
+[       OK ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFile (5 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFileFromDescriptors
+INFO: Parameter "csm_file" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendParametersToDakotaDriverInputFileFromDescriptors (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInterfaceToDakotaDriverInputFile_MDPS
+[       OK ] PlatoTestXMLGenerator.AppendInterfaceToDakotaDriverInputFile_MDPS (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInterfaceToDakotaDriverInputFile_SBGO
+[       OK ] PlatoTestXMLGenerator.AppendInterfaceToDakotaDriverInputFile_SBGO (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_MDPS
+[       OK ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_MDPS (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_SBGO_MultiObjective
+[       OK ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_SBGO_MultiObjective (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.generateAnalyzeBashScript
+[       OK ] PlatoTestXMLGenerator.generateAnalyzeBashScript (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines
+[       OK ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines_withPath
+[       OK ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines_withPath (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines_noPerformers
+[       OK ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines_noPerformers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.appendAnalyzeHelmholtzMPIRunLines
+[       OK ] PlatoTestXMLGenerator.appendAnalyzeHelmholtzMPIRunLines (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case1
+[       OK ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case2
+[       OK ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case3
+[       OK ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case3 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case4
+[       OK ] PlatoTestXMLGenerator.CheckFixedBlocksData_Case4 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorNoType
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorNoType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorNoCriteria
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorNoCriteria (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorNoServices
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorNoServices (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorNoScenarios
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorNoScenarios (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorMultipleCriteriaInSingleCriterionObjective
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorMultipleCriteriaInSingleCriterionObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_ErrorWeightsForSingleCriterion
+[       OK ] PlatoTestXMLGenerator.ParseObjective_ErrorWeightsForSingleCriterion (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_DefaultWeights
+[       OK ] PlatoTestXMLGenerator.ParseObjective_DefaultWeights (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_InvalidObjectiveType
+[       OK ] PlatoTestXMLGenerator.ParseObjective_InvalidObjectiveType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_SingleCriterion
+[       OK ] PlatoTestXMLGenerator.ParseObjective_SingleCriterion (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseObjective_WeightedSum
+[       OK ] PlatoTestXMLGenerator.ParseObjective_WeightedSum (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ErrorNoCriteriaID
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ErrorNoCriteriaID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ErrorDuplicateIDs
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ErrorDuplicateIDs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_InvalidCriterionType
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_InvalidCriterionType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_NoCriterionType
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_NoCriterionType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Compliance
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Compliance (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Volume
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Volume (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Displacement
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Displacement (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_displacement_direction
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_displacement_direction (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_location_type
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_location_type (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_location_name
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_Displacement_no_location_name (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_StressPNorm
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_StressPNorm (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ErrorInvalidStressPNormMeasure
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ErrorInvalidStressPNormMeasure (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_StressPNormMeasure
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_StressPNormMeasure (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ErrorStressPNormVolumeScalingNoMeasure
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ErrorStressPNormVolumeScalingNoMeasure (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ErrorStressPNormVolumeScalingNotBool
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ErrorStressPNormVolumeScalingNotBool (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_StressPNormVolumeScaling
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_StressPNormVolumeScaling (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_StressPNormMeasureAndVolumeScalingDefaultToEmptyString
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_StressPNormMeasureAndVolumeScalingDefaultToEmptyString (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_MassProperties
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_MassProperties (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseCriteria_ThreeCriteria
+[       OK ] PlatoTestXMLGenerator.ParseCriteria_ThreeCriteria (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseMaterial_ErrorEmptyMaterialBlock
+[       OK ] PlatoTestXMLGenerator.ParseMaterial_ErrorEmptyMaterialBlock (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseMaterial_ErrorInvalidMaterialModel
+[       OK ] PlatoTestXMLGenerator.ParseMaterial_ErrorInvalidMaterialModel (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseMaterial_ErrorEmptyMaterialProperties
+[       OK ] PlatoTestXMLGenerator.ParseMaterial_ErrorEmptyMaterialProperties (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseMaterial_NonUniqueIDs
+[       OK ] PlatoTestXMLGenerator.ParseMaterial_NonUniqueIDs (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseMaterial_OneMaterial
+[       OK ] PlatoTestXMLGenerator.ParseMaterial_OneMaterial (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyConstraintMetadata
+[       OK ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyConstraintMetadata (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyCriterion
+[       OK ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyCriterion (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyService
+[       OK ] PlatoTestXMLGenerator.ParseConstraint_ErrorEmptyService (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseConstraint_EmptyTarget
+[       OK ] PlatoTestXMLGenerator.ParseConstraint_EmptyTarget (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseConstraint_Default
+[       OK ] PlatoTestXMLGenerator.ParseConstraint_Default (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidPhysics
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidPhysics (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidDimensions
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidDimensions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorNoPhysics
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorNoPhysics (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorNoDimensions
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorNoDimensions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_NoLoads
+
+WARNING: Load ids are not defined for scenario with id ('').
+[       OK ] PlatoTestXMLGenerator.ParseScenario_NoLoads (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorNoBoundaryConditions
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorNoBoundaryConditions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoBoundaryConditions
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoBoundaryConditions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoLoads
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoLoads (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoDimensions
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ExistingInputDeckNoDimensions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidScenarioBlockID
+[       OK ] PlatoTestXMLGenerator.ParseScenario_ErrorInvalidScenarioBlockID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario
+[       OK ] PlatoTestXMLGenerator.ParseScenario (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_DefaultMainValues
+[       OK ] PlatoTestXMLGenerator.ParseScenario_DefaultMainValues (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseScenario_WithAssembly
+[       OK ] PlatoTestXMLGenerator.ParseScenario_WithAssembly (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseService_ErrorInvalidCode
+[       OK ] PlatoTestXMLGenerator.ParseService_ErrorInvalidCode (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseService_NoCode
+[       OK ] PlatoTestXMLGenerator.ParseService_NoCode (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseService_InvalidID
+[       OK ] PlatoTestXMLGenerator.ParseService_InvalidID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseService
+[       OK ] PlatoTestXMLGenerator.ParseService (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseService_Defaults
+[       OK ] PlatoTestXMLGenerator.ParseService_Defaults (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseOutput_EmptyOutputMetadata
+[       OK ] PlatoTestXMLGenerator.ParseOutput_EmptyOutputMetadata (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseOutput_ErrorInvalidQoI
+[       OK ] PlatoTestXMLGenerator.ParseOutput_ErrorInvalidQoI (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseOutput_ErrorInvalidRandomQoI
+[       OK ] PlatoTestXMLGenerator.ParseOutput_ErrorInvalidRandomQoI (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseOutput_DeterministicOnly
+[       OK ] PlatoTestXMLGenerator.ParseOutput_DeterministicOnly (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseOutput_RandomOnly
+[       OK ] PlatoTestXMLGenerator.ParseOutput_RandomOnly (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_DefaultMainValues
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_DefaultMainValues (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyBlock
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyBlock (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_ErrorInvalidAssemblyType
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_ErrorInvalidAssemblyType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyType
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyChild
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyChild (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyParent
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_ErrorEmptyAssemblyParent (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_NonUniqueIDs
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_NonUniqueIDs (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_OneAssembly
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_OneAssembly (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseAssembly_TwoAssembly
+[       OK ] PlatoTestXMLGenerator.ParseAssembly_TwoAssembly (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.Split
+[       OK ] PlatoTestXMLGenerator.Split (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_ErrorInvalidKeyword
+[       OK ] PlatoTestXMLGenerator.ParseRun_ErrorInvalidKeyword (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_ErrorNoType
+[       OK ] PlatoTestXMLGenerator.ParseRun_ErrorNoType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_ErrorInvalidType
+[       OK ] PlatoTestXMLGenerator.ParseRun_ErrorInvalidType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_ErrorNoCriterionOrCommand
+[       OK ] PlatoTestXMLGenerator.ParseRun_ErrorNoCriterionOrCommand (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_criterion
+[       OK ] PlatoTestXMLGenerator.ParseRun_criterion (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseRun_command
+[       OK ] PlatoTestXMLGenerator.ParseRun_command (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWriteOutputPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendWriteOutputPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeQoiStatisticsOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeQoiStatisticsOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoMainOperationsXmlFile
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_density_value" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WritePlatoMainOperationsXmlFile (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveGradientStage
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveGradientStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveGradientStage_shape_multi_performer
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveGradientStage_shape_multi_performer (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueStage
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueStage_MultiObjective
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueStage_MultiObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueOperation_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueOperation_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueOperation_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueOperation_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateObjectiveValueOperation_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateObjectiveValueOperation_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateObjectiveValueOperation_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateObjectiveValueOperation_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateObjectiveGradientOperation_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateObjectiveGradientOperation_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateObjectiveGradientOperation_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateObjectiveGradientOperation_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCacheStateStage
+[       OK ] PlatoTestXMLGenerator.AppendCacheStateStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCacheStateStage_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendCacheStateStage_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemStage
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSharedData
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedData_ErrorEmptyService
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedData_ErrorEmptyService (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedData
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoISharedData_ErrorEmptyService
+[       OK ] PlatoTestXMLGenerator.AppendQoISharedData_ErrorEmptyService (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoISharedData_EmptySharedData
+[       OK ] PlatoTestXMLGenerator.AppendQoISharedData_EmptySharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoISharedData_ErrorDidNotMatchOuputServiceID
+[       OK ] PlatoTestXMLGenerator.AppendQoISharedData_ErrorDidNotMatchOuputServiceID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterministicQoIToPlatoMainOutput_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendDeterministicQoIToPlatoMainOutput_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterministicQoIToPlatoMainOutput_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendDeterministicQoIToPlatoMainOutput_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNormalizationSharedData_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendNormalizationSharedData_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNormalizationSharedData_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendNormalizationSharedData_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoISharedData
+[       OK ] PlatoTestXMLGenerator.AppendQoISharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoISharedData_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendQoISharedData_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPhysicsPerformers_EmptyService
+[       OK ] PlatoTestXMLGenerator.AppendPhysicsPerformers_EmptyService (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPhysicsPerformers
+[       OK ] PlatoTestXMLGenerator.AppendPhysicsPerformers (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPhysicsPerformersWithHelmholtz
+[       OK ] PlatoTestXMLGenerator.AppendPhysicsPerformersWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedDataWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedDataWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedDataWithHelmholtzAndProjection
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedDataWithHelmholtzAndProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveSharedDataWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveSharedDataWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintSharedDataWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendConstraintSharedDataWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCriteriaSharedDataWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendCriteriaSharedDataWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCriteriaSharedDataWithHelmholtzAndProjection
+[       OK ] PlatoTestXMLGenerator.AppendCriteriaSharedDataWithHelmholtzAndProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveGradientStageWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveGradientStageWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintGradientStageWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendConstraintGradientStageWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueStageWithHelmholtz
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueStageWithHelmholtz (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueStageWithHelmholtzAndProjection
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueStageWithHelmholtzAndProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintGradientStageWithHelmholtzAndProjection
+[       OK ] PlatoTestXMLGenerator.AppendConstraintGradientStageWithHelmholtzAndProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintOptions
+[       OK ] PlatoTestXMLGenerator.AppendConstraintOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMultipleConstraints
+[       OK ] PlatoTestXMLGenerator.AppendMultipleConstraints (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSGenerateModelInput
+[       OK ] PlatoTestXMLGenerator.TOLSGenerateModelInput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSGenerateModelOutput
+[       OK ] PlatoTestXMLGenerator.TOLSGenerateModelOutput (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSInitialGuessData
+[       OK ] PlatoTestXMLGenerator.TOLSInitialGuessData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSInitialGuessStage
+[       OK ] PlatoTestXMLGenerator.TOLSInitialGuessStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSUpperBoundSD
+[       OK ] PlatoTestXMLGenerator.TOLSUpperBoundSD (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSUpperBoundStage
+[       OK ] PlatoTestXMLGenerator.TOLSUpperBoundStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSLowerBoundSD
+[       OK ] PlatoTestXMLGenerator.TOLSLowerBoundSD (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSLowerBoundStage
+[       OK ] PlatoTestXMLGenerator.TOLSLowerBoundStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSUpdateProblem
+[       OK ] PlatoTestXMLGenerator.TOLSUpdateProblem (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TOLSObjGradient
+[       OK ] PlatoTestXMLGenerator.TOLSObjGradient (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.LSTOAppendObjectiveGradientStage
+[       OK ] PlatoTestXMLGenerator.LSTOAppendObjectiveGradientStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeGeometryOperation
+[       OK ] PlatoTestXMLGenerator.AppendInitializeGeometryOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDefaultQOIToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendDefaultQOIToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitialGuessStageForShapeOptimization
+[       OK ] PlatoTestXMLGenerator.AppendInitialGuessStageForShapeOptimization (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLowerBoundStageForShapeOptimization
+[       OK ] PlatoTestXMLGenerator.AppendLowerBoundStageForShapeOptimization (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpperBoundStageForShapeOptimization
+[       OK ] PlatoTestXMLGenerator.AppendUpperBoundStageForShapeOptimization (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseStrengthConstraintMassMinOptions
+[       OK ] PlatoTestXMLGenerator.ParseStrengthConstraintMassMinOptions (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWriteOuputOperation_OutputDataSetFalse
+[       OK ] PlatoTestXMLGenerator.AppendWriteOuputOperation_OutputDataSetFalse (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWriteOuputOperation_OutputDataSetTrueButEmptyOutputList
+[       OK ] PlatoTestXMLGenerator.AppendWriteOuputOperation_OutputDataSetTrueButEmptyOutputList (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWriteOuputOperation_Random
+[       OK ] PlatoTestXMLGenerator.AppendWriteOuputOperation_Random (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWriteOuputOperation_Deterministic
+[       OK ] PlatoTestXMLGenerator.AppendWriteOuputOperation_Deterministic (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTrustRegionKelleySachsOptions
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_expansion_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_contraction_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_initial_radius_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_max_radius_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "hessian_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_min_trust_region_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "limited_memory_storage" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_gradient_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_stationarity_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_actual_reduction_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_low" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_mid" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_high" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendTrustRegionKelleySachsOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPlatoMainOutputStageDeterministic
+[       OK ] PlatoTestXMLGenerator.AppendPlatoMainOutputStageDeterministic (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPlatoMainOutputStageRandom
+[       OK ] PlatoTestXMLGenerator.AppendPlatoMainOutputStageRandom (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintValueOperation_ErrorInvalidCode
+[       OK ] PlatoTestXMLGenerator.ConstraintValueOperation_ErrorInvalidCode (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintValueOperation_PlatoMain
+[       OK ] PlatoTestXMLGenerator.ConstraintValueOperation_PlatoMain (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintValueOperation_PlatoAnalyze
+[       OK ] PlatoTestXMLGenerator.ConstraintValueOperation_PlatoAnalyze (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintGradientOperation_ErrorInvalidCode
+[       OK ] PlatoTestXMLGenerator.ConstraintGradientOperation_ErrorInvalidCode (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintGradientOperation_PlatoMain
+[       OK ] PlatoTestXMLGenerator.ConstraintGradientOperation_PlatoMain (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ConstraintGradientOperation_PlatoAnalyze
+[       OK ] PlatoTestXMLGenerator.ConstraintGradientOperation_PlatoAnalyze (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetKeyValue
+[       OK ] PlatoTestXMLGenerator.SetKeyValue (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.SetValueKeywordToIgnoreIfEmpty
+[       OK ] PlatoTestXMLGenerator.SetValueKeywordToIgnoreIfEmpty (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TransformKeyTokens
+[       OK ] PlatoTestXMLGenerator.TransformKeyTokens (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.TransformValueTokens
+[       OK ] PlatoTestXMLGenerator.TransformValueTokens (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendChilds
+[       OK ] PlatoTestXMLGenerator.AppendChilds (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAttributes
+[       OK ] PlatoTestXMLGenerator.AppendAttributes (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoiStatisticsSharedData
+[       OK ] PlatoTestXMLGenerator.AppendQoiStatisticsSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNondeterministicSharedData
+[       OK ] PlatoTestXMLGenerator.AppendNondeterministicSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNondeterministicCriterionSharedData_ErrorEmptyObjectiveList
+[       OK ] PlatoTestXMLGenerator.AppendNondeterministicCriterionSharedData_ErrorEmptyObjectiveList (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNondeterministicCriterionSharedData
+[       OK ] PlatoTestXMLGenerator.AppendNondeterministicCriterionSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLowerBoundsSharedData
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendLowerBoundsSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpperBoundsSharedData
+[       OK ] PlatoTestXMLGenerator.AppendUpperBoundsSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDesignVolumeSaredData
+[       OK ] PlatoTestXMLGenerator.AppendDesignVolumeSaredData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveSharedData
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintSharedData
+INFO: Parameter "filter_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendConstraintSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendControlSharedData
+[       OK ] PlatoTestXMLGenerator.AppendControlSharedData (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedDataForNondeterministicUseCase_ErrorEmptyObjectiveList
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedDataForNondeterministicUseCase_ErrorEmptyObjectiveList (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendTopologySharedDataForNondeterministicUseCase
+[       OK ] PlatoTestXMLGenerator.AppendTopologySharedDataForNondeterministicUseCase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPlatoMainPerformer
+[       OK ] PlatoTestXMLGenerator.AppendPlatoMainPerformer (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPhysicsPerformersForNondeterministicUsecase_ErrorEmptyObjectiveList
+[       OK ] PlatoTestXMLGenerator.AppendPhysicsPerformersForNondeterministicUsecase_ErrorEmptyObjectiveList (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendPhysicsPerformersForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.AppendPhysicsPerformersForNondeterministicUsecase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterControlOperation
+[       OK ] PlatoTestXMLGenerator.AppendFilterControlOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterCriterionGradientSamplesOperation
+[       OK ] PlatoTestXMLGenerator.AppendFilterCriterionGradientSamplesOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterCriterionGradientOperation
+[       OK ] PlatoTestXMLGenerator.AppendFilterCriterionGradientOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitialGuessStage
+[       OK ] PlatoTestXMLGenerator.AppendInitialGuessStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNondeterministicOperation
+[       OK ] PlatoTestXMLGenerator.AppendNondeterministicOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCacheStateStageForNondeterministicUsecase_EmptyStage
+[       OK ] PlatoTestXMLGenerator.AppendCacheStateStageForNondeterministicUsecase_EmptyStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendCacheStateStageForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.AppendCacheStateStageForNondeterministicUsecase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemStageForNondeterministicUsecase_EmptyStage
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemStageForNondeterministicUsecase_EmptyStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemStageForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemStageForNondeterministicUsecase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLowerBoundStage
+[       OK ] PlatoTestXMLGenerator.AppendLowerBoundStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLowerBoundStage_TypeNotEqualToplogy
+[       OK ] PlatoTestXMLGenerator.AppendLowerBoundStage_TypeNotEqualToplogy (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpperBoundStage
+[       OK ] PlatoTestXMLGenerator.AppendUpperBoundStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpperBoundStage_TypeNotEqualToplogy
+[       OK ] PlatoTestXMLGenerator.AppendUpperBoundStage_TypeNotEqualToplogy (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDesignVolumeStage
+[       OK ] PlatoTestXMLGenerator.AppendDesignVolumeStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintValueStage
+[       OK ] PlatoTestXMLGenerator.AppendConstraintValueStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintGradientStage
+[       OK ] PlatoTestXMLGenerator.AppendConstraintGradientStage (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNondeterministicParameters
+[       OK ] PlatoTestXMLGenerator.AppendNondeterministicParameters (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSampleObjectiveValueOperation
+[       OK ] PlatoTestXMLGenerator.AppendSampleObjectiveValueOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendEvaluateNondeterministicCriterionValueOperation
+[       OK ] PlatoTestXMLGenerator.AppendEvaluateNondeterministicCriterionValueOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveValueStageForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveValueStageForNondeterministicUsecase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSampleObjectiveGradientOperation
+[       OK ] PlatoTestXMLGenerator.AppendSampleObjectiveGradientOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendEvaluateNondeterministicCriterionGradientOperation
+[       OK ] PlatoTestXMLGenerator.AppendEvaluateNondeterministicCriterionGradientOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveGradientStageForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveGradientStageForNondeterministicUsecase (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOC_Options
+INFO: Parameter "oc_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "oc_objective_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "oc_gradient_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOC_Options (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmMMA_Options
+INFO: Parameter "mma_asymptote_expansion" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_asymptote_contraction" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_max_sub_problem_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_objective_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_output_subproblem_diagnostics" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_initial_penalty" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_penalty_multiplier" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_feasibility_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_use_ipopt_sub_problem_solver" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmMMA_Options (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptions_ErrorOptimizerNotSupported
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptions_ErrorOptimizerNotSupported (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsKSBC
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_max_trust_region_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_initial_radius_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_max_radius_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "hessian_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_min_trust_region_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "limited_memory_storage" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_gradient_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_stationarity_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_outer_actual_reduction_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_low" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_mid" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "ks_trust_region_ratio_high" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsKSBC (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsMMA
+INFO: Parameter "mma_asymptote_expansion" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_asymptote_contraction" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_max_sub_problem_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_objective_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_output_subproblem_diagnostics" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_initial_penalty" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_penalty_multiplier" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_feasibility_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_use_ipopt_sub_problem_solver" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsMMA (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsOC
+INFO: Parameter "oc_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "oc_objective_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "oc_gradient_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOptionsOC (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOption_ErrorOptimizerNotSupported
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOption_ErrorOptimizerNotSupported (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOption
+INFO: Parameter "mma_move_limit" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_asymptote_expansion" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_asymptote_contraction" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_max_sub_problem_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_control_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_objective_stagnation_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_output_subproblem_diagnostics" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_initial_penalty" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_penalty_multiplier" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_sub_problem_feasibility_tolerance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "mma_use_ipopt_sub_problem_solver" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationAlgorithmOption (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationOutputOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationOutputOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationCacheStateOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationCacheStateOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationUpdateProblemOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationUpdateProblemOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationVariablesOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationVariablesOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationObjectiveOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationObjectiveOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationConstraintOptionsThrow
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationConstraintOptionsThrow (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationConstraintOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationConstraintOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOptimizationBoundConstraintsOptions
+[       OK ] PlatoTestXMLGenerator.AppendOptimizationBoundConstraintsOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteInterfaceXmlFile_ErrorEmptyObjective
+INFO: Parameter "verbose" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WriteInterfaceXmlFile_ErrorEmptyObjective (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteInterfaceXmlFile_ErrorMultipleObjectives
+INFO: Parameter "verbose" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WriteInterfaceXmlFile_ErrorMultipleObjectives (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_EmptyBlockNode
+[       OK ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_EmptyBlockNode (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_ErrorEmptyBlockID
+[       OK ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_ErrorEmptyBlockID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_ErrorEmptyMaterialID
+[       OK ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck_ErrorEmptyMaterialID (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck
+[       OK ] PlatoTestXMLGenerator.AppendBlockMetadataToPlatoMainInputDeck (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMeshMetadataToPlatoMainInputDeck_ErrorEmptyMeshFile
+[       OK ] PlatoTestXMLGenerator.AppendMeshMetadataToPlatoMainInputDeck_ErrorEmptyMeshFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMeshMetadataToPlatoMainInputDeck
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendMeshMetadataToPlatoMainInputDeck (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOutputMetadataToPlatoMainInputDeck
+[       OK ] PlatoTestXMLGenerator.AppendOutputMetadataToPlatoMainInputDeck (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoMainInputDeck
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WritePlatoMainInputDeck (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendEnforceBoundsToPlatoMainOperationsFile
+[       OK ] PlatoTestXMLGenerator.AppendEnforceBoundsToPlatoMainOperationsFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterministicQoIToOutputOperation_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendDeterministicQoIToOutputOperation_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterministicQoIToOutputOperation_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendDeterministicQoIToOutputOperation_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendQoiStatisticsToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendQoiStatisticsToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateDataToPlatoMainOperation_non_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateDataToPlatoMainOperation_non_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendAggregateDataToPlatoMainOperation_multi_load_case
+[       OK ] PlatoTestXMLGenerator.AppendAggregateDataToPlatoMainOperation_multi_load_case (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSetLowerBoundsToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendSetLowerBoundsToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSetUpperBoundsToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendSetUpperBoundsToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedBlocksIdentificationNumbersToOperation_NoFixedBlocks
+[       OK ] PlatoTestXMLGenerator.AppendFixedBlocksIdentificationNumbersToOperation_NoFixedBlocks (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedBlocksIdentificationNumbersToOperation
+[       OK ] PlatoTestXMLGenerator.AppendFixedBlocksIdentificationNumbersToOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedSidesetsIdentificationNumbersToOperation_NoFixedSidesets
+[       OK ] PlatoTestXMLGenerator.AppendFixedSidesetsIdentificationNumbersToOperation_NoFixedSidesets (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedSidesetsIdentificationNumbersToOperation
+[       OK ] PlatoTestXMLGenerator.AppendFixedSidesetsIdentificationNumbersToOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedNodesetsIdentificationNumbersToOperation_NoFixedNodesets
+[       OK ] PlatoTestXMLGenerator.AppendFixedNodesetsIdentificationNumbersToOperation_NoFixedNodesets (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFixedNodesetsIdentificationNumbersToOperation
+[       OK ] PlatoTestXMLGenerator.AppendFixedNodesetsIdentificationNumbersToOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeVolumeGradientToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeVolumeGradientToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeVolumeToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeVolumeToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefined_No
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefined_No (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefined_ConstraintDefiendButItIsNotVolume
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefined_ConstraintDefiendButItIsNotVolume (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefined1_Yes
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefined1_Yes (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefined2_Yes
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefined2_Yes (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDesignVolumeToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendDesignVolumeToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_UnconstrainedProblem
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_UnconstrainedProblem (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_NoVolumeConstraint
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_NoVolumeConstraint (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_VolumeDefinedButPerformerNotPlatoMain
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_VolumeDefinedButPerformerNotPlatoMain (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_Yes
+[       OK ] PlatoTestXMLGenerator.IsVolumeConstraintDefinedAndComputedByPlatomain_Yes (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldToPlatoMainOperation_ReadFileKey
+INFO: Parameter "restart_iteration" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldToPlatoMainOperation_ReadFileKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldToPlatoMainOperation_DensityKey
+INFO: Parameter "initial_density_value" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldToPlatoMainOperation_DensityKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_InvalidKey
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_InvalidKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_LevelSetKey
+INFO: Parameter "levelset_material_box_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_LevelSetKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_DensityKey
+INFO: Parameter "initial_density_value" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldOperation_DensityKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_InvalidKey
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_InvalidKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_PrimitivesKey
+INFO: Parameter "levelset_material_box_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_PrimitivesKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_SwissCheeseKey
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetOperation_SwissCheeseKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_ErrorEmptyFileName
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_ErrorEmptyFileName (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoSphereRadiusAndPackagingAndNodeSetDefinition
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoSphereRadiusAndPackagingAndNodeSetDefinition (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoSpherePackagingAndNodeSetDefinition
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoSpherePackagingAndNodeSetDefinition (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoNodeSetDefinition
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation_NoNodeSetDefinition (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_radius" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "levelset_sphere_packing_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetSwissCheeseOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation_ErrorEmptyFileName
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation_ErrorEmptyFileName (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation_NoMaterialBoxOption
+INFO: Parameter "levelset_material_box_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation_NoMaterialBoxOption (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation
+[       OK ] PlatoTestXMLGenerator.AppendInitializeLevelsetPrimitivesOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLevelsetMaterialBox_DoNotDefine
+INFO: Parameter "levelset_material_box_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendLevelsetMaterialBox_DoNotDefine (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLevelsetMaterialBox
+[       OK ] PlatoTestXMLGenerator.AppendLevelsetMaterialBox (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation_ErrorEmptyFileName
+INFO: Parameter "initial_guess_file_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation_ErrorEmptyFileName (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation1
+INFO: Parameter "restart_iteration" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation1 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation2
+[       OK ] PlatoTestXMLGenerator.AppendInitializeFieldFromFileOperation2 (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeDensityFieldOperation
+[       OK ] PlatoTestXMLGenerator.AppendInitializeDensityFieldOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterGradientToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendFilterGradientToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterControlToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendFilterControlToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendStochasticQoiToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendStochasticQoiToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendStochasticCriterionValueOperation
+[       OK ] PlatoTestXMLGenerator.AppendStochasticCriterionValueOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendStochasticCriterionGradientOperation
+[       OK ] PlatoTestXMLGenerator.AppendStochasticCriterionGradientOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendStochasticObjectiveGradientToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendStochasticObjectiveGradientToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendStochasticObjectiveValueToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendStochasticObjectiveValueToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOutputToPlatoMainOperation_THROW
+[       OK ] PlatoTestXMLGenerator.AppendOutputToPlatoMainOperation_THROW (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendOutputToPlatoMainOperation
+INFO: Parameter "write_restart_file" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "output_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "output_method" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendOutputToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendSurfaceExtractionToOutputOperation
+INFO: Parameter "output_method" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendSurfaceExtractionToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDefaultQoiToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendDefaultQoiToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendChildrenToOutputOperation
+INFO: Parameter "write_restart_file" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "output_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendChildrenToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNonDeterministicQoiInputsToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendNonDeterministicQoiInputsToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterministicQoiInputsToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendDeterministicQoiInputsToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendObjectiveGradientInputToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendObjectiveGradientInputToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendConstraintGradientInputToOutputOperation
+[       OK ] PlatoTestXMLGenerator.AppendConstraintGradientInputToOutputOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsToPlatoMainOperation
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_projection_start_iteration" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_projection_update_interval" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_use_additive_continuation" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_update" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsToOperationOneParameter
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsToOperationOneParameter (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsToOperationAllParameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsToOperationAllParameters (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteStochasticPlatoMainOperationsXmlFile
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "write_restart_file" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "output_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "max_iterations" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "output_method" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "initial_density_value" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.WriteStochasticPlatoMainOperationsXmlFile (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperation
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_projection_start_iteration" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_projection_update_interval" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_use_additive_continuation" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_update" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationDefaultFilter
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_power" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationDefaultFilter (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationHelmholtzFilter
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationHelmholtzFilter (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationHelmholtzFilterWithProjection
+INFO: Parameter "filter_projection_start_iteration" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_projection_update_interval" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_use_additive_continuation" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_min" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_update" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "filter_heaviside_max" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendFilterOptionsWithProjectionToPlatoMainOperationHelmholtzFilterWithProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterGradientToPlatoMainOperationForProjection
+[       OK ] PlatoTestXMLGenerator.AppendFilterGradientToPlatoMainOperationForProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendFilterControlToPlatoMainOperationForProjection
+[       OK ] PlatoTestXMLGenerator.AppendFilterControlToPlatoMainOperationForProjection (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendWaitForFileToPlatoMainOperation
+[       OK ] PlatoTestXMLGenerator.AppendWaitForFileToPlatoMainOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteCubitJournalFileTet10Conversion
+[       OK ] PlatoTestXMLGenerator.WriteCubitJournalFileTet10Conversion (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox_ErrorTooManyBlocks
+[       OK ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox_ErrorTooManyBlocks (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox_ErrorTooFewBlocks
+[       OK ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox_ErrorTooFewBlocks (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox
+[       OK ] PlatoTestXMLGenerator.WriteCubitJournalFileSubBlockFromBoundingBox (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_Values
+[       OK ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_Values (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_LowerBounds
+[       OK ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_LowerBounds (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_UpperBounds
+[       OK ] PlatoTestXMLGenerator.AppendInitializeValuesToPlatoMainOperationForShapeOptimization_UpperBounds (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ValidDofsKeys
+[       OK ] PlatoTestXMLGenerator.ValidDofsKeys (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnObjectivesComputedByPlatoAnalyze
+[       OK ] PlatoTestXMLGenerator.ReturnObjectivesComputedByPlatoAnalyze (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnConstraintsComputedByPlatoAnalyze
+[       OK ] PlatoTestXMLGenerator.ReturnConstraintsComputedByPlatoAnalyze (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_ErrorInvalidType
+[       OK ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_ErrorInvalidType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_Traction
+[       OK ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_Traction (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformPressure
+[       OK ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformPressure (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformSurfacePotential
+[       OK ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformSurfacePotential (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformSurfaceFlux
+[       OK ] PlatoTestXMLGenerator.AppendNaturalBoundaryCondition_UniformSurfaceFlux (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.LoadTag_ErrorInvalidType
+[       OK ] PlatoTestXMLGenerator.LoadTag_ErrorInvalidType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.LoadTag
+[       OK ] PlatoTestXMLGenerator.LoadTag (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForMassProperties_All
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForMassProperties_All (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForDisplacementCriterion
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForDisplacementCriterion (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForMassProperties_Subset
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeInputXmlFileForMassProperties_Subset (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.MaterialFunctionInterface_J2Plasticity
+[       OK ] PlatoTestXMLGenerator.MaterialFunctionInterface_J2Plasticity (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFile
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationsXmlFile (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationXmlFileForNondeterministicUsecase
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationXmlFileForNondeterministicUsecase (7 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendRandomTractionVectorToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendRandomTractionVectorToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendLoadAndMaterialPropertiesToPlatoAnalyzeConstraintValueOperation
+[       OK ] PlatoTestXMLGenerator.AppendLoadAndMaterialPropertiesToPlatoAnalyzeConstraintValueOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMaterialPropertiesToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendMaterialPropertiesToPlatoAnalyzeOperation (1 ms)
+[ RUN      ] PlatoTestXMLGenerator.MaterialFunctionInterface_ErrorInvalidCategory
+[       OK ] PlatoTestXMLGenerator.MaterialFunctionInterface_ErrorInvalidCategory (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.MaterialFunctionInterface_Elastic
+[       OK ] PlatoTestXMLGenerator.MaterialFunctionInterface_Elastic (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.MaterialFunctionInterface_ThermoElastic
+[       OK ] PlatoTestXMLGenerator.MaterialFunctionInterface_ThermoElastic (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.MaterialFunctionInterface_OrthotropicLinearElastic
+[       OK ] PlatoTestXMLGenerator.MaterialFunctionInterface_OrthotropicLinearElastic (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnMaterialPropertyTagsForPlatoAnalyzeOperationXmlFile_ErrorNoSamples
+[       OK ] PlatoTestXMLGenerator.ReturnMaterialPropertyTagsForPlatoAnalyzeOperationXmlFile_ErrorNoSamples (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReturnMaterialPropertyTagsForPlatoAnalyzeOperationXmlFile
+[       OK ] PlatoTestXMLGenerator.ReturnMaterialPropertyTagsForPlatoAnalyzeOperationXmlFile (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFile
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFile (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFile_solver_tolerance
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFile_solver_tolerance (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFile_max_iterations
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFile_max_iterations (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFile_print_solver_stats
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFile_print_solver_stats (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFile_print_solver_type
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFile_print_solver_type (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFilePlasticity
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFilePlasticity (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.WriteAmgxInputFileThermoplasticity
+[       OK ] PlatoTestXMLGenerator.WriteAmgxInputFileThermoplasticity (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendDeterminsiticQoI_InvalidKey
+[       OK ] PlatoTestXMLGenerator.AppendDeterminsiticQoI_InvalidKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendVisualizationToPlatoAnalyzeOperation_NoOutputBlock
+[       OK ] PlatoTestXMLGenerator.AppendVisualizationToPlatoAnalyzeOperation_NoOutputBlock (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_ErrorEmptyUpdateFrequencyKey
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "problem_update_frequency" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_ErrorEmptyUpdateFrequencyKey (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_ErrorShapeOptimization
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_ErrorShapeOptimization (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_DoNotWriteUpdateProblemOperation
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation_DoNotWriteUpdateProblemOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation
+INFO: Parameter "discretization" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AppendUpdateProblemToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendMeshMapToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendMeshMapToPlatoAnalyzeOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeObjectiveValueToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeObjectiveValueToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeObjectiveValueWithTargetToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeObjectiveValueWithTargetToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeObjectiveGradientToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeObjectiveGradientToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeConstraintValueToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeConstraintValueToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeConstraintGradientToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeConstraintGradientToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeSolutionToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeSolutionToPlatoAnalyzeOperation (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation_EmptyOptimizationType
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation_EmptyOptimizationType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation_EmptyConstraint
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation_EmptyConstraint (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintValueToPlatoAnalyzeOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation_EmptyOptimizationType
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation_EmptyOptimizationType (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation_Empty
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation_Empty (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomConstraintGradientToPlatoAnalyzeOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomObjectiveValueToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomObjectiveValueToPlatoAnalyzeOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.AppendComputeRandomObjectiveGradientToPlatoAnalyzeOperation
+[       OK ] PlatoTestXMLGenerator.AppendComputeRandomObjectiveGradientToPlatoAnalyzeOperation (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsPlatoAnalyzePerformer
+[       OK ] PlatoTestXMLGenerator.IsPlatoAnalyzePerformer (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.IsTopologyOptimizationProblem
+[       OK ] PlatoTestXMLGenerator.IsTopologyOptimizationProblem (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationXmlFileForHelmholtzFilter
+[       OK ] PlatoTestXMLGenerator.WritePlatoAnalyzeOperationXmlFileForHelmholtzFilter (2 ms)
+[ RUN      ] PlatoTestXMLGenerator.XMLGXTKInputFile
+[       OK ] PlatoTestXMLGenerator.XMLGXTKInputFile (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.XMLGXTKOperations
+INFO: Parameter "optimization_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.XMLGXTKOperations (3 ms)
+[ RUN      ] PlatoTestXMLGenerator.CriterionEvaluatorMultiScenarios
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.CriterionEvaluatorMultiScenarios (25 ms)
+[ RUN      ] PlatoTestXMLGenerator.CriterionEvaluatorMultiScenarios_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.CriterionEvaluatorMultiScenarios_Parser (31 ms)
+[ RUN      ] PlatoTestXMLGenerator.CriterionEvaluatorMultiPhysics_MultiScenarios_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 2, Material Model: isotropic_linear_thermal
+INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 2, Material Model: isotropic_linear_thermal
+[       OK ] PlatoTestXMLGenerator.CriterionEvaluatorMultiPhysics_MultiScenarios_Parser (18 ms)
+[ RUN      ] PlatoTestXMLGenerator.LinearSolverFactory_Tacho
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.LinearSolverFactory_Tacho (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.LinearSolverFactory_Tpetra
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.LinearSolverFactory_Tpetra (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.LinearSolverFactory_AmgX
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.LinearSolverFactory_AmgX (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.LinearSolverTpetra_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.LinearSolverTpetra_Parser (10 ms)
+[ RUN      ] PlatoTestXMLGenerator.ParseLinearSolverOptions
+[       OK ] PlatoTestXMLGenerator.ParseLinearSolverOptions (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources_2
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources_2 (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources_Parse
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_HeatSources_Parse (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_BodyLoads
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_BodyLoads (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_TwoBodyLoadsDefineButOneLoadUsedInScenario
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_TwoBodyLoadsDefineButOneLoadUsedInScenario (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_BodyLoads_Parse
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_BodyLoads_Parse (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_InverseProblem
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_InverseProblem (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SrainEnergyMisfit_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SrainEnergyMisfit_Parser (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_Compliance_InverseInactive_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_Compliance_InverseInactive_Parser (10 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Define
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Define (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Parser
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Parser (10 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateThermal
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateThermal (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical (10 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical_ConcentratedLoads
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical_ConcentratedLoads (8 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical_ConcentratedLoads_InputDeck
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateMechanical_ConcentratedLoads_InputDeck (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical (12 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical_2
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical_2 (12 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical_3
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearMechanical_3 (12 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearThermoMechanical
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearThermoMechanical (26 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearThermoMechanical_2
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateNonlinearThermoMechanical_2 (32 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateLinearThermoMechanical
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateLinearThermoMechanical (27 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "out_of_plane_thickness" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: copper, Material Model: isotropic_electrical
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectroThermal
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "out_of_plane_thickness" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: copper, Material Model: isotropic_electrothermal
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectroThermal (9 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silver, Material Model: isotropic_electrical
+INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silicon, Material Model: isotropic_electrical
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources (26 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silver, Material Model: isotropic_electrical
+INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silicon, Material Model: isotropic_electrical
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria (23 ms)
+[ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria (13 ms)
+[ RUN      ] PlatoTestXMLGenerator.ReadMetaData_NewtonRaphsonBlock
+[       OK ] PlatoTestXMLGenerator.ReadMetaData_NewtonRaphsonBlock (0 ms)
+[ RUN      ] PlatoTestXMLGenerator.AnalyzeNewtonRaphsonParamList
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AnalyzeNewtonRaphsonParamList (31 ms)
+[ RUN      ] PlatoTestXMLGenerator.AnalyzeMechanicalResponseCriterion
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
+[       OK ] PlatoTestXMLGenerator.AnalyzeMechanicalResponseCriterion (22 ms)
+[ RUN      ] PlatoTestXMLGenerator.AnalyzeThermalResponseCriterion
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_thermal
+INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_thermal
+[       OK ] PlatoTestXMLGenerator.AnalyzeThermalResponseCriterion (15 ms)
+[ RUN      ] PlatoTestXMLGenerator.AnalyzeElectricalResponseCriterion
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_electrical
+INFO: Parameter "out_of_plane_thickness" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_electrical
+[       OK ] PlatoTestXMLGenerator.AnalyzeElectricalResponseCriterion (12 ms)
+[ RUN      ] PlatoTestXMLGenerator.AnalyzeStateResponseCriterion_DofError
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined not to normalize in aggregator.
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+[       OK ] PlatoTestXMLGenerator.AnalyzeStateResponseCriterion_DofError (9 ms)
+[----------] 600 tests from PlatoTestXMLGenerator (1338 ms total)
+
+[----------] Global test environment tear-down
+[==========] 623 tests from 2 test suites ran. (1339 ms total)
+[  PASSED  ] 623 tests.
 <end of output>
-Test time =   0.01 sec
+Test time =   1.44 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_timing" end time: Mar 05 05:40 MST
-"AD_Elastic_Tet4_timing" time elapsed: 00:00:00
+"runPlatoXMLGeneratorUnitTester" end time: Mar 07 05:30 MST
+"runPlatoXMLGeneratorUnitTester" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-2/37 Testing: AD_Elastic_Tet4_regression
-2/37 Test: AD_Elastic_Tet4_regression
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-bazgcllrutlc3n5wddrtyh6hm3ok4emv/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DOUTPUT_DATA=output_data.exo" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/AD_Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/AD_Elastic_Tet4
-"AD_Elastic_Tet4_regression" start time: Mar 05 05:40 MST
+2/60 Testing: runPlatoMainUnitTester
+2/60 Test: runPlatoMainUnitTester
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests/PlatoMainUnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+"runPlatoMainUnitTester" start time: Mar 07 05:30 MST
 Output:
 ----------------------------------------------------------
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
- Reading input File: soap.xml
+[==========] Running 613 tests from 36 test suites.
+[----------] Global test environment set-up.
+[----------] 365 tests from PlatoTest
+[ RUN      ] PlatoTest.GradFreeRadius
+[       OK ] PlatoTest.GradFreeRadius (0 ms)
+[ RUN      ] PlatoTest.GradFreeRosenbrock
+[       OK ] PlatoTest.GradFreeRosenbrock (0 ms)
+[ RUN      ] PlatoTest.GradFreeGoldsteinPrice
+[       OK ] PlatoTest.GradFreeGoldsteinPrice (0 ms)
+[ RUN      ] PlatoTest.GradFreeHimmelblau
+[       OK ] PlatoTest.GradFreeHimmelblau (0 ms)
+[ RUN      ] PlatoTest.GradFreeShiftedEllipse
+[       OK ] PlatoTest.GradFreeShiftedEllipse (0 ms)
+[ RUN      ] PlatoTest.GradFreeCircle
+[       OK ] PlatoTest.GradFreeCircle (0 ms)
+[ RUN      ] PlatoTest.output_restart_data_multivector_error
+[       OK ] PlatoTest.output_restart_data_multivector_error (0 ms)
+[ RUN      ] PlatoTest.output_restart_data_vector_error
+[       OK ] PlatoTest.output_restart_data_vector_error (0 ms)
+[ RUN      ] PlatoTest.output_restart_data_value_error
+[       OK ] PlatoTest.output_restart_data_value_error (0 ms)
+[ RUN      ] PlatoTest.output_restart_data_multivector
+[       OK ] PlatoTest.output_restart_data_multivector (2 ms)
+[ RUN      ] PlatoTest.output_restart_data_vector
+[       OK ] PlatoTest.output_restart_data_vector (2 ms)
+[ RUN      ] PlatoTest.output_restart_data_value
+[       OK ] PlatoTest.output_restart_data_value (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_vector
+[       OK ] PlatoTest.read_restart_data_vector (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_vector_error
+[       OK ] PlatoTest.read_restart_data_vector_error (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_multivector
+[       OK ] PlatoTest.read_restart_data_multivector (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_multivector_error
+[       OK ] PlatoTest.read_restart_data_multivector_error (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_value
+[       OK ] PlatoTest.read_restart_data_value (2 ms)
+[ RUN      ] PlatoTest.read_restart_data_value_error
+[       OK ] PlatoTest.read_restart_data_value_error (2 ms)
+[ RUN      ] PlatoTest.IsParticleUnique
+[       OK ] PlatoTest.IsParticleUnique (0 ms)
+[ RUN      ] PlatoTest.PSO_DataMng
+[       OK ] PlatoTest.PSO_DataMng (0 ms)
+[ RUN      ] PlatoTest.PSO_IsFileOpenExeption
+[       OK ] PlatoTest.PSO_IsFileOpenExeption (2 ms)
+[ RUN      ] PlatoTest.PSO_IsVectorEmpty
+[       OK ] PlatoTest.PSO_IsVectorEmpty (0 ms)
+[ RUN      ] PlatoTest.PSO_PrintStoppingCriterion
+[       OK ] PlatoTest.PSO_PrintStoppingCriterion (0 ms)
+[ RUN      ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsPSO
+[       OK ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsPSO (0 ms)
+[ RUN      ] PlatoTest.PSO_PrintParticleData
+[       OK ] PlatoTest.PSO_PrintParticleData (2 ms)
+[ RUN      ] PlatoTest.PSO_PrintGlobalBestParticleData
+[       OK ] PlatoTest.PSO_PrintGlobalBestParticleData (2 ms)
+[ RUN      ] PlatoTest.PSO_PrintDiagnostics
+[       OK ] PlatoTest.PSO_PrintDiagnostics (2 ms)
+[ RUN      ] PlatoTest.PSO_PrintSolution
+[       OK ] PlatoTest.PSO_PrintSolution (2 ms)
+[ RUN      ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsALPSO
+[       OK ] PlatoTest.PSO_PrintDiagnosticsInvalidArgumentsALPSO (0 ms)
+[ RUN      ] PlatoTest.PSO_PrintDiagnosticsALPSO
+[       OK ] PlatoTest.PSO_PrintDiagnosticsALPSO (2 ms)
+[ RUN      ] PlatoTest.PSO_checkInertiaMultiplier
+[       OK ] PlatoTest.PSO_checkInertiaMultiplier (0 ms)
+[ RUN      ] PlatoTest.PSO_updateTrustRegionMultiplier
+[       OK ] PlatoTest.PSO_updateTrustRegionMultiplier (0 ms)
+[ RUN      ] PlatoTest.PSO_computeBestObjFunStatistics
+[       OK ] PlatoTest.PSO_computeBestObjFunStatistics (0 ms)
+[ RUN      ] PlatoTest.PSO_findBestParticlePositions_BoundConstrainedStageMng
+[       OK ] PlatoTest.PSO_findBestParticlePositions_BoundConstrainedStageMng (0 ms)
+[ RUN      ] PlatoTest.PSO_BoundConstrainedStageMng
+[       OK ] PlatoTest.PSO_BoundConstrainedStageMng (0 ms)
+[ RUN      ] PlatoTest.PSO_AugmentedLagrangianStageMng
+[       OK ] PlatoTest.PSO_AugmentedLagrangianStageMng (0 ms)
+[ RUN      ] PlatoTest.PSO_ParserBCPSO
+[       OK ] PlatoTest.PSO_ParserBCPSO (0 ms)
+[ RUN      ] PlatoTest.PSO_ParserALPSO
+[       OK ] PlatoTest.PSO_ParserALPSO (0 ms)
+[ RUN      ] PlatoTest.PSO_ParserOutputStageName
+[       OK ] PlatoTest.PSO_ParserOutputStageName (0 ms)
+[ RUN      ] PlatoTest.PSO_ParserCriteriaData
+[       OK ] PlatoTest.PSO_ParserCriteriaData (0 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_Rosenbrock
 
-Running Analyze Version 0.0.0
+NUM ITERATIONS = 430
 
-Warning: 'Exponent' Parameter not found
-Warning: Using default value (3.0)
-Warning: 'Exponent' Parameter not found
-Warning: Using default value (3.0)
-Warning: 'Exponent' Parameter not found
-Warning: Using default value (3.0)
-Warning: 'Exponent' Parameter not found
-Warning: Using default value (3.0)
-Warning: 'Exponent' Parameter not found
-Warning: Using default value (3.0)
-Summary: GraphTools (Metis)
-===========================
-  Time
-             time for reordering:   0.438108 s
-
-TachoSolver: Analyze Linear System
-==================================
-Summary: SymbolicFactorize
-==========================
-  Time
-             time for symbolic factorization:                   0.022373 s
-             time for allocation of supernode data structure:   0.655268 s
-             time for additional calculations:                  0.000603 s
-             total time spent:                                  0.678244 s
-
-  Linear system A
-             number of equations:                                 111042
-             number of nonzeros:                                 4764438 ( 0.04 % )
-
-  Factors U
-             number of nonzeros:                                74780034 ( 0.30 % )
-             number of subgraphs:                                      1
-             number of supernodes:                                 15014
-             height of supernodal tree:                               38
-             number of leaf supernodes:                             4185
-             max number of children in tree:                           3
-             size of largest supernode:                             1614
-             size of largest schur size:                            2975
-
-  Memory
-             memory used:                                         8.7938 MB
-             peak memory used:                                  296.5985 MB
-
-TachoSolver: Initialize
-=======================
-Summary: LevelSetTools-Variant-2 (InitializeCholesky)
-======================================================
-  Time
-             time for initialization:                           0.047003 s
-             time for compute mode classification:              0.000318 s
-             total time spent:                                  0.047321 s
-
-  Memory
-             workspace allocated for solve:                      640.140 MB
-             peak memory used:                                   640.140 MB
-
-  Compute Mode in Factorize with a Threshold(64)
-             # of subproblems using device functions:            201
-             # of subproblems using team functions:            14813
-             total # of subproblems:                           15014
-
-  Compute Mode in Solve with a Threshold(128)
-             # of subproblems using device functions:             80
-             # of subproblems using team functions:            14934
-             total # of subproblems:                           15014
-
-Summary: CreateStream :   8
-===========================
-TachoSolver: Factorize Cholesky
-===============================
-Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.001832 s
-             time for numeric factorization:                    1.057427 s
-             total time spent:                                  1.059259 s
-
-  Memory
-             memory used in factorization:                       640.140 MB
-             peak memory used in factorization:                 1067.745 MB
-
-  FLOPs
-             gflop   for numeric factorization:                  149.194 GFLOP
-             gflop/s for numeric factorization:                  141.091 GFLOP/s
-
-  Kernels
-             # of kernels launching:                              78
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
-=======================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000909 s
-             time for numeric solve:                            0.009186 s
-             total time spent:                                  0.010095 s
-  Memory
-             memory used in solve:                               641.162 MB
-
-  Kernels
-             # of kernels launching:                             156
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.245522e-06	Residual norm: 3.174853e-02
-
- 
-*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.413980e-14
+OBJECTIVE: BEST = 7.32448e-09, MEAN = 0.000270479, STDDEV = 0.000758293
 
 
-
-REPORT: State data not provided by physics so not written to output file.
-TachoSolver: Release
-====================
-Summary: LevelSetTools-Variant-2 (Release)
-===========================================
-  Memory
-             memory used now:                                      0.000 MB
-             peak memory used:                                  1067.745 MB
+****** Optimization stopping due to mean objective function tolerance being met. ******
 
 
-   *****************************************************************
-              EXODIFF	(Version: 3.26) Modified: 2023-05-01
-              Authors:  Richard Drake, rrdrake@sandia.gov           
-                        Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2024/03/05   05:40:14 MST
-   *****************************************************************
+CONTROL[0]: BEST = 0.999914, MEAN = 1.0021, STDDEV = 0.00620596
+CONTROL[1]: BEST = 0.999829, MEAN = 1.00459, STDDEV = 0.0133573
+[       OK ] PlatoTest.PSO_SolveBCPSO_Rosenbrock (35 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice
 
-Reading first file ... 
-Reading second file ... 
-  FILE 1: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/AD_Elastic_Tet4/output_data.exo
-   Title: Analyze output
-          Dim = 3, Nodes = 37014, Elements = 202560, Faces = 0, Edges = 0
-          Element Blocks = 1, Face Blocks = 0, Edge Blocks = 0, Nodesets = 1, Sidesets = 1
-    Vars: Global = 0, Nodal = 3, Element = 0, Face = 0, Edge = 0, Nodeset = 0, Sideset = 0, Times = 1
+NUM ITERATIONS = 235
 
-  FILE 2: /projects/NT_Morph/morphormtests/AD_Elastic_Tet4/gold_data.exo
-   Title: cubit(soap.exo): 11/10/2021: 09:44:52
-          Dim = 3, Nodes = 37014, Elements = 202560, Faces = 0, Edges = 0
-          Element Blocks = 1, Face Blocks = 0, Edge Blocks = 0, Nodesets = 1, Sidesets = 1
-    Vars: Global = 0, Nodal = 4, Element = 0, Face = 0, Edge = 0, Nodeset = 0, Sideset = 0, Times = 1
-
-  COMMAND FILE: /projects/NT_Morph/morphormtests/AD_Elastic_Tet4/exo.diff
+OBJECTIVE: BEST = 3, MEAN = 3.0008, STDDEV = 0.00245993
 
 
-Nodal coordinates will be compared:
-   ...             tol:    1e-05 (relative), floor:        0
-Time step values will be compared:
-   ...             tol:    1e-06 (relative), floor:        0
-No Global variables on either file.
-Nodal variables to be compared:
-   displacement X  tol:    0.001 (relative), floor:    1e-09
-   displacement Y          0.001 (relative),           1e-09
-   displacement Z          0.001 (relative),           1e-09
-No Element variables on either file.
-No Element Attribute variables on either file.
-No Nodeset variables on either file.
-No Sideset variables on either file.
-Sideset Distribution Factors will be compared:
-   ...             tol:    1e-06 (relative), floor:        0
-No Edgeblock variables on either file.
-No Faceblock variables on either file.
+****** Optimization stopping due to trust region multiplier tolerance being met. ******
 
-  ==============================================================
-   NOTE: All node and element ids are reported as global ids.
 
-Sideset Distribution Factors:
-  --------- Time step 1, 0.0000000e+00 ~ 0.0000000e+00, rel diff:  0.00000e+00 ---------
-Nodal variables:
+CONTROL[0]: BEST = 4.89683e-09, MEAN = 0.000256772, STDDEV = 0.000977146
+CONTROL[1]: BEST = -1, MEAN = -1.00029, STDDEV = 0.000899968
+[       OK ] PlatoTest.PSO_SolveBCPSO_GoldsteinPrice (28 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_Himmelblau
 
-exodiff: Files are the same
+NUM ITERATIONS = 170
+
+OBJECTIVE: BEST = 1.90938e-11, MEAN = 0.00349812, STDDEV = 0.0103025
+
+
+****** Optimization stopping due to global best objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = 3, MEAN = 3.00199, STDDEV = 0.00722088
+CONTROL[1]: BEST = 2, MEAN = 1.99479, STDDEV = 0.0145946
+[       OK ] PlatoTest.PSO_SolveBCPSO_Himmelblau (5 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_Circle
+
+NUM ITERATIONS = 152
+
+OBJECTIVE: BEST = 3.78504e-09, MEAN = 0.000445692, STDDEV = 0.00123547
+
+
+****** Optimization stopping due to mean objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.750061, MEAN = 0.750095, STDDEV = 0.0108191
+CONTROL[1]: BEST = 0.599995, MEAN = 0.604313, STDDEV = 0.012977
+[       OK ] PlatoTest.PSO_SolveBCPSO_Circle (5 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_Circle_Restart
+
+NUM ITERATIONS = 50
+
+OBJECTIVE: BEST = 0.000321426, MEAN = 0.0880995, STDDEV = 0.129021
+
+
+****** Optimization stopping due to exceeding maximum number of iterations. ******
+
+
+CONTROL[0]: BEST = 0.764641, MEAN = 0.669556, STDDEV = 0.203056
+CONTROL[1]: BEST = 0.607316, MEAN = 0.514805, STDDEV = 0.129107
+
+NUM ITERATIONS = 139
+
+OBJECTIVE: BEST = 2.3378e-11, MEAN = 0.00421394, STDDEV = 0.0115692
+
+
+****** Optimization stopping due to global best objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.749997, MEAN = 0.764554, STDDEV = 0.0503761
+CONTROL[1]: BEST = 0.600003, MEAN = 0.587043, STDDEV = 0.0277125
+[       OK ] PlatoTest.PSO_SolveBCPSO_Circle_Restart (22 ms)
+[ RUN      ] PlatoTest.PSO_SolveBCPSO_Rocket
+NUM ITERATIONS = 53
+NUM FUNCTION EVALUATIONS = 530
+OBJECTIVE: GLOBAL BEST = 6.07787e-09, MEAN = 4.87038e-07, STDDEV = 6.33946e-07
+
+
+****** Optimization stopping due to standard deviation tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.0752962, MEAN = 0.0754451, STDDEV = 0.00126933
+CONTROL[1]: BEST = 0.00498871, MEAN = 0.00498831, STDDEV = 5.62329e-05
+[       OK ] PlatoTest.PSO_SolveBCPSO_Rocket (41 ms)
+[ RUN      ] PlatoTest.PSO_SolveALPSO_RosenbrockObj_RadiusConstr
+
+NUM ITERATIONS = 67
+
+OBJECTIVE: BEST = 1.3343e-06, MEAN = 0.000468306, STDDEV = 0.00128768
+
+CONSTRAINT #0: BEST = -0.0204769, MEAN = -0.00581456, STDDEV = 0.00507206
+
+
+****** Optimization stopping due to mean objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.999182, MEAN = 0.998832, STDDEV = 0.00140759
+CONTROL[1]: BEST = 0.998284, MEAN = 0.998256, STDDEV = 0.00134735
+[       OK ] PlatoTest.PSO_SolveALPSO_RosenbrockObj_RadiusConstr (73 ms)
+[ RUN      ] PlatoTest.PSO_SolveALPSO_HimmelblauObj_ShiftedEllipseConstr
+
+NUM ITERATIONS = 76
+
+OBJECTIVE: BEST = 1.54608e-08, MEAN = 0.000460122, STDDEV = 0.00101871
+
+CONSTRAINT #0: BEST = -0.201026, MEAN = -0.199011, STDDEV = 0.00126585
+
+
+****** Optimization stopping due to mean objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = -3.77929, MEAN = -3.78, STDDEV = 0.00141036
+CONTROL[1]: BEST = -3.28318, MEAN = -3.28287, STDDEV = 0.00272672
+[       OK ] PlatoTest.PSO_SolveALPSO_HimmelblauObj_ShiftedEllipseConstr (81 ms)
+[ RUN      ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusConstr
+
+NUM ITERATIONS = 36
+
+OBJECTIVE: BEST = 4.45125e-06, MEAN = 0.000482769, STDDEV = 0.00094807
+
+CONSTRAINT #0: BEST = -0.120369, MEAN = -0.0713898, STDDEV = 0.0264548
+
+
+****** Optimization stopping due to mean objective function tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.75211, MEAN = 0.7507, STDDEV = 0.00738217
+CONTROL[1]: BEST = 0.600012, MEAN = 0.603995, STDDEV = 0.0149315
+[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusConstr (12 ms)
+[ RUN      ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr
+
+NUM ITERATIONS = 424
+
+OBJECTIVE: BEST = 2.67802, MEAN = 2.6785, STDDEV = 0.000497697
+
+CONSTRAINT #0: BEST = 5.53497e-06, MEAN = 8.4881e-05, STDDEV = 0.000665299
+
+
+****** Optimization stopping due to standard deviation tolerance being met. ******
+
+
+CONTROL[0]: BEST = 0.31337, MEAN = 0.313637, STDDEV = 0.00078129
+CONTROL[1]: BEST = 0.949634, MEAN = 0.949587, STDDEV = 0.000368554
+[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr (462 ms)
+[ RUN      ] PlatoTest.ProxyApp
+[       OK ] PlatoTest.ProxyApp (0 ms)
+[ RUN      ] PlatoTest.ProxyPerformer
+[       OK ] PlatoTest.ProxyPerformer (0 ms)
+[ RUN      ] PlatoTest.HessianLBFGS
+[       OK ] PlatoTest.HessianLBFGS (0 ms)
+[ RUN      ] PlatoTest.AlgebraicRocketModel
+Time = 0.000000,	 Thrust = 0.000000,	 Pressure = 3500000.000000
+Time = 0.100000,	 Thrust = 6796.776934,	 Pressure = 3189475.868906
+Time = 0.200000,	 Thrust = 6867.466659,	 Pressure = 3222646.886585
+Time = 0.300000,	 Thrust = 6938.714081,	 Pressure = 3256079.602945
+Time = 0.400000,	 Thrust = 7010.522207,	 Pressure = 3289775.428410
+Time = 0.500000,	 Thrust = 7082.894052,	 Pressure = 3323735.777493
+Time = 0.600000,	 Thrust = 7155.832637,	 Pressure = 3357962.068799
+Time = 0.700000,	 Thrust = 7229.340995,	 Pressure = 3392455.725026
+Time = 0.800000,	 Thrust = 7303.422167,	 Pressure = 3427218.172967
+Time = 0.900000,	 Thrust = 7378.079202,	 Pressure = 3462250.843510
+Time = 1.000000,	 Thrust = 7453.315158,	 Pressure = 3497555.171645
+Time = 1.100000,	 Thrust = 7529.133102,	 Pressure = 3533132.596459
+Time = 1.200000,	 Thrust = 7605.536110,	 Pressure = 3568984.561141
+Time = 1.300000,	 Thrust = 7682.527265,	 Pressure = 3605112.512986
+Time = 1.400000,	 Thrust = 7760.109660,	 Pressure = 3641517.903390
+Time = 1.500000,	 Thrust = 7838.286398,	 Pressure = 3678202.187858
+Time = 1.600000,	 Thrust = 7917.060590,	 Pressure = 3715166.826005
+Time = 1.700000,	 Thrust = 7996.435353,	 Pressure = 3752413.281553
+Time = 1.800000,	 Thrust = 8076.413817,	 Pressure = 3789943.022338
+Time = 1.900000,	 Thrust = 8156.999118,	 Pressure = 3827757.520309
+Time = 2.000000,	 Thrust = 8238.194402,	 Pressure = 3865858.251529
+Time = 2.100000,	 Thrust = 8320.002823,	 Pressure = 3904246.696179
+Time = 2.200000,	 Thrust = 8402.427544,	 Pressure = 3942924.338558
+Time = 2.300000,	 Thrust = 8485.471737,	 Pressure = 3981892.667086
+Time = 2.400000,	 Thrust = 8569.138584,	 Pressure = 4021153.174302
+Time = 2.500000,	 Thrust = 8653.431272,	 Pressure = 4060707.356871
+Time = 2.600000,	 Thrust = 8738.353002,	 Pressure = 4100556.715582
+Time = 2.700000,	 Thrust = 8823.906979,	 Pressure = 4140702.755352
+Time = 2.800000,	 Thrust = 8910.096420,	 Pressure = 4181146.985224
+Time = 2.900000,	 Thrust = 8996.924549,	 Pressure = 4221890.918373
+Time = 3.000000,	 Thrust = 9084.394600,	 Pressure = 4262936.072103
+Time = 3.100000,	 Thrust = 9172.509815,	 Pressure = 4304283.967855
+Time = 3.200000,	 Thrust = 9261.273446,	 Pressure = 4345936.131201
+Time = 3.300000,	 Thrust = 9350.688751,	 Pressure = 4387894.091851
+Time = 3.400000,	 Thrust = 9440.759000,	 Pressure = 4430159.383654
+Time = 3.500000,	 Thrust = 9531.487471,	 Pressure = 4472733.544597
+Time = 3.600000,	 Thrust = 9622.877450,	 Pressure = 4515618.116809
+Time = 3.700000,	 Thrust = 9714.932231,	 Pressure = 4558814.646561
+Time = 3.800000,	 Thrust = 9807.655120,	 Pressure = 4602324.684271
+Time = 3.900000,	 Thrust = 9901.049429,	 Pressure = 4646149.784500
+Time = 4.000000,	 Thrust = 9995.118479,	 Pressure = 4690291.505959
+Time = 4.100000,	 Thrust = 10089.865601,	 Pressure = 4734751.411506
+Time = 4.200000,	 Thrust = 10185.294136,	 Pressure = 4779531.068152
+Time = 4.300000,	 Thrust = 10281.407429,	 Pressure = 4824632.047059
+Time = 4.400000,	 Thrust = 10378.208840,	 Pressure = 4870055.923544
+Time = 4.500000,	 Thrust = 10475.701734,	 Pressure = 4915804.277078
+Time = 4.600000,	 Thrust = 10573.889486,	 Pressure = 4961878.691292
+Time = 4.700000,	 Thrust = 10672.775479,	 Pressure = 5008280.753973
+Time = 4.800000,	 Thrust = 10772.363106,	 Pressure = 5055012.057070
+Time = 4.900000,	 Thrust = 10872.655769,	 Pressure = 5102074.196693
+Time = 5.000000,	 Thrust = 10973.656877,	 Pressure = 5149468.773115
+Time = 5.100000,	 Thrust = 11075.369851,	 Pressure = 5197197.390776
+Time = 5.200000,	 Thrust = 11177.798117,	 Pressure = 5245261.658282
+Time = 5.300000,	 Thrust = 11280.945113,	 Pressure = 5293663.188404
+Time = 5.400000,	 Thrust = 11384.814285,	 Pressure = 5342403.598088
+Time = 5.500000,	 Thrust = 11489.409087,	 Pressure = 5391484.508447
+Time = 5.600000,	 Thrust = 11594.732983,	 Pressure = 5440907.544768
+Time = 5.700000,	 Thrust = 11700.789446,	 Pressure = 5490674.336514
+Time = 5.800000,	 Thrust = 11807.581956,	 Pressure = 5540786.517322
+Time = 5.900000,	 Thrust = 11915.114005,	 Pressure = 5591245.725007
+Time = 6.000000,	 Thrust = 12023.389091,	 Pressure = 5642053.601564
+Time = 6.100000,	 Thrust = 12132.410723,	 Pressure = 5693211.793166
+Time = 6.200000,	 Thrust = 12242.182417,	 Pressure = 5744721.950170
+Time = 6.300000,	 Thrust = 12352.707699,	 Pressure = 5796585.727117
+Time = 6.400000,	 Thrust = 12463.990105,	 Pressure = 5848804.782732
+Time = 6.500000,	 Thrust = 12576.033179,	 Pressure = 5901380.779926
+Time = 6.600000,	 Thrust = 12688.840471,	 Pressure = 5954315.385800
+Time = 6.700000,	 Thrust = 12802.415546,	 Pressure = 6007610.271644
+Time = 6.800000,	 Thrust = 12916.761972,	 Pressure = 6061267.112939
+Time = 6.900000,	 Thrust = 13031.883330,	 Pressure = 6115287.589358
+Time = 7.000000,	 Thrust = 13147.783208,	 Pressure = 6169673.384769
+Time = 7.100000,	 Thrust = 13264.465203,	 Pressure = 6224426.187236
+Time = 7.200000,	 Thrust = 13381.932921,	 Pressure = 6279547.689019
+Time = 7.300000,	 Thrust = 13500.189979,	 Pressure = 6335039.586578
+Time = 7.400000,	 Thrust = 13619.240000,	 Pressure = 6390903.580574
+Time = 7.500000,	 Thrust = 13739.086617,	 Pressure = 6447141.375867
+Time = 7.600000,	 Thrust = 13859.733473,	 Pressure = 6503754.681522
+Time = 7.700000,	 Thrust = 13981.184218,	 Pressure = 6560745.210809
+Time = 7.800000,	 Thrust = 14103.442513,	 Pressure = 6618114.681203
+Time = 7.900000,	 Thrust = 14226.512026,	 Pressure = 6675864.814388
+Time = 8.000000,	 Thrust = 14350.396436,	 Pressure = 6733997.336257
+Time = 8.100000,	 Thrust = 14475.099430,	 Pressure = 6792513.976911
+Time = 8.200000,	 Thrust = 14600.624703,	 Pressure = 6851416.470668
+Time = 8.300000,	 Thrust = 14726.975961,	 Pressure = 6910706.556056
+Time = 8.400000,	 Thrust = 14854.156917,	 Pressure = 6970385.975818
+Time = 8.500000,	 Thrust = 14982.171294,	 Pressure = 7030456.476916
+Time = 8.600000,	 Thrust = 15111.022824,	 Pressure = 7090919.810527
+Time = 8.700000,	 Thrust = 15240.715249,	 Pressure = 7151777.732051
+Time = 8.800000,	 Thrust = 15371.252317,	 Pressure = 7213032.001107
+Time = 8.900000,	 Thrust = 15502.637789,	 Pressure = 7274684.381535
+Time = 9.000000,	 Thrust = 15634.875430,	 Pressure = 7336736.641401
+Time = 9.100000,	 Thrust = 15767.969020,	 Pressure = 7399190.552996
+Time = 9.200000,	 Thrust = 15901.922342,	 Pressure = 7462047.892837
+Time = 9.300000,	 Thrust = 16036.739193,	 Pressure = 7525310.441670
+Time = 9.400000,	 Thrust = 16172.423377,	 Pressure = 7588979.984471
+Time = 9.500000,	 Thrust = 16308.978705,	 Pressure = 7653058.310446
+Time = 9.600000,	 Thrust = 16446.409000,	 Pressure = 7717547.213033
+Time = 9.700000,	 Thrust = 16584.718094,	 Pressure = 7782448.489908
+Time = 9.800000,	 Thrust = 16723.909825,	 Pressure = 7847763.942977
+Time = 9.900000,	 Thrust = 16863.988044,	 Pressure = 7913495.378386
+[       OK ] PlatoTest.AlgebraicRocketModel (0 ms)
+[ RUN      ] PlatoTest.IsOperationDefinedCheck
+[       OK ] PlatoTest.IsOperationDefinedCheck (0 ms)
+[ RUN      ] PlatoTest.IsSharedDataLayoutDefinedCheck
+[       OK ] PlatoTest.IsSharedDataLayoutDefinedCheck (0 ms)
+[ RUN      ] PlatoTest.IsSharedDataArgumentDefinedCheck
+[       OK ] PlatoTest.IsSharedDataArgumentDefinedCheck (0 ms)
+[ RUN      ] PlatoTest.KokkosVector
+[       OK ] PlatoTest.KokkosVector (0 ms)
+[ RUN      ] PlatoTest.KokkosReductionOperations
+[       OK ] PlatoTest.KokkosReductionOperations (0 ms)
+[ RUN      ] PlatoTest.KokkosNonlinearProgrammingUpdate
+[       OK ] PlatoTest.KokkosNonlinearProgrammingUpdate (0 ms)
+[ RUN      ] PlatoTest.SingleOperationInputDataTest
+[       OK ] PlatoTest.SingleOperationInputDataTest (0 ms)
+[ RUN      ] PlatoTest.MultipleOperationsInputDataTest
+[       OK ] PlatoTest.MultipleOperationsInputDataTest (0 ms)
+[ RUN      ] PlatoTest.StageInputDataTest
+[       OK ] PlatoTest.StageInputDataTest (0 ms)
+[ RUN      ] PlatoTest.OptimalityCriteriaEngineStageData
+[       OK ] PlatoTest.OptimalityCriteriaEngineStageData (0 ms)
+[ RUN      ] PlatoTest.DistributedReductions_minloc
+[       OK ] PlatoTest.DistributedReductions_minloc (0 ms)
+[ RUN      ] PlatoTest.StandardVectorReductions_minloc
+[       OK ] PlatoTest.StandardVectorReductions_minloc (0 ms)
+[ RUN      ] PlatoTest.CommWrapperIsInit
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_CommWrapper.hpp
+FUNCTION: int Plato::CommWrapper::size() const
+LINE:179
+MESSAGE: NULL MPI COMMUNICATOR DETECTED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_CommWrapper.hpp
+FUNCTION: int Plato::CommWrapper::myProcID() const
+LINE:202
+MESSAGE: NULL MPI COMMUNICATOR DETECTED.
+[       OK ] PlatoTest.CommWrapperIsInit (0 ms)
+[ RUN      ] PlatoTest.size
+[       OK ] PlatoTest.size (0 ms)
+[ RUN      ] PlatoTest.scale
+[       OK ] PlatoTest.scale (0 ms)
+[ RUN      ] PlatoTest.entryWiseProduct
+[       OK ] PlatoTest.entryWiseProduct (0 ms)
+[ RUN      ] PlatoTest.modulus
+[       OK ] PlatoTest.modulus (0 ms)
+[ RUN      ] PlatoTest.dot
+[       OK ] PlatoTest.dot (0 ms)
+[ RUN      ] PlatoTest.data
+[       OK ] PlatoTest.data (0 ms)
+[ RUN      ] PlatoTest.fill
+[       OK ] PlatoTest.fill (0 ms)
+[ RUN      ] PlatoTest.create
+[       OK ] PlatoTest.create (0 ms)
+[ RUN      ] PlatoTest.MultiVector
+[       OK ] PlatoTest.MultiVector (0 ms)
+[ RUN      ] PlatoTest.StandardMultiVector_setData
+[       OK ] PlatoTest.StandardMultiVector_setData (0 ms)
+[ RUN      ] PlatoTest.StandardVectorReductionOperations
+[       OK ] PlatoTest.StandardVectorReductionOperations (0 ms)
+[ RUN      ] PlatoTest.DistributedReductionOperations
+[       OK ] PlatoTest.DistributedReductionOperations (0 ms)
+[ RUN      ] PlatoTest.DistributedVector
+[       OK ] PlatoTest.DistributedVector (0 ms)
+[ RUN      ] PlatoTest.IsFileOpenExeption
+[       OK ] PlatoTest.IsFileOpenExeption (2 ms)
+[ RUN      ] PlatoTest.IsVectorEmpty
+[       OK ] PlatoTest.IsVectorEmpty (0 ms)
+[ RUN      ] PlatoTest.CheckForCCSAdiagnosticsErrors
+[       OK ] PlatoTest.CheckForCCSAdiagnosticsErrors (4 ms)
+[ RUN      ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments
+[       OK ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments (2 ms)
+[ RUN      ] PlatoTest.PrintCCSAdiagnosticsHeader
+[       OK ] PlatoTest.PrintCCSAdiagnosticsHeader (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA
+[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA
+[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA (2 ms)
+[ RUN      ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments
+[       OK ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsOneConstraintsOC
+[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsOC (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsTwoConstraintsOC
+[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsOC (2 ms)
+[ RUN      ] PlatoTest.PrintKsbcDiagnosticsInvalidArguments
+[       OK ] PlatoTest.PrintKsbcDiagnosticsInvalidArguments (0 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsKSBC
+[       OK ] PlatoTest.PrintDiagnosticsKSBC (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsKSAL_1
+[       OK ] PlatoTest.PrintDiagnosticsKSAL_1 (2 ms)
+[ RUN      ] PlatoTest.PrintDiagnosticsKSAL_2
+[       OK ] PlatoTest.PrintDiagnosticsKSAL_2 (2 ms)
+[ RUN      ] PlatoTest.PrintKsalDiagnosticsInvalidArguments
+[       OK ] PlatoTest.PrintKsalDiagnosticsInvalidArguments (0 ms)
+[ RUN      ] PlatoTest.TestStoppingCriterionOutputAlgorithm
+[       OK ] PlatoTest.TestStoppingCriterionOutputAlgorithm (0 ms)
+[ RUN      ] PlatoTest.OptimalityCriteriaObjectiveTest
+[       OK ] PlatoTest.OptimalityCriteriaObjectiveTest (0 ms)
+[ RUN      ] PlatoTest.OptimalityCriteriaInequalityTestOne
+[       OK ] PlatoTest.OptimalityCriteriaInequalityTestOne (0 ms)
+[ RUN      ] PlatoTest.OptimalityCriteriaDataMng
+[       OK ] PlatoTest.OptimalityCriteriaDataMng (0 ms)
+[ RUN      ] PlatoTest.OptimalityCriteriaStageMngSimpleTest
+[       OK ] PlatoTest.OptimalityCriteriaStageMngSimpleTest (0 ms)
+[ RUN      ] PlatoTest.SynthesisOptimizationSubProblemOne
+[       OK ] PlatoTest.SynthesisOptimizationSubProblemOne (0 ms)
+[ RUN      ] PlatoTest.SynthesisOptimizationSubProblemTwo
+[       OK ] PlatoTest.SynthesisOptimizationSubProblemTwo (8 ms)
+[ RUN      ] PlatoTest.OptimalityCriteria
+[       OK ] PlatoTest.OptimalityCriteria (0 ms)
+[ RUN      ] PlatoTest.HostOptimalityCriteriaUpdate
+[       OK ] PlatoTest.HostOptimalityCriteriaUpdate (0 ms)
+[ RUN      ] PlatoTest.DualDataFactory
+[       OK ] PlatoTest.DualDataFactory (0 ms)
+[ RUN      ] PlatoTest.StateDataFactory
+[       OK ] PlatoTest.StateDataFactory (0 ms)
+[ RUN      ] PlatoTest.ControlDataFactory
+[       OK ] PlatoTest.ControlDataFactory (0 ms)
+[ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (16 ms)
+[ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (10 ms)
+[ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (726 ms)
+[ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (1064 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
+[       OK ] PlatoTest.KelleySachsBoundConstrainedRosenbrock (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedCircle
+[       OK ] PlatoTest.KelleySachsBoundConstrainedCircle (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne
+[       OK ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedHimmelblauTwo
+[       OK ] PlatoTest.KelleySachsBoundConstrainedHimmelblauTwo (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne_LBFGS
+[       OK ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne_LBFGS (1 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne_NoHessian
+[       OK ] PlatoTest.KelleySachsBoundConstrainedHimmelblauOne_NoHessian (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice
+[       OK ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice (0 ms)
+[ RUN      ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice_LBFGS
+[       OK ] PlatoTest.KelleySachsBoundConstrainedGoldsteinPrice_LBFGS (4 ms)
+[ RUN      ] PlatoTest.LinearCriterionHessian
+[       OK ] PlatoTest.LinearCriterionHessian (0 ms)
+[ RUN      ] PlatoTest.CentralDifferenceHessian
+[       OK ] PlatoTest.CentralDifferenceHessian (0 ms)
+[ RUN      ] PlatoTest.TrustRegionAlgorithmDataMng
+[       OK ] PlatoTest.TrustRegionAlgorithmDataMng (0 ms)
+[ RUN      ] PlatoTest.RosenbrockCriterion
+[       OK ] PlatoTest.RosenbrockCriterion (0 ms)
+[ RUN      ] PlatoTest.CircleCriterion
+[       OK ] PlatoTest.CircleCriterion (0 ms)
+[ RUN      ] PlatoTest.RadiusCriterion
+[       OK ] PlatoTest.RadiusCriterion (0 ms)
+[ RUN      ] PlatoTest.AnalyticalGradient
+[       OK ] PlatoTest.AnalyticalGradient (0 ms)
+[ RUN      ] PlatoTest.AnalyticalHessian
+[       OK ] PlatoTest.AnalyticalHessian (0 ms)
+[ RUN      ] PlatoTest.Preconditioner
+[       OK ] PlatoTest.Preconditioner (0 ms)
+[ RUN      ] PlatoTest.CriterionList
+[       OK ] PlatoTest.CriterionList (0 ms)
+[ RUN      ] PlatoTest.GradientOperatorList
+[       OK ] PlatoTest.GradientOperatorList (0 ms)
+[ RUN      ] PlatoTest.LinearOperatorList
+[       OK ] PlatoTest.LinearOperatorList (0 ms)
+[ RUN      ] PlatoTest.SteihaugTointSolver
+[       OK ] PlatoTest.SteihaugTointSolver (0 ms)
+[ RUN      ] PlatoTest.TrustRegionStepMng
+[       OK ] PlatoTest.TrustRegionStepMng (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_1
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_1 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_2
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_2 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianCircleRadius_1
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianCircleRadius_1 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianCircleRadius_2
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianCircleRadius_2 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianGoldsteinPriceShiftedEllipse_1
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianGoldsteinPriceShiftedEllipse_1 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianGoldsteinPriceShiftedEllipse_2
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianGoldsteinPriceShiftedEllipse_2 (0 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianHimmelblauShiftedEllipse_1
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianHimmelblauShiftedEllipse_1 (2 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianHimmelblauShiftedEllipse_2
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianHimmelblauShiftedEllipse_2 (3 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_1_LBFGS
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_1_LBFGS (2 ms)
+[ RUN      ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_2_LBFGS
+[       OK ] PlatoTest.KelleySachsAugmentedLagrangianRosenbrockRadius_2_LBFGS (2 ms)
+[ RUN      ] PlatoTest.UnconstrainedMethodMovingAsymptotesDataMng
+[       OK ] PlatoTest.UnconstrainedMethodMovingAsymptotesDataMng (0 ms)
+[ RUN      ] PlatoTest.is_diagnostic_file_close
+[       OK ] PlatoTest.is_diagnostic_file_close (0 ms)
+[ RUN      ] PlatoTest.write_umma_diagnostics_header_plus_data
+[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (1 ms)
+[ RUN      ] PlatoTest.get_umma_stop_criterion_description
+[       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
+[ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (1314 ms)
+[ RUN      ] PlatoTest.DeviceProject
+[       OK ] PlatoTest.DeviceProject (1 ms)
+[ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
+[       OK ] PlatoTest.DeviceComputeActiveAndInactiveSet (0 ms)
+[ RUN      ] PlatoTest.HostProject
+[       OK ] PlatoTest.HostProject (0 ms)
+[ RUN      ] PlatoTest.CheckInitialGuessIsSet
+[       OK ] PlatoTest.CheckInitialGuessIsSet (0 ms)
+[ RUN      ] PlatoTest.CheckBounds
+[       OK ] PlatoTest.CheckBounds (0 ms)
+[ RUN      ] PlatoTest.CheckInitialGuess
+[       OK ] PlatoTest.CheckInitialGuess (0 ms)
+[ RUN      ] PlatoTest.HostComputeActiveAndInactiveSet
+[       OK ] PlatoTest.HostComputeActiveAndInactiveSet (0 ms)
+[ RUN      ] PlatoTest.StructuralTopologyOptimization_ElementStiffnessMatrix
+[       OK ] PlatoTest.StructuralTopologyOptimization_ElementStiffnessMatrix (0 ms)
+[ RUN      ] PlatoTest.StructuralTopologyOptimization_Solve
+[       OK ] PlatoTest.StructuralTopologyOptimization_Solve (9 ms)
+[ RUN      ] PlatoTest.StructuralTopologyOptimization_ComplianceObjective_Gradient_Hessian
+[       OK ] PlatoTest.StructuralTopologyOptimization_ComplianceObjective_Gradient_Hessian (9 ms)
+[ RUN      ] PlatoTest.StructuralTopologyOptimization_ApplySensitivityFilter
+[       OK ] PlatoTest.StructuralTopologyOptimization_ApplySensitivityFilter (9 ms)
+[ RUN      ] PlatoTest.EpetraVectorSize
+[       OK ] PlatoTest.EpetraVectorSize (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorScale
+[       OK ] PlatoTest.EpetraVectorScale (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorEntryWiseProduct
+[       OK ] PlatoTest.EpetraVectorEntryWiseProduct (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorModulus
+[       OK ] PlatoTest.EpetraVectorModulus (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorDot
+[       OK ] PlatoTest.EpetraVectorDot (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorFill
+[       OK ] PlatoTest.EpetraVectorFill (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorCreate
+[       OK ] PlatoTest.EpetraVectorCreate (0 ms)
+[ RUN      ] PlatoTest.EpetraVectorData
+[       OK ] PlatoTest.EpetraVectorData (0 ms)
+[ RUN      ] PlatoTest.ProxyCompliance
+[       OK ] PlatoTest.ProxyCompliance (9 ms)
+[ RUN      ] PlatoTest.ProxyVolume
+[       OK ] PlatoTest.ProxyVolume (0 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (570 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (3013 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (980 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1544 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1900 ms)
+[ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (4619 ms)
+[ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
+[ RUN      ] PlatoTest.ReadCorrelationMatrixFile
+[       OK ] PlatoTest.ReadCorrelationMatrixFile (2 ms)
+[ RUN      ] PlatoTest.CopyCorrelationMatrix
+[       OK ] PlatoTest.CopyCorrelationMatrix (0 ms)
+[ RUN      ] PlatoTest.SetCorrelationMatrix
+[       OK ] PlatoTest.SetCorrelationMatrix (2 ms)
+[ RUN      ] PlatoTest.ComputeCorrelationMisfit
+[       OK ] PlatoTest.ComputeCorrelationMisfit (0 ms)
+[ RUN      ] PlatoTest.SromCorrelation
+[       OK ] PlatoTest.SromCorrelation (0 ms)
+[ RUN      ] PlatoTest.stats_mean
+[       OK ] PlatoTest.stats_mean (0 ms)
+[ RUN      ] PlatoTest.stats_stddev
+[       OK ] PlatoTest.stats_stddev (0 ms)
+[ RUN      ] PlatoTest.stats_stddev_one_value
+[       OK ] PlatoTest.stats_stddev_one_value (0 ms)
+[ RUN      ] PlatoTest.ComputeMonteCarloDataErrors
+[       OK ] PlatoTest.ComputeMonteCarloDataErrors (0 ms)
+[ RUN      ] PlatoTest.ComputeMonteCarloData
+[       OK ] PlatoTest.ComputeMonteCarloData (0 ms)
+[ RUN      ] PlatoTest.ComputeUnnormalizedSamples
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
+FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
+LINE:149
+MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 11 AND VEC_2 DIM = 9.
+[       OK ] PlatoTest.ComputeUnnormalizedSamples (0 ms)
+[ RUN      ] PlatoTest.PrintCumulativeDistributionFunctionToFile
+[       OK ] PlatoTest.PrintCumulativeDistributionFunctionToFile (2 ms)
+[ RUN      ] PlatoTest.OutputCumulativeDistributionFunctionErrors
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
+FUNCTION: void Plato::error::check_null_comm(const Plato::CommWrapper&)
+LINE:122
+MESSAGE: NULL MPI COMMUNICATOR DETECTED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
+FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
+LINE:149
+MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 6 AND VEC_2 DIM = 5.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
+FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
+LINE:149
+MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 6 AND VEC_2 DIM = 5.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
+FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
+LINE:149
+MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
+[       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (8 ms)
+[ RUN      ] PlatoTest.OutputCumulativeDistributionFunction
+[       OK ] PlatoTest.OutputCumulativeDistributionFunction (2 ms)
+[ RUN      ] PlatoTest.Uniform
+[       OK ] PlatoTest.Uniform (0 ms)
+[ RUN      ] PlatoTest.Normal
+[       OK ] PlatoTest.Normal (2 ms)
+[ RUN      ] PlatoTest.SromCDF
+[       OK ] PlatoTest.SromCDF (0 ms)
+[ RUN      ] PlatoTest.RawMoments
+[       OK ] PlatoTest.RawMoments (0 ms)
+[ RUN      ] PlatoTest.CentralMoments
+[       OK ] PlatoTest.CentralMoments (0 ms)
+[ RUN      ] PlatoTest.factorial
+[       OK ] PlatoTest.factorial (0 ms)
+[ RUN      ] PlatoTest.Beta
+[       OK ] PlatoTest.Beta (0 ms)
+[ RUN      ] PlatoTest.PochhammerSymbol
+[       OK ] PlatoTest.PochhammerSymbol (0 ms)
+[ RUN      ] PlatoTest.BetaMoment
+[       OK ] PlatoTest.BetaMoment (0 ms)
+[ RUN      ] PlatoTest.ComputeShapeParameters
+[       OK ] PlatoTest.ComputeShapeParameters (0 ms)
+[ RUN      ] PlatoTest.IncompleteBeta
+[       OK ] PlatoTest.IncompleteBeta (0 ms)
+[ RUN      ] PlatoTest.BetaPDF
+[       OK ] PlatoTest.BetaPDF (0 ms)
+[ RUN      ] PlatoTest.BetaCDF
+[       OK ] PlatoTest.BetaCDF (0 ms)
+[ RUN      ] PlatoTest.BetaCDF2
+[       OK ] PlatoTest.BetaCDF2 (14 ms)
+[ RUN      ] PlatoTest.PERF_PlotBetaCDF
+[       OK ] PlatoTest.PERF_PlotBetaCDF (186 ms)
+[ RUN      ] PlatoTest.BetaDistribution
+[       OK ] PlatoTest.BetaDistribution (0 ms)
+[ RUN      ] PlatoTest.SromObjectiveTestOne
+[       OK ] PlatoTest.SromObjectiveTestOne (0 ms)
+[ RUN      ] PlatoTest.SromObjectiveTestTwo_UncorrelatedTwoDimRandVec
+[       OK ] PlatoTest.SromObjectiveTestTwo_UncorrelatedTwoDimRandVec (0 ms)
+[ RUN      ] PlatoTest.SromObjectiveTestTwo_CorrelatedTwoDimRandVec
+[       OK ] PlatoTest.SromObjectiveTestTwo_CorrelatedTwoDimRandVec (0 ms)
+[ RUN      ] PlatoTest.SromConstraint
+[       OK ] PlatoTest.SromConstraint (0 ms)
+[ RUN      ] PlatoTest.NormalDistribution
+[       OK ] PlatoTest.NormalDistribution (0 ms)
+[ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (751 ms)
+[ RUN      ] PlatoTest.solve_srom_problem_beta
+[       OK ] PlatoTest.solve_srom_problem_beta (82 ms)
+[ RUN      ] PlatoTest.solve_srom_problem_uniform
+[       OK ] PlatoTest.solve_srom_problem_uniform (7 ms)
+[ RUN      ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess
+[       OK ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess (0 ms)
+[ RUN      ] PlatoTest.OutputSromDiagnostics
+[       OK ] PlatoTest.OutputSromDiagnostics (1 ms)
+[ RUN      ] PlatoTest.EvaluateHimmelblau
+[       OK ] PlatoTest.EvaluateHimmelblau (0 ms)
+[ RUN      ] PlatoTest.EvaluateGoldsteinPrice
+[       OK ] PlatoTest.EvaluateGoldsteinPrice (0 ms)
+[ RUN      ] PlatoTest.EvaluateShiftedEllipse
+[       OK ] PlatoTest.EvaluateShiftedEllipse (0 ms)
+[ RUN      ] PlatoTest.GradBasedRocketObjectiveGradFree
+[       OK ] PlatoTest.GradBasedRocketObjectiveGradFree (0 ms)
+[ RUN      ] PlatoTest.GradBasedRocketObjective
+[       OK ] PlatoTest.GradBasedRocketObjective (0 ms)
+[ RUN      ] PlatoTest.Cylinder
+[       OK ] PlatoTest.Cylinder (0 ms)
+[ RUN      ] PlatoTest.PERF_GradFreeSimpleRocketOptimization
+BestObjectiveValue = 4.78997e-08
+NumFunctionEvaluations = 4573
+Best1: 0.0757576, Best2: 0.0049697
+[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (336 ms)
+[ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface
+NumIterationsDone = 289
+NumFunctionEvaluations = 3558
+BestObjectiveValue = 6.17386e-07
+BestValue 1 = 0.0749444, BestValue 2 = 0.00500195
+StoppingCriterion = 
+
+****** Optimization stopping due to actual reduction tolerance being met. ******
+
+
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (259 ms)
+[ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS
+NumIterationsDone = 324
+NumFunctionEvaluations = 1686
+BestObjectiveValue = 6.90982e-07
+BestValue 1 = 0.0749405, BestValue 2 = 0.00500217
+StoppingCriterion = 
+
+****** Optimization stopping due to actual reduction tolerance being met. ******
+
+
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS (149 ms)
+[ RUN      ] PlatoTest.check_input_mean
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_mean(const Plato::srom::RandomVariable&)
+LINE:117
+MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_mean (0 ms)
+[ RUN      ] PlatoTest.check_input_lower_bound
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_lower_bound(const Plato::srom::RandomVariable&)
+LINE:134
+MESSAGE: Check Input Lower Bound: LOWER BOUND IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_lower_bound (0 ms)
+[ RUN      ] PlatoTest.check_input_upper_bound
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_upper_bound(const Plato::srom::RandomVariable&)
+LINE:151
+MESSAGE: Check Input Upper Bound: UPPER BOUND IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_upper_bound (0 ms)
+[ RUN      ] PlatoTest.check_input_standard_deviation
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_standard_deviation(const Plato::srom::RandomVariable&)
+LINE:100
+MESSAGE: Check Input Standard Deviation: STANDARD DEVIATION IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_standard_deviation (0 ms)
+[ RUN      ] PlatoTest.check_input_number_samples
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = -1.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = 0.
+[       OK ] PlatoTest.check_input_number_samples (0 ms)
+[ RUN      ] PlatoTest.check_input_statistics_uniform
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_lower_bound(const Plato::srom::RandomVariable&)
+LINE:134
+MESSAGE: Check Input Lower Bound: LOWER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_upper_bound(const Plato::srom::RandomVariable&)
+LINE:151
+MESSAGE: Check Input Upper Bound: UPPER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_lower_bound(const Plato::srom::RandomVariable&)
+LINE:134
+MESSAGE: Check Input Lower Bound: LOWER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = 0.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = -1.
+[       OK ] PlatoTest.check_input_statistics_uniform (0 ms)
+[ RUN      ] PlatoTest.check_input_statistics_normal
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_mean(const Plato::srom::RandomVariable&)
+LINE:117
+MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_upper_bound(const Plato::srom::RandomVariable&)
+LINE:151
+MESSAGE: Check Input Upper Bound: UPPER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_lower_bound(const Plato::srom::RandomVariable&)
+LINE:134
+MESSAGE: Check Input Lower Bound: LOWER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = 0.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = -1.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_standard_deviation(const Plato::srom::RandomVariable&)
+LINE:100
+MESSAGE: Check Input Standard Deviation: STANDARD DEVIATION IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_statistics_normal (0 ms)
+[ RUN      ] PlatoTest.check_input_statistics_beta
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_mean(const Plato::srom::RandomVariable&)
+LINE:117
+MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_upper_bound(const Plato::srom::RandomVariable&)
+LINE:151
+MESSAGE: Check Input Upper Bound: UPPER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_lower_bound(const Plato::srom::RandomVariable&)
+LINE:134
+MESSAGE: Check Input Lower Bound: LOWER BOUND IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:74
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES IS NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = 0.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_number_samples(const Plato::srom::RandomVariable&)
+LINE:82
+MESSAGE: Check Input Number Samples: NUMBER OF SAMPLES SHOULD BE GREATER THAN ZERO. INPUT NUMBER OF SAMPLES = -1.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_standard_deviation(const Plato::srom::RandomVariable&)
+LINE:100
+MESSAGE: Check Input Standard Deviation: STANDARD DEVIATION IS NOT DEFINED.
+[       OK ] PlatoTest.check_input_statistics_beta (0 ms)
+[ RUN      ] PlatoTest.define_input_statistics
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::check_input_mean(const Plato::srom::RandomVariable&)
+LINE:117
+MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
+[       OK ] PlatoTest.define_input_statistics (0 ms)
+[ RUN      ] PlatoTest.define_random_samples_initial_guess_method
+[       OK ] PlatoTest.define_random_samples_initial_guess_method (0 ms)
+[ RUN      ] PlatoTest.define_distribution
+[       OK ] PlatoTest.define_distribution (0 ms)
+[ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
+[       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_error
+[       OK ] PlatoTest.compute_sample_probability_pairs_error (6 ms)
+[ RUN      ] PlatoTest.random_sample_initial_guess
+[       OK ] PlatoTest.random_sample_initial_guess (0 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs
+[       OK ] PlatoTest.compute_sample_probability_pairs (6 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_OneRandVar
+[       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (45 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_TwoRandVars
+[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (76 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution
+[       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution (0 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromSolve.hpp
+FUNCTION: bool Plato::srom::compute_sample_probability_pairs(const std::vector<Plato::srom::RandomVariable>&, std::vector<Plato::srom::SromVariable>&)
+LINE:489
+MESSAGE: Compute Sample Probability Pairs: Input set of random variables is empty.
+[       OK ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set (0 ms)
+[ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_input_statistics_uniform
+[       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_input_statistics_uniform (0 ms)
+[ RUN      ] PlatoTest.post_process_random_load_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_load_sample_probability_pair(const std::vector<Plato::srom::SromVariable>&, Plato::srom::SampleProbabilityPairs&, Plato::srom::SampleProbabilityPairs&, Plato::srom::SampleProbabilityPairs&)
+LINE:179
+MESSAGE: INPUT SET OF RANDOM VARIABLES IS EMPTY.
+[       OK ] PlatoTest.post_process_random_load_error (0 ms)
+[ RUN      ] PlatoTest.post_process_random_load_OneRandomRotation
+[       OK ] PlatoTest.post_process_random_load_OneRandomRotation (0 ms)
+[ RUN      ] PlatoTest.post_process_random_load_TwoRandomRotations
+[       OK ] PlatoTest.post_process_random_load_TwoRandomRotations (0 ms)
+[ RUN      ] PlatoTest.post_process_random_load_ThreeRandomRotations
+[       OK ] PlatoTest.post_process_random_load_ThreeRandomRotations (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_xyz
+[       OK ] PlatoTest.expand_random_rotations_about_xyz (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_xy
+[       OK ] PlatoTest.expand_random_rotations_about_xy (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_xz
+[       OK ] PlatoTest.expand_random_rotations_about_xz (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_yz
+[       OK ] PlatoTest.expand_random_rotations_about_yz (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_x
+[       OK ] PlatoTest.expand_random_rotations_about_x (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_y
+[       OK ] PlatoTest.expand_random_rotations_about_y (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_about_z
+[       OK ] PlatoTest.expand_random_rotations_about_z (0 ms)
+[ RUN      ] PlatoTest.expand_random_rotations_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_rotations(const Plato::srom::SampleProbabilityPairs&, const Plato::srom::SampleProbabilityPairs&, const Plato::srom::SampleProbabilityPairs&, std::vector<Plato::srom::RandomRotations>&)
+LINE:434
+MESSAGE: INPUT SET OF SAMPLE PROBABILITY PAIRS ARE EMPTY. LOAD VECTOR IS DETERMINISTIC.
+[       OK ] PlatoTest.expand_random_rotations_error (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_z
+[       OK ] PlatoTest.expand_random_loads_about_z (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_y
+[       OK ] PlatoTest.expand_random_loads_about_y (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_x
+[       OK ] PlatoTest.expand_random_loads_about_x (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_yz
+[       OK ] PlatoTest.expand_random_loads_about_yz (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_xz
+[       OK ] PlatoTest.expand_random_loads_about_xz (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_xy
+[       OK ] PlatoTest.expand_random_loads_about_xy (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_about_xyz
+[       OK ] PlatoTest.expand_random_loads_about_xyz (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_error_1
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_expand_random_loads_inputs(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&)
+LINE:452
+MESSAGE: VECTOR OF RANDOM ROTATIONS IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:477
+MESSAGE: ONE OF THE INPUT ARGUMENTS IS NOT PROPERLY DEFINED.
+[       OK ] PlatoTest.expand_random_loads_error_1 (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_error_2
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '0' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_expand_random_loads_inputs(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&)
+LINE:457
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED IN VECTOR 3D.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:477
+MESSAGE: ONE OF THE INPUT ARGUMENTS IS NOT PROPERLY DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '1' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_expand_random_loads_inputs(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&)
+LINE:457
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED IN VECTOR 3D.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:477
+MESSAGE: ONE OF THE INPUT ARGUMENTS IS NOT PROPERLY DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '2' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_expand_random_loads_inputs(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&)
+LINE:457
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED IN VECTOR 3D.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:477
+MESSAGE: ONE OF THE INPUT ARGUMENTS IS NOT PROPERLY DEFINED.
+[       OK ] PlatoTest.expand_random_loads_error_2 (0 ms)
+[ RUN      ] PlatoTest.expand_random_loads_error_3
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '0' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::apply_rotation_matrix(const std::vector<double>&, std::vector<double>&)
+LINE:128
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:489
+MESSAGE: APPLICATION OF ROTATION MATRIX WAS UNSUCCESSFUL.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '1' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::apply_rotation_matrix(const std::vector<double>&, std::vector<double>&)
+LINE:128
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:489
+MESSAGE: APPLICATION OF ROTATION MATRIX WAS UNSUCCESSFUL.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_vector_values(const std::vector<double>&)
+LINE:108
+MESSAGE: Check Vector Values: Element '2' is not a finite number.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::apply_rotation_matrix(const std::vector<double>&, std::vector<double>&)
+LINE:128
+MESSAGE: A NON-FINITE NUMBER WAS DETECTED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:489
+MESSAGE: APPLICATION OF ROTATION MATRIX WAS UNSUCCESSFUL.
+[       OK ] PlatoTest.expand_random_loads_error_3 (0 ms)
+[ RUN      ] PlatoTest.expand_random_load_cases_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_load_cases(const std::vector<Plato::srom::RandomLoad>&, std::vector<Plato::srom::RandomLoadCase>&)
+LINE:565
+MESSAGE: THE NEW SET OF RANDOM LOADS IS EMPTY.
+[       OK ] PlatoTest.expand_random_load_cases_error (0 ms)
+[ RUN      ] PlatoTest.expand_random_load_cases_one_load
+[       OK ] PlatoTest.expand_random_load_cases_one_load (0 ms)
+[ RUN      ] PlatoTest.expand_random_load_cases_two_load
+[       OK ] PlatoTest.expand_random_load_cases_two_load (0 ms)
+[ RUN      ] PlatoTest.expand_random_and_deterministic_loads_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_and_deterministic_loads(const std::vector<Plato::srom::Load>&, std::vector<Plato::srom::Load>&, std::vector<Plato::srom::Load>&)
+LINE:602
+MESSAGE: INPUT SET OF LOADS IS EMPTY.
+[       OK ] PlatoTest.expand_random_and_deterministic_loads_error (0 ms)
+[ RUN      ] PlatoTest.expand_random_and_deterministic_loads_only_random_loads
+[       OK ] PlatoTest.expand_random_and_deterministic_loads_only_random_loads (0 ms)
+[ RUN      ] PlatoTest.expand_random_and_deterministic_loads
+[       OK ] PlatoTest.expand_random_and_deterministic_loads (0 ms)
+[ RUN      ] PlatoTest.set_load_components_errors
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::set_load_components(const std::vector<std::__cxx11::basic_string<char> >&, std::vector<double>&)
+LINE:669
+MESSAGE: Set Load Components: Input load vector is empty.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::set_load_components(const std::vector<std::__cxx11::basic_string<char> >&, std::vector<double>&)
+LINE:677
+MESSAGE: Set Load Components: Input vector dimensions = 2. Only 3-dimensional problems are supported.
+[       OK ] PlatoTest.set_load_components_errors (0 ms)
+[ RUN      ] PlatoTest.set_load_components
+[       OK ] PlatoTest.set_load_components (0 ms)
+[ RUN      ] PlatoTest.generate_set_random_rotations_errors
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_load_sample_probability_pair(const std::vector<Plato::srom::SromVariable>&, Plato::srom::SampleProbabilityPairs&, Plato::srom::SampleProbabilityPairs&, Plato::srom::SampleProbabilityPairs&)
+LINE:179
+MESSAGE: INPUT SET OF RANDOM VARIABLES IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_set_random_rotations(const std::vector<Plato::srom::SromVariable>&, std::vector<Plato::srom::RandomRotations>&)
+LINE:726
+MESSAGE: FAILED TO EXPAND SAMPLE-PROBABILITY PAIRS.
+[       OK ] PlatoTest.generate_set_random_rotations_errors (0 ms)
+[ RUN      ] PlatoTest.generate_set_random_rotations
+[       OK ] PlatoTest.generate_set_random_rotations (0 ms)
+[ RUN      ] PlatoTest.check_load_parameters
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:646
+MESSAGE: LOAD TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:652
+MESSAGE: LOAD VALUES/COMPONENTS ARE NOT DEFINE, VALUES VECTOR IS EMPTY.
+[       OK ] PlatoTest.check_load_parameters (0 ms)
+[ RUN      ] PlatoTest.check_deterministic_loads
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_deterministic_loads(const std::vector<Plato::srom::Load>&)
+LINE:853
+MESSAGE: Check Deterministic Loads: Parameters of deterministic load number '0' are not all defined.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_deterministic_loads(const std::vector<Plato::srom::Load>&)
+LINE:853
+MESSAGE: Check Deterministic Loads: Parameters of deterministic load number '0' are not all defined.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:646
+MESSAGE: LOAD TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_deterministic_loads(const std::vector<Plato::srom::Load>&)
+LINE:853
+MESSAGE: Check Deterministic Loads: Parameters of deterministic load number '0' are not all defined.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:652
+MESSAGE: LOAD VALUES/COMPONENTS ARE NOT DEFINE, VALUES VECTOR IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_deterministic_loads(const std::vector<Plato::srom::Load>&)
+LINE:853
+MESSAGE: Check Deterministic Loads: Parameters of deterministic load number '0' are not all defined.
+[       OK ] PlatoTest.check_deterministic_loads (0 ms)
+[ RUN      ] PlatoTest.append_deterministic_loads
+[       OK ] PlatoTest.append_deterministic_loads (0 ms)
+[ RUN      ] PlatoTest.set_random_load_parameters_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::set_random_load_parameters(const Plato::srom::Load&, std::vector<Plato::srom::RandomLoad>&)
+LINE:699
+MESSAGE: ONE OR MORE LOAD PARAMETERS ARE NOT DEFINED.
+[       OK ] PlatoTest.set_random_load_parameters_error (0 ms)
+[ RUN      ] PlatoTest.set_random_load_parameters
+[       OK ] PlatoTest.set_random_load_parameters (0 ms)
+[ RUN      ] PlatoTest.generate_set_random_loads_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::set_load_components(const std::vector<std::__cxx11::basic_string<char> >&, std::vector<double>&)
+LINE:669
+MESSAGE: Set Load Components: Input load vector is empty.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_set_random_loads(const Plato::srom::Load&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:749
+MESSAGE: FAILED TO SET ARRAY OF LOAD COMPONENTS.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_expand_random_loads_inputs(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&)
+LINE:452
+MESSAGE: VECTOR OF RANDOM ROTATIONS IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_loads(const std::vector<double>&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:477
+MESSAGE: ONE OF THE INPUT ARGUMENTS IS NOT PROPERLY DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_set_random_loads(const Plato::srom::Load&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:755
+MESSAGE: FAILED TO EXPAND SET OF RANDOM LOADS.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::set_random_load_parameters(const Plato::srom::Load&, std::vector<Plato::srom::RandomLoad>&)
+LINE:699
+MESSAGE: ONE OR MORE LOAD PARAMETERS ARE NOT DEFINED.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_set_random_loads(const Plato::srom::Load&, const std::vector<Plato::srom::RandomRotations>&, std::vector<Plato::srom::RandomLoad>&)
+LINE:761
+MESSAGE: FAILED TO SET LOAD TYPE, APPLICATION TYPE AND APPLICATION IDENTIFIER.
+[       OK ] PlatoTest.generate_set_random_loads_error (0 ms)
+[ RUN      ] PlatoTest.generate_set_random_loads
+[       OK ] PlatoTest.generate_set_random_loads (0 ms)
+[ RUN      ] PlatoTest.generate_output_random_load_cases_errors
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_output_random_load_cases(const std::vector<Plato::srom::Load>&, std::vector<Plato::srom::RandomLoadCase>&)
+LINE:903
+MESSAGE: SET OF RANDOM LOAD CASES IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_load_parameters(const Plato::srom::Load&)
+LINE:640
+MESSAGE: APPLICATION TYPE IS NOT DEFINE.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::check_deterministic_loads(const std::vector<Plato::srom::Load>&)
+LINE:853
+MESSAGE: Check Deterministic Loads: Parameters of deterministic load number '0' are not all defined.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::generate_output_random_load_cases(const std::vector<Plato::srom::Load>&, std::vector<Plato::srom::RandomLoadCase>&)
+LINE:909
+MESSAGE: AN ERROR WAS DETECTED WITH THE INPUT SET OF DETERMINISTIC LOADS.
+[       OK ] PlatoTest.generate_output_random_load_cases_errors (0 ms)
+[ RUN      ] PlatoTest.generate_output_random_load_cases
+[       OK ] PlatoTest.generate_output_random_load_cases (0 ms)
+[ RUN      ] PlatoTest.generate_load_sroms_error
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::expand_random_and_deterministic_loads(const std::vector<Plato::srom::Load>&, std::vector<Plato::srom::Load>&, std::vector<Plato::srom::Load>&)
+LINE:602
+MESSAGE: INPUT SET OF LOADS IS EMPTY.
+
+FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_SromLoadUtils.hpp
+FUNCTION: bool Plato::srom::build_load_sroms(const std::vector<Plato::srom::Load>&, std::vector<Plato::srom::RandomLoadCase>&)
+LINE:935
+MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
+[       OK ] PlatoTest.generate_load_sroms_error (0 ms)
+[ RUN      ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads
+[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (113 ms)
+[ RUN      ] PlatoTest.PERF_generate_load_sroms_only_random_loads
+[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (81 ms)
+[ RUN      ] PlatoTest.SROM_ToLower
+[       OK ] PlatoTest.SROM_ToLower (0 ms)
+[ RUN      ] PlatoTest.SROM_WriteAndReadData
+[       OK ] PlatoTest.SROM_WriteAndReadData (2 ms)
+[ RUN      ] PlatoTest.SROM_SetRandomVariablesId
+[       OK ] PlatoTest.SROM_SetRandomVariablesId (0 ms)
+[ RUN      ] PlatoTest.SROM_PostProcessSampleProbabilityPairs_Error
+[       OK ] PlatoTest.SROM_PostProcessSampleProbabilityPairs_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_PostProcessSampleProbabilityPairs
+[       OK ] PlatoTest.SROM_PostProcessSampleProbabilityPairs (0 ms)
+[ RUN      ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile
+[       OK ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile (1 ms)
+[ RUN      ] PlatoTest.SROM_SolveSromProblem
+[       OK ] PlatoTest.SROM_SolveSromProblem (59 ms)
+[ RUN      ] PlatoTest.SROM_ReadSampleProbabilityPairs
+[       OK ] PlatoTest.SROM_ReadSampleProbabilityPairs (2 ms)
+[ RUN      ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta
+[       OK ] PlatoTest.SROM_ComputeSampleProbabilityPairs_HomogeneousElasticModulus_Beta (39 ms)
+[ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error
+[       OK ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials
+[       OK ] PlatoTest.SROM_SplitRandomAndDeterministicMaterials (0 ms)
+[ RUN      ] PlatoTest.SROM_CheckInputSetOfMaterials_Error
+[       OK ] PlatoTest.SROM_CheckInputSetOfMaterials_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_InitializeRandomMaterialSet
+[       OK ] PlatoTest.SROM_InitializeRandomMaterialSet (0 ms)
+[ RUN      ] PlatoTest.SROM_UpdateRandomMaterialSet
+[       OK ] PlatoTest.SROM_UpdateRandomMaterialSet (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendRandomMaterialProperties
+[       OK ] PlatoTest.SROM_AppendRandomMaterialProperties (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendDeterministicMaterialProperties
+[       OK ] PlatoTest.SROM_AppendDeterministicMaterialProperties (0 ms)
+[ RUN      ] PlatoTest.SROM_BuildRandomMaterialSet
+[       OK ] PlatoTest.SROM_BuildRandomMaterialSet (0 ms)
+[ RUN      ] PlatoTest.SROM_InitializeRandomMaterialCases_Error
+[       OK ] PlatoTest.SROM_InitializeRandomMaterialCases_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_InitializeRandomMaterialCases
+[       OK ] PlatoTest.SROM_InitializeRandomMaterialCases (0 ms)
+[ RUN      ] PlatoTest.SROM_UpdateRandomMaterialCases_Error
+[       OK ] PlatoTest.SROM_UpdateRandomMaterialCases_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_UpdateRandomMaterialCases
+[       OK ] PlatoTest.SROM_UpdateRandomMaterialCases (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendRandomMaterialSet_Error
+[       OK ] PlatoTest.SROM_AppendRandomMaterialSet_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendRandomMaterialSet
+[       OK ] PlatoTest.SROM_AppendRandomMaterialSet (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendDeterministicMaterials_Error
+[       OK ] PlatoTest.SROM_AppendDeterministicMaterials_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendDeterministicMaterials_Test1
+[       OK ] PlatoTest.SROM_AppendDeterministicMaterials_Test1 (0 ms)
+[ RUN      ] PlatoTest.SROM_AppendDeterministicMaterials_Test2
+[       OK ] PlatoTest.SROM_AppendDeterministicMaterials_Test2 (0 ms)
+[ RUN      ] PlatoTest.SROM_AssignMaterialCaseIdentificationNumber_Error
+[       OK ] PlatoTest.SROM_AssignMaterialCaseIdentificationNumber_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_AssignMaterialCaseIdentificationNumber
+[       OK ] PlatoTest.SROM_AssignMaterialCaseIdentificationNumber (0 ms)
+[ RUN      ] PlatoTest.SROM_BuildMaterialSroms_Error
+[       OK ] PlatoTest.SROM_BuildMaterialSroms_Error (0 ms)
+[ RUN      ] PlatoTest.SROM_BuildMaterialSroms
+[       OK ] PlatoTest.SROM_BuildMaterialSroms (138 ms)
+[ RUN      ] PlatoTest.SROM_ToString
+[       OK ] PlatoTest.SROM_ToString (0 ms)
+[ RUN      ] PlatoTest.SROM_CheckMaterialSet
+[       OK ] PlatoTest.SROM_CheckMaterialSet (0 ms)
+[ RUN      ] PlatoTest.SROM_ToString_ErrorAndDefaultValues
+[       OK ] PlatoTest.SROM_ToString_ErrorAndDefaultValues (0 ms)
+[ RUN      ] PlatoTest.SROM_BuildSrom_Material
+[       OK ] PlatoTest.SROM_BuildSrom_Material (90 ms)
+[ RUN      ] PlatoTest.IsZero
+[       OK ] PlatoTest.IsZero (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceMeasure
+[       OK ] PlatoTest.MeanPlusVarianceMeasure (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient
+[       OK ] PlatoTest.MeanPlusVarianceGradient (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_checkInputProbabilityValues_Error1
+[       OK ] PlatoTest.MeanPlusVarianceGradient_checkInputProbabilityValues_Error1 (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_checkInputProbabilityValues_Error2
+[       OK ] PlatoTest.MeanPlusVarianceGradient_checkInputProbabilityValues_Error2 (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_parseFunction_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_parseFunction_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_parseCriterionValueDataLayout_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_parseCriterionValueDataLayout_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_getMyProbability_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_getMyProbability_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_addArgument_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_addArgument_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_getDataLayout_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_getDataLayout_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_getOutputArgument_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_getOutputArgument_Error (0 ms)
+[ RUN      ] PlatoTest.MeanPlusVarianceGradient_getStatisticMeasure_Error
+[       OK ] PlatoTest.MeanPlusVarianceGradient_getStatisticMeasure_Error (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_mean_global_value
+[       OK ] PlatoTest.compute_sample_set_mean_global_value (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_mean_field_value
+[       OK ] PlatoTest.compute_sample_set_mean_field_value (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_standard_deviation_global_value_1
+[       OK ] PlatoTest.compute_sample_set_standard_deviation_global_value_1 (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_standard_deviation_global_value_2
+[       OK ] PlatoTest.compute_sample_set_standard_deviation_global_value_2 (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_standard_deviation_field_value
+[       OK ] PlatoTest.compute_sample_set_standard_deviation_field_value (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_mean_plus_std_dev_gradient
+[       OK ] PlatoTest.compute_sample_set_mean_plus_std_dev_gradient (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_mean_global_value_error
+[       OK ] PlatoTest.compute_sample_set_mean_global_value_error (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_standard_deviation_global_value_error
+[       OK ] PlatoTest.compute_sample_set_standard_deviation_global_value_error (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_standard_deviation_field_value_error
+[       OK ] PlatoTest.compute_sample_set_standard_deviation_field_value_error (0 ms)
+[ RUN      ] PlatoTest.compute_sample_set_mean_plus_std_dev_gradient_error
+[       OK ] PlatoTest.compute_sample_set_mean_plus_std_dev_gradient_error (0 ms)
+[ RUN      ] PlatoTest.CcsaTestObjective
+[       OK ] PlatoTest.CcsaTestObjective (0 ms)
+[ RUN      ] PlatoTest.CcsaTestInequality
+[       OK ] PlatoTest.CcsaTestInequality (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_Parser
+[       OK ] PlatoTest.MethodMovingAsymptotes_Parser (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints (2 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints (2 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_initialize
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_initialize (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateInitialAsymptotes
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateInitialAsymptotes (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateCurrentAsymptotesMultipliers
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateCurrentAsymptotesMultipliers (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateCurrentAsymptotes
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateCurrentAsymptotes (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateSubProblemBounds
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateSubProblemBounds (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateObjectiveApproximationFunctionData
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateObjectiveApproximationFunctionData (0 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_updateConstraintApproximationFunctionsData
+[       OK ] PlatoTest.MethodMovingAsymptotesOperations_updateConstraintApproximationFunctionsData (0 ms)
+[ RUN      ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+NUMBER OF ITERATIONS = 500
+BEST OBJECTIVE VALUE = 1.33996
+BEST CONSTRAINT VALUE = -2.75771e-08
+SOLUTION
+X(0, 0) = 6.016015468
+X(0, 1) = 5.309173481
+X(0, 2) = 4.494329248
+X(0, 3) = 3.501474716
+X(0, 4) = 2.15266691
+
+
+****** Optimization stopping due to exceeding maximum number of iterations. ******
+
+
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (1034 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
+NUMBER OF ITERATIONS = 77
+BEST OBJECTIVE VALUE = 0.04567476506
+BEST CONSTRAINT VALUE = 3.593528242e-07
+SOLUTION
+X(0, 0) = 0.7864151878
+X(0, 1) = 0.6176985605
+
+
+****** Optimization stopping due to control (i.e. design variable) stagnation. ******
+
+
+[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (368 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT
+NUMBER OF ITERATIONS = 70
+BEST OBJECTIVE VALUE = 5.438875904e-12
+BEST CONSTRAINT VALUE = -0.1996032488
+SOLUTION
+X(0, 0) = -3.779310309
+X(0, 1) = -3.283185663
+
+
+****** Optimization stopping due to control (i.e. design variable) stagnation. ******
+
+
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (256 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
+NUMBER OF ITERATIONS = 74
+BEST OBJECTIVE VALUE = 30.00000018
+BEST CONSTRAINT VALUE = -0.2800140155
+SOLUTION
+X(0, 0) = -0.5999792119
+X(0, 1) = -0.400013662
+
+
+****** Optimization stopping due to control (i.e. design variable) stagnation. ******
+
+
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (215 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
+NUMBER OF ITERATIONS = 15
+BEST OBJECTIVE VALUE = 3
+BEST CONSTRAINT VALUE = -3.887873729e-07
+SOLUTION
+X(0, 0) = 0
+X(0, 1) = -0.9999997084
+
+
+****** Optimization stopping due to control (i.e. design variable) stagnation. ******
+
+
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL (8 ms)
+[ RUN      ] PlatoTest.MethodMovingAsymptotes_CircleRadius
+NUMBER OF ITERATIONS = 10
+BEST OBJECTIVE VALUE = 2.677998513
+BEST CONSTRAINT VALUE = -8.842493404e-11
+SOLUTION
+X(0, 0) = 0.3115711894
+X(0, 1) = 0.9502228127
+
+
+****** Optimization stopping due to control (i.e. design variable) stagnation. ******
+
+
+[       OK ] PlatoTest.MethodMovingAsymptotes_CircleRadius (9 ms)
+[ RUN      ] PlatoTest.WriteParameterStudyData_Constructor
+[       OK ] PlatoTest.WriteParameterStudyData_Constructor (2 ms)
+[ RUN      ] PlatoTest.FreeFunctions_tokenize
+[       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
+[----------] 365 tests from PlatoTest (21059 ms total)
+
+[----------] 2 tests from Vector3DVariations
+[ RUN      ] Vector3DVariations.strToEnum
+[       OK ] Vector3DVariations.strToEnum (0 ms)
+[ RUN      ] Vector3DVariations.vary
+[       OK ] Vector3DVariations.vary (0 ms)
+[----------] 2 tests from Vector3DVariations (0 ms total)
+
+[----------] 1 test from UniqueCounter
+[ RUN      ] UniqueCounter.simple
+[       OK ] UniqueCounter.simple (0 ms)
+[----------] 1 test from UniqueCounter (0 ms total)
+
+[----------] 1 test from PlatoSubproblemLibraryTriangle
+[ RUN      ] PlatoSubproblemLibraryTriangle.construct
+[       OK ] PlatoSubproblemLibraryTriangle.construct (0 ms)
+[----------] 1 test from PlatoSubproblemLibraryTriangle (0 ms total)
+
+[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter
+[ RUN      ] PlatoSubproblemLibraryOverhangFilter.applySmall
+[       OK ] PlatoSubproblemLibraryOverhangFilter.applySmall (1 ms)
+[ RUN      ] PlatoSubproblemLibraryOverhangFilter.applyLarge
+[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (55 ms)
+[ RUN      ] PlatoSubproblemLibraryOverhangFilter.gradientCheck
+[       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (25 ms)
+[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (81 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter
+[ RUN      ] PlatoSubproblemLibraryKernelThenHeavisideFilter.applySmall
+INFO: KernelThenProjectionFilter advanced continuation on parameters.
+INFO: KernelThenProjectionFilter advanced continuation on parameters.
+[       OK ] PlatoSubproblemLibraryKernelThenHeavisideFilter.applySmall (0 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelThenHeavisideFilter.gradientCheck
+INFO: KernelThenProjectionFilter advanced continuation on parameters.
+INFO: KernelThenProjectionFilter advanced continuation on parameters.
+INFO: KernelThenProjectionFilter advanced continuation on parameters.
+[       OK ] PlatoSubproblemLibraryKernelThenHeavisideFilter.gradientCheck (12 ms)
+[----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter (13 ms total)
+
+[----------] 8 tests from PlatoSubproblemLibraryStandardization
+[ RUN      ] PlatoSubproblemLibraryStandardization.solveBipolarNormalize
+[       OK ] PlatoSubproblemLibraryStandardization.solveBipolarNormalize (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.getMedianIndexes
+[       OK ] PlatoSubproblemLibraryStandardization.getMedianIndexes (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.solveSkew
+[       OK ] PlatoSubproblemLibraryStandardization.solveSkew (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.getSkew
+[       OK ] PlatoSubproblemLibraryStandardization.getSkew (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.simple
+[       OK ] PlatoSubproblemLibraryStandardization.simple (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.lowestFraction
+[       OK ] PlatoSubproblemLibraryStandardization.lowestFraction (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.transform
+[       OK ] PlatoSubproblemLibraryStandardization.transform (0 ms)
+[ RUN      ] PlatoSubproblemLibraryStandardization.zeroStd
+[       OK ] PlatoSubproblemLibraryStandardization.zeroStd (0 ms)
+[----------] 8 tests from PlatoSubproblemLibraryStandardization (0 ms total)
+
+[----------] 29 tests from PlatoSubproblemLibraryRandom
+[ RUN      ] PlatoSubproblemLibraryRandom.linearCongruentialGenerator_determinism
+[       OK ] PlatoSubproblemLibraryRandom.linearCongruentialGenerator_determinism (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomSubsetIndexesEdgeCases
+[       OK ] PlatoSubproblemLibraryRandom.randomSubsetIndexesEdgeCases (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomSubsetIndexesBasic
+[       OK ] PlatoSubproblemLibraryRandom.randomSubsetIndexesBasic (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomSubsetBasic
+[       OK ] PlatoSubproblemLibraryRandom.randomSubsetBasic (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomSubsetEdgeCases
+[       OK ] PlatoSubproblemLibraryRandom.randomSubsetEdgeCases (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomProperSubset
+[       OK ] PlatoSubproblemLibraryRandom.randomProperSubset (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randMode
+[       OK ] PlatoSubproblemLibraryRandom.randMode (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.deterministicMode
+[       OK ] PlatoSubproblemLibraryRandom.deterministicMode (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randIntVector
+[       OK ] PlatoSubproblemLibraryRandom.randIntVector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randNormal
+[       OK ] PlatoSubproblemLibraryRandom.randNormal (9 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randPass
+[       OK ] PlatoSubproblemLibraryRandom.randPass (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randInt
+[       OK ] PlatoSubproblemLibraryRandom.randInt (14 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.rand
+[       OK ] PlatoSubproblemLibraryRandom.rand (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randRange
+[       OK ] PlatoSubproblemLibraryRandom.randRange (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randRangeVector
+[       OK ] PlatoSubproblemLibraryRandom.randRangeVector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.permutation
+[       OK ] PlatoSubproblemLibraryRandom.permutation (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.permutationsShortOuput
+[       OK ] PlatoSubproblemLibraryRandom.permutationsShortOuput (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.permutationsLongOuput
+[       OK ] PlatoSubproblemLibraryRandom.permutationsLongOuput (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.smallBatchDivisible
+[       OK ] PlatoSubproblemLibraryRandom.smallBatchDivisible (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.smallBatchNotDivisible
+[       OK ] PlatoSubproblemLibraryRandom.smallBatchNotDivisible (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.largeBatchDivisible
+[       OK ] PlatoSubproblemLibraryRandom.largeBatchDivisible (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.largeBatchNotDivisible
+[       OK ] PlatoSubproblemLibraryRandom.largeBatchNotDivisible (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.exactlyOneBatch
+[       OK ] PlatoSubproblemLibraryRandom.exactlyOneBatch (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.oneBatch
+[       OK ] PlatoSubproblemLibraryRandom.oneBatch (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.twoBatch
+[       OK ] PlatoSubproblemLibraryRandom.twoBatch (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.singletonBatches
+[       OK ] PlatoSubproblemLibraryRandom.singletonBatches (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.distinctBatches
+[       OK ] PlatoSubproblemLibraryRandom.distinctBatches (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomDivision
+[       OK ] PlatoSubproblemLibraryRandom.randomDivision (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRandom.randomDivisions
+[       OK ] PlatoSubproblemLibraryRandom.randomDivisions (0 ms)
+[----------] 29 tests from PlatoSubproblemLibraryRandom (25 ms total)
+
+[----------] 4 tests from PlatoSubproblemLibraryParameterData
+[ RUN      ] PlatoSubproblemLibraryParameterData.kernel_basic
+[       OK ] PlatoSubproblemLibraryParameterData.kernel_basic (0 ms)
+[ RUN      ] PlatoSubproblemLibraryParameterData.kernel_detailed
+[       OK ] PlatoSubproblemLibraryParameterData.kernel_detailed (0 ms)
+[ RUN      ] PlatoSubproblemLibraryParameterData.neural_network_basic
+[       OK ] PlatoSubproblemLibraryParameterData.neural_network_basic (0 ms)
+[ RUN      ] PlatoSubproblemLibraryParameterData.neural_network_detailed
+[       OK ] PlatoSubproblemLibraryParameterData.neural_network_detailed (0 ms)
+[----------] 4 tests from PlatoSubproblemLibraryParameterData (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryParallelExchangerInterface
+[ RUN      ] PlatoSubproblemLibraryParallelExchangerInterface.test_parallel_exchanger_interface
+[       OK ] PlatoSubproblemLibraryParallelExchangerInterface.test_parallel_exchanger_interface (0 ms)
+[ RUN      ] PlatoSubproblemLibraryParallelExchangerInterface.test_parallel_exchanger_globals
+[       OK ] PlatoSubproblemLibraryParallelExchangerInterface.test_parallel_exchanger_globals (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryParallelExchangerInterface (0 ms total)
+
+[----------] 3 tests from PlatoSubproblemLibraryNearestNeighborSearches
+[ RUN      ] PlatoSubproblemLibraryNearestNeighborSearches.simplePoints_recommended
+[       OK ] PlatoSubproblemLibraryNearestNeighborSearches.simplePoints_recommended (0 ms)
+[ RUN      ] PlatoSubproblemLibraryNearestNeighborSearches.simplePoints_bruteForceNearestNeighbor
+[       OK ] PlatoSubproblemLibraryNearestNeighborSearches.simplePoints_bruteForceNearestNeighbor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryNearestNeighborSearches.rigorousBruteForce
+[       OK ] PlatoSubproblemLibraryNearestNeighborSearches.rigorousBruteForce (1 ms)
+[----------] 3 tests from PlatoSubproblemLibraryNearestNeighborSearches (1 ms total)
+
+[----------] 9 tests from PlatoSubproblemLibraryMpiWrapperInterface
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.send_and_recv_double (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allgather_double (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperInterface.allreducesum_double (0 ms)
+[----------] 9 tests from PlatoSubproblemLibraryMpiWrapperInterface (0 ms total)
+
+[----------] 9 tests from PlatoSubproblemLibraryMpiWrapperImplementation
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.send_and_recv_double (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allgather_double (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_int
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_int (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_float
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_float (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_double
+test not run; must be run in parallel
+[       OK ] PlatoSubproblemLibraryMpiWrapperImplementation.allreducesum_double (0 ms)
+[----------] 9 tests from PlatoSubproblemLibraryMpiWrapperImplementation (0 ms total)
+
+[----------] 1 test from PlatoSubproblemLibraryMeshScaleAgent
+[ RUN      ] PlatoSubproblemLibraryMeshScaleAgent.test_mesh_scale_agents
+[       OK ] PlatoSubproblemLibraryMeshScaleAgent.test_mesh_scale_agents (0 ms)
+[----------] 1 test from PlatoSubproblemLibraryMeshScaleAgent (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryMeshAbstraction
+[ RUN      ] PlatoSubproblemLibraryMeshAbstraction.mesh_interface
+[       OK ] PlatoSubproblemLibraryMeshAbstraction.mesh_interface (0 ms)
+[ RUN      ] PlatoSubproblemLibraryMeshAbstraction.randomSubsetOfStructuredGrid
+[       OK ] PlatoSubproblemLibraryMeshAbstraction.randomSubsetOfStructuredGrid (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryMeshAbstraction (0 ms total)
+
+[----------] 9 tests from PlatoSubproblemLibraryKernelFilter
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.small
+[       OK ] PlatoSubproblemLibraryKernelFilter.small (0 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
+[       OK ] PlatoSubproblemLibraryKernelFilter.medium (2 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
+time-based random seed: 1709814674
+[       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (1 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
+k1:5.29289e-05,k2:5.48363e-05
+[       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
+k1:0.00412297,k2:0.0067451
+[       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (11 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
+[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (2 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceLinear
+[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceLinear (9 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic
+[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic (13 ms)
+[ RUN      ] PlatoSubproblemLibraryKernelFilter.consistentExchangers
+[       OK ] PlatoSubproblemLibraryKernelFilter.consistentExchangers (11 ms)
+[----------] 9 tests from PlatoSubproblemLibraryKernelFilter (51 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryGradientCheck
+[ RUN      ] PlatoSubproblemLibraryGradientCheck.simpleAccurate
+[       OK ] PlatoSubproblemLibraryGradientCheck.simpleAccurate (0 ms)
+[ RUN      ] PlatoSubproblemLibraryGradientCheck.simpleInaccurate
+[       OK ] PlatoSubproblemLibraryGradientCheck.simpleInaccurate (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryGradientCheck (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryGlobalUtilities
+[ RUN      ] PlatoSubproblemLibraryGlobalUtilities.basic
+a pleasant message
+a fatal message
+[       OK ] PlatoSubproblemLibraryGlobalUtilities.basic (0 ms)
+[ RUN      ] PlatoSubproblemLibraryGlobalUtilities.vectors
+[3]:{0.100000,-3.000000,4.200000}[4]:{1,0,1,0}
+[7]:{-3.000000,1.000000,4.000000,2.000000,-1.000000,0.000000,7.000000}
+[       OK ] PlatoSubproblemLibraryGlobalUtilities.vectors (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryGlobalUtilities (0 ms total)
+
+[----------] 44 tests from PlatoSubproblemLibraryFreeHelpers
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.fractionalSphericalSector
+[       OK ] PlatoSubproblemLibraryFreeHelpers.fractionalSphericalSector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.computeOverhang
+[       OK ] PlatoSubproblemLibraryFreeHelpers.computeOverhang (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.checkHeavisideDerivative_threshold
+[       OK ] PlatoSubproblemLibraryFreeHelpers.checkHeavisideDerivative_threshold (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.checkHeavisideDerivative_noThreshold
+[       OK ] PlatoSubproblemLibraryFreeHelpers.checkHeavisideDerivative_noThreshold (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.checkTANHDerivative_finite_difference
+[       OK ] PlatoSubproblemLibraryFreeHelpers.checkTANHDerivative_finite_difference (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.checkTANHEval
+[       OK ] PlatoSubproblemLibraryFreeHelpers.checkTANHEval (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.checkTANHDerivative
+[       OK ] PlatoSubproblemLibraryFreeHelpers.checkTANHDerivative (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.fillWithIndex
+[       OK ] PlatoSubproblemLibraryFreeHelpers.fillWithIndex (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.randomOrthogonal
+[       OK ] PlatoSubproblemLibraryFreeHelpers.randomOrthogonal (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.randomOrthogonalWithZeros
+[       OK ] PlatoSubproblemLibraryFreeHelpers.randomOrthogonalWithZeros (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.solveHyperplaneSeparators
+[       OK ] PlatoSubproblemLibraryFreeHelpers.solveHyperplaneSeparators (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.solveBisector
+[       OK ] PlatoSubproblemLibraryFreeHelpers.solveBisector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.pointToPlaneDistance
+[       OK ] PlatoSubproblemLibraryFreeHelpers.pointToPlaneDistance (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.simpleBinaryBoolVector
+[       OK ] PlatoSubproblemLibraryFreeHelpers.simpleBinaryBoolVector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.longBinaryBoolVector
+[       OK ] PlatoSubproblemLibraryFreeHelpers.longBinaryBoolVector (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.isPrime
+[       OK ] PlatoSubproblemLibraryFreeHelpers.isPrime (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.transferVectorTypes
+[       OK ] PlatoSubproblemLibraryFreeHelpers.transferVectorTypes (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.testAxpy
+[       OK ] PlatoSubproblemLibraryFreeHelpers.testAxpy (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.subsetsOfSets
+[       OK ] PlatoSubproblemLibraryFreeHelpers.subsetsOfSets (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.factorials
+[       OK ] PlatoSubproblemLibraryFreeHelpers.factorials (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.chooses
+[       OK ] PlatoSubproblemLibraryFreeHelpers.chooses (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.multichooses
+[       OK ] PlatoSubproblemLibraryFreeHelpers.multichooses (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.sortDescending
+[       OK ] PlatoSubproblemLibraryFreeHelpers.sortDescending (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.cumulativeSumInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.cumulativeSumInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.cumulativeSumDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.cumulativeSumDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.sumInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.sumInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.sumDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.sumDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.meanDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.meanDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.productInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.productInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.productDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.productDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.logProductInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.logProductInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.logProductDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.logProductDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.countBool
+[       OK ] PlatoSubproblemLibraryFreeHelpers.countBool (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.countBoolVec
+[       OK ] PlatoSubproblemLibraryFreeHelpers.countBoolVec (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.countPtr
+[       OK ] PlatoSubproblemLibraryFreeHelpers.countPtr (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.maxInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.maxInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.maxDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.maxDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.minInt
+[       OK ] PlatoSubproblemLibraryFreeHelpers.minInt (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.minDouble
+[       OK ] PlatoSubproblemLibraryFreeHelpers.minDouble (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.invertVectorToMap
+[       OK ] PlatoSubproblemLibraryFreeHelpers.invertVectorToMap (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.safeFree
+[       OK ] PlatoSubproblemLibraryFreeHelpers.safeFree (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.filenamePrefix
+[       OK ] PlatoSubproblemLibraryFreeHelpers.filenamePrefix (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.determinant3X3
+[       OK ] PlatoSubproblemLibraryFreeHelpers.determinant3X3 (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFreeHelpers.linearInterpolation
+[       OK ] PlatoSubproblemLibraryFreeHelpers.linearInterpolation (0 ms)
+[----------] 44 tests from PlatoSubproblemLibraryFreeHelpers (0 ms total)
+
+[----------] 8 tests from PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.simpleRadixGrid
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.simpleRadixGrid (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.rigorousRadixGrid
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.rigorousRadixGrid (1 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.rigorousBruteForce
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.rigorousBruteForce (1 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_recommended
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_recommended (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_boundingBoxBruteForce
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_boundingBoxBruteForce (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_boundingBoxMortonHierarchy
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_boundingBoxMortonHierarchy (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_bruteForceFixedRadiusNearestNeighbors
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_bruteForceFixedRadiusNearestNeighbors (0 ms)
+[ RUN      ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_radixGridFixedRadiusNearestNeighbors
+[       OK ] PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches.handleZeroRadius_radixGridFixedRadiusNearestNeighbors (0 ms)
+[----------] 8 tests from PlatoSubproblemLibraryFixedRadiusNearestNeighborsSearches (3 ms total)
+
+[----------] 12 tests from PlatoSubproblemLibraryDenseMatrixImplementation
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_simple
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_simple (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_simpleTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_simpleTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_anotherTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.matvec_anotherTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.fill
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.fill (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.fillByRowMajor
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.fillByRowMajor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.identity
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.identity (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.aXpY
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.aXpY (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.product
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.product (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.productLeftTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.productLeftTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.productRightTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.productRightTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.productBothTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.productBothTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixImplementation.scale
+[       OK ] PlatoSubproblemLibraryDenseMatrixImplementation.scale (0 ms)
+[----------] 12 tests from PlatoSubproblemLibraryDenseMatrixImplementation (0 ms total)
+
+[----------] 21 tests from PlatoSubproblemLibraryDenseMatrixBuilder
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_simple
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_simple (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_simpleTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_simpleTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_anotherTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.matvec_anotherTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.fill
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.fill (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.fillByRowMajor
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.fillByRowMajor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.submatrix
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.submatrix (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.outerProduct
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.outerProduct (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.getBuilder
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.getBuilder (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.identity
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.identity (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.aXpY
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.aXpY (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.product
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.product (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.productLeftTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.productLeftTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.productRightTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.productRightTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.productBothTranspose
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.productBothTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.scale
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.scale (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.dotSelf
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.dotSelf (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.dotOther
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.dotOther (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.getDiagonal
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.getDiagonal (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.permuteColumns
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.permuteColumns (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.scaleColumns
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.scaleColumns (0 ms)
+[ RUN      ] PlatoSubproblemLibraryDenseMatrixBuilder.getRowAndColumn
+[       OK ] PlatoSubproblemLibraryDenseMatrixBuilder.getRowAndColumn (0 ms)
+[----------] 21 tests from PlatoSubproblemLibraryDenseMatrixBuilder (0 ms total)
+
+[----------] 5 tests from PlatoSubproblemLibraryConjugateGradient
+[ RUN      ] PlatoSubproblemLibraryConjugateGradient.twoByTwo
+[       OK ] PlatoSubproblemLibraryConjugateGradient.twoByTwo (0 ms)
+[ RUN      ] PlatoSubproblemLibraryConjugateGradient.threeByThree
+[       OK ] PlatoSubproblemLibraryConjugateGradient.threeByThree (0 ms)
+[ RUN      ] PlatoSubproblemLibraryConjugateGradient.singular
+[       OK ] PlatoSubproblemLibraryConjugateGradient.singular (0 ms)
+[ RUN      ] PlatoSubproblemLibraryConjugateGradient.nonSymmetric
+[       OK ] PlatoSubproblemLibraryConjugateGradient.nonSymmetric (0 ms)
+[ RUN      ] PlatoSubproblemLibraryConjugateGradient.nonPositiveDefinite
+[       OK ] PlatoSubproblemLibraryConjugateGradient.nonPositiveDefinite (0 ms)
+[----------] 5 tests from PlatoSubproblemLibraryConjugateGradient (0 ms total)
+
+[----------] 8 tests from PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.constructor
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.constructor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.getNonZeros
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.getNonZeros (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVec
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVec (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecTranspose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecToReduced
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecToReduced (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecToReducedTranspose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.matVecToReducedTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.sendAndRecv
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.sendAndRecv (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.transpose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation.transpose (0 ms)
+[----------] 8 tests from PlatoSubproblemLibraryCompressedRowSparseMatrixImplementation (0 ms total)
+
+[----------] 9 tests from PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.constructor
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.constructor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.getNonZeros
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.getNonZeros (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVec
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVec (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecTranspose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecToReduced
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecToReduced (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecToReducedTranspose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.matVecToReducedTranspose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.sendAndRecv
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.sendAndRecv (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.transpose
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.transpose (0 ms)
+[ RUN      ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.OutOfRowOrderContruction
+[       OK ] PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder.OutOfRowOrderContruction (0 ms)
+[----------] 9 tests from PlatoSubproblemLibraryCompressedRowSparseMatrixBuilder (0 ms total)
+
+[----------] 4 tests from PlatoSubproblemLibraryBoundingBoxSearches
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxMortonHierarchy
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxMortonHierarchy (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy (44 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce (57 ms)
+[----------] 4 tests from PlatoSubproblemLibraryBoundingBoxSearches (102 ms total)
+
+[----------] 5 tests from PlatoSubproblemLibraryBoundingBoxMortonHierachy
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.properties
+[       OK ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.properties (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesGetSizers
+[       OK ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesGetSizers (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesSmallestTwoPower
+[       OK ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesSmallestTwoPower (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesIndexesToPlaceTwoNodes
+[       OK ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.utilitiesIndexesToPlaceTwoNodes (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.codeSortSimple
+[       OK ] PlatoSubproblemLibraryBoundingBoxMortonHierachy.codeSortSimple (0 ms)
+[----------] 5 tests from PlatoSubproblemLibraryBoundingBoxMortonHierachy (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryAxisAlignedBoundBox
+[ RUN      ] PlatoSubproblemLibraryAxisAlignedBoundBox.overlapAndContains
+[       OK ] PlatoSubproblemLibraryAxisAlignedBoundBox.overlapAndContains (0 ms)
+[ RUN      ] PlatoSubproblemLibraryAxisAlignedBoundBox.grow
+[       OK ] PlatoSubproblemLibraryAxisAlignedBoundBox.grow (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryAxisAlignedBoundBox (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective
+[ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective
+[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testObjective (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass
+[       OK ] PlatoSubproblemLibraryBasicDiscreteObjective.testSearcherPass (385 ms)
+[----------] 2 tests from PlatoSubproblemLibraryBasicDiscreteObjective (385 ms total)
+
+[----------] 4 tests from PlatoSubproblemLibraryBasicDenseVectorOperations
+[ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.dot
+[       OK ] PlatoSubproblemLibraryBasicDenseVectorOperations.dot (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.axpy
+[       OK ] PlatoSubproblemLibraryBasicDenseVectorOperations.axpy (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.scale
+[       OK ] PlatoSubproblemLibraryBasicDenseVectorOperations.scale (0 ms)
+[ RUN      ] PlatoSubproblemLibraryBasicDenseVectorOperations.multiply
+[       OK ] PlatoSubproblemLibraryBasicDenseVectorOperations.multiply (0 ms)
+[----------] 4 tests from PlatoSubproblemLibraryBasicDenseVectorOperations (0 ms total)
+
+[----------] 1 test from PlatoSubproblemLibraryAbstractAuthority
+[ RUN      ] PlatoSubproblemLibraryAbstractAuthority.basic
+hello, world!
+hello, world!
+[       OK ] PlatoSubproblemLibraryAbstractAuthority.basic (0 ms)
+[----------] 1 test from PlatoSubproblemLibraryAbstractAuthority (0 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryPoint
+[ RUN      ] PlatoSubproblemLibraryPoint.allocation
+[       OK ] PlatoSubproblemLibraryPoint.allocation (0 ms)
+[ RUN      ] PlatoSubproblemLibraryPoint.charSet
+[       OK ] PlatoSubproblemLibraryPoint.charSet (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryPoint (0 ms total)
+
+[----------] 13 tests from PlatoSubproblemLibraryVector
+[ RUN      ] PlatoSubproblemLibraryVector.allocation
+[       OK ] PlatoSubproblemLibraryVector.allocation (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.set_and_get
+[       OK ] PlatoSubproblemLibraryVector.set_and_get (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.euclideanNorm
+[       OK ] PlatoSubproblemLibraryVector.euclideanNorm (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.normalize
+[       OK ] PlatoSubproblemLibraryVector.normalize (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.add
+[       OK ] PlatoSubproblemLibraryVector.add (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.subtract
+[       OK ] PlatoSubproblemLibraryVector.subtract (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.operatorEquals
+[       OK ] PlatoSubproblemLibraryVector.operatorEquals (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.multiply
+[       OK ] PlatoSubproblemLibraryVector.multiply (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.crossProduct
+[       OK ] PlatoSubproblemLibraryVector.crossProduct (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.dotProduct
+[       OK ] PlatoSubproblemLibraryVector.dotProduct (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.angleBetween
+[       OK ] PlatoSubproblemLibraryVector.angleBetween (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.operatorEqualsEquals
+[       OK ] PlatoSubproblemLibraryVector.operatorEqualsEquals (0 ms)
+[ RUN      ] PlatoSubproblemLibraryVector.getBoundingBox
+[       OK ] PlatoSubproblemLibraryVector.getBoundingBox (0 ms)
+[----------] 13 tests from PlatoSubproblemLibraryVector (0 ms total)
+
+[----------] 7 tests from PlatoTimersTree
+[ RUN      ] PlatoTimersTree.simple
+Plato Timers:
+partition                                         |seconds        |percentage     |entrances      
+optimizer                                         |0              |0              |1              
+filter                                            |1              |33.33333333    |1              
+mesh_services                                     |2              |66.66666667    |2              
+[       OK ] PlatoTimersTree.simple (0 ms)
+[ RUN      ] PlatoTimersTree.complex
+[       OK ] PlatoTimersTree.complex (0 ms)
+[ RUN      ] PlatoTimersTree.expectedGracefulFailureFromEmptyStack
+[       OK ] PlatoTimersTree.expectedGracefulFailureFromEmptyStack (0 ms)
+[ RUN      ] PlatoTimersTree.expectedGracefulFailureFromPrematureEnding
+[       OK ] PlatoTimersTree.expectedGracefulFailureFromPrematureEnding (0 ms)
+[ RUN      ] PlatoTimersTree.expectSuccessAllPartitionEnumMapped
+Plato Timers:
+partition                                         |seconds        |percentage     |entrances      
+optimizer                                         |0              |0              |0              
+filter                                            |0              |0              |0              
+mesh_services                                     |0              |0              |0              
+file_input_output                                 |0              |0              |0              
+physics_compute                                   |0              |0              |0              
+aggregator                                        |0              |0              |0              
+uncategorized                                     |2.239999999e-07|100            |1              
+[       OK ] PlatoTimersTree.expectSuccessAllPartitionEnumMapped (0 ms)
+[ RUN      ] PlatoTimersTree.expectedGracefulFailureAllPartitionEnumMapped
+Plato Timers:
+partition                                         |seconds        |percentage     |entrances      
+optimizer                                         |0              |0              |0              
+filter                                            |0              |0              |0              
+mesh_services                                     |0              |0              |0              
+file_input_output                                 |0              |0              |0              
+physics_compute                                   |0              |0              |0              
+aggregator                                        |0              |0              |0              
+uncategorized                                     |0              |0              |0              
+get_string_from_partition_enum: could not match partition (7); displayed time should not be trusted. 
+[       OK ] PlatoTimersTree.expectedGracefulFailureAllPartitionEnumMapped (0 ms)
+[ RUN      ] PlatoTimersTree.expectedGracefulFailureBeginPartitionOutOfBounds
+[       OK ] PlatoTimersTree.expectedGracefulFailureBeginPartitionOutOfBounds (0 ms)
+[----------] 7 tests from PlatoTimersTree (0 ms total)
+
+[----------] 10 tests from PlatoSubproblemLibraryOrthogonalGridUtilities
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.constructor
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.constructor (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.getGridDimensions
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.getGridDimensions (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.computeGridXYZCoordinates
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.computeGridXYZCoordinates (25 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSerializedIndex
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSerializedIndex (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSupportIndices
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSupportIndices (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.getContainingGridElement
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.getContainingGridElement (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSurroundingIndices
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.getSurroundingIndices (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.interpolateScalar
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.interpolateScalar (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.computePointUVWCoordinates
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.computePointUVWCoordinates (0 ms)
+[ RUN      ] PlatoSubproblemLibraryOrthogonalGridUtilities.computeGridPointUVWCoordinates
+[       OK ] PlatoSubproblemLibraryOrthogonalGridUtilities.computeGridPointUVWCoordinates (0 ms)
+[----------] 10 tests from PlatoSubproblemLibraryOrthogonalGridUtilities (26 ms total)
+
+[----------] 2 tests from PlatoSubproblemLibraryRegularHex8
+[ RUN      ] PlatoSubproblemLibraryRegularHex8.construction
+[       OK ] PlatoSubproblemLibraryRegularHex8.construction (0 ms)
+[ RUN      ] PlatoSubproblemLibraryRegularHex8.interpolateScalar
+[       OK ] PlatoSubproblemLibraryRegularHex8.interpolateScalar (0 ms)
+[----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 613 tests from 36 test suites ran. (21753 ms total)
+[  PASSED  ] 613 tests.
+
+  YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =   4.94 sec
+Test time =  22.02 sec
 ----------------------------------------------------------
 Test Passed.
-"AD_Elastic_Tet4_regression" end time: Mar 05 05:40 MST
-"AD_Elastic_Tet4_regression" time elapsed: 00:00:04
+"runPlatoMainUnitTester" end time: Mar 07 05:31 MST
+"runPlatoMainUnitTester" time elapsed: 00:00:22
 ----------------------------------------------------------
 
-3/37 Testing: Analyze_CompMin3D_Restart_OC
-3/37 Test: Analyze_CompMin3D_Restart_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Mar 05 05:40 MST
+3/60 Testing: runPlatoOperationsUnitTester
+3/60 Test: runPlatoOperationsUnitTester
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests/Plato_Operations_UnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+"runPlatoOperationsUnitTester" start time: Mar 07 05:31 MST
+Output:
+----------------------------------------------------------
+[==========] Running 14 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 13 tests from LocalOperation
+[ RUN      ] LocalOperation.SystemCall_Error_InputArraySizeMismatch
+[       OK ] LocalOperation.SystemCall_Error_InputArraySizeMismatch (0 ms)
+[ RUN      ] LocalOperation.SystemCall_Error_OptionsGreaterThanNumParam
+[       OK ] LocalOperation.SystemCall_Error_OptionsGreaterThanNumParam (0 ms)
+[ RUN      ] LocalOperation.SystemCall_InputArgumentSizeNotDefinedError
+[       OK ] LocalOperation.SystemCall_InputArgumentSizeNotDefinedError (0 ms)
+[ RUN      ] LocalOperation.SystemCall_InputArgumentLayoutNotDefinedError
+[       OK ] LocalOperation.SystemCall_InputArgumentLayoutNotDefinedError (0 ms)
+[ RUN      ] LocalOperation.SystemCall_InputArgumentLayourNotSupported_Error
+[       OK ] LocalOperation.SystemCall_InputArgumentLayourNotSupported_Error (0 ms)
+[ RUN      ] LocalOperation.SystemCall_constructor
+[       OK ] LocalOperation.SystemCall_constructor (0 ms)
+[ RUN      ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete
+Current working directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+[       OK ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete (2 ms)
+[ RUN      ] LocalOperation.SystemCallOperation_Constructor
+[       OK ] LocalOperation.SystemCallOperation_Constructor (0 ms)
+[ RUN      ] LocalOperation.read_table_1
+Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
+Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
+[       OK ] LocalOperation.read_table_1 (2 ms)
+[ RUN      ] LocalOperation.read_table_2
+Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
+Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
+[       OK ] LocalOperation.read_table_2 (2 ms)
+[ RUN      ] LocalOperation.parse_tokens
+[       OK ] LocalOperation.parse_tokens (0 ms)
+[ RUN      ] LocalOperation.compute
+[       OK ] LocalOperation.compute (0 ms)
+[ RUN      ] LocalOperation.HarvestDataFromFile
+Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
+Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
+[       OK ] LocalOperation.HarvestDataFromFile (2 ms)
+[----------] 13 tests from LocalOperation (10 ms total)
+
+[----------] 1 test from EnforceBounds
+[ RUN      ] EnforceBounds.applyBounds
+[       OK ] EnforceBounds.applyBounds (0 ms)
+[----------] 1 test from EnforceBounds (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 14 tests from 2 test suites ran. (10 ms total)
+[  PASSED  ] 14 tests.
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoOperationsUnitTester" end time: Mar 07 05:31 MST
+"runPlatoOperationsUnitTester" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/60 Testing: runPlatoSu2ToExodusUnitTester
+4/60 Test: runPlatoSu2ToExodusUnitTester
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests/PlatoSu2ToExodus_UnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+"runPlatoSu2ToExodusUnitTester" start time: Mar 07 05:31 MST
+Output:
+----------------------------------------------------------
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from PlatoTestSu2ToExodus
+[ RUN      ] PlatoTestSu2ToExodus.getNamedIntegerField
+[       OK ] PlatoTestSu2ToExodus.getNamedIntegerField (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.readElementConnectivity
+[       OK ] PlatoTestSu2ToExodus.readElementConnectivity (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.readNodeCoordinates
+[       OK ] PlatoTestSu2ToExodus.readNodeCoordinates (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.readMarks
+[       OK ] PlatoTestSu2ToExodus.readMarks (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.readMarks_ESP121Format
+[       OK ] PlatoTestSu2ToExodus.readMarks_ESP121Format (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.createNodeSetFromMark
+[       OK ] PlatoTestSu2ToExodus.createNodeSetFromMark (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.createSideSetFromMark
+[       OK ] PlatoTestSu2ToExodus.createSideSetFromMark (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.getFaceIndex
+[       OK ] PlatoTestSu2ToExodus.getFaceIndex (0 ms)
+[ RUN      ] PlatoTestSu2ToExodus.readSu2FileFromStream
+[       OK ] PlatoTestSu2ToExodus.readSu2FileFromStream (4 ms)
+[----------] 9 tests from PlatoTestSu2ToExodus (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (5 ms total)
+[  PASSED  ] 9 tests.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoSu2ToExodusUnitTester" end time: Mar 07 05:31 MST
+"runPlatoSu2ToExodusUnitTester" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/60 Testing: runPlatoToolsUnitTester
+5/60 Test: runPlatoToolsUnitTester
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests/PlatoTools_UnitTester"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Unittests
+"runPlatoToolsUnitTester" start time: Mar 07 05:31 MST
+Output:
+----------------------------------------------------------
+[==========] Running 28 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 16 tests from PlatoTestInputData
+[ RUN      ] PlatoTestInputData.UniqueStoreRecall
+[       OK ] PlatoTestInputData.UniqueStoreRecall (0 ms)
+[ RUN      ] PlatoTestInputData.NonUniqueStoreRecall
+[       OK ] PlatoTestInputData.NonUniqueStoreRecall (0 ms)
+[ RUN      ] PlatoTestInputData.NonUnique_size
+[       OK ] PlatoTestInputData.NonUnique_size (0 ms)
+[ RUN      ] PlatoTestInputData.NonUnique_getByName
+[       OK ] PlatoTestInputData.NonUnique_getByName (0 ms)
+[ RUN      ] PlatoTestInputData.NonUniqueSubData
+[       OK ] PlatoTestInputData.NonUniqueSubData (0 ms)
+[ RUN      ] PlatoTestInputData.NonUniqueSharedData
+[       OK ] PlatoTestInputData.NonUniqueSharedData (0 ms)
+[ RUN      ] PlatoTestInputData.ParseSharedData
+[       OK ] PlatoTestInputData.ParseSharedData (0 ms)
+[ RUN      ] PlatoTestInputData.ParseNestedNested
+[       OK ] PlatoTestInputData.ParseNestedNested (0 ms)
+[ RUN      ] PlatoTestInputData.ParseStage
+[       OK ] PlatoTestInputData.ParseStage (0 ms)
+[ RUN      ] PlatoTestInputData.Expand
+[       OK ] PlatoTestInputData.Expand (0 ms)
+[ RUN      ] PlatoTestInputData.ExpandMultiple
+[       OK ] PlatoTestInputData.ExpandMultiple (0 ms)
+[ RUN      ] PlatoTestInputData.ExpandChild
+[       OK ] PlatoTestInputData.ExpandChild (0 ms)
+[ RUN      ] PlatoTestInputData.ExpandChildWithDefine
+[       OK ] PlatoTestInputData.ExpandChildWithDefine (0 ms)
+[ RUN      ] PlatoTestInputData.ExpandNested
+[       OK ] PlatoTestInputData.ExpandNested (0 ms)
+[ RUN      ] PlatoTestInputData.ExpandNestedWithArray
+[       OK ] PlatoTestInputData.ExpandNestedWithArray (0 ms)
+[ RUN      ] PlatoTestInputData.RealValuedExpression
+[       OK ] PlatoTestInputData.RealValuedExpression (0 ms)
+[----------] 16 tests from PlatoTestInputData (1 ms total)
+
+[----------] 11 tests from ParseCSMUtilities
+[ RUN      ] ParseCSMUtilities.skipLinesWithComments
+[       OK ] ParseCSMUtilities.skipLinesWithComments (0 ms)
+[ RUN      ] ParseCSMUtilities.handleVariableSpacing
+[       OK ] ParseCSMUtilities.handleVariableSpacing (0 ms)
+[ RUN      ] ParseCSMUtilities.handleVariableOrdering
+[       OK ] ParseCSMUtilities.handleVariableOrdering (0 ms)
+[ RUN      ] ParseCSMUtilities.errorNoDespmtrKeyword
+[       OK ] ParseCSMUtilities.errorNoDespmtrKeyword (0 ms)
+[ RUN      ] ParseCSMUtilities.errorNoInitialKeyword
+[       OK ] ParseCSMUtilities.errorNoInitialKeyword (0 ms)
+[ RUN      ] ParseCSMUtilities.errorNoLboundKeyword
+[       OK ] ParseCSMUtilities.errorNoLboundKeyword (0 ms)
+[ RUN      ] ParseCSMUtilities.errorNoUboundKeyword
+[       OK ] ParseCSMUtilities.errorNoUboundKeyword (0 ms)
+[ RUN      ] ParseCSMUtilities.errorLboundGreaterThanUbound
+[       OK ] ParseCSMUtilities.errorLboundGreaterThanUbound (0 ms)
+[ RUN      ] ParseCSMUtilities.errorInitialLessThanLbound
+[       OK ] ParseCSMUtilities.errorInitialLessThanLbound (0 ms)
+[ RUN      ] ParseCSMUtilities.errorInitialGreaterThanUbound
+[       OK ] ParseCSMUtilities.errorInitialGreaterThanUbound (0 ms)
+[ RUN      ] ParseCSMUtilities.getCorrectDescriptors
+[       OK ] ParseCSMUtilities.getCorrectDescriptors (0 ms)
+[----------] 11 tests from ParseCSMUtilities (0 ms total)
+
+[----------] 1 test from FreeFunctions
+[ RUN      ] FreeFunctions.stripSpaces
+[       OK ] FreeFunctions.stripSpaces (0 ms)
+[----------] 1 test from FreeFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 28 tests from 3 test suites ran. (1 ms total)
+[  PASSED  ] 28 tests.
+<end of output>
+Test time =   0.22 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoToolsUnitTester" end time: Mar 07 05:31 MST
+"runPlatoToolsUnitTester" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/60 Testing: Analyze_CompMin3D_Restart_OC
+6/60 Test: Analyze_CompMin3D_Restart_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Restart_OC
+"Analyze_CompMin3D_Restart_OC" start time: Mar 07 05:31 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -243,9 +5173,9 @@ INFO: Parameter "prune_and_refine_path" was not set and there is no default valu
 INFO: Parameter "number_prune_and_refine_processors" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
@@ -255,51 +5185,53 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Restart_OC/mpirun.source
 Mesh Name: initialguess.exo
 Reading in input Mesh...
 PerceptMesh:: opening initialguess.exo
 Kokkos::Cuda::Cuda instance constructor : ERROR device not initialized
 
 Backtrace:
-[0x7f6654ef48e9] Kokkos::Impl::save_stacktrace()
-[0x7f6654eeb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
-[0x7f6654eeb1bf] Kokkos::Impl::host_abort(char const*)
-[0x7f6654efcb4d] Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const
-[0x7f6654eff033] Kokkos::Cuda::Cuda()
-[0x7f66530f02d8] 
-[0x7f66530f0e50] stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&)
-[0x7f6653111acd] stk::io::StkMeshIoBroker::create_input_mesh()
-[0x7f66566a475a] percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
-[0x7f66566c4a38] percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
-[0x562ae97482d9] 
-[0x562ae97419ae] 
-[0x7f6654229d90] 
-[0x7f6654229e40] __libc_start_main
-[0x562ae97432f5] 
-[strallc:2556275] *** Process received signal ***
-[strallc:2556275] Signal: Aborted (6)
-[strallc:2556275] Signal code:  (-6)
-[strallc:2556275] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f6654242520]
-[strallc:2556275] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f66542969fc]
-[strallc:2556275] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f6654242476]
-[strallc:2556275] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f66542287f3]
-[strallc:2556275] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libkokkoscore.so.15(+0x541c4)[0x7f6654eeb1c4]
-[strallc:2556275] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libkokkoscore.so.15(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7f6654efcb4d]
-[strallc:2556275] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libkokkoscore.so.15(_ZN6Kokkos4CudaC1Ev+0x73)[0x7f6654eff033]
-[strallc:2556275] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libstk_io.so.15(+0xf02d8)[0x7f66530f02d8]
-[strallc:2556275] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libstk_io.so.15(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x50)[0x7f66530f0e50]
-[strallc:2556275] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libstk_io.so.15(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x22d)[0x7f6653111acd]
-[strallc:2556275] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libpercept.so.15(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x115a)[0x7f66566a475a]
-[strallc:2556275] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/lib/libpercept.so.15(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2b8)[0x7f66566c4a38]
-[strallc:2556275] [12] /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/prune/prune_and_refine(+0x362d9)[0x562ae97482d9]
-[strallc:2556275] [13] /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/prune/prune_and_refine(+0x2f9ae)[0x562ae97419ae]
-[strallc:2556275] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f6654229d90]
-[strallc:2556275] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f6654229e40]
-[strallc:2556275] [16] /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/prune/prune_and_refine(+0x312f5)[0x562ae97432f5]
-[strallc:2556275] *** End of error message ***
+[0x7fd4622f48e9] Kokkos::Impl::save_stacktrace()
+[0x7fd4622eb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
+[0x7fd4622eb1bf] Kokkos::Impl::host_abort(char const*)
+[0x7fd4622fcb4d] Kokkos::Impl::CudaInternal::verify_is_initialized(char const*) const
+[0x7fd4622ff033] Kokkos::Cuda::Cuda()
+[0x7fd4604f02d8] 
+[0x7fd4604f0e50] stk::io::process_nodeblocks(Ioss::Region&, stk::mesh::MetaData&)
+[0x7fd460511acd] stk::io::StkMeshIoBroker::create_input_mesh()
+[0x7fd463aa475a] percept::PerceptMesh::read_metaDataNoCommit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x7fd463ac4a38] percept::PerceptMesh::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x55830fe19332] 
+[0x55830fe1822f] 
+[0x55830fe0d983] 
+[0x7fd461629d90] 
+[0x7fd461629e40] __libc_start_main
+[0x55830fe0ccb5] 
+[strallc:1393095] *** Process received signal ***
+[strallc:1393095] Signal: Aborted (6)
+[strallc:1393095] Signal code:  (-6)
+[strallc:1393095] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fd461642520]
+[strallc:1393095] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fd4616969fc]
+[strallc:1393095] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fd461642476]
+[strallc:1393095] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fd4616287f3]
+[strallc:1393095] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(+0x541c4)[0x7fd4622eb1c4]
+[strallc:1393095] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZNK6Kokkos4Impl12CudaInternal21verify_is_initializedEPKc+0x8d)[0x7fd4622fcb4d]
+[strallc:1393095] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4CudaC1Ev+0x73)[0x7fd4622ff033]
+[strallc:1393095] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libstk_io.so.15(+0xf02d8)[0x7fd4604f02d8]
+[strallc:1393095] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libstk_io.so.15(_ZN3stk2io18process_nodeblocksERN4Ioss6RegionERNS_4mesh8MetaDataE+0x50)[0x7fd4604f0e50]
+[strallc:1393095] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libstk_io.so.15(_ZN3stk2io15StkMeshIoBroker17create_input_meshEv+0x22d)[0x7fd460511acd]
+[strallc:1393095] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libpercept.so.15(_ZN7percept11PerceptMesh21read_metaDataNoCommitERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x115a)[0x7fd463aa475a]
+[strallc:1393095] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libpercept.so.15(_ZN7percept11PerceptMesh4openERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_+0x2b8)[0x7fd463ac4a38]
+[strallc:1393095] [12] prune_and_refine(+0x40332)[0x55830fe19332]
+[strallc:1393095] [13] prune_and_refine(+0x3f22f)[0x55830fe1822f]
+[strallc:1393095] [14] prune_and_refine(+0x34983)[0x55830fe0d983]
+[strallc:1393095] [15] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fd461629d90]
+[strallc:1393095] [16] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fd461629e40]
+[strallc:1393095] [17] prune_and_refine(+0x33cb5)[0x55830fe0ccb5]
+[strallc:1393095] *** End of error message ***
 --------------------------------------------------------------------------
-prterun noticed that process rank 0 with PID 2556275 on node strallc exited on
+prterun noticed that process rank 0 with PID 1393095 on node strallc exited on
 signal 6 (Aborted).
 --------------------------------------------------------------------------
 
@@ -308,22 +5240,22 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.54 sec
+Test time =   1.57 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_CompMin3D_Restart_OC" end time: Mar 05 05:40 MST
+"Analyze_CompMin3D_Restart_OC" end time: Mar 07 05:31 MST
 "Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-4/37 Testing: Analyze_MassProp3D_MMA
-4/37 Test: Analyze_MassProp3D_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Mar 05 05:40 MST
+7/60 Testing: Analyze_MassProp3D_MMA
+7/60 Test: Analyze_MassProp3D_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MassProp3D_MMA
+"Analyze_MassProp3D_MMA" start time: Mar 07 05:31 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
@@ -353,7 +5285,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_MassProp3D_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MassProp3D_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -469,8 +5401,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -511,8 +5443,8 @@ Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
 Operation: (platomain_1) PlatoMainOutput
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (plato_analyze_2) Compute Objective Gradient
+Operation: (plato_analyze_3) Compute Objective Gradient
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) Filter Gradient
 Operation: (platomain_1) Filter Control
@@ -525,8 +5457,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 6         7        6.828444e+01   5.205739e+00  -5.330860e-02   3.662350e-01   1.974226e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_3) Compute Objective Value
 Operation: (plato_analyze_2) Compute Objective Value
+Operation: (plato_analyze_3) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -546,8 +5478,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 7         8        4.077081e+01   2.667861e+00  -4.805996e-02   4.469290e-01   2.751362e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -567,8 +5499,8 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 8         9        2.863786e+01   1.859937e+00  -2.926975e-02   3.921919e-01   1.213296e+01
 
 Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
 Operation: (plato_analyze_3) Compute Objective Value
+Operation: (plato_analyze_2) Compute Objective Value
 Operation: (platomain_1) Aggregate Data
 Operation: (platomain_1) EnforceBounds
 Operation: (plato_analyze_2) Write Output
@@ -610,24 +5542,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
 <end of output>
-Test time = 100.67 sec
+Test time = 101.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MassProp3D_MMA" end time: Mar 05 05:41 MST
-"Analyze_MassProp3D_MMA" time elapsed: 00:01:40
+"Analyze_MassProp3D_MMA" end time: Mar 07 05:32 MST
+"Analyze_MassProp3D_MMA" time elapsed: 00:01:41
 ----------------------------------------------------------
 
-5/37 Testing: Analyze_CompMin2D_OC
-5/37 Test: Analyze_CompMin2D_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Mar 05 05:41 MST
+8/60 Testing: Analyze_CompMin2D_OC
+8/60 Test: Analyze_CompMin2D_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin2D_OC
+"Analyze_CompMin2D_OC" start time: Mar 07 05:32 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -648,9 +5580,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
@@ -660,7 +5592,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin2D_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin2D_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -682,24 +5614,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
 <end of output>
 Test time =   7.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin2D_OC" end time: Mar 05 05:42 MST
+"Analyze_CompMin2D_OC" end time: Mar 07 05:33 MST
 "Analyze_CompMin2D_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
-6/37 Testing: Analyze_CompMin3D_2Load_OC
-6/37 Test: Analyze_CompMin3D_2Load_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Mar 05 05:42 MST
+9/60 Testing: Analyze_CompMin3D_2Load_OC
+9/60 Test: Analyze_CompMin3D_2Load_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Load_OC
+"Analyze_CompMin3D_2Load_OC" start time: Mar 07 05:33 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -724,9 +5656,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -738,7 +5670,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Load_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -760,24 +5692,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
 <end of output>
-Test time =  33.80 sec
+Test time =  34.11 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Load_OC" end time: Mar 05 05:42 MST
-"Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:33
+"Analyze_CompMin3D_2Load_OC" end time: Mar 07 05:33 MST
+"Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:34
 ----------------------------------------------------------
 
-7/37 Testing: Analyze_CompMin3D_MultiBlock_OC
-7/37 Test: Analyze_CompMin3D_MultiBlock_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Mar 05 05:42 MST
+10/60 Testing: Analyze_CompMin3D_MultiBlock_OC
+10/60 Test: Analyze_CompMin3D_MultiBlock_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_MultiBlock_OC
+"Analyze_CompMin3D_MultiBlock_OC" start time: Mar 07 05:33 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -797,9 +5729,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -811,7 +5743,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: steel, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_MultiBlock_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -833,24 +5765,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
 <end of output>
-Test time =   6.89 sec
+Test time =   7.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Mar 05 05:42 MST
+"Analyze_CompMin3D_MultiBlock_OC" end time: Mar 07 05:33 MST
 "Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:06
 ----------------------------------------------------------
 
-8/37 Testing: Analyze_CompMin3D_Orthotropic_OC
-8/37 Test: Analyze_CompMin3D_Orthotropic_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Mar 05 05:42 MST
+11/60 Testing: Analyze_CompMin3D_Orthotropic_OC
+11/60 Test: Analyze_CompMin3D_Orthotropic_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Orthotropic_OC
+"Analyze_CompMin3D_Orthotropic_OC" start time: Mar 07 05:33 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -871,9 +5803,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "2.0" for parameter "filter_radius_scale" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -882,7 +5814,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_Orthotropic_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -904,24 +5836,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
 <end of output>
-Test time =  31.62 sec
+Test time =  31.94 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Mar 05 05:43 MST
+"Analyze_CompMin3D_Orthotropic_OC" end time: Mar 07 05:34 MST
 "Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:31
 ----------------------------------------------------------
 
-9/37 Testing: Analyze_CompMin3D_2_constraints_KSAL
-9/37 Test: Analyze_CompMin3D_2_constraints_KSAL
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2_constraints_KSAL
-"Analyze_CompMin3D_2_constraints_KSAL" start time: Mar 05 05:43 MST
+12/60 Testing: Analyze_CompMin3D_2_constraints_KSAL
+12/60 Test: Analyze_CompMin3D_2_constraints_KSAL
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_KSAL" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2_constraints_KSAL
+"Analyze_CompMin3D_2_constraints_KSAL" start time: Mar 07 05:34 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Parameter "ks_trust_region_expansion_factor" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
@@ -953,7 +5885,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2_constraints_KSAL/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -975,24 +5907,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2_constraints_KSAL/Analyze_CompMin3D_2_constraints_KSAL.ref.exo
 <end of output>
-Test time =  58.59 sec
+Test time =  58.96 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2_constraints_KSAL" end time: Mar 05 05:44 MST
+"Analyze_CompMin3D_2_constraints_KSAL" end time: Mar 07 05:35 MST
 "Analyze_CompMin3D_2_constraints_KSAL" time elapsed: 00:00:58
 ----------------------------------------------------------
 
-10/37 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
-10/37 Test: Analyze_CompMin3D_2Loads_1Performer_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Mar 05 05:44 MST
+13/60 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
+13/60 Test: Analyze_CompMin3D_2Loads_1Performer_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Mar 07 05:35 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1013,9 +5945,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -1026,7 +5958,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1048,24 +5980,24 @@ source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
 <end of output>
-Test time =   7.12 sec
+Test time =   7.24 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Mar 05 05:44 MST
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Mar 07 05:35 MST
 "Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
-11/37 Testing: Analyze_DisplacementCriterion_MMA
-11/37 Test: Analyze_DisplacementCriterion_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Mar 05 05:44 MST
+14/60 Testing: Analyze_DisplacementCriterion_MMA
+14/60 Test: Analyze_DisplacementCriterion_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_DisplacementCriterion_MMA
+"Analyze_DisplacementCriterion_MMA" start time: Mar 07 05:35 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -1122,7 +6054,7 @@ INFO: Using default value of "density" for parameter "discretization" because it
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_DisplacementCriterion_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -1146,881 +6078,189 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 0         1        3.000000e+01   3.505672e-01   7.192815e-01   5.000000e-01  1.797693e+308
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-1         2        2.721861e+01   3.505672e-01   1.348929e-01   2.836818e-01   2.781387e+00
+1         2        2.721870e+01   3.505672e-01   1.348914e-01   2.837091e-01   2.781302e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-2         3        2.565371e+01   3.505672e-01  -7.656546e-03   2.336747e-01   1.564904e+00
+2         3        2.565379e+01   3.505672e-01  -7.654823e-03   2.336730e-01   1.564907e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-3         4        2.411318e+01   3.505672e-01  -2.120921e-02   2.591030e-01   1.540527e+00
+3         4        2.411326e+01   3.505672e-01  -2.120833e-02   2.590910e-01   1.540531e+00
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        2.315288e+01   3.505672e-01  -1.402776e-02   2.130424e-01   9.603000e-01
+4         5        2.315290e+01   3.505672e-01  -1.402757e-02   2.130490e-01   9.603576e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        2.247304e+01   3.505672e-01  -1.330295e-02   2.098258e-01   6.798448e-01
+5         6        2.247314e+01   3.505672e-01  -1.331240e-02   2.098259e-01   6.797669e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        2.192496e+01   3.505672e-01  -1.242027e-02   2.172286e-01   5.480734e-01
+6         7        2.192557e+01   3.505672e-01  -1.248628e-02   2.172380e-01   5.475649e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        2.142555e+01   3.505672e-01  -1.921484e-02   1.907194e-01   4.994175e-01
+7         8        2.142545e+01   3.505672e-01  -1.918405e-02   1.907209e-01   5.001218e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        2.069684e+01   3.505672e-01  -2.942336e-02   1.901482e-01   7.287040e-01
+8         9        2.070403e+01   3.505672e-01  -2.806250e-02   1.891555e-01   7.214198e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        1.980992e+01   3.505672e-01  -2.812762e-02   2.041265e-01   8.869255e-01
+9        10        1.986292e+01   3.505672e-01  -2.424959e-02   1.950964e-01   8.411093e-01
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.888292e+01   3.505672e-01  -2.464290e-02   1.912572e-01   9.269936e-01
+10        11        1.904186e+01   3.505672e-01  -1.822917e-02   1.604038e-01   8.210623e-01
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:63 (message):
   Test failed
 
 
 <end of output>
-Test time = 776.61 sec
+Test time = 784.75 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_DisplacementCriterion_MMA" end time: Mar 05 05:57 MST
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:12:56
+"Analyze_DisplacementCriterion_MMA" end time: Mar 07 05:48 MST
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:13:04
 ----------------------------------------------------------
 
-12/37 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
-12/37 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Mar 05 05:57 MST
+15/60 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
+15/60 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Mar 07 05:48 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator FixedBlocks.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
-INFO: Auto-determined to normalize in aggregator.
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0.5" for parameter "initial_density_value" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  
+FILE: /projects/NT_Morph/engine/base/src/input_generator/XMLGenerator.cpp
+FUNCTION: void XMLGen::XMLGenerator::parseInputFile()
+LINE:1024
+MESSAGE: ERROR: Failed to open input deck with name ('plato_input_deck.i). Input deck file is not define in the run directory
+[strallc:1393341] *** Process received signal ***
+[strallc:1393341] Signal: Aborted (6)
+[strallc:1393341] Signal code:  (-6)
+[strallc:1393341] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f9d42c42520]
+[strallc:1393341] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f9d42c969fc]
+[strallc:1393341] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f9d42c42476]
+[strallc:1393341] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f9d42c287f3]
+[strallc:1393341] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xa2b9e)[0x7f9d430a2b9e]
+[strallc:1393341] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae20c)[0x7f9d430ae20c]
+[strallc:1393341] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae277)[0x7f9d430ae277]
+[strallc:1393341] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae4d8)[0x7f9d430ae4d8]
+[strallc:1393341] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x322e7)[0x55bcf61362e7]
+[strallc:1393341] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x2a8af)[0x55bcf612e8af]
+[strallc:1393341] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22678)[0x55bcf6126678]
+[strallc:1393341] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f9d42c29d90]
+[strallc:1393341] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f9d42c29e40]
+[strallc:1393341] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22325)[0x55bcf6126325]
+[strallc:1393341] *** End of error message ***
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
-
-####################################################################################
-#                                                                                  #
-#                                                                                  #
-#  888b     d888                           888                                     #
-#  8888b   d8888                           888                                     #
-#  88888b.d88888                           888                                     #
-#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
-#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
-#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
-#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
-#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
-#                                 888                                              #
-#                                 888  DIGITAL ENGINEERING INNOVATORS              #
-#                                 888                                              #
-#                                      Questions? contact info@morphorm.com        #
-#                                                                                  #
-####################################################################################
-
-Operation: (platomain_1) Design Volume
-Operation: (platomain_1) Initialize Field
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Compute Lower Bounds
-Operation: (platomain_1) Compute Upper Bounds
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-EPU was skipped becasue there is only one file part.
-Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
-<end of output>
-Test time =  73.01 sec
-----------------------------------------------------------
-Test Passed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Mar 05 05:58 MST
-"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:01:13
-----------------------------------------------------------
-
-13/37 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-13/37 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Mar 05 05:58 MST
-Output:
-----------------------------------------------------------
-Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator FixedBlocks.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
-INFO: Auto-determined to normalize in aggregator.
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0.5" for parameter "initial_density_value" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
-
-####################################################################################
-#                                                                                  #
-#                                                                                  #
-#  888b     d888                           888                                     #
-#  8888b   d8888                           888                                     #
-#  88888b.d88888                           888                                     #
-#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
-#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
-#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
-#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
-#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
-#                                 888                                              #
-#                                 888  DIGITAL ENGINEERING INNOVATORS              #
-#                                 888                                              #
-#                                      Questions? contact info@morphorm.com        #
-#                                                                                  #
-####################################################################################
-
-Operation: (platomain_1) Design Volume
-Operation: (platomain_1) Initialize Field
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Compute Lower Bounds
-Operation: (platomain_1) Compute Upper Bounds
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Value
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Value 1
-Operation: (platomain_1) Copy Value
-Operation: (platomain_1) EnforceBounds
-Operation: (plato_analyze_2) Write Output
-Operation: (platomain_1) PlatoMainOutput
-Operation: (platomain_1) Filter Control
-Operation: (plato_analyze_2) Compute Objective Gradient
-Operation: (platomain_1) Aggregate Data
-Operation: (platomain_1) Filter Gradient
-Operation: (platomain_1) Filter Control
-Operation: (platomain_1) Compute Constraint Gradient 1
-Operation: (platomain_1) Filter Gradient
-EPU was skipped becasue there is only one file part.
-Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
-<end of output>
-Test time =  73.15 sec
-----------------------------------------------------------
-Test Passed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Mar 05 05:59 MST
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:01:13
-----------------------------------------------------------
-
-14/37 Testing: Analyze_Helmholtz3D_Projection_OC
-14/37 Test: Analyze_Helmholtz3D_Projection_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Mar 05 05:59 MST
-Output:
-----------------------------------------------------------
-Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Parameter "filter_service" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source
-
-####################################################################################
-#                                                                                  #
-#                                                                                  #
-#  888b     d888                           888                                     #
-#  8888b   d8888                           888                                     #
-#  88888b.d88888                           888                                     #
-#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
-#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
-#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
-#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
-#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
-#                                 888                                              #
-#                                 888  DIGITAL ENGINEERING INNOVATORS              #
-#                                 888                                              #
-#                                      Questions? contact info@morphorm.com        #
-#                                                                                  #
-####################################################################################
-
---------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2557552 on node strallc exited on
-signal 11 (Segmentation fault).
---------------------------------------------------------------------------
-
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source
+bash: line 1: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source: No such file or directory
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
   run failed
 
 
 <end of output>
-Test time =   1.93 sec
+Test time =   0.24 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Mar 05 05:59 MST
-"Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:01
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Mar 07 05:48 MST
+"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-15/37 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-15/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Mar 05 05:59 MST
+16/60 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
+16/60 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Mar 07 05:48 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Parameter "filter_service" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  
+FILE: /projects/NT_Morph/engine/base/src/input_generator/XMLGenerator.cpp
+FUNCTION: void XMLGen::XMLGenerator::parseInputFile()
+LINE:1024
+MESSAGE: ERROR: Failed to open input deck with name ('plato_input_deck.i). Input deck file is not define in the run directory
+[strallc:1393352] *** Process received signal ***
+[strallc:1393352] Signal: Aborted (6)
+[strallc:1393352] Signal code:  (-6)
+[strallc:1393352] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fe0d3642520]
+[strallc:1393352] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fe0d36969fc]
+[strallc:1393352] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fe0d3642476]
+[strallc:1393352] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fe0d36287f3]
+[strallc:1393352] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xa2b9e)[0x7fe0d3aa2b9e]
+[strallc:1393352] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae20c)[0x7fe0d3aae20c]
+[strallc:1393352] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae277)[0x7fe0d3aae277]
+[strallc:1393352] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae4d8)[0x7fe0d3aae4d8]
+[strallc:1393352] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x322e7)[0x5648a55762e7]
+[strallc:1393352] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x2a8af)[0x5648a556e8af]
+[strallc:1393352] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22678)[0x5648a5566678]
+[strallc:1393352] [11] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fe0d3629d90]
+[strallc:1393352] [12] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fe0d3629e40]
+[strallc:1393352] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22325)[0x5648a5566325]
+[strallc:1393352] *** End of error message ***
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
-
-####################################################################################
-#                                                                                  #
-#                                                                                  #
-#  888b     d888                           888                                     #
-#  8888b   d8888                           888                                     #
-#  88888b.d88888                           888                                     #
-#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
-#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
-#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
-#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
-#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
-#                                 888                                              #
-#                                 888  DIGITAL ENGINEERING INNOVATORS              #
-#                                 888                                              #
-#                                      Questions? contact info@morphorm.com        #
-#                                                                                  #
-####################################################################################
-
---------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2557581 on node strallc exited on
-signal 11 (Segmentation fault).
---------------------------------------------------------------------------
-
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source
+bash: line 1: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source: No such file or directory
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
   run failed
 
 
 <end of output>
-Test time =   2.92 sec
+Test time =   0.20 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Mar 05 05:59 MST
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:02
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Mar 07 05:48 MST
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-16/37 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-16/37 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Mar 05 05:59 MST
+17/60 Testing: Analyze_Helmholtz3D_Projection_OC
+17/60 Test: Analyze_Helmholtz3D_Projection_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_Projection_OC
+"Analyze_Helmholtz3D_Projection_OC" start time: Mar 07 05:48 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Parameter "filter_service" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  
+FILE: /projects/NT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.cpp
+FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
+LINE:61
+MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
+[strallc:1393363] *** Process received signal ***
+[strallc:1393363] Signal: Aborted (6)
+[strallc:1393363] Signal code:  (-6)
+[strallc:1393363] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f9b20c42520]
+[strallc:1393363] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f9b20c969fc]
+[strallc:1393363] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f9b20c42476]
+[strallc:1393363] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f9b20c287f3]
+[strallc:1393363] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xa2b9e)[0x7f9b210a2b9e]
+[strallc:1393363] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae20c)[0x7f9b210ae20c]
+[strallc:1393363] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae277)[0x7f9b210ae277]
+[strallc:1393363] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae4d8)[0x7f9b210ae4d8]
+[strallc:1393363] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f1b1)[0x55cd69e721b1]
+[strallc:1393363] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f6eb)[0x55cd69e726eb]
+[strallc:1393363] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f432)[0x55cd69e72432]
+[strallc:1393363] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x29fba)[0x55cd69d7cfba]
+[strallc:1393363] [12] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x2abe9)[0x55cd69d7dbe9]
+[strallc:1393363] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22678)[0x55cd69d75678]
+[strallc:1393363] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f9b20c29d90]
+[strallc:1393363] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f9b20c29e40]
+[strallc:1393363] [16] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22325)[0x55cd69d75325]
+[strallc:1393363] *** End of error message ***
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
-
-####################################################################################
-#                                                                                  #
-#                                                                                  #
-#  888b     d888                           888                                     #
-#  8888b   d8888                           888                                     #
-#  88888b.d88888                           888                                     #
-#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
-#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
-#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
-#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
-#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
-#                                 888                                              #
-#                                 888  DIGITAL ENGINEERING INNOVATORS              #
-#                                 888                                              #
-#                                      Questions? contact info@morphorm.com        #
-#                                                                                  #
-####################################################################################
-
---------------------------------------------------------------------------
-prterun noticed that process rank 2 with PID 2557610 on node strallc exited on
-signal 11 (Segmentation fault).
---------------------------------------------------------------------------
-
-CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
-  run failed
-
-
-<end of output>
-Test time =   2.72 sec
-----------------------------------------------------------
-Test Failed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Mar 05 05:59 MST
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:02
-----------------------------------------------------------
-
-17/37 Testing: Analyze_Uncertain_Load_OC
-17/37 Test: Analyze_Uncertain_Load_OC
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Uncertain_Load_OC
-"Analyze_Uncertain_Load_OC" start time: Mar 05 05:59 MST
-Output:
-----------------------------------------------------------
-Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
-INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
-INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
-INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
-INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Uncertain_Load_OC/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_Projection_OC/mpirun.source
 --------------------------------------------------------------------------
 prterun detected that one or more processes exited with non-zero status,
 thus causing the job to be terminated. The first process to do so was:
 
-   Process name: [prterun-strallc-2557631@1,3] Exit code:    1
+   Process name: [prterun-strallc-1393372@1,1] Exit code:    1
 --------------------------------------------------------------------------
 
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
@@ -2028,22 +6268,242 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time =   1.67 sec
+Test time =   1.84 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_Uncertain_Load_OC" end time: Mar 05 05:59 MST
-"Analyze_Uncertain_Load_OC" time elapsed: 00:00:01
+"Analyze_Helmholtz3D_Projection_OC" end time: Mar 07 05:48 MST
+"Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-18/37 Testing: Analyze_Thermal_Opt_MMA
-18/37 Test: Analyze_Thermal_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Mar 05 05:59 MST
+18/60 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_OC
+18/60 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Mar 07 05:48 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_service" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications dependingterminate called after throwing an instance of 'std::runtime_error'
+  what():  
+FILE: /projects/NT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.cpp
+FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
+LINE:61
+MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
+[strallc:1393392] *** Process received signal ***
+[strallc:1393392] Signal: Aborted (6)
+[strallc:1393392] Signal code:  (-6)
+[strallc:1393392] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fe48c642520]
+[strallc:1393392] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fe48c6969fc]
+[strallc:1393392] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fe48c642476]
+[strallc:1393392] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fe48c6287f3]
+[strallc:1393392] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xa2b9e)[0x7fe48caa2b9e]
+[strallc:1393392] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae20c)[0x7fe48caae20c]
+[strallc:1393392] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae277)[0x7fe48caae277]
+[strallc:1393392] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae4d8)[0x7fe48caae4d8]
+[strallc:1393392] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f1b1)[0x55f45908f1b1]
+[strallc:1393392] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f6eb)[0x55f45908f6eb]
+[strallc:1393392] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f432)[0x55f45908f432]
+[strallc:1393392] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x29fba)[0x55f458f99fba]
+[strallc:1393392] [12] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x2abe9)[0x55f458f9abe9]
+[strallc:1393392] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22678)[0x55f458f92678]
+[strallc:1393392] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fe48c629d90]
+[strallc:1393392] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fe48c629e40]
+[strallc:1393392] [16] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22325)[0x55f458f92325]
+[strallc:1393392] *** End of error message ***
+Running the command:
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-strallc-1393401@1,2] Exit code:    1
+--------------------------------------------------------------------------
+
+CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
+  run failed
+
+
+<end of output>
+Test time =   1.86 sec
+----------------------------------------------------------
+Test Failed.
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Mar 07 05:48 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:00:01
+----------------------------------------------------------
+
+19/60 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+19/60 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Mar 07 05:48 MST
+Output:
+----------------------------------------------------------
+Running the command:
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_service" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications dependingterminate called after throwing an instance of 'std::runtime_error'
+  what():  
+FILE: /projects/NT_Morph/engine/base/src/input_generator/XMLGeneratorProblem.cpp
+FUNCTION: void XMLGen::Problem::write_performer_input_deck_file_gradient_based_problem(const XMLGen::InputData&)
+LINE:61
+MESSAGE: ERROR: Helmholtz filter is not supported by the input deck generator
+[strallc:1393421] *** Process received signal ***
+[strallc:1393421] Signal: Aborted (6)
+[strallc:1393421] Signal code:  (-6)
+[strallc:1393421] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7fa0b1042520]
+[strallc:1393421] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7fa0b10969fc]
+[strallc:1393421] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7fa0b1042476]
+[strallc:1393421] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7fa0b10287f3]
+[strallc:1393421] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xa2b9e)[0x7fa0b14a2b9e]
+[strallc:1393421] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae20c)[0x7fa0b14ae20c]
+[strallc:1393421] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae277)[0x7fa0b14ae277]
+[strallc:1393421] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-x6zsdtifj3b4ix5t62x2iab2wktvq2th/lib/libstdc++.so.6(+0xae4d8)[0x7fa0b14ae4d8]
+[strallc:1393421] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f1b1)[0x555cdb5751b1]
+[strallc:1393421] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f6eb)[0x555cdb5756eb]
+[strallc:1393421] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x11f432)[0x555cdb575432]
+[strallc:1393421] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x29fba)[0x555cdb47ffba]
+[strallc:1393421] [12] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x2abe9)[0x555cdb480be9]
+[strallc:1393421] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22678)[0x555cdb478678]
+[strallc:1393421] [14] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7fa0b1029d90]
+[strallc:1393421] [15] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7fa0b1029e40]
+[strallc:1393421] [16] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator(+0x22325)[0x555cdb478325]
+[strallc:1393421] *** End of error message ***
+Running the command:
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-strallc-1393430@1,1] Exit code:    1
+--------------------------------------------------------------------------
+
+CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
+  run failed
+
+
+<end of output>
+Test time =   1.88 sec
+----------------------------------------------------------
+Test Failed.
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Mar 07 05:48 MST
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:00:01
+----------------------------------------------------------
+
+20/60 Testing: Analyze_Uncertain_Load_OC
+20/60 Test: Analyze_Uncertain_Load_OC
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Uncertain_Load_OC/mpirun.source" "-DTEST_NAME=Analyze_Uncertain_Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Uncertain_Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Uncertain_Load_OC
+"Analyze_Uncertain_Load_OC" start time: Mar 07 05:48 MST
+Output:
+----------------------------------------------------------
+Running the command:
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+Running the command:
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Uncertain_Load_OC/mpirun.source
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-strallc-1393459@1,3] Exit code:    1
+--------------------------------------------------------------------------
+
+CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:16 (message):
+  run failed
+
+
+<end of output>
+Test time =   1.69 sec
+----------------------------------------------------------
+Test Failed.
+"Analyze_Uncertain_Load_OC" end time: Mar 07 05:48 MST
+"Analyze_Uncertain_Load_OC" time elapsed: 00:00:01
+----------------------------------------------------------
+
+21/60 Testing: Analyze_Thermal_Opt_MMA
+21/60 Test: Analyze_Thermal_Opt_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermal_Opt_MMA
+"Analyze_Thermal_Opt_MMA" start time: Mar 07 05:48 MST
+Output:
+----------------------------------------------------------
+Running the command:
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2073,9 +6533,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -2087,7 +6547,7 @@ INFO: Using default value of "topology" for parameter "optimization_type" becaus
 INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermal_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2202,24 +6662,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
 <end of output>
-Test time =  63.61 sec
+Test time =  64.41 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Opt_MMA" end time: Mar 05 06:00 MST
-"Analyze_Thermal_Opt_MMA" time elapsed: 00:01:03
+"Analyze_Thermal_Opt_MMA" end time: Mar 07 05:49 MST
+"Analyze_Thermal_Opt_MMA" time elapsed: 00:01:04
 ----------------------------------------------------------
 
-19/37 Testing: Analyze_Tmech_Opt_MMA
-19/37 Test: Analyze_Tmech_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Mar 05 06:00 MST
+22/60 Testing: Analyze_Tmech_Opt_MMA
+22/60 Test: Analyze_Tmech_Opt_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_Opt_MMA
+"Analyze_Tmech_Opt_MMA" start time: Mar 07 05:49 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2249,16 +6709,16 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2405,52 +6865,52 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 41        42        8.134917e-01   4.752123e-02  -8.866242e-08   1.314437e-01   2.200533e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-42        43        8.134852e-01   4.752172e-02  -8.970255e-08   1.489853e-01   6.521125e-06
+42        43        8.134852e-01   4.752172e-02  -8.970256e-08   1.489853e-01   6.521125e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-43        44        8.134795e-01   4.752202e-02  -6.682772e-08   1.502139e-01   5.628856e-06
+43        44        8.134795e-01   4.752202e-02  -6.682772e-08   1.502139e-01   5.628855e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-44        45        8.134769e-01   4.752242e-02  -4.525469e-08   1.354510e-01   2.635215e-06
+44        45        8.134769e-01   4.752242e-02  -4.525469e-08   1.354510e-01   2.635216e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-45        46        8.134760e-01   4.752276e-02  -2.289943e-08   9.280778e-02   8.518993e-07
+45        46        8.134760e-01   4.752276e-02  -2.289942e-08   9.280778e-02   8.518991e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-46        47        8.134762e-01   4.752305e-02  -1.017437e-08   6.847209e-02   1.617717e-07
+46        47        8.134762e-01   4.752305e-02  -1.017436e-08   6.847209e-02   1.617716e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-47        48        8.134765e-01   4.752310e-02  -4.135309e-09   5.347517e-02   2.860832e-07
+47        48        8.134765e-01   4.752310e-02  -4.135294e-09   5.347517e-02   2.860836e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-48        49        8.134777e-01   4.752335e-02   3.170360e-10   3.677646e-02   1.209590e-06
+48        49        8.134777e-01   4.752335e-02   3.170351e-10   3.677635e-02   1.209588e-06
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-49        50        8.134773e-01   4.752327e-02  -4.765975e-10   3.054161e-02   3.970289e-07
+49        50        8.134773e-01   4.752327e-02  -4.765892e-10   3.054152e-02   3.970289e-07
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-50        51        8.134772e-01   4.752323e-02   3.236456e-09   2.256238e-02   7.710240e-08
+50        51        8.134772e-01   4.752323e-02   3.236466e-09   2.256211e-02   7.709653e-08
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
 <end of output>
-Test time = 403.92 sec
+Test time = 404.87 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Tmech_Opt_MMA" end time: Mar 05 06:07 MST
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:06:43
+"Analyze_Tmech_Opt_MMA" end time: Mar 07 05:56 MST
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:06:44
 ----------------------------------------------------------
 
-20/37 Testing: Analyze_Tmech_PNorm_Opt_MMA
-20/37 Test: Analyze_Tmech_PNorm_Opt_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_PNorm_Opt_MMA
-"Analyze_Tmech_PNorm_Opt_MMA" start time: Mar 05 06:07 MST
+23/60 Testing: Analyze_Tmech_PNorm_Opt_MMA
+23/60 Test: Analyze_Tmech_PNorm_Opt_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_PNorm_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_PNorm_Opt_MMA
+"Analyze_Tmech_PNorm_Opt_MMA" start time: Mar 07 05:56 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2480,16 +6940,16 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Tmech_PNorm_Opt_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2522,316 +6982,316 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 3         4        2.234248e+06   1.174167e+05  -5.186014e-02   4.999868e-01   4.318800e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-4         5        2.180890e+06   1.986125e+05  -5.675114e-02   4.999907e-01   5.335745e+04
+4         5        2.180890e+06   1.986125e+05  -5.675114e-02   4.999907e-01   5.335744e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-5         6        1.971565e+06   1.463164e+05  -4.259225e-02   4.998827e-01   2.093255e+05
+5         6        1.971564e+06   1.463164e+05  -4.259225e-02   4.998827e-01   2.093256e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-6         7        1.900071e+06   1.907532e+05  -3.439453e-02   4.999955e-01   7.149354e+04
+6         7        1.900071e+06   1.907528e+05  -3.439452e-02   4.999955e-01   7.149349e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-7         8        1.706877e+06   1.196235e+05  -2.939299e-02   4.999908e-01   1.931939e+05
+7         8        1.706877e+06   1.196236e+05  -2.939301e-02   4.999908e-01   1.931936e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-8         9        1.675255e+06   1.856265e+05  -2.293476e-02   4.999871e-01   3.162205e+04
+8         9        1.675255e+06   1.856267e+05  -2.293478e-02   4.999871e-01   3.162202e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-9        10        1.618025e+06   1.434908e+05  -2.641966e-02   4.999906e-01   5.723032e+04
+9        10        1.618024e+06   1.434902e+05  -2.641961e-02   4.999906e-01   5.723111e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-10        11        1.563302e+06   1.106754e+05  -2.183250e-02   4.999934e-01   5.472314e+04
+10        11        1.563300e+06   1.106752e+05  -2.183244e-02   4.999934e-01   5.472466e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-11        12        1.441060e+06   9.268314e+04  -1.803540e-02   4.999783e-01   1.222420e+05
+11        12        1.441059e+06   9.268627e+04  -1.803531e-02   4.999783e-01   1.222401e+05
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-12        13        1.366134e+06   8.608352e+04  -1.317528e-02   4.999907e-01   7.492609e+04
+12        13        1.366133e+06   8.608211e+04  -1.317540e-02   4.999907e-01   7.492656e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-13        14        1.306758e+06   7.539333e+04  -1.003939e-02   4.999878e-01   5.937582e+04
+13        14        1.306753e+06   7.539107e+04  -1.003913e-02   4.999878e-01   5.937939e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-14        15        1.268550e+06   1.046482e+05  -9.156900e-03   4.999882e-01   3.820790e+04
+14        15        1.268548e+06   1.046486e+05  -9.156594e-03   4.999882e-01   3.820512e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-15        16        1.231631e+06   8.230996e+04  -9.527407e-03   4.999941e-01   3.691919e+04
+15        16        1.231629e+06   8.230997e+04  -9.527384e-03   4.999941e-01   3.691952e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-16        17        1.163295e+06   7.102717e+04  -1.001392e-02   4.999826e-01   6.833578e+04
+16        17        1.163304e+06   7.102525e+04  -1.001366e-02   4.999826e-01   6.832490e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-17        18        1.086086e+06   5.281175e+04  -5.920770e-03   4.999316e-01   7.720838e+04
+17        18        1.086146e+06   5.283148e+04  -5.924871e-03   4.999305e-01   7.715753e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-18        19        1.029336e+06   5.205901e+04  -4.283653e-03   4.550552e-01   5.675095e+04
+18        19        1.029390e+06   5.201005e+04  -4.292649e-03   4.551010e-01   5.675625e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-19        20        9.784194e+05   4.488214e+04  -3.641362e-03   4.998877e-01   5.091607e+04
+19        20        9.782442e+05   4.479516e+04  -3.628778e-03   4.998879e-01   5.114596e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-20        21        9.270399e+05   4.336797e+04  -3.141545e-03   3.838566e-01   5.137956e+04
+20        21        9.269908e+05   4.335284e+04  -3.122520e-03   3.799114e-01   5.125334e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-21        22        8.786994e+05   4.129376e+04  -2.674553e-03   4.139552e-01   4.834047e+04
+21        22        8.787548e+05   4.128545e+04  -2.670268e-03   4.140199e-01   4.823609e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-22        23        8.331485e+05   3.958109e+04  -2.499638e-03   4.768235e-01   4.555091e+04
+22        23        8.332198e+05   3.958246e+04  -2.498263e-03   4.765706e-01   4.553494e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-23        24        7.916944e+05   3.796700e+04  -2.224366e-03   3.861645e-01   4.145415e+04
+23        24        7.917573e+05   3.796432e+04  -2.224860e-03   3.870824e-01   4.146255e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-24        25        7.551429e+05   3.667047e+04  -2.015253e-03   4.999384e-01   3.655146e+04
+24        25        7.551872e+05   3.667507e+04  -2.016773e-03   4.999381e-01   3.657006e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-25        26        7.229667e+05   3.514482e+04  -1.794479e-03   4.341506e-01   3.217622e+04
+25        26        7.229946e+05   3.515026e+04  -1.794758e-03   4.344774e-01   3.219264e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-26        27        6.925687e+05   3.365664e+04  -1.719605e-03   4.112477e-01   3.039792e+04
+26        27        6.925815e+05   3.366159e+04  -1.720891e-03   4.101609e-01   3.041311e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-27        28        6.639018e+05   3.256454e+04  -1.678240e-03   4.998909e-01   2.866699e+04
+27        28        6.638958e+05   3.255159e+04  -1.677416e-03   4.998860e-01   2.868562e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-28        29        6.374464e+05   3.130702e+04  -1.641368e-03   4.090225e-01   2.645537e+04
+28        29        6.373671e+05   3.130065e+04  -1.636913e-03   4.088214e-01   2.652874e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-29        30        6.183465e+05   3.663636e+04  -1.812454e-03   4.999432e-01   1.909990e+04
+29        30        6.171835e+05   3.526257e+04  -1.784597e-03   4.999427e-01   2.018361e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-30        31        6.199317e+05   5.274806e+04  -4.050461e-03   4.999936e-01   1.585196e+03
+30        31        6.192733e+05   5.373168e+04  -3.733205e-03   4.999920e-01   2.089766e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-31        32        6.362258e+05   7.029564e+04  -8.157200e-03   4.999978e-01   1.629416e+04
+31        32        6.419626e+05   7.617213e+04  -8.333815e-03   4.999978e-01   2.268936e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-32        33        6.071068e+05   4.371489e+04  -1.003593e-02   4.999989e-01   2.911904e+04
+32        33        6.139365e+05   4.566099e+04  -1.085308e-02   4.999989e-01   2.802615e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-33        34        5.938125e+05   7.168599e+04  -8.267247e-03   4.999967e-01   1.329426e+04
+33        34        5.977129e+05   6.929938e+04  -8.905593e-03   4.999972e-01   1.622357e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-34        35        6.140597e+05   1.558130e+05  -9.474432e-03   4.999993e-01   2.024720e+04
+34        35        6.216813e+05   1.909328e+05  -9.727485e-03   4.999993e-01   2.396843e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-35        36        5.392359e+05   3.602123e+04  -9.287646e-03   4.999998e-01   7.482381e+04
+35        36        5.357015e+05   3.424812e+04  -9.366244e-03   4.999999e-01   8.597986e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-36        37        5.048870e+05   3.878470e+04  -6.372558e-03   4.999955e-01   3.434890e+04
+36        37        5.033193e+05   4.950028e+04  -5.936456e-03   4.999917e-01   3.238217e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-37        38        4.834445e+05   3.632157e+04  -4.818981e-03   4.999990e-01   2.144252e+04
+37        38        4.842891e+05   3.630164e+04  -5.333688e-03   4.999993e-01   1.903019e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-38        39        4.612341e+05   2.741525e+04  -3.521718e-03   4.999987e-01   2.221042e+04
+38        39        4.595154e+05   2.684815e+04  -3.582141e-03   4.999979e-01   2.477371e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-39        40        4.441905e+05   2.639621e+04  -2.571590e-03   4.999845e-01   1.704359e+04
+39        40        4.406859e+05   2.487641e+04  -2.328393e-03   4.999921e-01   1.882948e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-40        41        4.301327e+05   2.438620e+04  -1.764408e-03   4.999933e-01   1.405781e+04
+40        41        4.267915e+05   2.418930e+04  -1.436825e-03   4.999824e-01   1.389443e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-41        42        4.182182e+05   2.310375e+04  -1.353781e-03   4.999596e-01   1.191445e+04
+41        42        4.160780e+05   2.285337e+04  -1.172608e-03   4.999425e-01   1.071345e+04
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-42        43        4.081584e+05   2.243301e+04  -9.649170e-04   4.419423e-01   1.005981e+04
+42        43        4.066248e+05   2.240438e+04  -9.119888e-04   4.999365e-01   9.453210e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-43        44        3.997079e+05   2.168984e+04  -7.573064e-04   2.805336e-01   8.450480e+03
+43        44        3.982490e+05   2.160149e+04  -7.686369e-04   4.438610e-01   8.375780e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-44        45        3.922639e+05   2.123187e+04  -6.976500e-04   3.266810e-01   7.444069e+03
+44        45        3.907337e+05   2.113356e+04  -6.938555e-04   3.293453e-01   7.515348e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-45        46        3.853456e+05   2.081462e+04  -6.834846e-04   3.289828e-01   6.918287e+03
+45        46        3.838377e+05   2.071147e+04  -6.729404e-04   3.322040e-01   6.896020e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-46        47        3.787316e+05   2.042488e+04  -6.726471e-04   3.069391e-01   6.613954e+03
+46        47        3.771008e+05   2.030500e+04  -6.786478e-04   3.125548e-01   6.736865e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-47        48        3.723001e+05   2.003672e+04  -6.370227e-04   3.165058e-01   6.431523e+03
+47        48        3.705126e+05   1.991566e+04  -6.570542e-04   3.294868e-01   6.588212e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-48        49        3.659856e+05   1.966559e+04  -6.386316e-04   3.359377e-01   6.314495e+03
+48        49        3.640413e+05   1.955830e+04  -6.447034e-04   4.504139e-01   6.471260e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-49        50        3.599712e+05   1.932999e+04  -6.230932e-04   3.606025e-01   6.014399e+03
+49        50        3.578467e+05   1.922732e+04  -6.413277e-04   3.633097e-01   6.194617e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-50        51        3.542890e+05   1.899729e+04  -6.012199e-04   4.327346e-01   5.682171e+03
+50        51        3.520003e+05   1.890540e+04  -6.305421e-04   3.545563e-01   5.846385e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-51        52        3.489083e+05   1.867345e+04  -5.867024e-04   3.244149e-01   5.380762e+03
+51        52        3.467457e+05   1.860660e+04  -5.875276e-04   3.322439e-01   5.254602e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-52        53        3.436061e+05   1.835475e+04  -5.848217e-04   4.237329e-01   5.302178e+03
+52        53        3.417761e+05   1.829908e+04  -6.330105e-04   4.997145e-01   4.969650e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-53        54        3.384575e+05   1.801471e+04  -6.190719e-04   4.559699e-01   5.148647e+03
+53        54        3.364327e+05   1.791874e+04  -6.403694e-04   4.021351e-01   5.343352e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-54        55        3.329365e+05   1.764091e+04  -7.126768e-04   4.999648e-01   5.520943e+03
+54        55        3.312282e+05   1.753308e+04  -6.141822e-04   4.130613e-01   5.204558e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-55        56        3.274189e+05   1.729498e+04  -6.971256e-04   4.992958e-01   5.517637e+03
+55        56        3.264469e+05   1.735486e+04  -6.341216e-04   4.998947e-01   4.781233e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-56        57        3.224124e+05   1.697430e+04  -6.549876e-04   4.579389e-01   5.006437e+03
+56        57        3.218568e+05   1.700616e+04  -7.697298e-04   4.999503e-01   4.590147e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-57        58        3.177211e+05   1.666236e+04  -5.848212e-04   4.983310e-01   4.691360e+03
+57        58        3.166833e+05   1.661685e+04  -6.721262e-04   4.995619e-01   5.173457e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-58        59        3.131894e+05   1.636651e+04  -5.699180e-04   4.782506e-01   4.531703e+03
+58        59        3.117094e+05   1.627565e+04  -6.568570e-04   4.990319e-01   4.973898e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-59        60        3.086849e+05   1.608503e+04  -5.647268e-04   4.994306e-01   4.504430e+03
+59        60        3.068547e+05   1.598978e+04  -5.896356e-04   4.999330e-01   4.854699e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-60        61        3.041130e+05   1.580355e+04  -5.586901e-04   4.998061e-01   4.571910e+03
+60        61        3.021112e+05   1.570923e+04  -5.957560e-04   4.996906e-01   4.743538e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-61        62        2.998692e+05   1.556040e+04  -5.135710e-04   4.996068e-01   4.243867e+03
+61        62        2.976106e+05   1.547107e+04  -5.420562e-04   4.999422e-01   4.500583e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-62        63        2.959990e+05   1.535232e+04  -5.094374e-04   4.996397e-01   3.870163e+03
+62        63        2.936388e+05   1.525765e+04  -5.108457e-04   4.996693e-01   3.971827e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-63        64        2.919427e+05   1.513587e+04  -5.386259e-04   4.997428e-01   4.056352e+03
+63        64        2.898438e+05   1.503852e+04  -4.810856e-04   4.998040e-01   3.794993e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-64        65        2.879085e+05   1.491530e+04  -5.099872e-04   4.998284e-01   4.034121e+03
+64        65        2.861611e+05   1.481997e+04  -4.728958e-04   4.997736e-01   3.682670e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-65        66        2.840428e+05   1.467599e+04  -4.846982e-04   4.998350e-01   3.865761e+03
+65        66        2.826075e+05   1.462544e+04  -4.696993e-04   4.994883e-01   3.553607e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-66        67        2.801615e+05   1.450433e+04  -4.951814e-04   4.997017e-01   3.881260e+03
+66        67        2.789910e+05   1.444190e+04  -4.867744e-04   4.997440e-01   3.616546e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-67        68        2.762268e+05   1.431451e+04  -5.102232e-04   4.997292e-01   3.934761e+03
+67        68        2.755289e+05   1.427570e+04  -4.750505e-04   4.997004e-01   3.462107e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-68        69        2.721438e+05   1.414743e+04  -5.304332e-04   4.999159e-01   4.082983e+03
+68        69        2.719749e+05   1.411607e+04  -5.058752e-04   4.997691e-01   3.553932e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-69        70        2.679279e+05   1.397614e+04  -5.659722e-04   4.998561e-01   4.215839e+03
+69        70        2.682922e+05   1.392553e+04  -5.204810e-04   4.998143e-01   3.682692e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-70        71        2.633144e+05   1.377862e+04  -6.200730e-04   4.998444e-01   4.613501e+03
+70        71        2.644183e+05   1.374660e+04  -5.688335e-04   4.998023e-01   3.873976e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-71        72        2.582976e+05   1.356814e+04  -6.784800e-04   4.998843e-01   5.016837e+03
+71        72        2.602848e+05   1.354139e+04  -5.984186e-04   4.998457e-01   4.133516e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-72        73        2.530169e+05   1.335959e+04  -7.423457e-04   4.999663e-01   5.280666e+03
+72        73        2.561611e+05   1.335068e+04  -5.957999e-04   4.997629e-01   4.123652e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-73        74        2.478012e+05   1.303602e+04  -7.526735e-04   4.999687e-01   5.215694e+03
+73        74        2.525714e+05   1.324540e+04  -5.321351e-04   4.999513e-01   3.589739e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-74        75        2.429756e+05   1.283324e+04  -7.421555e-04   4.998972e-01   4.825640e+03
+74        75        2.490763e+05   1.310616e+04  -5.655399e-04   4.998417e-01   3.495096e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-75        76        2.386987e+05   1.256229e+04  -7.527797e-04   4.999562e-01   4.276936e+03
+75        76        2.452717e+05   1.304067e+04  -5.896050e-04   4.999058e-01   3.804599e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-76        77        2.357018e+05   1.258062e+04  -8.304162e-04   4.999700e-01   2.996889e+03
+76        77        2.410696e+05   1.279309e+04  -6.608925e-04   4.999113e-01   4.202022e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-77        78        2.338305e+05   1.322616e+04  -1.129417e-03   4.999870e-01   1.871315e+03
+77        78        2.368284e+05   1.262728e+04  -6.778035e-04   4.999528e-01   4.241270e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-78        79        2.447939e+05   1.489471e+04  -1.999019e-03   4.999958e-01   1.096349e+04
+78        79        2.329738e+05   1.236918e+04  -6.524448e-04   4.998945e-01   3.854615e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-79        80        2.332059e+05   1.324549e+04  -2.760373e-03   4.999940e-01   1.158805e+04
+79        80        2.294401e+05   1.219402e+04  -6.250926e-04   4.998529e-01   3.533708e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-80        81        2.688336e+05   4.101416e+04  -2.572239e-03   4.999894e-01   3.562771e+04
+80        81        2.260638e+05   1.201898e+04  -6.331782e-04   4.999086e-01   3.376208e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-81        82        2.817659e+05   2.177575e+04  -8.904307e-03   4.999987e-01   1.293230e+04
+81        82        2.226523e+05   1.183811e+04  -6.457528e-04   4.998780e-01   3.411579e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-82        83        2.568538e+05   2.124648e+04  -7.487132e-03   4.999979e-01   2.491210e+04
+82        83        2.196276e+05   1.171340e+04  -6.081889e-04   4.999574e-01   3.024648e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-83        84        2.465288e+05   1.646901e+04  -5.167178e-03   4.999958e-01   1.032501e+04
+83        84        2.173319e+05   1.165559e+04  -7.014211e-04   4.999492e-01   2.295764e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-84        85        2.360229e+05   1.468337e+04  -4.231629e-03   4.999966e-01   1.050587e+04
+84        85        2.165045e+05   1.168025e+04  -7.409487e-04   4.999916e-01   8.273486e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-85        86        2.284495e+05   1.286459e+04  -2.220514e-03   4.999933e-01   7.573463e+03
+85        86        2.159429e+05   1.234994e+04  -1.040678e-03   4.999846e-01   5.616491e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-86        87        2.224942e+05   1.201759e+04  -1.512739e-03   4.999931e-01   5.955240e+03
+86        87        2.198738e+05   1.285100e+04  -1.733692e-03   4.999958e-01   3.930955e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-87        88        2.194923e+05   1.179925e+04  -6.128770e-04   4.999663e-01   3.001886e+03
+87        88        2.124370e+05   1.174988e+04  -1.946677e-03   4.999933e-01   7.436777e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-88        89        2.173373e+05   1.172078e+04  -6.940850e-04   4.999679e-01   2.155020e+03
+88        89        2.117994e+05   1.188842e+04  -1.165778e-03   4.999911e-01   6.376141e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-89        90        2.156697e+05   1.159911e+04  -5.328475e-04   4.999716e-01   1.667644e+03
+89        90        2.084382e+05   1.152248e+04  -1.624287e-03   4.999818e-01   3.361251e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-90        91        2.139088e+05   1.151435e+04  -5.127875e-04   4.999626e-01   1.760861e+03
+90        91        2.066829e+05   1.127550e+04  -1.001319e-03   4.999900e-01   1.755225e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-91        92        2.124134e+05   1.143409e+04  -3.202604e-04   4.999452e-01   1.495378e+03
+91        92        2.039829e+05   1.109908e+04  -1.074850e-03   4.999729e-01   2.700069e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-92        93        2.111739e+05   1.138175e+04  -2.789508e-04   4.999172e-01   1.239560e+03
+92        93        2.023001e+05   1.100596e+04  -5.454659e-04   4.999699e-01   1.682825e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-93        94        2.100730e+05   1.132883e+04  -2.284523e-04   4.996488e-01   1.100844e+03
+93        94        2.008046e+05   1.092653e+04  -6.353720e-04   4.999571e-01   1.495482e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-94        95        2.090271e+05   1.127776e+04  -2.327118e-04   3.373540e-01   1.045951e+03
+94        95        1.993827e+05   1.085940e+04  -3.240741e-04   4.999077e-01   1.421850e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-95        96        2.079906e+05   1.123310e+04  -2.219078e-04   3.148501e-01   1.036461e+03
+95        96        1.982367e+05   1.084546e+04  -2.983218e-04   4.998857e-01   1.146010e+03
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-96        97        2.069741e+05   1.119796e+04  -2.218643e-04   2.299766e-01   1.016494e+03
+96        97        1.972607e+05   1.082547e+04  -2.054596e-04   2.487896e-01   9.759895e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-97        98        2.059783e+05   1.115916e+04  -2.194648e-04   2.365528e-01   9.958676e+02
+97        98        1.964466e+05   1.081022e+04  -1.962974e-04   2.381282e-01   8.141440e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-98        99        2.050192e+05   1.111157e+04  -2.146772e-04   2.364048e-01   9.590326e+02
+98        99        1.957338e+05   1.079890e+04  -1.755539e-04   2.464418e-01   7.127716e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-99       100        2.040732e+05   1.107350e+04  -2.171769e-04   2.116813e-01   9.460550e+02
+99       100        1.950759e+05   1.076511e+04  -1.751797e-04   2.595935e-01   6.578747e+02
 
 Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)        abs(dF)
-100       101        2.031433e+05   1.104349e+04  -2.164909e-04   1.969695e-01   9.298895e+02
+100       101        1.944081e+05   1.072001e+04  -1.836507e-04   2.105042e-01   6.678183e+02
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Tmech_PNorm_Opt_MMA/Analyze_Tmech_PNorm_Opt_MMA.ref.exo
 <end of output>
-Test time = 787.77 sec
+Test time = 791.70 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Tmech_PNorm_Opt_MMA" end time: Mar 05 06:20 MST
-"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:13:07
+"Analyze_Tmech_PNorm_Opt_MMA" end time: Mar 07 06:09 MST
+"Analyze_Tmech_PNorm_Opt_MMA" time elapsed: 00:13:11
 ----------------------------------------------------------
 
-21/37 Testing: Analyze_VolAvgTensile_MMA
-21/37 Test: Analyze_VolAvgTensile_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Mar 05 06:20 MST
+24/60 Testing: Analyze_VolAvgTensile_MMA
+24/60 Test: Analyze_VolAvgTensile_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_VolAvgTensile_MMA
+"Analyze_VolAvgTensile_MMA" start time: Mar 07 06:09 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Parameter "filter_heaviside_scale" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
@@ -2857,7 +7317,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_VolAvgTensile_MMA/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -2942,24 +7402,24 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
 <end of output>
-Test time =   7.20 sec
+Test time =   7.31 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_VolAvgTensile_MMA" end time: Mar 05 06:20 MST
+"Analyze_VolAvgTensile_MMA" end time: Mar 07 06:09 MST
 "Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
 ----------------------------------------------------------
 
-22/37 Testing: Analyze_Thermomechanics_MMA_IPOPT
-22/37 Test: Analyze_Thermomechanics_MMA_IPOPT
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Mar 05 06:20 MST
+25/60 Testing: Analyze_Thermomechanics_MMA_IPOPT
+25/60 Test: Analyze_Thermomechanics_MMA_IPOPT
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermomechanics_MMA_IPOPT
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Mar 07 06:09 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2990,9 +7450,9 @@ INFO: Using default value of "5" for parameter "problem_update_frequency" becaus
 INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
-INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
 INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
@@ -3002,7 +7462,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source
 
 ####################################################################################
 #                                                                                  #
@@ -3102,25 +7562,102 @@ Iter   F-count          F(X)        Norm(F')         H1(X)        abs(dX)       
 
 EPU was skipped becasue there is only one file part.
 Running the command:
-/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-luqwex4i4d3vkq356ubdt7eiqtpb3fw7/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
 <end of output>
-Test time =  41.79 sec
+Test time =  42.32 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Mar 05 06:21 MST
-"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:00:41
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Mar 07 06:10 MST
+"Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:00:42
 ----------------------------------------------------------
 
-23/37 Testing: Analyze_ParallelESP_MMA
-23/37 Test: Analyze_ParallelESP_MMA
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=NUMDIFF_COMMAND-NOTFOUND" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Mar 05 06:21 MST
+26/60 Testing: Analyze_MultiScenario
+26/60 Test: Analyze_MultiScenario
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MultiScenario/mpirun.source" "-DTEST_NAME=Analyze_MultiScenario" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_MultiScenario" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=platomain.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MultiScenario
+"Analyze_MultiScenario" start time: Mar 07 06:10 MST
 Output:
 ----------------------------------------------------------
 Running the command:
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
-/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/base/src/input_generator/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator input_deck.i
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "normalize_in_aggregator" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Auto-determining whether to normalize in aggregator because normalize_in_aggregator parameter was not set.
+INFO: Auto-determined to normalize in aggregator.
+INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "verbose" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-2" for parameter "oc_control_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-5" for parameter "oc_objective_stagnation_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-8" for parameter "oc_gradient_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "5" for parameter "problem_update_frequency" because it was not set. Context: Optimization Parameters
+INFO: Parameter "number_refines" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "filter_radius_absolute" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "1" for parameter "filter_power" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "write_restart_file" because it was not set. Context: Optimization Parameters
+INFO: Parameter "initial_guess_field_name" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
+INFO: Using default value of "epu" for parameter "output_method" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "pbicgstab" for parameter "amgx_solver_type" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1000" for parameter "amgx_max_iterations" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "false" for parameter "amgx_print_solver_stats" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
+INFO: Using default value of "topology" for parameter "optimization_type" because it was not set. Context: Optimization Parameters
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
+Running the command:
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_MultiScenario/mpirun.source
+
+####################################################################################
+#                                                                                  #
+#                                                                                  #
+#  888b     d888                           888                                     #
+#  8888b   d8888                           888                                     #
+#  88888b.d88888                           888                                     #
+#  888Y88888P888  .d88b.  888d888 88888b.  88888b.   .d88b.  888d888 88888b.d88b.  #
+#  888 Y888P 888 d88''88b 888P'   888 '88b 888 '88b d88''88b 888P'   888 '888 '88b #
+#  888  Y8P  888 888  888 888     888  888 888  888 888  888 888     888  888  888 #
+#  888   '   888 Y88..88P 888     888 d88P 888  888 Y88..88P 888     888  888  888 #
+#  888       888  'Y88P'  888     88888P'  888  888  'Y88P'  888     888  888  888 #
+#                                 888                                              #
+#                                 888  DIGITAL ENGINEERING INNOVATORS              #
+#                                 888                                              #
+#                                      Questions? contact info@morphorm.com        #
+#                                                                                  #
+####################################################################################
+
+EPU was skipped becasue there is only one file part.
+Running the command:
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/Analyze_MultiScenario/Analyze_MultiScenario.exodiff_commands;platomain.exo;/projects/NT_Morph/morphormtests/enginetests/Analyze_MultiScenario/Analyze_MultiScenario.ref.exo
+<end of output>
+Test time =  79.20 sec
+----------------------------------------------------------
+Test Passed.
+"Analyze_MultiScenario" end time: Mar 07 06:11 MST
+"Analyze_MultiScenario" time elapsed: 00:01:19
+----------------------------------------------------------
+
+27/60 Testing: Analyze_ParallelESP_MMA
+27/60 Test: Analyze_ParallelESP_MMA
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=NUMDIFF_COMMAND-NOTFOUND" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-8" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_ParallelESP_MMA
+"Analyze_ParallelESP_MMA" start time: Mar 07 06:11 MST
+Output:
+----------------------------------------------------------
+Running the command:
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
+/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-d65v62ec27eunls4cbs73rflg64x4ivd/bin/XMLGenerator plato_input_deck.i
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "false" for parameter "enforce_bounds" because it was not set. Context: Optimization Parameters
@@ -3150,35 +7687,235 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 Running the command:
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_ParallelESP_MMA/mpirun.source
-source /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/enginetests/Analyze_ParallelESP_MMA/mpirun.source
-Traceback (most recent call last):
-  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-maqoe35ijnrftc2kyzzpbnptvx7kc2by/etc/esp/mesh.py", line 1, in <module>
-    import ESPtools
-  File "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoengine-develop-maqoe35ijnrftc2kyzzpbnptvx7kc2by/etc/esp/ESPtools.py", line 5, in <module>
-    from pyCAPS import capsProblem
-ModuleNotFoundError: No module named 'pyCAPS'
- Plato CLI: Generating exodus mesh from csm model
-*******************************
-ESP operation failed.. aborting
-*******************************
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_ParallelESP_MMA/mpirun.source
+source /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_ParallelESP_MMA/mpirun.source
+/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/enginetests/Analyze_ParallelESP_MMA/mpirun.source: line 1: plato-cli: command not found
 CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake:16 (message):
   run failed
 
 
 <end of output>
-Test time =   1.92 sec
+Test time =   1.52 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Mar 05 06:21 MST
+"Analyze_ParallelESP_MMA" end time: Mar 07 06:11 MST
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-24/37 Testing: runPlatoMathHelpersUnitTests
-24/37 Test: runPlatoMathHelpersUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/PlatoMathHelpersUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runPlatoMathHelpersUnitTests" start time: Mar 05 06:21 MST
+28/60 Testing: Elastic_Tet4_timing
+28/60 Test: Elastic_Tet4_timing
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-3qitm4vm6yxede6spyzbaacdu77ziqac/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/regression/Elastic_Tet4
+"Elastic_Tet4_timing" start time: Mar 07 06:11 MST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Elastic_Tet4_timing" end time: Mar 07 06:11 MST
+"Elastic_Tet4_timing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/60 Testing: Elastic_Tet4_regression
+29/60 Test: Elastic_Tet4_regression
+Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/cmake-3.27.9-l6jytvhc5hbma5nsuf5wgd525ay2lngz/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-3qitm4vm6yxede6spyzbaacdu77ziqac/bin/analyze" "-DCONFIG_FILE=soap.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/regression/Elastic_Tet4
+"Elastic_Tet4_regression" start time: Mar 07 06:11 MST
+Output:
+----------------------------------------------------------
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
+ Reading input File: soap.xml
+
+Running Analyze Version 0.0.0
+
+Warning: 'Exponent' Parameter not found
+Warning: Using default value (3.0)
+Warning: 'Exponent' Parameter not found
+Warning: Using default value (3.0)
+Warning: 'Exponent' Parameter not found
+Warning: Using default value (3.0)
+Warning: 'Exponent' Parameter not found
+Warning: Using default value (3.0)
+Warning: 'Exponent' Parameter not found
+Warning: Using default value (3.0)
+Running Scenario with name: 'single_scenario_use_case' and ID: '1'
+
+Summary: GraphTools (Metis)
+===========================
+  Time
+             time for reordering:   0.436461 s
+
+TachoSolver: Analyze Linear System
+==================================
+Summary: SymbolicFactorize
+==========================
+  Time
+             time for symbolic factorization:                   0.022288 s
+             time for allocation of supernode data structure:   0.656705 s
+             time for additional calculations:                  0.000602 s
+             total time spent:                                  0.679596 s
+
+  Linear system A
+             number of equations:                                 111042
+             number of nonzeros:                                 4764438 ( 0.04 % )
+
+  Factors U
+             number of nonzeros:                                74780034 ( 0.30 % )
+             number of subgraphs:                                      1
+             number of supernodes:                                 15014
+             height of supernodal tree:                               38
+             number of leaf supernodes:                             4185
+             max number of children in tree:                           3
+             size of largest supernode:                             1614
+             size of largest schur size:                            2975
+
+  Memory
+             memory used:                                         8.7938 MB
+             peak memory used:                                  296.5985 MB
+
+TachoSolver: Initialize
+=======================
+Summary: LevelSetTools-Variant-2 (InitializeCholesky)
+======================================================
+  Time
+             time for initialization:                           0.047621 s
+             time for compute mode classification:              0.000353 s
+             total time spent:                                  0.047974 s
+
+  Memory
+             workspace allocated for solve:                      640.140 MB
+             peak memory used:                                   640.140 MB
+
+  Compute Mode in Factorize with a Threshold(64)
+             # of subproblems using device functions:            201
+             # of subproblems using team functions:            14813
+             total # of subproblems:                           15014
+
+  Compute Mode in Solve with a Threshold(128)
+             # of subproblems using device functions:             80
+             # of subproblems using team functions:            14934
+             total # of subproblems:                           15014
+
+Summary: CreateStream :   8
+===========================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: LevelSetTools-Variant-2 (CholeskyFactorize)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.001900 s
+             time for numeric factorization:                    1.090656 s
+             total time spent:                                  1.092557 s
+
+  Memory
+             memory used in factorization:                       640.140 MB
+             peak memory used in factorization:                 1067.745 MB
+
+  FLOPs
+             gflop   for numeric factorization:                  149.194 GFLOP
+             gflop/s for numeric factorization:                  136.793 GFLOP/s
+
+  Kernels
+             # of kernels launching:                              78
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: LevelSetTools-Variant-2 (Cholesky Solve:   1)
+=======================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000897 s
+             time for numeric solve:                            0.009294 s
+             total time spent:                                  0.010192 s
+  Memory
+             memory used in solve:                               641.162 MB
+
+  Kernels
+             # of kernels launching:                             156
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.245522e-06	Residual norm: 3.174853e-02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.245522e-06	Residual norm: 1.400521e-14
+
+
+
+REPORT: State data not provided by physics so not written to output file.
+TachoSolver: Release
+====================
+Summary: LevelSetTools-Variant-2 (Release)
+===========================================
+  Memory
+             memory used now:                                      0.000 MB
+             peak memory used:                                  1067.745 MB
+
+
+   *****************************************************************
+              EXODIFF	(Version: 3.26) Modified: 2023-05-01
+              Authors:  Richard Drake, rrdrake@sandia.gov           
+                        Greg Sjaardema, gdsjaar@sandia.gov          
+              Run on    2024/03/07   06:11:53 MST
+   *****************************************************************
+
+Reading first file ... 
+Reading second file ... 
+  FILE 1: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/regression/Elastic_Tet4/output_data_scenario_id_1.exo
+   Title: Analyze output
+          Dim = 3, Nodes = 37014, Elements = 202560, Faces = 0, Edges = 0
+          Element Blocks = 1, Face Blocks = 0, Edge Blocks = 0, Nodesets = 1, Sidesets = 1
+    Vars: Global = 0, Nodal = 3, Element = 0, Face = 0, Edge = 0, Nodeset = 0, Sideset = 0, Times = 1
+
+  FILE 2: /projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/gold_data.exo
+   Title: cubit(soap.exo): 11/10/2021: 09:44:52
+          Dim = 3, Nodes = 37014, Elements = 202560, Faces = 0, Edges = 0
+          Element Blocks = 1, Face Blocks = 0, Edge Blocks = 0, Nodesets = 1, Sidesets = 1
+    Vars: Global = 0, Nodal = 4, Element = 0, Face = 0, Edge = 0, Nodeset = 0, Sideset = 0, Times = 1
+
+  COMMAND FILE: /projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/exo.diff
+
+
+Nodal coordinates will be compared:
+   ...             tol:    1e-05 (relative), floor:        0
+Time step values will be compared:
+   ...             tol:    1e-06 (relative), floor:        0
+No Global variables on either file.
+Nodal variables to be compared:
+   displacement X  tol:    0.001 (relative), floor:    1e-09
+   displacement Y          0.001 (relative),           1e-09
+   displacement Z          0.001 (relative),           1e-09
+No Element variables on either file.
+No Element Attribute variables on either file.
+No Nodeset variables on either file.
+No Sideset variables on either file.
+Sideset Distribution Factors will be compared:
+   ...             tol:    1e-06 (relative), floor:        0
+No Edgeblock variables on either file.
+No Faceblock variables on either file.
+
+  ==============================================================
+   NOTE: All node and element ids are reported as global ids.
+
+Sideset Distribution Factors:
+  --------- Time step 1, 0.0000000e+00 ~ 0.0000000e+00, rel diff:  0.00000e+00 ---------
+Nodal variables:
+
+exodiff: Files are the same
+
+<end of output>
+Test time =   5.04 sec
+----------------------------------------------------------
+Test Passed.
+"Elastic_Tet4_regression" end time: Mar 07 06:11 MST
+"Elastic_Tet4_regression" time elapsed: 00:00:05
+----------------------------------------------------------
+
+30/60 Testing: runBLASUnitTests
+30/60 Test: runBLASUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/BLASUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runBLASUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3187,79 +7924,118 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.49e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.9e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00938 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.000265 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.000494 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.00024 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00141 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (0.00108 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00571 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.0233 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.000159 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (7.54e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.66 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (5.08e-05 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.0047 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.0022 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.0117 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00525 sec)
+
+Total Time: 0.685 sec
+
+Summary: total = 8, run = 8, passed = 8, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.87 sec
+----------------------------------------------------------
+Test Passed.
+"runBLASUnitTests" end time: Mar 07 06:11 MST
+"runBLASUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+31/60 Testing: runPlatoMathHelpersUnitTests
+31/60 Test: runPlatoMathHelpersUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/PlatoMathHelpersUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runPlatoMathHelpersUnitTests" start time: Mar 07 06:11 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 3.78e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.01 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (0.000263 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (0.00051 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (0.000245 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.00137 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (0.00105 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00561 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00538 sec)
 8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
  pth::is_same(tMatrixAB->rowMap(), tSlowDumbMatrixAB->rowMap()) = 1 == true : passed
- pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:428
- [FAILED]  (0.02 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
- Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:412
+ pth::is_equivalent(tMatrixAB->rowMap(), tMatrixAB->columnIndices(), tMatrixAB->entries(), tSlowDumbMatrixAB->columnIndices(), tSlowDumbMatrixAB->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:428
+ [FAILED]  (0.0126 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest
+ Location: /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:412
  
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00548 sec)
-10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (0.000173 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000107 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000116 sec)
-13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (0.000112 sec)
-14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (0.000263 sec)
-15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (0.000183 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.00219 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000369 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000363 sec)
-19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (0.000159 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000614 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (0.000103 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (4.12e-05 sec)
+9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00512 sec)
+10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (0.000174 sec)
+11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (0.000102 sec)
+12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (0.000112 sec)
+13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (0.000124 sec)
+14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (0.000258 sec)
+15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (0.000179 sec)
+16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.0022 sec)
+17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (0.000389 sec)
+18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (0.000361 sec)
+19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (0.000156 sec)
+20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (0.000623 sec)
+21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (9.99e-05 sec)
+22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (3.93e-05 sec)
 23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00829 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.00231 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.00314 sec)
+24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.00225 sec)
+25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.0031 sec)
 26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
  pth::is_same(tMatrixB1A1->rowMap(), tSlowDumbMatrixB1A1->rowMap()) = 1 == true : passed
  pth::is_equivalent(tMatrixB1A1->rowMap(), tMatrixB1A1->columnIndices(), tMatrixB1A1->entries(), tSlowDumbMatrixB1A1->columnIndices(), tSlowDumbMatrixB1A1->entries()) = 1 == true : passed
- pth::is_same(tMatrixA1B3->rowMap(), tSlowDumbMatrixA1B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1614
- pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1615
- pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1619
+ pth::is_same(tMatrixA1B3->rowMap(), tSlowDumbMatrixA1B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1614
+ pth::is_equivalent(tMatrixA1B3->rowMap(), tMatrixA1B3->columnIndices(), tMatrixA1B3->entries(), tSlowDumbMatrixA1B3->columnIndices(), tSlowDumbMatrixA1B3->entries()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1615
+ pth::is_same(tMatrixA2B3->rowMap(), tSlowDumbMatrixA2B3->rowMap()) = 0 == true : FAILED ==> /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1619
  pth::is_equivalent(tMatrixA2B3->rowMap(), tMatrixA2B3->columnIndices(), tMatrixA2B3->entries(), tSlowDumbMatrixA2B3->columnIndices(), tSlowDumbMatrixA2B3->entries()) = 1 == true : passed
  [FAILED]  (0.0013 sec) PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest
- Location: /projects/NT_Morph/morphormtests/analyzetests/PlatoMathHelpersTest.cpp:1415
+ Location: /projects/NT_Morph/analyze/unit_tests/PlatoMathHelpersTest.cpp:1415
  
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.00071 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.000367 sec)
-29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.000258 sec)
-30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0208 sec)
-31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00647 sec)
+27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (0.000697 sec)
+28. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (0.00037 sec)
+29. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (0.000263 sec)
+30. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0203 sec)
+31. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00645 sec)
 
 The following tests FAILED:
     8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... 
     26. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect3_UnitTest ... 
 
-Total Time: 0.116 sec
+Total Time: 0.0902 sec
 
 Summary: total = 32, run = 32, passed = 30, failed = 2
 
 End Result: TEST FAILED
 <end of output>
-Test time =   1.30 sec
+Test time =   1.17 sec
 ----------------------------------------------------------
 Test Failed.
-"runPlatoMathHelpersUnitTests" end time: Mar 05 06:21 MST
+"runPlatoMathHelpersUnitTests" end time: Mar 07 06:11 MST
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-25/37 Testing: runBLASUnitTests
-25/37 Test: runBLASUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/BLASUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runBLASUnitTests" start time: Mar 05 06:21 MST
+32/60 Testing: runCrsMatrixUtilsUnitTests
+32/60 Test: runCrsMatrixUtilsUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/CrsMatrixUtilsUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runCrsMatrixUtilsUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3268,37 +8044,34 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.76e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.84e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (0.000218 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (8.31e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (0.648 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (6.92e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00439 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.016 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00643 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00502 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (3.61e-05 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.07e-05 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (9.31e-06 sec)
+3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (9.38e-06 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (4.96e-05 sec)
 
-Total Time: 0.68 sec
+Total Time: 0.000197 sec
 
-Summary: total = 8, run = 8, passed = 8, failed = 0
+Summary: total = 5, run = 5, passed = 5, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.88 sec
+Test time =   1.12 sec
 ----------------------------------------------------------
 Test Passed.
-"runBLASUnitTests" end time: Mar 05 06:21 MST
-"runBLASUnitTests" time elapsed: 00:00:01
+"runCrsMatrixUtilsUnitTests" end time: Mar 07 06:11 MST
+"runCrsMatrixUtilsUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-26/37 Testing: runElectroThermalUnitTests
-26/37 Test: runElectroThermalUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/ElectroThermalUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runElectroThermalUnitTests" start time: Mar 05 06:21 MST
+33/60 Testing: runElementUnitTests
+33/60 Test: runElementUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElementUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElementUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3307,36 +8080,91 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.32e-06)
+Sorting tests by group name then by the order they were added ... (time = 9.7e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.0232 sec)
-1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00776 sec)
-2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
-====================
-TachoSolver: Release
-====================
-[Passed] (0.0147 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (7.69e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (5.99e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (8.34e-05 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (4.32e-05 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (1.8e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (1.88e-06 sec)
+6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (3.75e-05 sec)
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (3.8e-05 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.7e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.06e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (2.82e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (7.84e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (3.8e-05 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000198 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000166 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.27e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.5e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.69e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.42e-05 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.61e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000128 sec)
+21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (7.19e-05 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (6.41e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.23e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (1.92e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (3.83e-05 sec)
+26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.31e-05 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (3.44e-05 sec)
+28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (4.64e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.69e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (3.72e-05 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.14e-05 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (1.9e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (4.92e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (6.14e-05 sec)
+35. Tet10_Tet10_Constants_UnitTest ... [Passed] (1.95e-06 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (3.93e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.28e-05 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.06e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.41e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.22e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (7.64e-05 sec)
+42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00742 sec)
+43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.91e-05 sec)
+44. Tet10_SurfaceArea_UnitTest ... [Passed] (9.2e-05 sec)
+45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.84e-06 sec)
+46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (3.98e-05 sec)
+47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.57e-05 sec)
+48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.68e-06 sec)
+49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.36e-06 sec)
+50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (3.81e-05 sec)
+51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (3.47e-05 sec)
+52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.22e-06 sec)
+53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.58e-05 sec)
+54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (4.62e-05 sec)
+55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.08e-06 sec)
+56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (3.86e-05 sec)
+57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.42e-05 sec)
+58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.12e-06 sec)
+59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000104 sec)
+60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (5.59e-05 sec)
+61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (6.55e-05 sec)
 
-Total Time: 0.0458 sec
+Total Time: 0.00998 sec
 
-Summary: total = 3, run = 3, passed = 3, failed = 0
+Summary: total = 62, run = 62, passed = 62, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.22 sec
+Test time =   1.10 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectroThermalUnitTests" end time: Mar 05 06:21 MST
-"runElectroThermalUnitTests" time elapsed: 00:00:01
+"runElementUnitTests" end time: Mar 07 06:11 MST
+"runElementUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-27/37 Testing: runEllipticNitscheUnitTests
-27/37 Test: runEllipticNitscheUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/EllipticNitscheUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runEllipticNitscheUnitTests" start time: Mar 05 06:21 MST
+34/60 Testing: runLinearMaterialModelUnitTests
+34/60 Test: runLinearMaterialModelUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/LinearMaterialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runLinearMaterialModelUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3345,112 +8173,59 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.98e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.19e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000256 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.0045 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.011 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00533 sec)
-4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00484 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00415 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00359 sec)
-7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00361 sec)
-8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00312 sec)
-9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00278 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00252 sec)
-11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00255 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00259 sec)
-13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00254 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00259 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00252 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00248 sec)
-17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.0026 sec)
-18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00259 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.0027 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00281 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00284 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000148 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000101 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (1.7e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.65e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.13e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.04e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.07e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.15e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.43e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.01e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (2.85e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (9.94e-05 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (3.81e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.47e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.35e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.46e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.45e-05 sec)
+17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.21e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.49e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.17e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.11e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.06e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.07e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.03e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.03e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.04e-05 sec)
+26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.02e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.08e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.04e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.04e-05 sec)
 
-Total Time: 0.0749 sec
-
-Summary: total = 22, run = 22, passed = 22, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   1.21 sec
-----------------------------------------------------------
-Test Passed.
-"runEllipticNitscheUnitTests" end time: Mar 05 06:21 MST
-"runEllipticNitscheUnitTests" time elapsed: 00:00:01
-----------------------------------------------------------
-
-28/37 Testing: runLinearMaterialModelUnitTests
-28/37 Test: runLinearMaterialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/LinearMaterialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runLinearMaterialModelUnitTests" start time: Mar 05 06:21 MST
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 3.77e-06)
-
-Running unit tests ...
-
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.00017 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000107 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (1.84e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.85e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.33e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.23e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.18e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.73e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.25e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.15e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (3.36e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (0.000107 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.01e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (3.73e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.54e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.7e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.69e-05 sec)
-17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.45e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.72e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.38e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.36e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.32e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.28e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.28e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.25e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.24e-05 sec)
-26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.23e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.28e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.3e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.25e-05 sec)
-
-Total Time: 0.00149 sec
+Total Time: 0.00129 sec
 
 Summary: total = 30, run = 30, passed = 30, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.14 sec
+Test time =   1.07 sec
 ----------------------------------------------------------
 Test Passed.
-"runLinearMaterialModelUnitTests" end time: Mar 05 06:21 MST
+"runLinearMaterialModelUnitTests" end time: Mar 07 06:11 MST
 "runLinearMaterialModelUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-29/37 Testing: runPlatoMaterialModelUnitTests
-29/37 Test: runPlatoMaterialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/PlatoMaterialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runPlatoMaterialModelUnitTests" start time: Mar 05 06:21 MST
+35/60 Testing: runMaterialBasisUnitTests
+35/60 Test: runMaterialBasisUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/MaterialBasisUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runMaterialBasisUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3459,46 +8234,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.06e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000362 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (7.95e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000247 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000987 sec)
-4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.000158 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000971 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000117 sec)
-7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.00043 sec)
-
-Total Time: 0.00352 sec
-
-Summary: total = 8, run = 8, passed = 8, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   1.14 sec
-----------------------------------------------------------
-Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Mar 05 06:21 MST
-"runPlatoMaterialModelUnitTests" time elapsed: 00:00:01
-----------------------------------------------------------
-
-30/37 Testing: runMaterialBasisUnitTests
-30/37 Test: runMaterialBasisUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/MaterialBasisUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runMaterialBasisUnitTests" start time: Mar 05 06:21 MST
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 1.91e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.05e-06)
 
 Running unit tests ...
 
@@ -3512,34 +8248,34 @@ Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000
 REPORT: Reading basis
 Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
 
-[Passed] (0.00024 sec)
+[Passed] (0.000213 sec)
 1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
 
 REPORT: Reading basis
 Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
 
-[Passed] (5.36e-05 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000147 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000112 sec)
+[Passed] (4.77e-05 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (0.000126 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (0.000107 sec)
 
-Total Time: 0.000641 sec
+Total Time: 0.000559 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.25 sec
+Test time =   0.20 sec
 ----------------------------------------------------------
 Test Passed.
-"runMaterialBasisUnitTests" end time: Mar 05 06:21 MST
+"runMaterialBasisUnitTests" end time: Mar 07 06:11 MST
 "runMaterialBasisUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-31/37 Testing: runReadDataUnitTests
-31/37 Test: runReadDataUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/ReadDataUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runReadDataUnitTests" start time: Mar 05 06:21 MST
+36/60 Testing: runMeshMapUnitTests
+36/60 Test: runMeshMapUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/MeshMapUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runMeshMapUnitTests" start time: Mar 07 06:11 MST
 Output:
 ----------------------------------------------------------
 
@@ -3548,34 +8284,1298 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.22e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.35e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.54e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.79e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.31e-05 sec)
-3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00705 sec)
-4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.00878 sec)
+0. PlatoTestMeshMap_GetBasis_Tet4_UnitTest ... [Passed] (0.0116 sec)
+1. PlatoTestMeshMap_GetBasis_Tet10_UnitTest ... [Passed] (0.00729 sec)
+2. PlatoTestMeshMap_GetBasis_Hex8_UnitTest ... [Passed] (0.00454 sec)
+3. PlatoTestMeshMap_GetBasis_Quad4_UnitTest ... [Passed] (0.00216 sec)
+4. PlatoTestMeshMap_GetBasis_Hex27_UnitTest ... [Passed] (0.00672 sec)
+5. PlatoTestMeshMap_SymmetryPlane_UnitTest ... [Passed] (0.000136 sec)
+6. PlatoTestMeshMap_Translation_UnitTest ... [Passed] (9.28e-05 sec)
+7. PlatoTestMeshMap_SymmetryMeshMap_Tet10_UnitTest ... [Passed] (0.00604 sec)
+8. PlatoTestMeshMap_SymmetryMeshMap_UnitTest ... [Passed] (0.00598 sec)
+9. PlatoTestMeshMap_SymmetryMeshMap_Hex8_UnitTest ... [Passed] (0.00552 sec)
+10. PlatoTestMeshMap_SymmetryMeshMap_Quad4_UnitTest ... [Passed] (0.0029 sec)
+11. PlatoTestMeshMap_SymmetryMeshMapWFilter_UnitTest ... [Passed] (0.00673 sec)
+12. PlatoTestMeshMap_SymmetryMeshMapWFilter_Hex8_UnitTest ... [Passed] (0.00621 sec)
+13. PlatoTestMeshMap_SymmetryMeshMapWFilter_Quad4_UnitTest ... [Passed] (0.00345 sec)
+14. PlatoTestMeshMap_SymmetryMeshMapWFilter_Tet4_UnitTest ... [Passed] (0.00665 sec)
+15. PlatoTestMeshMap_TransposeMatrix_UnitTest ... [Passed] (0.209 sec)
+16. PlatoTestMeshMap_TransposeMatrix_Tet10_UnitTest ... [Passed] (8.02 sec)
 
-Total Time: 0.016 sec
+Total Time: 8.34 sec
+
+Summary: total = 17, run = 17, passed = 17, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   9.42 sec
+----------------------------------------------------------
+Test Passed.
+"runMeshMapUnitTests" end time: Mar 07 06:12 MST
+"runMeshMapUnitTests" time elapsed: 00:00:09
+----------------------------------------------------------
+
+37/60 Testing: runPlatoMaterialModelUnitTests
+37/60 Test: runPlatoMaterialModelUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/PlatoMaterialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runPlatoMaterialModelUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.19e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000339 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (7.19e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.00024 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.00093 sec)
+4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (0.00015 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000928 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (0.000111 sec)
+7. PlatoAnalyzeUnitTests_PlatoMaterialModel_MaterialModel_UnitTest ... [Passed] (0.000416 sec)
+
+Total Time: 0.00329 sec
+
+Summary: total = 8, run = 8, passed = 8, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.07 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoMaterialModelUnitTests" end time: Mar 07 06:12 MST
+"runPlatoMaterialModelUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+38/60 Testing: runPlatoMathTypesUnitTests
+38/60 Test: runPlatoMathTypesUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/PlatoMathTypesUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runPlatoMathTypesUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.69e-06)
+
+Running unit tests ...
+
+0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000226 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.43e-05 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.8e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (5.01e-06 sec)
+
+Total Time: 0.000349 sec
+
+Summary: total = 4, run = 4, passed = 4, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoMathTypesUnitTests" end time: Mar 07 06:12 MST
+"runPlatoMathTypesUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/60 Testing: runPlatoSpatialModelUnitTests
+39/60 Test: runPlatoSpatialModelUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/PlatoSpatialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runPlatoSpatialModelUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.14e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00683 sec)
+1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00923 sec)
+2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00431 sec)
+3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00431 sec)
+4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.0046 sec)
+5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00459 sec)
+
+Total Time: 0.034 sec
+
+Summary: total = 6, run = 6, passed = 6, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.12 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoSpatialModelUnitTests" end time: Mar 07 06:12 MST
+"runPlatoSpatialModelUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+40/60 Testing: runReadDataUnitTests
+40/60 Test: runReadDataUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ReadDataUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runReadDataUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.29e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (5.25e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.67e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (1.61e-05 sec)
+3. PlatoAnalyzeUnitTests_readCSV_UnitTest ... [Passed] (0.00713 sec)
+4. PlatoAnalyzeUnitTests_uniformSpatialBasis_UnitTest ... [Passed] (0.0166 sec)
+
+Total Time: 0.0239 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.10 sec
+----------------------------------------------------------
+Test Passed.
+"runReadDataUnitTests" end time: Mar 07 06:12 MST
+"runReadDataUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+41/60 Testing: runTensorNormUnitTests
+41/60 Test: runTensorNormUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/TensorNormUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runTensorNormUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.97e-06)
+
+Running unit tests ...
+
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000306 sec)
+1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (0.00016 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.000146 sec)
+
+Total Time: 0.000678 sec
+
+Summary: total = 3, run = 3, passed = 3, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"runTensorNormUnitTests" end time: Mar 07 06:12 MST
+"runTensorNormUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/60 Testing: runAugLagStressCriterionUnitTests
+42/60 Test: runAugLagStressCriterionUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/AugLagStressCriterionUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runAugLagStressCriterionUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.74e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000166 sec)
+1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (0.000115 sec)
+2. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (0.000172 sec)
+3. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (0.000161 sec)
+4. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (0.000152 sec)
+5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (0.00012 sec)
+6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (0.000115 sec)
+7. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00512 sec)
+8. PlatoAnalyzeUnitTests_MassCriterion_Normalized_Evaluate_UnitTest ... Function: F-0 Value: 0.500000
+[Passed] (0.00994 sec)
+9. PlatoAnalyzeUnitTests_MassCriterion_NotNormalized_Evaluate_UnitTest ... Function: F-0 Value: 1.000000
+[Passed] (0.00507 sec)
+10. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises3D_UnitTest ... [Passed] (0.00868 sec)
+11. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 5.318615
+Function: F-0 Value: 4.808023
+Function: F-0 Value: 5.588742
+Function: F-0 Value: 4.567061
+1.00000000e-01     2.55254644e+00     2.55254644e+00     2.04281037e-14
+Function: F-0 Value: 5.084033
+Function: F-0 Value: 5.032982
+Function: F-0 Value: 5.109704
+Function: F-0 Value: 5.007602
+1.00000000e-02     2.55254644e+00     2.55254644e+00     5.99520433e-14
+Function: F-0 Value: 5.061011
+Function: F-0 Value: 5.055906
+Function: F-0 Value: 5.063565
+Function: F-0 Value: 5.053355
+1.00000000e-03     2.55254644e+00     2.55254644e+00     7.50510765e-14
+Function: F-0 Value: 5.058714
+Function: F-0 Value: 5.058203
+Function: F-0 Value: 5.058969
+Function: F-0 Value: 5.057948
+1.00000000e-04     2.55254644e+00     2.55254644e+00     5.84821080e-12
+Function: F-0 Value: 5.058484
+Function: F-0 Value: 5.058433
+Function: F-0 Value: 5.058509
+Function: F-0 Value: 5.058407
+1.00000000e-05     2.55254644e+00     2.55254644e+00     2.29327668e-12
+Function: F-0 Value: 5.058461
+Function: F-0 Value: 5.058456
+Function: F-0 Value: 5.058464
+Function: F-0 Value: 5.058453
+1.00000000e-06     2.55254644e+00     2.55254644e+00     1.69264691e-09
+Function: F-0 Value: 5.058459
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058459
+Function: F-0 Value: 5.058458
+1.00000000e-07     2.55254644e+00     2.55254646e+00     1.96976502e-08
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-08     2.55254644e+00     2.55254654e+00     1.07035194e-07
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-09     2.55254644e+00     2.55254603e+00     4.11068884e-07
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-10     2.55254644e+00     2.55255372e+00     7.28647742e-06
+[Passed] (0.673 sec)
+12. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 19.872779
+Function: F-0 Value: 17.985386
+Function: F-0 Value: 20.870519
+Function: F-0 Value: 17.093952
+1.00000000e-01     9.43548284e+00     9.43548284e+00     3.55271368e-15
+Function: F-0 Value: 19.005899
+Function: F-0 Value: 18.817189
+Function: F-0 Value: 19.100786
+Function: F-0 Value: 18.723364
+1.00000000e-02     9.43548284e+00     9.43548284e+00     3.53495011e-13
+Function: F-0 Value: 18.920804
+Function: F-0 Value: 18.901933
+Function: F-0 Value: 18.930245
+Function: F-0 Value: 18.892503
+1.00000000e-03     9.43548284e+00     9.43548284e+00     2.36610731e-12
+Function: F-0 Value: 18.912310
+Function: F-0 Value: 18.910423
+Function: F-0 Value: 18.913254
+Function: F-0 Value: 18.909480
+1.00000000e-04     9.43548284e+00     9.43548284e+00     1.56905600e-11
+Function: F-0 Value: 18.911461
+Function: F-0 Value: 18.911272
+Function: F-0 Value: 18.911555
+Function: F-0 Value: 18.911178
+1.00000000e-05     9.43548284e+00     9.43548284e+00     2.93987057e-10
+Function: F-0 Value: 18.911376
+Function: F-0 Value: 18.911357
+Function: F-0 Value: 18.911386
+Function: F-0 Value: 18.911348
+1.00000000e-06     9.43548284e+00     9.43548284e+00     4.02848244e-09
+Function: F-0 Value: 18.911368
+Function: F-0 Value: 18.911366
+Function: F-0 Value: 18.911369
+Function: F-0 Value: 18.911365
+1.00000000e-07     9.43548284e+00     9.43548277e+00     6.82100278e-08
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911366
+1.00000000e-08     9.43548284e+00     9.43548280e+00     4.45252724e-08
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+1.00000000e-09     9.43548284e+00     9.43547699e+00     5.84729095e-06
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+1.00000000e-10     9.43548284e+00     9.43548943e+00     6.58720693e-06
+[Passed] (0.0135 sec)
+13. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 5.093929
+Function: F-0 Value: 5.023175
+Function: F-0 Value: 5.129587
+Function: F-0 Value: 4.988079
+1.00000000e-01     3.53766945e-01     3.53766945e-01     3.93574062e-14
+Function: F-0 Value: 5.061997
+Function: F-0 Value: 5.054922
+Function: F-0 Value: 5.065538
+Function: F-0 Value: 5.051387
+1.00000000e-02     3.53766945e-01     3.53766945e-01     6.46205311e-13
+Function: F-0 Value: 5.058812
+Function: F-0 Value: 5.058105
+Function: F-0 Value: 5.059166
+Function: F-0 Value: 5.057751
+1.00000000e-03     3.53766945e-01     3.53766945e-01     5.96328542e-12
+Function: F-0 Value: 5.058494
+Function: F-0 Value: 5.058423
+Function: F-0 Value: 5.058529
+Function: F-0 Value: 5.058388
+1.00000000e-04     3.53766945e-01     3.53766945e-01     7.09381998e-11
+Function: F-0 Value: 5.058462
+Function: F-0 Value: 5.058455
+Function: F-0 Value: 5.058466
+Function: F-0 Value: 5.058451
+1.00000000e-05     3.53766945e-01     3.53766945e-01     4.97060171e-11
+Function: F-0 Value: 5.058459
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058459
+Function: F-0 Value: 5.058458
+1.00000000e-06     3.53766945e-01     3.53766944e-01     6.31230734e-10
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058459
+Function: F-0 Value: 5.058458
+1.00000000e-07     3.53766945e-01     3.53766938e-01     7.14453913e-09
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-08     3.53766945e-01     3.53767304e-01     3.59229059e-07
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-09     3.53766945e-01     3.53761687e-01     5.25849945e-06
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+Function: F-0 Value: 5.058458
+1.00000000e-10     3.53766945e-01     3.53771827e-01     4.88153751e-06
+[Passed] (0.0105 sec)
+14. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 19.032994
+Function: F-0 Value: 18.790326
+Function: F-0 Value: 19.155211
+Function: F-0 Value: 18.669871
+1.00000000e-01     1.21333557e+00     1.21333557e+00     7.08322290e-14
+Function: F-0 Value: 18.923503
+Function: F-0 Value: 18.899236
+Function: F-0 Value: 18.935645
+Function: F-0 Value: 18.887112
+1.00000000e-02     1.21333557e+00     1.21333557e+00     5.14699394e-13
+Function: F-0 Value: 18.912580
+Function: F-0 Value: 18.910153
+Function: F-0 Value: 18.913793
+Function: F-0 Value: 18.908940
+1.00000000e-03     1.21333557e+00     1.21333557e+00     4.13336032e-12
+Function: F-0 Value: 18.911488
+Function: F-0 Value: 18.911245
+Function: F-0 Value: 18.911609
+Function: F-0 Value: 18.911124
+1.00000000e-04     1.21333557e+00     1.21333557e+00     1.24333210e-10
+Function: F-0 Value: 18.911379
+Function: F-0 Value: 18.911355
+Function: F-0 Value: 18.911391
+Function: F-0 Value: 18.911342
+1.00000000e-05     1.21333557e+00     1.21333557e+00     4.73578954e-11
+Function: F-0 Value: 18.911368
+Function: F-0 Value: 18.911365
+Function: F-0 Value: 18.911369
+Function: F-0 Value: 18.911364
+1.00000000e-06     1.21333557e+00     1.21333557e+00     2.32111774e-09
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911366
+1.00000000e-07     1.21333557e+00     1.21333556e+00     1.41634966e-08
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+1.00000000e-08     1.21333557e+00     1.21333681e+00     1.23520748e-06
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+1.00000000e-09     1.21333557e+00     1.21333373e+00     1.84381104e-06
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+Function: F-0 Value: 18.911367
+1.00000000e-10     1.21333557e+00     1.21338199e+00     4.64138831e-05
+[Passed] (0.0144 sec)
+
+Total Time: 0.742 sec
+
+Summary: total = 15, run = 15, passed = 15, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.89 sec
+----------------------------------------------------------
+Test Passed.
+"runAugLagStressCriterionUnitTests" end time: Mar 07 06:12 MST
+"runAugLagStressCriterionUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+43/60 Testing: runAugLagStressUnitTests
+43/60 Test: runAugLagStressUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/AugLagStressUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runAugLagStressUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 3.72e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (0.000124 sec)
+1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (7.78e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (9.47e-05 sec)
+3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.00727 sec)
+4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.00649 sec)
+5. PlatoAnalyzeUnitTests_AugLagQuadratic_EvalTensileEnergyScalarFuncBase2D_UnitTest ... Function: F-0 Value: 775.077291
+[Passed] (0.00267 sec)
+6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00481 sec)
+7. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradZ_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 21.308384
+Function: F-0 Value: 18.331803
+Function: F-0 Value: 22.941536
+Function: F-0 Value: 16.978984
+1.00000000e-01     1.48750849e+01     1.48750834e+01     1.48466974e-06
+Function: F-0 Value: 19.922620
+Function: F-0 Value: 19.625116
+Function: F-0 Value: 20.072776
+Function: F-0 Value: 19.477761
+1.00000000e-02     1.48750849e+01     1.48750849e+01     1.49034562e-10
+Function: F-0 Value: 19.788281
+Function: F-0 Value: 19.758531
+Function: F-0 Value: 19.803170
+Function: F-0 Value: 19.743670
+1.00000000e-03     1.48750849e+01     1.48750849e+01     6.60094202e-12
+Function: F-0 Value: 19.774889
+Function: F-0 Value: 19.771914
+Function: F-0 Value: 19.776376
+Function: F-0 Value: 19.770426
+1.00000000e-04     1.48750849e+01     1.48750849e+01     4.05542266e-12
+Function: F-0 Value: 19.773550
+Function: F-0 Value: 19.773252
+Function: F-0 Value: 19.773699
+Function: F-0 Value: 19.773104
+1.00000000e-05     1.48750849e+01     1.48750849e+01     3.39372974e-10
+Function: F-0 Value: 19.773416
+Function: F-0 Value: 19.773386
+Function: F-0 Value: 19.773431
+Function: F-0 Value: 19.773371
+1.00000000e-06     1.48750849e+01     1.48750849e+01     5.96450178e-09
+Function: F-0 Value: 19.773403
+Function: F-0 Value: 19.773400
+Function: F-0 Value: 19.773404
+Function: F-0 Value: 19.773398
+1.00000000e-07     1.48750849e+01     1.48750849e+01     2.90571407e-08
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-08     1.48750849e+01     1.48750842e+01     7.09993930e-07
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-09     1.48750849e+01     1.48750861e+01     1.12557480e-06
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-10     1.48750849e+01     1.48751974e+01     1.12443937e-04
+[Passed] (0.672 sec)
+8. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 0.240806
+Function: F-0 Value: 0.234634
+Function: F-0 Value: 0.243943
+Function: F-0 Value: 0.231599
+1.00000000e-01     3.08591213e-02     3.08591212e-02     1.38084471e-10
+Function: F-0 Value: 0.238011
+Function: F-0 Value: 0.237394
+Function: F-0 Value: 0.238320
+Function: F-0 Value: 0.237086
+1.00000000e-02     3.08591213e-02     3.08591213e-02     1.19904087e-14
+Function: F-0 Value: 0.237733
+Function: F-0 Value: 0.237672
+Function: F-0 Value: 0.237764
+Function: F-0 Value: 0.237641
+1.00000000e-03     3.08591213e-02     3.08591213e-02     3.48290841e-13
+Function: F-0 Value: 0.237706
+Function: F-0 Value: 0.237700
+Function: F-0 Value: 0.237709
+Function: F-0 Value: 0.237696
+1.00000000e-04     3.08591213e-02     3.08591213e-02     8.63989089e-12
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237702
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237702
+1.00000000e-05     3.08591213e-02     3.08591213e-02     2.14074557e-11
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+1.00000000e-06     3.08591213e-02     3.08591213e-02     2.58020862e-11
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+1.00000000e-07     3.08591213e-02     3.08591247e-02     3.38582075e-09
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+1.00000000e-08     3.08591213e-02     3.08591310e-02     9.65395491e-09
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+1.00000000e-09     3.08591213e-02     3.08586652e-02     4.56177123e-07
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+Function: F-0 Value: 0.237703
+1.00000000e-10     3.08591213e-02     3.08637375e-02     4.61615432e-06
+[Passed] (0.00958 sec)
+9. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 19.990642
+Function: F-0 Value: 19.558206
+Function: F-0 Value: 20.209945
+Function: F-0 Value: 19.345041
+1.00000000e-01     2.16214940e+00     2.16214940e+00     1.87833749e-10
+Function: F-0 Value: 19.795033
+Function: F-0 Value: 19.751790
+Function: F-0 Value: 19.816685
+Function: F-0 Value: 19.730199
+1.00000000e-02     2.16214940e+00     2.16214940e+00     4.06918943e-12
+Function: F-0 Value: 19.775563
+Function: F-0 Value: 19.771239
+Function: F-0 Value: 19.777726
+Function: F-0 Value: 19.769077
+1.00000000e-03     2.16214940e+00     2.16214940e+00     1.07602816e-11
+Function: F-0 Value: 19.773617
+Function: F-0 Value: 19.773185
+Function: F-0 Value: 19.773834
+Function: F-0 Value: 19.772969
+1.00000000e-04     2.16214940e+00     2.16214940e+00     4.29388525e-10
+Function: F-0 Value: 19.773423
+Function: F-0 Value: 19.773379
+Function: F-0 Value: 19.773444
+Function: F-0 Value: 19.773358
+1.00000000e-05     2.16214940e+00     2.16214940e+00     1.03314513e-09
+Function: F-0 Value: 19.773403
+Function: F-0 Value: 19.773399
+Function: F-0 Value: 19.773405
+Function: F-0 Value: 19.773397
+1.00000000e-06     2.16214940e+00     2.16214940e+00     8.57549587e-11
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773402
+Function: F-0 Value: 19.773401
+1.00000000e-07     2.16214940e+00     2.16214954e+00     1.39529767e-07
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-08     2.16214940e+00     2.16215232e+00     2.92248881e-06
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-09     2.16214940e+00     2.16209598e+00     5.34176289e-05
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+Function: F-0 Value: 19.773401
+1.00000000e-10     2.16214940e+00     2.16207496e+00     7.44378515e-05
+[Passed] (0.0141 sec)
+10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.00445 sec)
+11. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-02     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-03     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-04     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-05     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-06     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-07     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
+[Passed] (0.00863 sec)
+12. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-02     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-03     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-04     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-05     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-06     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-07     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
+1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
+[Passed] (0.0117 sec)
+13. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     3.08591213e-02     3.08591212e-02     1.38084471e-10
+1.00000000e-02     3.08591213e-02     3.08591213e-02     1.19904087e-14
+1.00000000e-03     3.08591213e-02     3.08591213e-02     3.48290841e-13
+1.00000000e-04     3.08591213e-02     3.08591213e-02     8.63989089e-12
+1.00000000e-05     3.08591213e-02     3.08591213e-02     2.14074557e-11
+1.00000000e-06     3.08591213e-02     3.08591213e-02     2.58020862e-11
+1.00000000e-07     3.08591213e-02     3.08591247e-02     3.38582075e-09
+1.00000000e-08     3.08591213e-02     3.08591310e-02     9.65395491e-09
+1.00000000e-09     3.08591213e-02     3.08586652e-02     4.56177123e-07
+1.00000000e-10     3.08591213e-02     3.08637375e-02     4.61615432e-06
+[Passed] (0.00979 sec)
+14. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     2.16214940e+00     2.16214940e+00     1.87833749e-10
+1.00000000e-02     2.16214940e+00     2.16214940e+00     4.06918943e-12
+1.00000000e-03     2.16214940e+00     2.16214940e+00     1.07602816e-11
+1.00000000e-04     2.16214940e+00     2.16214940e+00     4.29388525e-10
+1.00000000e-05     2.16214940e+00     2.16214940e+00     1.03314513e-09
+1.00000000e-06     2.16214940e+00     2.16214940e+00     8.57549587e-11
+1.00000000e-07     2.16214940e+00     2.16214954e+00     1.39529767e-07
+1.00000000e-08     2.16214940e+00     2.16215232e+00     2.92248881e-06
+1.00000000e-09     2.16214940e+00     2.16209598e+00     5.34176289e-05
+1.00000000e-10     2.16214940e+00     2.16207496e+00     7.44378515e-05
+[Passed] (0.0349 sec)
+15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00445 sec)
+16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.00432 sec)
+17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (7.39e-05 sec)
+18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (6.34e-05 sec)
+19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (6.08e-05 sec)
+20. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     8.71228138e-02     8.71228138e-02     8.74300632e-16
+1.00000000e-02     8.71228138e-02     8.71228138e-02     1.63757896e-15
+1.00000000e-03     8.71228138e-02     8.71228138e-02     3.77198273e-14
+1.00000000e-04     8.71228138e-02     8.71228138e-02     5.92817462e-13
+1.00000000e-05     8.71228138e-02     8.71228138e-02     1.99770755e-12
+1.00000000e-06     8.71228138e-02     8.71228138e-02     2.20571339e-11
+1.00000000e-07     8.71228138e-02     8.71228130e-02     7.27343394e-10
+1.00000000e-08     8.71228138e-02     8.71228182e-02     4.45369737e-09
+1.00000000e-09     8.71228138e-02     8.71227350e-02     7.88130295e-08
+1.00000000e-10     8.71228138e-02     8.71241967e-02     1.38298062e-06
+[Passed] (0.00791 sec)
+21. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     7.67211177e-01     7.67211177e-01     1.67201364e-10
+1.00000000e-02     7.67211177e-01     7.67211177e-01     8.26894109e-13
+1.00000000e-03     7.67211177e-01     7.67211177e-01     1.02901021e-11
+1.00000000e-04     7.67211177e-01     7.67211177e-01     1.71638481e-10
+1.00000000e-05     7.67211177e-01     7.67211177e-01     1.54026902e-10
+1.00000000e-06     7.67211177e-01     7.67211177e-01     4.13079015e-10
+1.00000000e-07     7.67211177e-01     7.67211155e-01     2.22354707e-08
+1.00000000e-08     7.67211177e-01     7.67211716e-01     5.39537380e-07
+1.00000000e-09     7.67211177e-01     7.67199637e-01     1.15396891e-05
+1.00000000e-10     7.67211177e-01     7.67278833e-01     6.76562200e-05
+[Passed] (0.00806 sec)
+22. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     8.43566483e-02     8.43566483e-02     1.94289029e-16
+1.00000000e-02     8.43566483e-02     8.43566483e-02     1.66533454e-15
+1.00000000e-03     8.43566483e-02     8.43566483e-02     1.68337566e-14
+1.00000000e-04     8.43566483e-02     8.43566483e-02     5.47520362e-13
+1.00000000e-05     8.43566483e-02     8.43566483e-02     1.02530484e-12
+1.00000000e-06     8.43566483e-02     8.43566484e-02     4.33836300e-11
+1.00000000e-07     8.43566483e-02     8.43566486e-02     2.65428235e-10
+1.00000000e-08     8.43566483e-02     8.43566402e-02     8.15376304e-09
+1.00000000e-09     8.43566483e-02     8.43566328e-02     1.55552499e-08
+1.00000000e-10     8.43566483e-02     8.43565958e-02     5.25626840e-08
+[Passed] (0.0102 sec)
+23. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     1.10155417e+01     1.10155417e+01     1.75914572e-09
+1.00000000e-02     1.10155417e+01     1.10155417e+01     3.32001093e-12
+1.00000000e-03     1.10155417e+01     1.10155417e+01     2.28617125e-11
+1.00000000e-04     1.10155417e+01     1.10155417e+01     8.08473288e-10
+1.00000000e-05     1.10155417e+01     1.10155417e+01     1.51263357e-09
+1.00000000e-06     1.10155417e+01     1.10155417e+01     9.56545065e-09
+1.00000000e-07     1.10155417e+01     1.10155412e+01     5.42472501e-07
+1.00000000e-08     1.10155417e+01     1.10155587e+01     1.69960907e-05
+1.00000000e-09     1.10155417e+01     1.10155275e+01     1.42677897e-05
+1.00000000e-10     1.10155417e+01     1.10157098e+01     1.68104846e-04
+[Passed] (0.0112 sec)
+24. PlatoAnalyzeUnitTests_AugLagGeneral_computeStructuralMass_UnitTest ... [Passed] (0.00426 sec)
+25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (7.48e-05 sec)
+26. PlatoAnalyzeUnitTests_MassPlusTensileEnergy2D_UnitTest ... Function: F-0 Value: 0.500000
+Function: F-1 Value: 775.077291
+[Passed] (0.00269 sec)
+27. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 0.142453
+Function: F-1 Value: 0.347163
+Function: F-0 Value: 0.123025
+Function: F-1 Value: 0.338451
+Function: F-0 Value: 0.153105
+Function: F-1 Value: 0.351519
+Function: F-0 Value: 0.114188
+Function: F-1 Value: 0.334095
+1.00000000e-01     1.29759370e-01     1.29759360e-01     1.00659802e-08
+Function: F-0 Value: 0.133411
+Function: F-1 Value: 0.343243
+Function: F-0 Value: 0.131469
+Function: F-1 Value: 0.342371
+Function: F-0 Value: 0.134391
+Function: F-1 Value: 0.343678
+Function: F-0 Value: 0.130507
+Function: F-1 Value: 0.341936
+1.00000000e-02     1.29759370e-01     1.29759370e-01     1.00575104e-12
+Function: F-0 Value: 0.132534
+Function: F-1 Value: 0.342851
+Function: F-0 Value: 0.132340
+Function: F-1 Value: 0.342763
+Function: F-0 Value: 0.132631
+Function: F-1 Value: 0.342894
+Function: F-0 Value: 0.132243
+Function: F-1 Value: 0.342720
+1.00000000e-03     1.29759370e-01     1.29759370e-01     1.05748743e-14
+Function: F-0 Value: 0.132446
+Function: F-1 Value: 0.342811
+Function: F-0 Value: 0.132427
+Function: F-1 Value: 0.342803
+Function: F-0 Value: 0.132456
+Function: F-1 Value: 0.342816
+Function: F-0 Value: 0.132417
+Function: F-1 Value: 0.342798
+1.00000000e-04     1.29759370e-01     1.29759370e-01     2.90600877e-14
+Function: F-0 Value: 0.132438
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132436
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132439
+Function: F-1 Value: 0.342808
+Function: F-0 Value: 0.132435
+Function: F-1 Value: 0.342806
+1.00000000e-05     1.29759370e-01     1.29759370e-01     7.27992666e-12
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-06     1.29759370e-01     1.29759370e-01     1.83821292e-11
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-07     1.29759370e-01     1.29759370e-01     4.11829293e-10
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-08     1.29759370e-01     1.29759372e-01     1.70708947e-09
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-09     1.29759370e-01     1.29759259e-01     1.11165585e-07
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-10     1.29759370e-01     1.29760369e-01     9.99057440e-07
+[Passed] (0.015 sec)
+28. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 0.482992
+Function: F-1 Value: 0.340109
+Function: F-0 Value: 0.416961
+Function: F-1 Value: 0.331674
+Function: F-0 Value: 0.519178
+Function: F-1 Value: 0.344327
+Function: F-0 Value: 0.386912
+Function: F-1 Value: 0.327456
+1.00000000e-01     3.61615967e-01     3.61615935e-01     3.24261181e-08
+Function: F-0 Value: 0.452264
+Function: F-1 Value: 0.336313
+Function: F-0 Value: 0.445665
+Function: F-1 Value: 0.335470
+Function: F-0 Value: 0.455595
+Function: F-1 Value: 0.336735
+Function: F-0 Value: 0.442395
+Function: F-1 Value: 0.335048
+1.00000000e-02     3.61615967e-01     3.61615967e-01     3.25367511e-12
+Function: F-0 Value: 0.449284
+Function: F-1 Value: 0.335934
+Function: F-0 Value: 0.448624
+Function: F-1 Value: 0.335849
+Function: F-0 Value: 0.449615
+Function: F-1 Value: 0.335976
+Function: F-0 Value: 0.448295
+Function: F-1 Value: 0.335807
+1.00000000e-03     3.61615967e-01     3.61615967e-01     3.49720253e-14
+Function: F-0 Value: 0.448987
+Function: F-1 Value: 0.335896
+Function: F-0 Value: 0.448921
+Function: F-1 Value: 0.335887
+Function: F-0 Value: 0.449020
+Function: F-1 Value: 0.335900
+Function: F-0 Value: 0.448888
+Function: F-1 Value: 0.335883
+1.00000000e-04     3.61615967e-01     3.61615967e-01     3.68038933e-13
+Function: F-0 Value: 0.448958
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448951
+Function: F-1 Value: 0.335891
+Function: F-0 Value: 0.448961
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448948
+Function: F-1 Value: 0.335891
+1.00000000e-05     3.61615967e-01     3.61615967e-01     1.85235161e-12
+Function: F-0 Value: 0.448955
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448955
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-06     3.61615967e-01     3.61615967e-01     1.48050461e-11
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-07     3.61615967e-01     3.61615967e-01     6.23573193e-10
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-08     3.61615967e-01     3.61615963e-01     4.23179808e-09
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-09     3.61615967e-01     3.61615996e-01     2.90748927e-08
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-10     3.61615967e-01     3.61617773e-01     1.80543173e-06
+[Passed] (0.0174 sec)
+29. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_2D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 0.133336
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.131542
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.134240
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.130652
+Function: F-1 Value: 0.342807
+1.00000000e-01     8.96965385e-03     8.96965385e-03     5.77662918e-16
+Function: F-0 Value: 0.132526
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132347
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132616
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132257
+Function: F-1 Value: 0.342807
+1.00000000e-02     8.96965385e-03     8.96965385e-03     1.63046660e-14
+Function: F-0 Value: 0.132446
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132428
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132455
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132419
+Function: F-1 Value: 0.342807
+1.00000000e-03     8.96965385e-03     8.96965385e-03     1.38200215e-13
+Function: F-0 Value: 0.132438
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132436
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132439
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132435
+Function: F-1 Value: 0.342807
+1.00000000e-04     8.96965385e-03     8.96965385e-03     1.74917893e-12
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-05     8.96965385e-03     8.96965386e-03     1.30393439e-12
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-06     8.96965385e-03     8.96965383e-03     2.87646053e-11
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-07     8.96965385e-03     8.96965308e-03     7.78165147e-10
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-08     8.96965385e-03     8.96966251e-03     8.65873056e-09
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-09     8.96965385e-03     8.96952882e-03     1.25030625e-07
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+Function: F-0 Value: 0.132437
+Function: F-1 Value: 0.342807
+1.00000000e-10     8.96965385e-03     8.97004693e-03     3.93073453e-07
+[Passed] (0.0149 sec)
+30. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_3D_UnitTest ...         
+Step Size          Grad'*Step         FD Approx          abs(Error)
+Function: F-0 Value: 0.451789
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.446133
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.454637
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.443325
+Function: F-1 Value: 0.335892
+1.00000000e-01     2.82793451e-02     2.82793451e-02     1.44328993e-15
+Function: F-0 Value: 0.449237
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448672
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.449520
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448389
+Function: F-1 Value: 0.335892
+1.00000000e-02     2.82793451e-02     2.82793451e-02     9.95037386e-15
+Function: F-0 Value: 0.448983
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448926
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.449011
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448898
+Function: F-1 Value: 0.335892
+1.00000000e-03     2.82793451e-02     2.82793451e-02     1.19574489e-13
+Function: F-0 Value: 0.448957
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448952
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448960
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448949
+Function: F-1 Value: 0.335892
+1.00000000e-04     2.82793451e-02     2.82793451e-02     2.04395875e-12
+Function: F-0 Value: 0.448955
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448955
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-05     2.82793451e-02     2.82793451e-02     4.54043053e-13
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-06     2.82793451e-02     2.82793450e-02     1.40157105e-10
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-07     2.82793451e-02     2.82793455e-02     3.96450692e-10
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-08     2.82793451e-02     2.82793779e-02     3.27779556e-08
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-09     2.82793451e-02     2.82792216e-02     1.23578454e-07
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+Function: F-0 Value: 0.448954
+Function: F-1 Value: 0.335892
+1.00000000e-10     2.82793451e-02     2.82807111e-02     1.36597077e-06
+[Passed] (0.0174 sec)
+
+Total Time: 0.905 sec
+
+Summary: total = 31, run = 31, passed = 31, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   2.10 sec
+----------------------------------------------------------
+Test Passed.
+"runAugLagStressUnitTests" end time: Mar 07 06:12 MST
+"runAugLagStressUnitTests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+44/60 Testing: runCriterionStateResponseUnitTests
+44/60 Test: runCriterionStateResponseUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/CriterionStateResponseUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runCriterionStateResponseUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 3.06e-06)
+
+Running unit tests ...
+
+0. CriterionStateResponse_TestFileCSV_1_UnitTest ... [Passed] (0.000189 sec)
+1. CriterionStateResponse_TestFileCSV_2_UnitTest ... [Passed] (5.99e-05 sec)
+2. CriterionStateResponse_TestFileCSV_3_UnitTest ... [Passed] (7.9e-05 sec)
+3. CriterionStateResponse_TestFileCSV_4_UnitTest ... [Passed] (0.00818 sec)
+4. CriterionStateResponse_TestFileCSV_5_UnitTest ... [Passed] (0.00022 sec)
+5. CriterionStateResponse_TestFileCSV_6_UnitTest ... [Passed] (0.000241 sec)
+6. CriterionStateResponse_StateMisfit_AllDofsActive_UnitTest ... [Passed] (0.686 sec)
+7. CriterionStateResponse_StateMisfit_ActiveDofDispY_UnitTest ... [Passed] (0.0132 sec)
+8. CriterionStateResponse_Value_UnitTest ... cudaDeviceSynchronize() error( cudaErrorIllegalAddress): an illegal memory access was encountered /tmp/hansen/spack-stage/spack-stage-trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/spack-src/packages/kokkos/core/src/Cuda/Kokkos_Cuda_Instance.cpp:139
+Backtrace:
+[0x7f24c52f48e9] Kokkos::Impl::save_stacktrace()
+[0x7f24c52eb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
+[0x7f24c52eb1bf] Kokkos::Impl::host_abort(char const*)
+[0x7f24c52fd20b] Kokkos::Impl::cuda_internal_error_abort(cudaError, char const*, char const*, int)
+[0x7f24c52fd3ae] Kokkos::Impl::cuda_device_synchronize(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x7f24c52e268d] Kokkos::Impl::ExecSpaceManager::static_fence(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x7f24caff416c] 
+[0x7f24cb174605] Plato::Elliptic::CriterionStateResponse<Plato::Elliptic::ResidualTypes<Plato::MechanicsElement<Plato::Tet4, 1> > >::parseDofs(Teuchos::ParameterList&)
+[0x7f24cb1760b1] Plato::Elliptic::CriterionStateResponse<Plato::Elliptic::ResidualTypes<Plato::MechanicsElement<Plato::Tet4, 1> > >::CriterionStateResponse(Plato::SpatialDomain const&, Plato::DataMap&, Teuchos::ParameterList&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x55f500e05d9c] CriterionStateResponseTest::CriterionStateResponse_Value_UnitTest::runUnitTestImpl(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&, bool&) const
+[0x7f24c59c353b] Teuchos::UnitTestBase::runUnitTest(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&) const
+[0x7f24c59c9513] Teuchos::UnitTestRepository::runUnitTestImpl(Teuchos::UnitTestBase const&, Teuchos::basic_FancyOStream<char, std::char_traits<char> >&)
+[0x7f24c59cb433] Teuchos::UnitTestRepository::runUnitTests(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&)
+[0x7f24c59cbff7] Teuchos::UnitTestRepository::runUnitTestsFromMain(int, char**)
+[0x55f500df46ff] main
+[0x7f24c4629d90] 
+[0x7f24c4629e40] __libc_start_main
+[0x55f500df48d5] _start
+[strallc:1394042] *** Process received signal ***
+[strallc:1394042] Signal: Aborted (6)
+[strallc:1394042] Signal code:  (-6)
+[strallc:1394042] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f24c4642520]
+[strallc:1394042] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f24c46969fc]
+[strallc:1394042] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f24c4642476]
+[strallc:1394042] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f24c46287f3]
+[strallc:1394042] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(+0x541c4)[0x7f24c52eb1c4]
+[strallc:1394042] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl25cuda_internal_error_abortE9cudaErrorPKcS3_i+0xfb)[0x7f24c52fd20b]
+[strallc:1394042] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl23cuda_device_synchronizeERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE+0x17e)[0x7f24c52fd3ae]
+[strallc:1394042] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl16ExecSpaceManager12static_fenceERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE+0x2d)[0x7f24c52e268d]
+[strallc:1394042] [ 8] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-3qitm4vm6yxede6spyzbaacdu77ziqac/lib/libanalyze.so(+0x51f416c)[0x7f24caff416c]
+[strallc:1394042] [ 9] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-3qitm4vm6yxede6spyzbaacdu77ziqac/lib/libanalyze.so(_ZN5Plato8Elliptic22CriterionStateResponseINS0_13ResidualTypesINS_16MechanicsElementINS_4Tet4ELi1EEEEEE9parseDofsERN7Teuchos13ParameterListE+0x295)[0x7f24cb174605]
+[strallc:1394042] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/platoanalyze-develop-3qitm4vm6yxede6spyzbaacdu77ziqac/lib/libanalyze.so(_ZN5Plato8Elliptic22CriterionStateResponseINS0_13ResidualTypesINS_16MechanicsElementINS_4Tet4ELi1EEEEEEC2ERKNS_13SpatialDomainERNS_7DataMapERN7Teuchos13ParameterListERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE+0xe1)[0x7f24cb1760b1]
+[strallc:1394042] [11] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/CriterionStateResponseUnitTests(_ZNK26CriterionStateResponseTest37CriterionStateResponse_Value_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x120c)[0x55f500e05d9c]
+[strallc:1394042] [12] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f24c59c353b]
+[strallc:1394042] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f24c59c9513]
+[strallc:1394042] [14] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1883)[0x7f24c59cb433]
+[strallc:1394042] [15] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f24c59cbff7]
+[strallc:1394042] [16] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/CriterionStateResponseUnitTests(main+0x4f)[0x55f500df46ff]
+[strallc:1394042] [17] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f24c4629d90]
+[strallc:1394042] [18] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f24c4629e40]
+[strallc:1394042] [19] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/CriterionStateResponseUnitTests(_start+0x25)[0x55f500df48d5]
+[strallc:1394042] *** End of error message ***
+<end of output>
+Test time =   2.02 sec
+----------------------------------------------------------
+Test Failed.
+"runCriterionStateResponseUnitTests" end time: Mar 07 06:12 MST
+"runCriterionStateResponseUnitTests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+45/60 Testing: runEllipticNitscheUnitTests
+45/60 Test: runEllipticNitscheUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/EllipticNitscheUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runEllipticNitscheUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 3.55e-06)
+
+Running unit tests ...
+
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000302 sec)
+1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.0163 sec)
+2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00501 sec)
+3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00471 sec)
+4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00383 sec)
+5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00326 sec)
+6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00374 sec)
+7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00287 sec)
+8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.0028 sec)
+9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00275 sec)
+10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00256 sec)
+11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00244 sec)
+12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00252 sec)
+13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00251 sec)
+14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00253 sec)
+15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00261 sec)
+16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00247 sec)
+17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00263 sec)
+18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00258 sec)
+19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00266 sec)
+20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00279 sec)
+21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.0028 sec)
+
+Total Time: 0.0769 sec
+
+Summary: total = 22, run = 22, passed = 22, failed = 0
 
 End Result: TEST PASSED
 <end of output>
 Test time =   1.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadDataUnitTests" end time: Mar 05 06:21 MST
-"runReadDataUnitTests" time elapsed: 00:00:01
+"runEllipticNitscheUnitTests" end time: Mar 07 06:12 MST
+"runEllipticNitscheUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-32/37 Testing: runPlatoSpatialModelUnitTests
-32/37 Test: runPlatoSpatialModelUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/PlatoSpatialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runPlatoSpatialModelUnitTests" start time: Mar 05 06:21 MST
+46/60 Testing: runElastic_Tet10UnitTests
+46/60 Test: runElastic_Tet10UnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/Elastic_Tet10UnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElastic_Tet10UnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3584,35 +9584,110 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.08e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.66e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00658 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.0135 sec)
-2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00768 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00592 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00604 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00488 sec)
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.0151 sec)
+1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00456 sec)
+2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00451 sec)
+3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.00423 sec)
+4. Tet10_ComputeStresses_UnitTest ... [Passed] (0.00468 sec)
+5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.00859 sec)
+6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00532 sec)
+7. Tet10_ElastostaticResidual3D_TractionBC_Solution_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                    375
 
-Total Time: 0.0448 sec
+  A is a small problem ( < 1024 ) and LAPACK is used
 
-Summary: total = 6, run = 6, passed = 6, failed = 0
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000185 s
+             time for numeric factorization:                    0.001034 s
+             total time spent:                                  0.001219 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000018 s
+             time for numeric solve:                            0.000302 s
+             total time spent:                                  0.000319 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 6.698248e-06	Residual norm: 2.635231e-01
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 6.698248e-06	Residual norm: 1.504831e-15
+
+TachoSolver: Release
+====================
+[Passed] (0.676 sec)
+8. Tet10_ElastostaticResidual3D_PressureBC_Solution_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                    375
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000118 s
+             time for numeric factorization:                    0.000758 s
+             total time spent:                                  0.000876 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000013 s
+             time for numeric solve:                            0.000133 s
+             total time spent:                                  0.000146 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 6.698248e-06	Residual norm: 2.635231e-01
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 6.698248e-06	Residual norm: 1.352008e-15
+
+TachoSolver: Release
+====================
+[Passed] (0.0182 sec)
+
+Total Time: 0.742 sec
+
+Summary: total = 9, run = 9, passed = 9, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   1.18 sec
+Test time =   1.91 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Mar 05 06:21 MST
-"runPlatoSpatialModelUnitTests" time elapsed: 00:00:01
+"runElastic_Tet10UnitTests" end time: Mar 07 06:12 MST
+"runElastic_Tet10UnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-33/37 Testing: runElementUnitTests
-33/37 Test: runElementUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/ElementUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runElementUnitTests" start time: Mar 05 06:21 MST
+47/60 Testing: runElastostaticTotalLagrangianUnitTests
+47/60 Test: runElastostaticTotalLagrangianUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElastostaticTotalLagrangianUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElastostaticTotalLagrangianUnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3621,91 +9696,206 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.04e-05)
+Sorting tests by group name then by the order they were added ... (time = 2.71e-06)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (6.85e-06 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.98e-06 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (9.5e-05 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (6.09e-05 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (2.1e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.03e-06 sec)
-6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (3.93e-05 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (4.01e-05 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.54e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.21e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (2.98e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (7.9e-05 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (3.64e-05 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000199 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000175 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.62e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.63e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (5.44e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.53e-05 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (3.1e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000135 sec)
-21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (7.51e-05 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (7.34e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.37e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.21e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (4.01e-05 sec)
-26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (3.43e-05 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (3.65e-05 sec)
-28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (4.93e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.9e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (3.9e-05 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (3.39e-05 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.33e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (5.16e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (6.51e-05 sec)
-35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.15e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (4.11e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (3.34e-05 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.17e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.71e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (5.38e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (8.11e-05 sec)
-42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00737 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (8.91e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (9.23e-05 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (3.04e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.02e-05 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (3.58e-05 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.75e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.35e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (3.83e-05 sec)
-51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (3.61e-05 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.16e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.67e-05 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (4.62e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.17e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (3.91e-05 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (3.54e-05 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.16e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (0.000103 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (5.68e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (5.98e-05 sec)
+0. ElastostaticTotalLagrangianTests_ComputeDeviatoricStressTensor_UnitTest ... [Passed] (0.000134 sec)
+1. ElastostaticTotalLagrangianTests_ApplyCauchyStressTransformation_UnitTest ... [Passed] (9.24e-05 sec)
+2. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureVonMises_PureShear_UnitTest ... [Passed] (0.00502 sec)
+3. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00802 sec)
+4. ElastostaticTotalLagrangianTests_CriterionKirchhoffEnergyPotential_UnitTest ... [Passed] (0.00266 sec)
+5. ElastostaticTotalLagrangianTests_CriterionNeoHookeanEnergyPotential_UnitTest ... [Passed] (0.00265 sec)
+6. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.0026 sec)
+7. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00255 sec)
+8. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.00239 sec)
+9. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00236 sec)
+10. ElastostaticTotalLagrangianTests_StressEvaluatorKirchhoffTensor_Uniaxial_UnitTest ... [Passed] (0.00241 sec)
+11. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.0025 sec)
+12. ElastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00256 sec)
+13. ElastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00246 sec)
 
-Total Time: 0.0102 sec
+Total Time: 0.0386 sec
 
-Summary: total = 62, run = 62, passed = 62, failed = 0
+Summary: total = 14, run = 14, passed = 14, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.14 sec
+----------------------------------------------------------
+Test Passed.
+"runElastostaticTotalLagrangianUnitTests" end time: Mar 07 06:12 MST
+"runElastostaticTotalLagrangianUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+48/60 Testing: runElastostaticUnitTests
+48/60 Test: runElastostaticUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElastostaticUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElastostaticUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 4.99e-06)
+
+Running unit tests ...
+
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.0335 sec)
+1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.00958 sec)
+2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.00724 sec)
+3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.00592 sec)
+4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.0044 sec)
+5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00504 sec)
+6. ElastostaticTests_ConcentratedLoad_WRK_ANA_UnitTest ... [Passed] (0.00438 sec)
+7. ElastostaticTests_ConcentratedLoad_WRK_OPT_UnitTest ... [Passed] (0.0044 sec)
+8. ElastostaticTests_3D_UnitTest ... [Passed] (0.00469 sec)
+9. ElastostaticTests_StressEvaluatorErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00253 sec)
+10. ElastostaticTests_StressEvaluatorErsatzHookesLaw_3D_UnitTest ... [Passed] (0.0044 sec)
+11. ElastostaticTests_StressEvaluatorHookesLaw_2D_UnitTest ... [Passed] (0.00232 sec)
+12. ElastostaticTests_StressEvaluatorHookesLaw_3D_UnitTest ... [Passed] (0.00445 sec)
+13. ElastostaticTests_CriterionElasticEnergyPotential_GeneralHookesLaw_2D_UnitTest ... [Passed] (0.00252 sec)
+14. ElastostaticTests_CriterionStrainEnergyMisfit_2D_UnitTest ... [Passed] (0.00265 sec)
+15. ElastostaticTests_CriterionElasticEnergyPotential_ErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00248 sec)
+16. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00722 sec)
+
+Total Time: 0.108 sec
+
+Summary: total = 17, run = 17, passed = 17, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.23 sec
+----------------------------------------------------------
+Test Passed.
+"runElastostaticUnitTests" end time: Mar 07 06:12 MST
+"runElastostaticUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+49/60 Testing: runElectroelasticUnitTests
+49/60 Test: runElectroelasticUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElectroelasticUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElectroelasticUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 7.67e-07)
+
+Running unit tests ...
+
+0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.0203 sec)
+
+Total Time: 0.0204 sec
+
+Summary: total = 1, run = 1, passed = 1, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.08 sec
+----------------------------------------------------------
+Test Passed.
+"runElectroelasticUnitTests" end time: Mar 07 06:12 MST
+"runElectroelasticUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+50/60 Testing: runElectrostaticsUnitTests
+50/60 Test: runElectrostaticsUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElectrostaticsUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElectrostaticsUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.9e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00513 sec)
+1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.00713 sec)
+2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000177 sec)
+3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000127 sec)
+4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (9.55e-05 sec)
+5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (8.98e-05 sec)
+6. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseLight_UnitTest ... [Passed] (0.00253 sec)
+7. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseDark_UnitTest ... [Passed] (0.00252 sec)
+8. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.00255 sec)
+9. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Dark_UnitTest ... [Passed] (0.00255 sec)
+10. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Light_UnitTest ... [Passed] (0.00241 sec)
+11. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.00241 sec)
+12. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00273 sec)
+13. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_NonConstantPotential_UnitTest ... [Passed] (0.00263 sec)
+
+Total Time: 0.0332 sec
+
+Summary: total = 14, run = 14, passed = 14, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.14 sec
+----------------------------------------------------------
+Test Passed.
+"runElectrostaticsUnitTests" end time: Mar 07 06:12 MST
+"runElectrostaticsUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+51/60 Testing: runElectroThermalUnitTests
+51/60 Test: runElectroThermalUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ElectroThermalUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runElectroThermalUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.23e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00462 sec)
+1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00853 sec)
+2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
+====================
+TachoSolver: Release
+====================
+[Passed] (0.00932 sec)
+
+Total Time: 0.0226 sec
+
+Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
 Test time =   1.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runElementUnitTests" end time: Mar 05 06:21 MST
-"runElementUnitTests" time elapsed: 00:00:01
+"runElectroThermalUnitTests" end time: Mar 07 06:12 MST
+"runElectroThermalUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-34/37 Testing: runPlatoMathTypesUnitTests
-34/37 Test: runPlatoMathTypesUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/PlatoMathTypesUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runPlatoMathTypesUnitTests" start time: Mar 05 06:21 MST
+52/60 Testing: runMultipointConstraintUnitTests
+52/60 Test: runMultipointConstraintUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/MultipointConstraintUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runMultipointConstraintUnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3714,33 +9904,80 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.53e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.95e-06)
 
 Running unit tests ...
 
-0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000252 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.84e-05 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.88e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (5.21e-06 sec)
+0. MultipointConstraintTests_BuildCondensedSystem_UnitTest ... [strallc:1394102] *** Process received signal ***
+[strallc:1394102] Signal: Segmentation fault (11)
+[strallc:1394102] Signal code: Address not mapped (1)
+[strallc:1394102] Failing at address: (nil)
+[strallc:1394102] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f257ae42520]
+[strallc:1394102] *** End of error message ***
+<end of output>
+Test time =   1.78 sec
+----------------------------------------------------------
+Test Failed.
+"runMultipointConstraintUnitTests" end time: Mar 07 06:12 MST
+"runMultipointConstraintUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
 
-Total Time: 0.000421 sec
+53/60 Testing: runSolutionFunctionUnitTests
+53/60 Test: runSolutionFunctionUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/SolutionFunctionUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runSolutionFunctionUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
 
-Summary: total = 4, run = 4, passed = 4, failed = 0
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.13e-06)
+
+Running unit tests ...
+
+0. DerivativeTests_Solution2D_UnitTest ... 
+
+REPORT: Solution Type: Measure the solution in the specified direction.
+Normal Vector: 1 1
+
+
+
+REPORT: Solution in given direction: 0.5
+
+[Passed] (0.00524 sec)
+1. DerivativeTests_Solution2D_Mag_UnitTest ... 
+
+REPORT: Solution Type: Measure the solution in the specified direction.
+Normal Vector: 1 1
+
+
+
+REPORT: Solution in given direction: 0.5
+
+[Passed] (0.0116 sec)
+
+Total Time: 0.0169 sec
+
+Summary: total = 2, run = 2, passed = 2, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.24 sec
+Test time =   1.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Mar 05 06:21 MST
-"runPlatoMathTypesUnitTests" time elapsed: 00:00:00
+"runSolutionFunctionUnitTests" end time: Mar 07 06:12 MST
+"runSolutionFunctionUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-35/37 Testing: runTensorNormUnitTests
-35/37 Test: runTensorNormUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/TensorNormUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runTensorNormUnitTests" start time: Mar 05 06:21 MST
+54/60 Testing: runSolverInterfaceUnitTests
+54/60 Test: runSolverInterfaceUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/SolverInterfaceUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runSolverInterfaceUnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3749,32 +9986,301 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.96e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.97e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000343 sec)
-1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (0.00017 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (0.000154 sec)
+0. PlatoAnalyzeUnitTests_TachoSolver_NonBlockMatrix_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                      4
 
-Total Time: 0.000769 sec
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000059 s
+             time for numeric factorization:                    0.000046 s
+             total time spent:                                  0.000104 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000012 s
+             time for numeric solve:                            0.000050 s
+             total time spent:                                  0.000062 s
+
+TachoSolver: Release
+====================
+[Passed] (0.000907 sec)
+1. PlatoAnalyzeUnitTests_TachoSolver_AsymmetricSparsityPatternThrows_UnitTest ... TachoSolver: Release
+====================
+[Passed] (0.000285 sec)
+2. PlatoAnalyzeUnitTests_TachoSolver_BlockMatrix_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                      4
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000020 s
+             time for numeric factorization:                    0.000002 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000009 s
+             time for numeric solve:                            0.000016 s
+             total time spent:                                  0.000025 s
+
+TachoSolver: Release
+====================
+[Passed] (0.000457 sec)
+3. SolverInterfaceTests_MatrixConversionEpetra_UnitTest ... [Passed] (0.00624 sec)
+4. SolverInterfaceTests_VectorConversionToEpetraVector_UnitTest ... [Passed] (0.00579 sec)
+5. SolverInterfaceTests_VectorConversionToEpetraVector_invalidInput_UnitTest ... [Passed] (0.00213 sec)
+6. SolverInterfaceTests_VectorConversionFromEpetraVector_UnitTest ... [Passed] (0.00215 sec)
+7. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidInput_UnitTest ... [Passed] (0.0021 sec)
+8. SolverInterfaceTests_VectorConversionFromEpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.0021 sec)
+9. SolverInterfaceTests_EpetraElastic2D_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 1.0461e+02
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 2.486204e-01
+                iter:    2           residual = 1.293108e-01
+                iter:    3           residual = 5.180438e-02
+                iter:    4           residual = 1.892536e-02
+                iter:    5           residual = 5.192401e-03
+                iter:    6           residual = 2.184582e-03
+                iter:    7           residual = 1.016474e-03
+                iter:    8           residual = 1.982088e-04
+                iter:    9           residual = 3.390335e-05
+                iter:   10           residual = 7.470146e-06
+                iter:   11           residual = 1.836648e-06
+                iter:   12           residual = 2.793658e-07
+                iter:   13           residual = 3.895556e-08
+                iter:   14           residual = 3.629621e-09
+                iter:   15           residual = 5.319250e-10
+                iter:   16           residual = 4.477966e-11
+                iter:   17           residual = 3.137220e-12
+                iter:   18           residual = 3.083901e-13
+                iter:   19           residual = 2.543472e-14
+                iter:   20           residual = 1.430416e-15
+
+
+		Solution time: 0.000585 (sec.)
+		total iterations: 20
+[Passed] (0.00513 sec)
+10. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00454 sec)
+11. SolverInterfaceTests_MatrixConversionTpetra_wrongSize_UnitTest ... [Passed] (0.00499 sec)
+12. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.00231 sec)
+13. SolverInterfaceTests_VectorConversionToTpetraVector_invalidInput_UnitTest ... [Passed] (0.00215 sec)
+14. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.00301 sec)
+15. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidInput_UnitTest ... [Passed] (0.00219 sec)
+16. SolverInterfaceTests_VectorConversionFromTpetraVector_invalidOutputContainerProvided_UnitTest ... [Passed] (0.00219 sec)
+17. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.732 sec)
+18. SolverInterfaceTests_TpetraSolver_accept_parameterlist_input_UnitTest ... [Passed] (0.0629 sec)
+19. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00223 sec)
+20. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.0022 sec)
+21. SolverInterfaceTests_TachoElastic2D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                    162
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000033 s
+             time for numeric factorization:                    0.000187 s
+             total time spent:                                  0.000220 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000012 s
+             time for numeric solve:                            0.000085 s
+             total time spent:                                  0.000097 s
+
+TachoSolver: Release
+====================
+[Passed] (0.00453 sec)
+22. SolverInterfaceTests_AmgXElastic2D_UnitTest ... AMGX version 2.2.0.132-opensource
+Built on Mar  7 2024, 04:31:49
+Compiled with CUDA Runtime 11.8, using CUDA driver 11.8
+Total Time: 0.00241856
+    setup: 0.00167616 s
+    solve: 0.0007424 s
+    solve(per iteration): 0.0003712 s
+[Passed] (0.395 sec)
+
+Total Time: 1.25 sec
+
+Summary: total = 23, run = 23, passed = 23, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   2.43 sec
+----------------------------------------------------------
+Test Passed.
+"runSolverInterfaceUnitTests" end time: Mar 07 06:12 MST
+"runSolverInterfaceUnitTests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+55/60 Testing: runThermoelasticUnitTests
+55/60 Test: runThermoelasticUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermoelasticUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runThermoelasticUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.27e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_VolAvgStressPNormAxial_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000071 s
+             time for numeric factorization:                    0.000060 s
+             total time spent:                                  0.000132 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000013 s
+             time for numeric solve:                            0.000060 s
+             total time spent:                                  0.000073 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 2.172556e-01	Residual norm: 2.159347e+00
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 2.172556e-01	Residual norm: 4.308486e-16
+
+TachoSolver: Release
+====================
+[Passed] (0.674 sec)
+1. PlatoAnalyzeUnitTests_VolAvgStressPNormShear_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000044 s
+             time for numeric factorization:                    0.000014 s
+             total time spent:                                  0.000058 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000022 s
+             time for numeric solve:                            0.000047 s
+             total time spent:                                  0.000069 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 2.828427e-01	Residual norm: 2.828427e-01
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 2.828427e-01	Residual norm: 1.132127e-16
+
+TachoSolver: Release
+====================
+[Passed] (0.0326 sec)
+2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.0181 sec)
+
+Total Time: 0.725 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.27 sec
+Test time =   1.85 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Mar 05 06:21 MST
-"runTensorNormUnitTests" time elapsed: 00:00:00
+"runThermoelasticUnitTests" end time: Mar 07 06:12 MST
+"runThermoelasticUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-36/37 Testing: runCrsMatrixUtilsUnitTests
-36/37 Test: runCrsMatrixUtilsUnitTests
-Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/openmpi-5.0.2-eirltzngfjhvydq6s3ool2ua2hhcv7cm/bin/mpirun" "-npernode" "1" "-n" "1" "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/CrsMatrixUtilsUnitTests"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests
-"runCrsMatrixUtilsUnitTests" start time: Mar 05 06:21 MST
+56/60 Testing: runThermoelastostaticTotalLagrangianUnitTests
+56/60 Test: runThermoelastostaticTotalLagrangianUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermoelastostaticTotalLagrangianUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runThermoelastostaticTotalLagrangianUnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3783,34 +10289,41 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.42e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.58e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (4.57e-05 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.56e-05 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.47e-05 sec)
-3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.44e-05 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (7.82e-05 sec)
+0. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureThermoMechVonMises_PureShear_UnitTest ... [Passed] (0.00514 sec)
+1. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.0111 sec)
+2. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00639 sec)
+3. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00498 sec)
+4. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00445 sec)
+5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.00317 sec)
+6. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.00316 sec)
+7. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.00287 sec)
+8. ThermoelastostaticTotalLagrangianTests_getCell2PKS_UnitTest ... [Passed] (9.55e-05 sec)
+9. ThermoelastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00703 sec)
+10. ThermoelastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00283 sec)
+11. ThermoelastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00258 sec)
 
-Total Time: 0.000273 sec
+Total Time: 0.054 sec
 
-Summary: total = 5, run = 5, passed = 5, failed = 0
+Summary: total = 12, run = 12, passed = 12, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.26 sec
+Test time =   1.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Mar 05 06:21 MST
-"runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
+"runThermoelastostaticTotalLagrangianUnitTests" end time: Mar 07 06:12 MST
+"runThermoelastostaticTotalLagrangianUnitTests" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-37/37 Testing: BamG_UnitTester
-37/37 Test: BamG_UnitTester
-Command: "/projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/BamG/unittest/BamG_UnitTester"
-Directory: /projects/NT_Morph/morphormtests/spack-build-kdhnz7w/analyzetests/BamG/unittest
-"BamG_UnitTester" start time: Mar 05 06:21 MST
+57/60 Testing: runThermostaticUnitTests
+57/60 Test: runThermostaticUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermostaticUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runThermostaticUnitTests" start time: Mar 07 06:12 MST
 Output:
 ----------------------------------------------------------
 
@@ -3819,54 +10332,2390 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 6e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.52e-06)
 
 Running unit tests ...
 
-0. PlatoTestBamG_matches_UnitTest ... [Passed] (1.2e-05 sec)
-1. PlatoTestBamG_isSame_UnitTest ... [Passed] (1.5e-05 sec)
-2. PlatoTestBamG_indexMap_Hex8_UnitTest ... [Passed] (6e-06 sec)
-3. PlatoTestBamG_generateCoords_Hex8_UnitTest ... [Passed] (5e-06 sec)
-4. PlatoTestBamG_generateCoords_Tet4_UnitTest ... [Passed] (3e-06 sec)
-5. PlatoTestBamG_generateCoords_Quad4_UnitTest ... [Passed] (3e-06 sec)
-6. PlatoTestBamG_generateCoords_Tri3_UnitTest ... [Passed] (2e-06 sec)
-7. PlatoTestBamG_generateCoords_Tri3_2x2_UnitTest ... [Passed] (3e-06 sec)
-8. PlatoTestBamG_generateCoords_Bar2_UnitTest ... [Passed] (2e-06 sec)
-9. PlatoTestBamG_generateConnectivity_Hex8_UnitTest ... [Passed] (2e-06 sec)
-10. PlatoTestBamG_generateConnectivity_Tet4_UnitTest ... [Passed] (6e-06 sec)
-11. PlatoTestBamG_generateConnectivity_Quad4_UnitTest ... [Passed] (2e-06 sec)
-12. PlatoTestBamG_generateConnectivity_Tri3_UnitTest ... [Passed] (2e-06 sec)
-13. PlatoTestBamG_generateConnectivity_Tri3_2x2_UnitTest ... [Passed] (2e-06 sec)
-14. PlatoTestBamG_generateConnectivity_Bar2_UnitTest ... [Passed] (2e-06 sec)
-15. PlatoTestBamG_getNumNPE_UnitTest ... [Passed] (9e-06 sec)
-16. PlatoTestBamG_generateNodeSets_Hex8_Tet4_UnitTest ... [Passed] (0.000107 sec)
-17. PlatoTestBamG_generateNodeSets_Quad4_Tri3_UnitTest ... [Passed] (3.2e-05 sec)
-18. PlatoTestBamG_generateNodeSets_Quad4_Tri3_2x2_UnitTest ... [Passed] (2.5e-05 sec)
-19. PlatoTestBamG_generateNodeSets_Bar2_UnitTest ... [Passed] (4e-06 sec)
-20. PlatoTestBamG_generateSideSets_Hex8_UnitTest ... [Passed] (3.1e-05 sec)
-21. PlatoTestBamG_generateSideSets_Quad4_UnitTest ... [Passed] (1.6e-05 sec)
-22. PlatoTestBamG_generateSideSets_Tet4_UnitTest ... [Passed] (3.9e-05 sec)
-23. PlatoTestBamG_generateSideSets_Tri3_UnitTest ... [Passed] (2.1e-05 sec)
-24. PlatoTestBamG_generateSideSets_Tri3_2x2_UnitTest ... [Passed] (2e-05 sec)
+0. DerivativeTests_MaterialThermalConductionTwoPhaseAlloy_UnitTest ... [Passed] (0.000134 sec)
+1. DerivativeTests_InternalThermalFlux_UnitTest ... [Passed] (0.00482 sec)
+2. DerivativeTests_InternalThermalFluxTwoPhaseAlloy_UnitTest ... [Passed] (0.0107 sec)
+3. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00522 sec)
+4. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.0138 sec)
+5. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00857 sec)
+6. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.00741 sec)
+7. ThermostaticTests_LocalMeasureThermalFluxes_UnitTest ... cudaDeviceSynchronize() error( cudaErrorIllegalAddress): an illegal memory access was encountered /tmp/hansen/spack-stage/spack-stage-trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/spack-src/packages/kokkos/core/src/Cuda/Kokkos_Cuda_Instance.cpp:139
+Backtrace:
+[0x7f10b92f48e9] Kokkos::Impl::save_stacktrace()
+[0x7f10b92eb18e] Kokkos::Impl::traceback_callstack(std::ostream&)
+[0x7f10b92eb1bf] Kokkos::Impl::host_abort(char const*)
+[0x7f10b92fd20b] Kokkos::Impl::cuda_internal_error_abort(cudaError, char const*, char const*, int)
+[0x7f10b92fd3ae] Kokkos::Impl::cuda_device_synchronize(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x7f10b92e268d] Kokkos::Impl::ExecSpaceManager::static_fence(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+[0x55c3e2dc7996] void Kokkos::deep_copy<double*, Kokkos::LayoutLeft, Kokkos::Device<Kokkos::Serial, Kokkos::HostSpace>, Kokkos::Experimental::EmptyViewHooks, double*, Kokkos::CudaSpace>(Kokkos::View<double*, Kokkos::LayoutLeft, Kokkos::Device<Kokkos::Serial, Kokkos::HostSpace>, Kokkos::Experimental::EmptyViewHooks> const&, Kokkos::View<double*, Kokkos::CudaSpace> const&, std::enable_if<(std::is_void<Kokkos::ViewTraits<double*, Kokkos::LayoutLeft, Kokkos::Device<Kokkos::Serial, Kokkos::HostSpace>, Kokkos::Experimental::EmptyViewHooks>::specialize>::value&&std::is_void<Kokkos::ViewTraits<double*, Kokkos::CudaSpace>::specialize>::value)&&((((unsigned int)Kokkos::ViewTraits<double*, Kokkos::LayoutLeft, Kokkos::Device<Kokkos::Serial, Kokkos::HostSpace>, Kokkos::Experimental::EmptyViewHooks>::rank)!=(0))||(((unsigned int)Kokkos::ViewTraits<double*, Kokkos::CudaSpace>::rank)!=(0))), void>::type*)
+[0x55c3e2dafbdc] ThermostaticTests::ThermostaticTests_LocalMeasureThermalFluxes_UnitTest::runUnitTestImpl(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&, bool&) const
+[0x7f10b99c353b] Teuchos::UnitTestBase::runUnitTest(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&) const
+[0x7f10b99c9513] Teuchos::UnitTestRepository::runUnitTestImpl(Teuchos::UnitTestBase const&, Teuchos::basic_FancyOStream<char, std::char_traits<char> >&)
+[0x7f10b99cb433] Teuchos::UnitTestRepository::runUnitTests(Teuchos::basic_FancyOStream<char, std::char_traits<char> >&)
+[0x7f10b99cbff7] Teuchos::UnitTestRepository::runUnitTestsFromMain(int, char**)
+[0x55c3e2da6c0f] main
+[0x7f10b8629d90] 
+[0x7f10b8629e40] __libc_start_main
+[0x55c3e2da6de5] _start
+[strallc:1394137] *** Process received signal ***
+[strallc:1394137] Signal: Aborted (6)
+[strallc:1394137] Signal code:  (-6)
+[strallc:1394137] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f10b8642520]
+[strallc:1394137] [ 1] /lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c)[0x7f10b86969fc]
+[strallc:1394137] [ 2] /lib/x86_64-linux-gnu/libc.so.6(raise+0x16)[0x7f10b8642476]
+[strallc:1394137] [ 3] /lib/x86_64-linux-gnu/libc.so.6(abort+0xd3)[0x7f10b86287f3]
+[strallc:1394137] [ 4] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(+0x541c4)[0x7f10b92eb1c4]
+[strallc:1394137] [ 5] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl25cuda_internal_error_abortE9cudaErrorPKcS3_i+0xfb)[0x7f10b92fd20b]
+[strallc:1394137] [ 6] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl23cuda_device_synchronizeERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE+0x17e)[0x7f10b92fd3ae]
+[strallc:1394137] [ 7] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libkokkoscore.so.15(_ZN6Kokkos4Impl16ExecSpaceManager12static_fenceERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE+0x2d)[0x7f10b92e268d]
+[strallc:1394137] [ 8] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermostaticUnitTests(_ZN6Kokkos9deep_copyIPdJNS_10LayoutLeftENS_6DeviceINS_6SerialENS_9HostSpaceEEENS_12Experimental14EmptyViewHooksEES1_JNS_9CudaSpaceEEEEvRKNS_4ViewIT_JDpT0_EEERKNSA_IT1_JDpT2_EEEPNSt9enable_ifIXaaaasrSt7is_voidINS_10ViewTraitsISB_JSD_EE10specializeEE5valuesrSO_INSP_ISH_JSJ_EE10specializeEE5valueoonecvjsrSQ_4rankLi0EnecvjsrST_4rankLi0EEvE4typeE+0x246)[0x55c3e2dc7996]
+[strallc:1394137] [ 9] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermostaticUnitTests(_ZNK17ThermostaticTests52ThermostaticTests_LocalMeasureThermalFluxes_UnitTest15runUnitTestImplERN7Teuchos18basic_FancyOStreamIcSt11char_traitsIcEEERb+0x146c)[0x55c3e2dafbdc]
+[strallc:1394137] [10] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZNK7Teuchos12UnitTestBase11runUnitTestERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x3b)[0x7f10b99c353b]
+[strallc:1394137] [11] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository15runUnitTestImplERKNS_12UnitTestBaseERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x73)[0x7f10b99c9513]
+[strallc:1394137] [12] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository12runUnitTestsERNS_18basic_FancyOStreamIcSt11char_traitsIcEEE+0x1883)[0x7f10b99cb433]
+[strallc:1394137] [13] /projects/NT_Morph/spack/opt/spack/linux-ubuntu22.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-t7w425vpxqi5yhklfrywg6gexnr7or2w/lib/libteuchoscore.so.15(_ZN7Teuchos18UnitTestRepository20runUnitTestsFromMainEiPPc+0x77)[0x7f10b99cbff7]
+[strallc:1394137] [14] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermostaticUnitTests(main+0x4f)[0x55c3e2da6c0f]
+[strallc:1394137] [15] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x7f10b8629d90]
+[strallc:1394137] [16] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x7f10b8629e40]
+[strallc:1394137] [17] /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/ThermostaticUnitTests(_start+0x25)[0x55c3e2da6de5]
+[strallc:1394137] *** End of error message ***
+<end of output>
+Test time =   1.21 sec
+----------------------------------------------------------
+Test Failed.
+"runThermostaticUnitTests" end time: Mar 07 06:12 MST
+"runThermostaticUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
 
-Total Time: 0.000577 sec
+58/60 Testing: runVolumeAverageCriterionUnitTests
+58/60 Test: runVolumeAverageCriterionUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/VolumeAverageCriterionUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runVolumeAverageCriterionUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
 
-Summary: total = 25, run = 25, passed = 25, failed = 0
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.26e-06)
+
+Running unit tests ...
+
+0. VolumeAverageCriterionTests_VolumeAverageVonMisesStressAxial_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000075 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000130 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000013 s
+             time for numeric solve:                            0.000057 s
+             total time spent:                                  0.000070 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 4.156922e-01	Residual norm: 8.281734e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 4.156922e-01	Residual norm: 1.476201e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000030 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000035 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000029 s
+
+TachoSolver: Release
+====================
+[Passed] (0.69 sec)
+1. VolumeAverageCriterionTests_VolumeAverageVonMisesStressShear_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000017 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000029 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 5.656854e-01	Residual norm: 5.656854e-01
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 5.656854e-01	Residual norm: 0.000000e+00
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000018 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000022 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000029 s
+
+TachoSolver: Release
+====================
+[Passed] (0.0251 sec)
+2. VolumeAverageCriterionTests_VolumeAverageVonMisesStressGradientZ_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     72
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000057 s
+             total time spent:                                  0.000079 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000044 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852723e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 2.037962e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000040 s
+             total time spent:                                  0.000063 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000023 s
+             total time spent:                                  0.000034 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000076 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001470e-01	Residual norm: 2.918039e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001470e-01	Residual norm: 9.383432e-14
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000076 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000017 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000042 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002407e-01	Residual norm: 2.788399e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002407e-01	Residual norm: 1.530711e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000044 s
+             time for numeric factorization:                    0.000075 s
+             total time spent:                                  0.000118 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000048 s
+             total time spent:                                  0.000067 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001013e-01	Residual norm: 2.984357e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001013e-01	Residual norm: 1.390774e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000035 s
+             time for numeric factorization:                    0.000082 s
+             total time spent:                                  0.000117 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000015 s
+             time for numeric solve:                            0.000037 s
+             total time spent:                                  0.000052 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002887e-01	Residual norm: 2.725061e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002887e-01	Residual norm: 1.215181e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000031 s
+             time for numeric factorization:                    0.000041 s
+             total time spent:                                  0.000072 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000024 s
+             time for numeric solve:                            0.000030 s
+             total time spent:                                  0.000054 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001888e-01	Residual norm: 2.859209e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001888e-01	Residual norm: 1.744327e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000026 s
+             time for numeric factorization:                    0.000043 s
+             total time spent:                                  0.000070 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000012 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000037 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001982e-01	Residual norm: 2.846246e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001982e-01	Residual norm: 1.734971e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000044 s
+             time for numeric factorization:                    0.000081 s
+             total time spent:                                  0.000125 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000049 s
+             total time spent:                                  0.000068 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001841e-01	Residual norm: 2.865706e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001841e-01	Residual norm: 9.793742e-14
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000035 s
+             time for numeric factorization:                    0.000065 s
+             total time spent:                                  0.000100 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000015 s
+             time for numeric solve:                            0.000037 s
+             total time spent:                                  0.000052 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002029e-01	Residual norm: 2.839779e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002029e-01	Residual norm: 1.504581e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000031 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000073 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000024 s
+             time for numeric solve:                            0.000030 s
+             total time spent:                                  0.000054 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001930e-01	Residual norm: 2.853371e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001930e-01	Residual norm: 1.869130e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000026 s
+             time for numeric factorization:                    0.000043 s
+             total time spent:                                  0.000069 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000035 s
+             total time spent:                                  0.000046 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001940e-01	Residual norm: 2.852074e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001940e-01	Residual norm: 1.369002e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000024 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000077 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000026 s
+             total time spent:                                  0.000046 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001926e-01	Residual norm: 2.854019e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001926e-01	Residual norm: 1.412748e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000077 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001944e-01	Residual norm: 2.851426e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001944e-01	Residual norm: 1.844956e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000024 s
+             time for numeric factorization:                    0.000030 s
+             total time spent:                                  0.000054 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000035 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852787e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.625631e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000076 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000017 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000042 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852658e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.716630e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000017 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000042 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001934e-01	Residual norm: 2.852852e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001934e-01	Residual norm: 2.120444e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000017 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000042 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001936e-01	Residual norm: 2.852593e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001936e-01	Residual norm: 1.526422e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852729e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.472147e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000076 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000018 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000043 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852716e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.631246e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000076 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000044 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852736e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.746676e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000057 s
+             total time spent:                                  0.000079 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000044 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852710e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.858538e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852723e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.317341e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000055 s
+             total time spent:                                  0.000078 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852722e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.755594e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000044 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852724e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.949211e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000054 s
+             total time spent:                                  0.000077 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000018 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000043 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e-01	Residual norm: 2.852721e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e-01	Residual norm: 1.307357e-13
+
+        
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     8.76490047e+00     8.76490047e+00     3.85824706e-12
+1.00000000e-02     8.76490047e+00     8.76490047e+00     6.57252031e-13
+1.00000000e-03     8.76490047e+00     8.76490047e+00     1.53477231e-12
+1.00000000e-04     8.76490047e+00     8.76490047e+00     8.44320169e-11
+1.00000000e-05     8.76490047e+00     8.76490047e+00     8.00895350e-10
+1.00000000e-06     8.76490047e+00     8.76490047e+00     6.95586344e-09
+TachoSolver: Release
+====================
+[Passed] (0.241 sec)
+3. VolumeAverageCriterionTests_VolumeAverageTensileEnergyAxial_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000017 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000029 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 4.156922e-01	Residual norm: 8.281734e+02
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 4.156922e-01	Residual norm: 1.476201e-13
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000018 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000028 s
+
+TachoSolver: Release
+====================
+[Passed] (0.031 sec)
+4. VolumeAverageCriterionTests_VolumeAverageTensileEnergyShear_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     24
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000018 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000022 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000029 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 5.656854e-01	Residual norm: 5.656854e-01
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 5.656854e-01	Residual norm: 0.000000e+00
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000018 s
+             time for numeric factorization:                    0.000004 s
+             total time spent:                                  0.000022 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000009 s
+             time for numeric solve:                            0.000019 s
+             total time spent:                                  0.000028 s
+
+TachoSolver: Release
+====================
+[Passed] (0.0256 sec)
+5. VolumeAverageCriterionTests_VolumeAverageTensileEnergyGradientZ_3D_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                     72
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000038 s
+             total time spent:                                  0.000061 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000023 s
+             total time spent:                                  0.000033 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852723e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 2.031295e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000045 s
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000053 s
+             total time spent:                                  0.000075 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000018 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000042 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001470e+00	Residual norm: 2.918039e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001470e+00	Residual norm: 1.365561e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000040 s
+             total time spent:                                  0.000062 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002407e+00	Residual norm: 2.788399e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002407e+00	Residual norm: 1.802495e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000040 s
+             total time spent:                                  0.000062 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000034 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001013e+00	Residual norm: 2.984357e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001013e+00	Residual norm: 1.707004e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000044 s
+             time for numeric factorization:                    0.000083 s
+             total time spent:                                  0.000127 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000049 s
+             total time spent:                                  0.000068 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002887e+00	Residual norm: 2.725061e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002887e+00	Residual norm: 1.355020e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000036 s
+             time for numeric factorization:                    0.000066 s
+             total time spent:                                  0.000102 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000015 s
+             time for numeric solve:                            0.000037 s
+             total time spent:                                  0.000052 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001888e+00	Residual norm: 2.859209e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001888e+00	Residual norm: 1.505077e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000030 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000073 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000024 s
+             time for numeric solve:                            0.000030 s
+             total time spent:                                  0.000054 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001982e+00	Residual norm: 2.846246e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001982e+00	Residual norm: 1.666483e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000025 s
+             time for numeric factorization:                    0.000043 s
+             total time spent:                                  0.000069 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000020 s
+             time for numeric solve:                            0.000025 s
+             total time spent:                                  0.000046 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001841e+00	Residual norm: 2.865706e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001841e+00	Residual norm: 1.420953e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000045 s
+             time for numeric factorization:                    0.000081 s
+             total time spent:                                  0.000126 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000049 s
+             total time spent:                                  0.000068 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.002029e+00	Residual norm: 2.839779e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.002029e+00	Residual norm: 1.653748e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000034 s
+             time for numeric factorization:                    0.000063 s
+             total time spent:                                  0.000098 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000014 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000049 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001930e+00	Residual norm: 2.853371e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001930e+00	Residual norm: 1.727925e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000049 s
+             total time spent:                                  0.000078 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000023 s
+             time for numeric solve:                            0.000028 s
+             total time spent:                                  0.000052 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001940e+00	Residual norm: 2.852074e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001940e+00	Residual norm: 1.631761e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000024 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000066 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001926e+00	Residual norm: 2.854019e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001926e+00	Residual norm: 1.828831e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000040 s
+             total time spent:                                  0.000063 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000034 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001944e+00	Residual norm: 2.851426e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001944e+00	Residual norm: 1.699948e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000040 s
+             total time spent:                                  0.000062 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000024 s
+             total time spent:                                  0.000034 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852787e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.857559e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000029 s
+             total time spent:                                  0.000051 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000023 s
+             total time spent:                                  0.000034 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852658e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.838717e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000022 s
+             time for numeric factorization:                    0.000029 s
+             total time spent:                                  0.000051 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000039 s
+             total time spent:                                  0.000049 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001934e+00	Residual norm: 2.852852e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001934e+00	Residual norm: 1.610344e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000042 s
+             time for numeric factorization:                    0.000079 s
+             total time spent:                                  0.000121 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000018 s
+             time for numeric solve:                            0.000046 s
+             total time spent:                                  0.000064 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001936e+00	Residual norm: 2.852593e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001936e+00	Residual norm: 1.381626e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000034 s
+             time for numeric factorization:                    0.000065 s
+             total time spent:                                  0.000099 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000014 s
+             time for numeric solve:                            0.000036 s
+             total time spent:                                  0.000050 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852729e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.562074e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000071 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000012 s
+             time for numeric solve:                            0.000029 s
+             total time spent:                                  0.000041 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852716e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 2.020163e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000025 s
+             time for numeric factorization:                    0.000043 s
+             total time spent:                                  0.000068 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000044 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852736e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.496977e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000023 s
+             time for numeric factorization:                    0.000055 s
+             total time spent:                                  0.000079 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000010 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000045 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852710e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.644166e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000044 s
+             time for numeric factorization:                    0.000081 s
+             total time spent:                                  0.000125 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000049 s
+             total time spent:                                  0.000067 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852723e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 2.041328e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000035 s
+             time for numeric factorization:                    0.000065 s
+             total time spent:                                  0.000100 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000015 s
+             time for numeric solve:                            0.000037 s
+             total time spent:                                  0.000052 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852722e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 2.035755e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000032 s
+             time for numeric factorization:                    0.000043 s
+             total time spent:                                  0.000074 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000024 s
+             time for numeric solve:                            0.000030 s
+             total time spent:                                  0.000054 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852724e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.936069e-12
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000027 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000069 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000019 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000053 s
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 0	Increment norm: 3.001935e+00	Residual norm: 2.852721e+03
+
+ 
+*** Newton-Raphson Solver Report: Residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 0.000000e+00	N-R Itr: 1	Increment norm: 3.001935e+00	Residual norm: 1.471050e-12
+
+        
+Step Size          Grad'*Step         FD Approx          abs(Error)
+1.00000000e-01     2.24863477e+00     2.24863477e+00     9.28590538e-13
+1.00000000e-02     2.24863477e+00     2.24863477e+00     1.09645626e-12
+1.00000000e-03     2.24863477e+00     2.24863477e+00     3.00950376e-11
+1.00000000e-04     2.24863477e+00     2.24863477e+00     4.52522464e-11
+1.00000000e-05     2.24863477e+00     2.24863477e+00     3.78506115e-11
+1.00000000e-06     2.24863477e+00     2.24863478e+00     9.25841714e-09
+TachoSolver: Release
+====================
+[Passed] (0.255 sec)
+
+Total Time: 1.27 sec
+
+Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.02 sec
+Test time =   2.44 sec
 ----------------------------------------------------------
 Test Passed.
-"BamG_UnitTester" end time: Mar 05 06:21 MST
-"BamG_UnitTester" time elapsed: 00:00:00
+"runVolumeAverageCriterionUnitTests" end time: Mar 07 06:12 MST
+"runVolumeAverageCriterionUnitTests" time elapsed: 00:00:02
 ----------------------------------------------------------
 
-End testing: Mar 05 06:21 MST
+59/60 Testing: runTachoSolverUnitTests
+59/60 Test: runTachoSolverUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/TachoSolverUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runTachoSolverUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
 
-large = 1595.99 sec*proc
+***
+*** Unit test suite ...
+***
 
-medium = 302.33 sec*proc
 
-small =  21.22 sec*proc
+Sorting tests by group name then by the order they were added ... (time = 7.66e-07)
+
+Running unit tests ...
+
+0. tachoSolver_Test1_UnitTest ... number of rows = 4
+testing double type (symmetric matrix)------------------
+TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                      4
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+ExternalInterface:: analyze time 6.8429e-05
+TachoSolver: Initialize
+=======================
+ExternalInterface:: initialize time 5.334e-06
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000065 s
+             time for numeric factorization:                    0.000051 s
+             total time spent:                                  0.000116 s
+
+ExternalInterface:: factorize time 0.000129954
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000057 s
+             total time spent:                                  0.000068 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000008 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000022 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000019 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+tacho:: solve time (10) = 0.00028603
+tacho:: relative error = 7.6391e-16
+tacho PASS 
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000014 s
+             time for numeric factorization:                    0.000001 s
+             total time spent:                                  0.000015 s
+
+results after refactoring (numeric only) matrix
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000019 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000019 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000019 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000019 s
+
+tacho:: solve time (10) = 0.000218472
+tacho:: relative error = 4.76369e-16
+tacho PASS 
+TachoSolver: Release
+====================
+testing double type (non-symmetric matrix)--------------
+TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                      4
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+ExternalInterface:: analyze time 4.0939e-05
+TachoSolver: Initialize
+=======================
+ExternalInterface:: initialize time 2.42e-07
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000010 s
+             time for numeric factorization:                    0.000036 s
+             total time spent:                                  0.000046 s
+
+ExternalInterface:: factorize time 4.8478e-05
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000008 s
+             time for numeric solve:                            0.000032 s
+             total time spent:                                  0.000040 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000022 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000021 s
+
+tacho:: solve time (10) = 0.000260602
+tacho:: relative error = 3.03478e-16
+tacho PASS 
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000009 s
+             time for numeric factorization:                    0.000007 s
+             total time spent:                                  0.000016 s
+
+results after refactoring (numeric only) matrix
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000016 s
+             total time spent:                                  0.000023 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000020 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000021 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000021 s
+
+tacho:: solve time (10) = 0.000231455
+tacho:: relative error = 2.17102e-16
+tacho PASS 
+TachoSolver: Release
+====================
+[Passed] (0.00175 sec)
+
+Total Time: 0.00185 sec
+
+Summary: total = 1, run = 1, passed = 1, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.12 sec
+----------------------------------------------------------
+Test Passed.
+"runTachoSolverUnitTests" end time: Mar 07 06:12 MST
+"runTachoSolverUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+60/60 Testing: runHelmholtzFilterUnitTests
+60/60 Test: runHelmholtzFilterUnitTests
+Command: "/projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests/HelmholtzFilterUnitTests"
+Directory: /projects/NT_Morph/morphormtests/spack-build-q5uhdbg/analyzetests/unittests
+"runHelmholtzFilterUnitTests" start time: Mar 07 06:12 MST
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 2.33e-06)
+
+Running unit tests ...
+
+0. HelmholtzFilterTests_LengthScaleKeywordError_UnitTest ... [Passed] (0.00484 sec)
+1. HelmholtzFilterTests_HelmholtzProblemError_UnitTest ... TachoSolver: Analyze
+====================
+  Linear system A
+             number of equations:                                    125
+
+  A is a small problem ( < 1024 ) and LAPACK is used
+
+TachoSolver: Initialize
+=======================
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000084 s
+             time for numeric factorization:                    0.000268 s
+             total time spent:                                  0.000352 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000016 s
+             time for numeric solve:                            0.000111 s
+             total time spent:                                  0.000126 s
+
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000025 s
+             time for numeric factorization:                    0.000137 s
+             total time spent:                                  0.000162 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000011 s
+             time for numeric solve:                            0.000034 s
+             total time spent:                                  0.000045 s
+
+TachoSolver: Release
+====================
+[Passed] (0.683 sec)
+2. HelmholtzFilterTests_Helmholtz2DUniformFieldTest_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 5.8391e+00
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 1.424447e-03
+                iter:    2           residual = 1.119829e-06
+                iter:    3           residual = 2.083960e-09
+                iter:    4           residual = 1.843538e-12
+                iter:    5           residual = 2.310323e-15
+
+
+		Solution time: 0.000255 (sec.)
+		total iterations: 5
+Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.3e-15 achieved relative tolerance (1.0e-14 requested)
+[Passed] (0.00431 sec)
+3. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet4_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 2.4721e+00
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 1.084833e-02
+                iter:    2           residual = 1.719361e-04
+                iter:    3           residual = 3.498286e-06
+                iter:    4           residual = 8.594347e-08
+                iter:    5           residual = 2.203038e-09
+                iter:    6           residual = 4.359715e-11
+                iter:    7           residual = 9.850315e-13
+                iter:    8           residual = 2.497639e-14
+                iter:    9           residual = 4.223442e-16
+
+
+		Solution time: 0.000711 (sec.)
+		total iterations: 9
+Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.2e-16 achieved relative tolerance (1.0e-14 requested)
+[Passed] (0.0176 sec)
+4. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex8_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 1.3635e+00
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 5.564578e-03
+                iter:    2           residual = 3.053513e-05
+                iter:    3           residual = 1.669000e-07
+                iter:    4           residual = 1.245143e-09
+                iter:    5           residual = 7.841476e-12
+                iter:    6           residual = 6.524743e-14
+                iter:    7           residual = 5.742698e-16
+
+
+		Solution time: 0.000669 (sec.)
+		total iterations: 7
+Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 7.0e-16 achieved relative tolerance (1.0e-14 requested)
+[Passed] (0.0109 sec)
+5. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet10_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 2.0871e+01
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 1.860782e-01
+                iter:    2           residual = 1.466580e-02
+                iter:    3           residual = 2.062601e-03
+                iter:    4           residual = 2.397641e-04
+                iter:    5           residual = 2.610291e-05
+                iter:    6           residual = 2.731638e-06
+                iter:    7           residual = 2.644173e-07
+                iter:    8           residual = 2.873309e-08
+                iter:    9           residual = 3.295887e-09
+                iter:   10           residual = 3.369873e-10
+                iter:   11           residual = 3.146082e-11
+                iter:   12           residual = 3.305344e-12
+                iter:   13           residual = 3.373544e-13
+                iter:   14           residual = 3.820900e-14
+                iter:   15           residual = 4.078862e-15
+
+
+		Solution time: 0.006310 (sec.)
+		total iterations: 15
+Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative tolerance (1.0e-14 requested)
+[Passed] (0.0203 sec)
+6. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex27_UnitTest ... 
+		*******************************************************
+		***** Problem: Epetra::VbrRowMatrix
+		***** Preconditioned GMRES solution
+		***** ILU(0) domain decomp. with overlap = 1 
+		***** left row-sum scaling
+		***** NOTE: convergence VARIES when the total number of
+		*****       processors is changed.
+		*******************************************************
+
+                iter:    0           residual = 1.000000e+00
+
+*********************************************************************
+*****  Condition number estimate for subdomain preconditioner on PE 0 = 9.3450e+00
+*********************************************************************
+
+		*******************************************************
+		*****       Subdomain overlapping requires 1.000e+00 times
+		*****       the memory used for the nonoverlapped
+		*****       subdomain matrix.
+
+		*******************************************************
+
+                iter:    1           residual = 5.479268e-02
+                iter:    2           residual = 9.216707e-04
+                iter:    3           residual = 2.603692e-05
+                iter:    4           residual = 5.464865e-07
+                iter:    5           residual = 1.721966e-08
+                iter:    6           residual = 3.890073e-10
+                iter:    7           residual = 1.023681e-11
+                iter:    8           residual = 2.142354e-13
+                iter:    9           residual = 5.221524e-15
+
+
+		Solution time: 0.010257 (sec.)
+		total iterations: 9
+Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 5.3e-15 achieved relative tolerance (1.0e-14 requested)
+[Passed] (0.0351 sec)
+
+Total Time: 0.776 sec
+
+Summary: total = 7, run = 7, passed = 7, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   1.94 sec
+----------------------------------------------------------
+Test Passed.
+"runHelmholtzFilterUnitTests" end time: Mar 07 06:12 MST
+"runHelmholtzFilterUnitTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Mar 07 06:12 MST
+
+large = 1608.40 sec*proc
+
+medium = 156.48 sec*proc
+
+small =  21.55 sec*proc
 
