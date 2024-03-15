@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"MFMorp Tests","message":"Passing","color":"green"}
+{"schemaVersion":1,"label":"MFMorp Tests","message":"Failed","color":"red"}
