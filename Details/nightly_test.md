@@ -1373,3 +1373,29 @@ Internal ctest changing into directory: /tmp/hansen/spack-stage/spack-stage-morp
 Failed to change working directory to "/tmp/hansen/spack-stage/spack-stage-morphormtests-main-i6lqog724mj7ad3r7di5xsjovgm72o5h/spack-build-i6lqog7" : No such file or directory
 cp: cannot stat '/tmp/hansen/spack-stage/spack-stage-platoengine-develop-i3757fd3sgmt6vtzhc4xwfe72cfgjf7s/spack-build-i3757fd/Testing/Temporary/LastTest.log': No such file or directory
 cp: cannot stat '/tmp/hansen/spack-stage/spack-stage-morphormtests-main-i6lqog724mj7ad3r7di5xsjovgm72o5h/spack-build-i6lqog7/Testing/Temporary/LastTest.log': No such file or directory
+/projects/NT_Morph
+On branch working
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/nightly_test.md
+	modified:   builddate.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[working fa27427] Tue Mar 19 04:32:48 AM MDT 2024
+ 2 files changed, 871 insertions(+), 873 deletions(-)
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+From github.com:morphorm22/engine.wiki
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+Switched to branch 'working'
+Current branch working is up to date.
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+                                                                                Successfully rebased and updated refs/heads/master.
+To github.com:morphorm22/engine.wiki.git
+   e260ec0..fa27427  master -> master
+Deleted branch working (was fa27427).
