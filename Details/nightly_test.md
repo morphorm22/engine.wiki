@@ -173,3 +173,33 @@ Internal ctest changing into directory: /projects/NT_Morph/morphormtests/build
 Failed to change working directory to "/projects/NT_Morph/morphormtests/build" : No such file or directory
 cp: cannot stat '/projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log': No such file or directory
 cp: cannot stat '/projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log': No such file or directory
+/projects/NT_Morph
+On branch working
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Details/nightly_test.md
+	modified:   builddate.md
+	modified:   cudaenginetests.md
+	modified:   mfbuild.md
+	modified:   mfenginetests.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+origin	git@github.com:morphorm22/engine.wiki.git (fetch)
+origin	git@github.com:morphorm22/engine.wiki.git (push)
+[working 0b8bb7b] Wed Mar 20 02:05:38 AM MDT 2024
+ 5 files changed, 179 insertions(+), 1405 deletions(-)
+ rewrite Details/nightly_test.md (98%)
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+From github.com:morphorm22/engine.wiki
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+Switched to branch 'working'
+Current branch working is up to date.
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+                                                                                Successfully rebased and updated refs/heads/master.
+To github.com:morphorm22/engine.wiki.git
+   d1fc2a2..0b8bb7b  master -> master
+Deleted branch working (was 0b8bb7b).
