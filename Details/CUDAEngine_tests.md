@@ -1,10 +1,10 @@
-Start testing: Apr 30 05:18 MDT
+Start testing: May 01 05:19 MDT
 ----------------------------------------------------------
 1/5 Testing: PlatoTools_UnitTester
 1/5 Test: PlatoTools_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/tools/unittest/PlatoTools_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/tools/unittest
-"PlatoTools_UnitTester" start time: Apr 30 05:18 MDT
+"PlatoTools_UnitTester" start time: May 01 05:19 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -78,10 +78,10 @@ Output:
 [==========] 28 tests from 3 test suites ran. (0 ms total)
 [  PASSED  ] 28 tests.
 <end of output>
-Test time =   0.20 sec
+Test time =   0.21 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoTools_UnitTester" end time: Apr 30 05:18 MDT
+"PlatoTools_UnitTester" end time: May 01 05:19 MDT
 "PlatoTools_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -97,7 +97,7 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoXMLGenerator_UnitTester" end time: Apr 30 05:18 MDT
+"PlatoXMLGenerator_UnitTester" end time: May 01 05:19 MDT
 "PlatoXMLGenerator_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -113,7 +113,7 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Plato_Operations_UnitTester" end time: Apr 30 05:18 MDT
+"Plato_Operations_UnitTester" end time: May 01 05:19 MDT
 "Plato_Operations_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -121,7 +121,7 @@ Test Passed.
 4/5 Test: PlatoSu2ToExodus_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/Su2ToExodus/unittest
-"PlatoSu2ToExodus_UnitTester" start time: Apr 30 05:18 MDT
+"PlatoSu2ToExodus_UnitTester" start time: May 01 05:19 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -154,7 +154,7 @@ Output:
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoSu2ToExodus_UnitTester" end time: Apr 30 05:18 MDT
+"PlatoSu2ToExodus_UnitTester" end time: May 01 05:19 MDT
 "PlatoSu2ToExodus_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -170,13 +170,13 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoMainUnitTester" end time: Apr 30 05:18 MDT
+"PlatoMainUnitTester" end time: May 01 05:19 MDT
 "PlatoMainUnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Apr 30 05:18 MDT
+End testing: May 01 05:19 MDT
 
 large =   0.00 sec*proc
 
-small =   0.22 sec*proc
+small =   0.23 sec*proc
 
