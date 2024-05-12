@@ -51,7 +51,7 @@ Building MORIS-Free Plato!
 /projects/Morphorm/engine/MorphormBuild/nightly_test_script.sh: line 51: spack: command not found
 /projects/NT_Morph/nightly/engine.wiki /projects/NT_Morph
 Already on 'master'
-Your branch is ahead of 'origin/master' by 2 commits.
+Your branch is ahead of 'origin/master' by 3 commits.
   (use "git push" to publish your local commits)
 ssh: Could not resolve hostname github.com: Temporary failure in name resolution
 fatal: Could not read from remote repository.
