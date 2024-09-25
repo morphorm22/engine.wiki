@@ -1,5 +1,6 @@
 Building Plato Nightly Test Suite!
 Cleaning build directory!
+rm: cannot remove 'spack.lock': No such file or directory
 Cloning into 'spack'...
 Cloning into 'engine'...
 Cloning into 'analyze'...
@@ -68,9 +69,6 @@ Building MORIS-Free Plato!
     41. curl: Only supported on macOS
         required because conflict constraint tls=secure_transport 
         required because conflict is triggered when arch=linux-None-None 
-==> Fetching https://mirror.spack.io/bootstrap/github-actions/v0.5/build_cache/linux-centos7-x86_64-gcc-10.2.1-clingo-bootstrap-spack-zcw5ieomfwwpzpzpabetix2plfqzpvwd.spec.json
-==> Fetching https://mirror.spack.io/bootstrap/github-actions/v0.5/build_cache/linux-centos7-x86_64/gcc-10.2.1/clingo-bootstrap-spack/linux-centos7-x86_64-gcc-10.2.1-clingo-bootstrap-spack-zcw5ieomfwwpzpzpabetix2plfqzpvwd.spack
-==> Installing "clingo-bootstrap@=spack%gcc@=10.2.1~docs+ipo+optimized+python+static_libstdcpp build_system=cmake build_type=Release generator=make patches=bebb819,ec99431 arch=linux-centos7-x86_64" from a buildcache
 ==> Error: failed to concretize `morphormtests@main ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk` for the following reasons:
      1. zlib compiler '%gcc@11.4.0' incompatible with 'os=ubuntu24.04'
      2. trilinos compiler '%gcc@11.4.0' incompatible with 'os=ubuntu24.04'
