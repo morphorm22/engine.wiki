@@ -111,8 +111,8 @@ Building MORIS-Free Plato!
     39. No valid value for variant 'build_system' of package 'py-numpy'
     40. curl: Only supported on macOS
     41. curl: Only supported on macOS
-        required because conflict constraint tls=secure_transport 
         required because conflict is triggered when arch=linux-None-None 
+        required because conflict constraint tls=secure_transport 
 
 Test location is /projects/NT_Morph/engine/build
 
@@ -176,8 +176,8 @@ Building CUDA Plato!
     44. No valid value for variant 'build_system' of package 'py-numpy'
     45. curl: Only supported on macOS
     46. curl: Only supported on macOS
-        required because conflict is triggered when arch=linux-None-None 
         required because conflict constraint tls=secure_transport 
+        required because conflict is triggered when arch=linux-None-None 
 ==> Error: failed to concretize `morphormtests@main+cuda ^cuda@11.8 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int` for the following reasons:
      1. zlib compiler '%gcc@11.4.0' incompatible with 'os=ubuntu24.04'
      2. xz compiler '%gcc@11.4.0' incompatible with 'os=ubuntu24.04'
@@ -225,8 +225,8 @@ Building CUDA Plato!
     44. No valid value for variant 'build_system' of package 'py-numpy'
     45. curl: Only supported on macOS
     46. curl: Only supported on macOS
-        required because conflict constraint tls=secure_transport 
         required because conflict is triggered when arch=linux-None-None 
+        required because conflict constraint tls=secure_transport 
 
 Test location is /projects/NT_Morph/engine/build
 
