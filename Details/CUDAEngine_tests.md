@@ -1,10 +1,10 @@
-Start testing: Nov 11 05:14 MST
+Start testing: Nov 12 05:13 MST
 ----------------------------------------------------------
 1/5 Testing: PlatoTools_UnitTester
 1/5 Test: PlatoTools_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/tools/unittest/PlatoTools_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/tools/unittest
-"PlatoTools_UnitTester" start time: Nov 11 05:14 MST
+"PlatoTools_UnitTester" start time: Nov 12 05:13 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -78,10 +78,10 @@ Output:
 [==========] 28 tests from 3 test suites ran. (0 ms total)
 [  PASSED  ] 28 tests.
 <end of output>
-Test time =   0.30 sec
+Test time =   0.31 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoTools_UnitTester" end time: Nov 11 05:14 MST
+"PlatoTools_UnitTester" end time: Nov 12 05:13 MST
 "PlatoTools_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -89,7 +89,7 @@ Test Passed.
 2/5 Test: PlatoXMLGenerator_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/input_generator/unittest/PlatoXMLGenerator_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/input_generator/unittest
-"PlatoXMLGenerator_UnitTester" start time: Nov 11 05:14 MST
+"PlatoXMLGenerator_UnitTester" start time: Nov 12 05:13 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 635 tests from 2 test suites.
@@ -884,9 +884,9 @@ ERROR: Unrecognized keyword.
 [ RUN      ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile
 [       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (23 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (26 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (122 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (120 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -1029,7 +1029,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 [       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (10 ms)
 [ RUN      ] PlatoTestXMLGenerator.Clean_XML_Files
-[       OK ] PlatoTestXMLGenerator.Clean_XML_Files (0 ms)
+[       OK ] PlatoTestXMLGenerator.Clean_XML_Files (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers
 [       OK ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckOutputMaterialSetType_Error
@@ -1099,11 +1099,11 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error
 [       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
-[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic
@@ -1319,7 +1319,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.WriteDakotaInputFile_OneVar_MDPS (1 ms)
+[       OK ] PlatoTestXMLGenerator.WriteDakotaInputFile_OneVar_MDPS (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.WriteDakotaInputFile_MDPS
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -1332,7 +1332,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.WriteDakotaInputFile_MDPS (1 ms)
+[       OK ] PlatoTestXMLGenerator.WriteDakotaInputFile_MDPS (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.WriteDakotaInputFile_DOE
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2536,7 +2536,7 @@ INFO: Using default value of "false" for parameter "amgx_print_solver_stats" bec
 INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.CriterionLocalOverhangAngleControl (11 ms)
+[       OK ] PlatoTestXMLGenerator.CriterionLocalOverhangAngleControl (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.Parallel_AnalysisWorkflow
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
@@ -2802,7 +2802,7 @@ INFO: Auto-determined not to normalize in aggregator.
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_InverseProblem (3 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_InverseProblem (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SrainEnergyMisfit_Parser
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2826,7 +2826,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SrainEnergyMisfit_Parser_2 (4 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SrainEnergyMisfit_Parser_2 (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_Compliance_InverseInactive_Parser
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3058,7 +3058,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silver, Material Model: isotropic_electrical
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silicon, Material Model: isotropic_electrical
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources (4 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3073,7 +3073,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silver, Material Model: isotropic_electrical
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silicon, Material Model: isotropic_electrical
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria (5 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria (6 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3218,7 +3218,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Parameter "projection_type" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.isDefaultUpdateProblemOperationNeeded (3 ms)
+[       OK ] PlatoTestXMLGenerator.isDefaultUpdateProblemOperationNeeded (2 ms)
 [ RUN      ] PlatoTestXMLGenerator.DefaultUpdateProblemOperationsAdded
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3268,8 +3268,8 @@ INFO: Using default value of "0.0" for parameter "hyperbolic_projection_threshol
 INFO: Using default value of "false" for parameter "use_continuation" because it was not set. Context: Material ID: aluminum, Material Model: isotropic_hyperelastic_neohookean
 INFO: Using default value of "500.0" for parameter "hyperbolic_projection_sharpness" because it was not set. Context: Material ID: aluminum, Material Model: isotropic_hyperelastic_neohookean
 INFO: Using default value of "0.0" for parameter "hyperbolic_projection_threshold" because it was not set. Context: Material ID: aluminum, Material Model: isotropic_hyperelastic_neohookean
-[       OK ] PlatoTestXMLGenerator.DefaultUpdateProblemOperationsAdded (7 ms)
-[----------] 612 tests from PlatoTestXMLGenerator (560 ms total)
+[       OK ] PlatoTestXMLGenerator.DefaultUpdateProblemOperationsAdded (6 ms)
+[----------] 612 tests from PlatoTestXMLGenerator (561 ms total)
 
 [----------] Global test environment tear-down
 [==========] 635 tests from 2 test suites ran. (561 ms total)
@@ -3280,7 +3280,7 @@ INFO: Using default value of "0.0" for parameter "hyperbolic_projection_threshol
 Test time =   0.66 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoXMLGenerator_UnitTester" end time: Nov 11 05:14 MST
+"PlatoXMLGenerator_UnitTester" end time: Nov 12 05:13 MST
 "PlatoXMLGenerator_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3288,7 +3288,7 @@ Test Passed.
 3/5 Test: Plato_Operations_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/operations/unittest/Plato_Operations_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/operations/unittest
-"Plato_Operations_UnitTester" start time: Nov 11 05:14 MST
+"Plato_Operations_UnitTester" start time: Nov 12 05:13 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 14 tests from 2 test suites.
@@ -3318,7 +3318,7 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [ RUN      ] LocalOperation.read_table_2
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.read_table_2 (1 ms)
+[       OK ] LocalOperation.read_table_2 (0 ms)
 [ RUN      ] LocalOperation.parse_tokens
 [       OK ] LocalOperation.parse_tokens (0 ms)
 [ RUN      ] LocalOperation.compute
@@ -3326,8 +3326,8 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [ RUN      ] LocalOperation.HarvestDataFromFile
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.HarvestDataFromFile (1 ms)
-[----------] 13 tests from LocalOperation (6 ms total)
+[       OK ] LocalOperation.HarvestDataFromFile (0 ms)
+[----------] 13 tests from LocalOperation (5 ms total)
 
 [----------] 1 test from EnforceBounds
 [ RUN      ] EnforceBounds.applyBounds
@@ -3335,13 +3335,13 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [----------] 1 test from EnforceBounds (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 14 tests from 2 test suites ran. (6 ms total)
+[==========] 14 tests from 2 test suites ran. (5 ms total)
 [  PASSED  ] 14 tests.
 <end of output>
 Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"Plato_Operations_UnitTester" end time: Nov 11 05:14 MST
+"Plato_Operations_UnitTester" end time: Nov 12 05:13 MST
 "Plato_Operations_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3349,7 +3349,7 @@ Test Passed.
 4/5 Test: PlatoSu2ToExodus_UnitTester
 Command: "/projects/NT_Morph/engine/build/base/src/Su2ToExodus/unittest/PlatoSu2ToExodus_UnitTester"
 Directory: /projects/NT_Morph/engine/build/base/src/Su2ToExodus/unittest
-"PlatoSu2ToExodus_UnitTester" start time: Nov 11 05:14 MST
+"PlatoSu2ToExodus_UnitTester" start time: Nov 12 05:13 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -3382,7 +3382,7 @@ Output:
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoSu2ToExodus_UnitTester" end time: Nov 11 05:14 MST
+"PlatoSu2ToExodus_UnitTester" end time: Nov 12 05:13 MST
 "PlatoSu2ToExodus_UnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3390,7 +3390,7 @@ Test Passed.
 5/5 Test: PlatoMainUnitTester
 Command: "/projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester"
 Directory: /projects/NT_Morph/engine/build/apps/services/unittest
-"PlatoMainUnitTester" start time: Nov 11 05:14 MST
+"PlatoMainUnitTester" start time: Nov 12 05:13 MST
 Output:
 ----------------------------------------------------------
 [==========] Running 613 tests from 36 test suites.
@@ -3623,7 +3623,7 @@ CONSTRAINT #0: BEST = 5.53497e-06, MEAN = 8.4881e-05, STDDEV = 0.000665299
 
 CONTROL[0]: BEST = 0.31337, MEAN = 0.313637, STDDEV = 0.00078129
 CONTROL[1]: BEST = 0.949634, MEAN = 0.949587, STDDEV = 0.000368554
-[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr (47 ms)
+[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr (46 ms)
 [ RUN      ] PlatoTest.ProxyApp
 [       OK ] PlatoTest.ProxyApp (0 ms)
 [ RUN      ] PlatoTest.ProxyPerformer
@@ -3799,13 +3799,13 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.IsVectorEmpty
 [       OK ] PlatoTest.IsVectorEmpty (0 ms)
 [ RUN      ] PlatoTest.CheckForCCSAdiagnosticsErrors
-[       OK ] PlatoTest.CheckForCCSAdiagnosticsErrors (3 ms)
+[       OK ] PlatoTest.CheckForCCSAdiagnosticsErrors (2 ms)
 [ RUN      ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments
 [       OK ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments (1 ms)
 [ RUN      ] PlatoTest.PrintCCSAdiagnosticsHeader
-[       OK ] PlatoTest.PrintCCSAdiagnosticsHeader (0 ms)
+[       OK ] PlatoTest.PrintCCSAdiagnosticsHeader (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA
-[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA (0 ms)
+[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA
 [       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA (0 ms)
 [ RUN      ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments
@@ -3855,7 +3855,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
 [       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (551 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (718 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (711 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
 [       OK ] PlatoTest.KelleySachsBoundConstrainedRosenbrock (0 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedCircle
@@ -3925,13 +3925,13 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.is_diagnostic_file_close
 [       OK ] PlatoTest.is_diagnostic_file_close (0 ms)
 [ RUN      ] PlatoTest.write_umma_diagnostics_header_plus_data
-[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (8 ms)
+[       OK ] PlatoTest.write_umma_diagnostics_header_plus_data (7 ms)
 [ RUN      ] PlatoTest.get_umma_stop_criterion_description
 [       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
 [ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
-[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (970 ms)
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (982 ms)
 [ RUN      ] PlatoTest.DeviceProject
-[       OK ] PlatoTest.DeviceProject (1 ms)
+[       OK ] PlatoTest.DeviceProject (0 ms)
 [ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
 [       OK ] PlatoTest.DeviceComputeActiveAndInactiveSet (0 ms)
 [ RUN      ] PlatoTest.HostProject
@@ -3973,20 +3973,20 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ProxyVolume
 [       OK ] PlatoTest.ProxyVolume (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
-[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (414 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (407 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2263 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2233 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (730 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (722 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1165 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1144 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1197 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1193 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2726 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2327 ms)
 [ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
 [ RUN      ] PlatoTest.ReadCorrelationMatrixFile
-[       OK ] PlatoTest.ReadCorrelationMatrixFile (1 ms)
+[       OK ] PlatoTest.ReadCorrelationMatrixFile (2 ms)
 [ RUN      ] PlatoTest.CopyCorrelationMatrix
 [       OK ] PlatoTest.CopyCorrelationMatrix (0 ms)
 [ RUN      ] PlatoTest.SetCorrelationMatrix
@@ -4035,7 +4035,7 @@ FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
 FUNCTION: void Plato::error::check_dimension_mismatch(const Plato::Vector<ScalarType, OrdinalType>&, const Plato::Vector<ScalarType, OrdinalType>&) [with ScalarType = double; OrdinalType = long unsigned int]
 LINE:149
 MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
-[       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (8 ms)
+[       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (0 ms)
 [ RUN      ] PlatoTest.OutputCumulativeDistributionFunction
 [       OK ] PlatoTest.OutputCumulativeDistributionFunction (1 ms)
 [ RUN      ] PlatoTest.Uniform
@@ -4065,9 +4065,9 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.BetaCDF
 [       OK ] PlatoTest.BetaCDF (0 ms)
 [ RUN      ] PlatoTest.BetaCDF2
-[       OK ] PlatoTest.BetaCDF2 (3 ms)
+[       OK ] PlatoTest.BetaCDF2 (2 ms)
 [ RUN      ] PlatoTest.PERF_PlotBetaCDF
-[       OK ] PlatoTest.PERF_PlotBetaCDF (140 ms)
+[       OK ] PlatoTest.PERF_PlotBetaCDF (138 ms)
 [ RUN      ] PlatoTest.BetaDistribution
 [       OK ] PlatoTest.BetaDistribution (0 ms)
 [ RUN      ] PlatoTest.SromObjectiveTestOne
@@ -4081,7 +4081,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.NormalDistribution
 [       OK ] PlatoTest.NormalDistribution (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
-[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (564 ms)
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (556 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_beta
 [       OK ] PlatoTest.solve_srom_problem_beta (32 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_uniform
@@ -4089,7 +4089,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess
 [       OK ] PlatoTest.SetSampleProbabilityPairsInitialGuess_UniformSampleInitialGuess (0 ms)
 [ RUN      ] PlatoTest.OutputSromDiagnostics
-[       OK ] PlatoTest.OutputSromDiagnostics (2 ms)
+[       OK ] PlatoTest.OutputSromDiagnostics (1 ms)
 [ RUN      ] PlatoTest.EvaluateHimmelblau
 [       OK ] PlatoTest.EvaluateHimmelblau (0 ms)
 [ RUN      ] PlatoTest.EvaluateGoldsteinPrice
@@ -4304,15 +4304,15 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
 [       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error
-[       OK ] PlatoTest.compute_sample_probability_pairs_error (4 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_error (5 ms)
 [ RUN      ] PlatoTest.random_sample_initial_guess
 [       OK ] PlatoTest.random_sample_initial_guess (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs
-[       OK ] PlatoTest.compute_sample_probability_pairs (2 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs (1 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_OneRandVar
-[       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (22 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (23 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_TwoRandVars
-[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (54 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (60 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution
 [       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set
@@ -4689,13 +4689,13 @@ LINE:935
 MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [       OK ] PlatoTest.generate_load_sroms_error (0 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (73 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (75 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_only_random_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (36 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (40 ms)
 [ RUN      ] PlatoTest.SROM_ToLower
 [       OK ] PlatoTest.SROM_ToLower (0 ms)
 [ RUN      ] PlatoTest.SROM_WriteAndReadData
-[       OK ] PlatoTest.SROM_WriteAndReadData (1 ms)
+[       OK ] PlatoTest.SROM_WriteAndReadData (0 ms)
 [ RUN      ] PlatoTest.SROM_SetRandomVariablesId
 [       OK ] PlatoTest.SROM_SetRandomVariablesId (0 ms)
 [ RUN      ] PlatoTest.SROM_PostProcessSampleProbabilityPairs_Error
@@ -4751,7 +4751,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms_Error
 [       OK ] PlatoTest.SROM_BuildMaterialSroms_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms
-[       OK ] PlatoTest.SROM_BuildMaterialSroms (53 ms)
+[       OK ] PlatoTest.SROM_BuildMaterialSroms (55 ms)
 [ RUN      ] PlatoTest.SROM_ToString
 [       OK ] PlatoTest.SROM_ToString (0 ms)
 [ RUN      ] PlatoTest.SROM_CheckMaterialSet
@@ -4811,9 +4811,9 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_Parser
 [       OK ] PlatoTest.MethodMovingAsymptotes_Parser (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints
-[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints (1 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints
-[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints (1 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion
 [       OK ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_initialize
@@ -4852,7 +4852,7 @@ X(0, 4) = 2.15266691
 ****** Optimization stopping due to exceeding maximum number of iterations. ******
 
 
-[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (555 ms)
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (556 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
 NUMBER OF ITERATIONS = 75
 BEST OBJECTIVE VALUE = 0.04567480496
@@ -4865,7 +4865,7 @@ X(0, 1) = 0.6176981585
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (43 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius (41 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 70
 BEST OBJECTIVE VALUE = 5.43887587e-12
@@ -4878,7 +4878,7 @@ X(0, 1) = -3.283185663
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (133 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (137 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 74
 BEST OBJECTIVE VALUE = 30.00000018
@@ -4891,7 +4891,7 @@ X(0, 1) = -0.400013662
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (115 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (116 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
 NUMBER OF ITERATIONS = 15
 BEST OBJECTIVE VALUE = 3
@@ -4919,10 +4919,10 @@ X(0, 1) = 0.9502228127
 
 [       OK ] PlatoTest.MethodMovingAsymptotes_CircleRadius (1 ms)
 [ RUN      ] PlatoTest.WriteParameterStudyData_Constructor
-[       OK ] PlatoTest.WriteParameterStudyData_Constructor (8 ms)
+[       OK ] PlatoTest.WriteParameterStudyData_Constructor (1 ms)
 [ RUN      ] PlatoTest.FreeFunctions_tokenize
 [       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
-[----------] 365 tests from PlatoTest (13157 ms total)
+[----------] 365 tests from PlatoTest (12683 ms total)
 
 [----------] 2 tests from Vector3DVariations
 [ RUN      ] Vector3DVariations.strToEnum
@@ -4945,9 +4945,9 @@ X(0, 1) = 0.9502228127
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applySmall
 [       OK ] PlatoSubproblemLibraryOverhangFilter.applySmall (0 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applyLarge
-[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (9 ms)
+[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (8 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.gradientCheck
-[       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (6 ms)
+[       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (5 ms)
 [----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (15 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter
@@ -5001,7 +5001,7 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 [ RUN      ] PlatoSubproblemLibraryRandom.randIntVector
 [       OK ] PlatoSubproblemLibraryRandom.randIntVector (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randNormal
-[       OK ] PlatoSubproblemLibraryRandom.randNormal (6 ms)
+[       OK ] PlatoSubproblemLibraryRandom.randNormal (5 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randPass
 [       OK ] PlatoSubproblemLibraryRandom.randPass (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randInt
@@ -5147,20 +5147,20 @@ test not run; must be run in parallel
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
 [       OK ] PlatoSubproblemLibraryKernelFilter.medium (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
-time-based random seed: 1731327274
+time-based random seed: 1731413643
 [       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
 k1:1.3113e-05,k2:1.09673e-05
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
-k1:0.0010922,k2:0.00140119
+k1:0.00109506,k2:0.001405
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceLinear
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceLinear (1 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic
-[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic (2 ms)
+[       OK ] PlatoSubproblemLibraryKernelFilter.reproduceQuadratic (3 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.consistentExchangers
 [       OK ] PlatoSubproblemLibraryKernelFilter.consistentExchangers (2 ms)
 [----------] 9 tests from PlatoSubproblemLibraryKernelFilter (11 ms total)
@@ -5424,7 +5424,7 @@ a fatal message
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce
 [       OK ] PlatoSubproblemLibraryBoundingBoxSearches.rigorousBoundingBoxBruteForce (0 ms)
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy
-[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy (7 ms)
+[       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxMortonHierarchy (6 ms)
 [ RUN      ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce
 [       OK ] PlatoSubproblemLibraryBoundingBoxSearches.cylinderBoundingBoxBruteForce (11 ms)
 [----------] 4 tests from PlatoSubproblemLibraryBoundingBoxSearches (18 ms total)
@@ -5533,7 +5533,7 @@ mesh_services                                     |0              |0            
 file_input_output                                 |0              |0              |0              
 physics_compute                                   |0              |0              |0              
 aggregator                                        |0              |0              |0              
-uncategorized                                     |7.499999999e-08|100            |1              
+uncategorized                                     |6.800000008e-08|100            |1              
 [       OK ] PlatoTimersTree.expectSuccessAllPartitionEnumMapped (0 ms)
 [ RUN      ] PlatoTimersTree.expectedGracefulFailureAllPartitionEnumMapped
 Plato Timers:
@@ -5582,22 +5582,22 @@ get_string_from_partition_enum: could not match partition (7); displayed time sh
 [----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 613 tests from 36 test suites ran. (13317 ms total)
+[==========] 613 tests from 36 test suites ran. (12843 ms total)
 [  PASSED  ] 613 tests.
 
   YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =  13.57 sec
+Test time =  13.11 sec
 ----------------------------------------------------------
 Test Passed.
-"PlatoMainUnitTester" end time: Nov 11 05:14 MST
+"PlatoMainUnitTester" end time: Nov 12 05:14 MST
 "PlatoMainUnitTester" time elapsed: 00:00:13
 ----------------------------------------------------------
 
-End testing: Nov 11 05:14 MST
+End testing: Nov 12 05:14 MST
 
-large =  13.57 sec*proc
+large =  13.11 sec*proc
 
 small =   1.24 sec*proc
 
