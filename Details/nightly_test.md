@@ -29,8 +29,8 @@ Cloning into 'moris'...
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/225990/exe ']'
-++++ readlink /proc/225990/exe
++++ '[' -f /proc/299062/exe ']'
+++++ readlink /proc/299062/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -734,7 +734,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Fri Dec 13 01:01:56 AM MST 2024","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Sat Dec 14 01:02:07 AM MST 2024","color":"blue"}'
 + echo 'Building MORIS-Free Plato!'
 Building MORIS-Free Plato!
 + spack concretize -f -U
