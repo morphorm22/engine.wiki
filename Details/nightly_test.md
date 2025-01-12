@@ -18,7 +18,7 @@ Cloning into 'engine'...
 Cloning into 'analyze'...
 + git clone git@github.com:Morphorm/morphormtests.git
 Cloning into 'morphormtests'...
-Updating files:  52% (131/250)Updating files:  53% (133/250)Updating files:  54% (135/250)Updating files:  55% (138/250)Updating files:  56% (140/250)Updating files:  57% (143/250)Updating files:  58% (145/250)Updating files:  59% (148/250)Updating files:  60% (150/250)Updating files:  61% (153/250)Updating files:  62% (155/250)Updating files:  63% (158/250)Updating files:  64% (160/250)Updating files:  65% (163/250)Updating files:  66% (165/250)Updating files:  67% (168/250)Updating files:  68% (170/250)Updating files:  69% (173/250)Updating files:  70% (175/250)Updating files:  71% (178/250)Updating files:  72% (180/250)Updating files:  73% (183/250)Updating files:  74% (185/250)Updating files:  75% (188/250)Updating files:  76% (190/250)Updating files:  77% (193/250)Updating files:  78% (195/250)Updating files:  79% (198/250)Updating files:  80% (200/250)Updating files:  80% (202/250)Updating files:  81% (203/250)Updating files:  82% (205/250)Updating files:  83% (208/250)Updating files:  84% (210/250)Updating files:  85% (213/250)Updating files:  86% (215/250)Updating files:  87% (218/250)Updating files:  88% (220/250)Updating files:  89% (223/250)Updating files:  90% (225/250)Updating files:  91% (228/250)Updating files:  92% (230/250)Updating files:  93% (233/250)Updating files:  94% (235/250)Updating files:  95% (238/250)Updating files:  96% (240/250)Updating files:  97% (243/250)Updating files:  98% (245/250)Updating files:  99% (248/250)Updating files: 100% (250/250)Updating files: 100% (250/250), done.
+Updating files:  54% (136/250)Updating files:  55% (138/250)Updating files:  56% (140/250)Updating files:  57% (143/250)Updating files:  58% (145/250)Updating files:  59% (148/250)Updating files:  60% (150/250)Updating files:  61% (153/250)Updating files:  62% (155/250)Updating files:  63% (158/250)Updating files:  64% (160/250)Updating files:  65% (163/250)Updating files:  66% (165/250)Updating files:  67% (168/250)Updating files:  68% (170/250)Updating files:  69% (173/250)Updating files:  70% (175/250)Updating files:  71% (178/250)Updating files:  72% (180/250)Updating files:  73% (183/250)Updating files:  74% (185/250)Updating files:  75% (188/250)Updating files:  76% (190/250)Updating files:  77% (193/250)Updating files:  78% (195/250)Updating files:  79% (198/250)Updating files:  80% (200/250)Updating files:  81% (203/250)Updating files:  82% (205/250)Updating files:  82% (207/250)Updating files:  83% (208/250)Updating files:  84% (210/250)Updating files:  85% (213/250)Updating files:  86% (215/250)Updating files:  87% (218/250)Updating files:  88% (220/250)Updating files:  89% (223/250)Updating files:  90% (225/250)Updating files:  91% (228/250)Updating files:  92% (230/250)Updating files:  93% (233/250)Updating files:  94% (235/250)Updating files:  95% (238/250)Updating files:  96% (240/250)Updating files:  97% (243/250)Updating files:  98% (245/250)Updating files:  99% (248/250)Updating files: 100% (250/250)Updating files: 100% (250/250), done.
 + git clone git@github.com:kkmaute/moris
 Cloning into 'moris'...
 + cd engine/share/spack-repo
@@ -28,8 +28,8 @@ Cloning into 'moris'...
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/555483/exe ']'
-++++ readlink /proc/555483/exe
++++ '[' -f /proc/8593/exe ']'
+++++ readlink /proc/8593/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -733,7 +733,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Sat Jan 11 01:07:43 AM MST 2025","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Sun Jan 12 01:09:13 AM MST 2025","color":"blue"}'
 + echo 'Building MORIS-Free Plato!'
 Building MORIS-Free Plato!
 + spack concretize -f -U
@@ -759,97 +759,97 @@ Building MORIS-Free Plato!
 + case $_sp_subcommand in
 + command spack concretize -f -U
 ==> Concretized 1 spec:
- -   rh3d3ml  morphormtests@main%gcc@13.3.0+analyze_tests~cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
- -   u375bfb      ^cmake@3.31.2%gcc@13.3.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo arch=linux-ubuntu24.04-cascadelake
- -   hxacoue          ^curl@8.11.1%gcc@13.3.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
- -   uuvpxfn              ^nghttp2@1.64.0%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ihujcy2                  ^diffutils@3.10%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   t47xljp              ^openssl@3.4.0%gcc@13.3.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
+ -   lfg67ef  morphormtests@main%gcc@13.3.0+analyze_tests~cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
+ -   ofgj57d      ^cmake@3.31.4%gcc@13.3.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo arch=linux-ubuntu24.04-cascadelake
+ -   5wb6zr6          ^curl@8.11.1%gcc@13.3.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
+ -   6hz6b2c              ^nghttp2@1.64.0%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   umsjoyk                  ^diffutils@3.10%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   5sytgcm              ^openssl@3.4.0%gcc@13.3.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
  -   5qt7u6d                  ^ca-certificates-mozilla@2023-05-30%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   mg2kbcz          ^ncurses@6.5%gcc@13.3.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
- -   x2gdd7s          ^zlib-ng@2.2.3%gcc@13.3.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   3ano4g7      ^esp@121Lin%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   5s3ryvm          ^python@3.11.7%gcc@13.3.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
- -   5idlvj4              ^bzip2@1.0.8%gcc@13.3.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   jvwyfrt              ^expat@2.6.4%gcc@13.3.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ju6geje                  ^libbsd@0.12.2%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   clzr2xr                      ^libmd@1.0.4%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   knnhhsa              ^gdbm@1.23%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   gv7nyml              ^gettext@0.23.1%gcc@13.3.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   7rzijy6                  ^libiconv@1.17%gcc@13.3.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   yyfgcsi                  ^libxml2@2.13.5%gcc@13.3.0~http+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   nx3eevr                  ^tar@1.35%gcc@13.3.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
- -   3xrtixb                      ^pigz@2.8%gcc@13.3.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   bo7bthq              ^libffi@3.4.6%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   msltbg4              ^libxcrypt@4.4.35%gcc@13.3.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
- -   5mcoi2u              ^readline@8.2%gcc@13.3.0 build_system=autotools patches=1ea4349,24f587b,3d9885e,5911a5b,622ba38,6c8adf8,758e2ec,79572ee,a177edc,bbf97f1,c7b45ff,e0013d9,e065038 arch=linux-ubuntu24.04-cascadelake
- -   tuem2ji              ^sqlite@3.46.0%gcc@13.3.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   jfh2rwi              ^util-linux-uuid@2.40.2%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ttazwf2              ^xz@5.4.6%gcc@13.3.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   hzjq7u6          ^ncurses@6.5%gcc@13.3.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
+ -   hohvj5m          ^zlib-ng@2.2.3%gcc@13.3.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   7slcahe      ^esp@121Lin%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   ega7656          ^python@3.11.7%gcc@13.3.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
+ -   awmb4en              ^bzip2@1.0.8%gcc@13.3.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   byjoxqk              ^expat@2.6.4%gcc@13.3.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   yz4ofrf                  ^libbsd@0.12.2%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   xghhf5s                      ^libmd@1.0.4%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   balma6c              ^gdbm@1.23%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   35ltbjw              ^gettext@0.23.1%gcc@13.3.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   f3ubtpk                  ^libiconv@1.17%gcc@13.3.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   ypt4dhg                  ^libxml2@2.13.5%gcc@13.3.0~http+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ykc4zwu                  ^tar@1.35%gcc@13.3.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
+ -   j6twjqo                      ^pigz@2.8%gcc@13.3.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   hjz2ion              ^libffi@3.4.6%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   hnppug6              ^libxcrypt@4.4.35%gcc@13.3.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
+ -   5vnfblj              ^readline@8.2%gcc@13.3.0 build_system=autotools patches=1ea4349,24f587b,3d9885e,5911a5b,622ba38,6c8adf8,758e2ec,79572ee,a177edc,bbf97f1,c7b45ff,e0013d9,e065038 arch=linux-ubuntu24.04-cascadelake
+ -   pty2wtw              ^sqlite@3.46.0%gcc@13.3.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   24bc2fi              ^util-linux-uuid@2.40.2%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   nancxv7              ^xz@5.4.6%gcc@13.3.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
  -   fl2y33t      ^gcc-runtime@13.3.0%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
 [e]  k5mbueh      ^glibc@2.39%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   oiihpzb      ^gmake@4.4.1%gcc@13.3.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   umowyp6      ^hdf5@1.12.2%gcc@13.3.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
- -   s6xacc7          ^openmpi@5.0.6%gcc@13.3.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
- -   xpmb54u              ^autoconf@2.72%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   nse6neo                  ^m4@1.4.19%gcc@13.3.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
- -   glv3bzw                      ^libsigsegv@2.14%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   j2spmc3              ^automake@1.16.5%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   c24vg2o              ^hwloc@2.11.1%gcc@13.3.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   btyi4cr                  ^libpciaccess@0.17%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   u3yvost                      ^util-macros@1.20.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   q56y2pq              ^libevent@2.1.12%gcc@13.3.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   psns2gb              ^libtool@2.4.7%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   qauki7j                  ^findutils@4.10.0%gcc@13.3.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
- -   ozczmnz              ^numactl@2.0.18%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   jvlfflp              ^openssh@9.9p1%gcc@13.3.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   yuck6pq                  ^krb5@1.21.3%gcc@13.3.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   4yd4umv                      ^bison@3.8.2%gcc@13.3.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   sfjqjch                  ^libedit@3.1-20240808%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   tr7tumx              ^perl@5.40.0%gcc@13.3.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   7pbovoc                  ^berkeley-db@18.1.40%gcc@13.3.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
- -   wbfbafr              ^pmix@5.0.5%gcc@13.3.0~munge~python build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   s24xwef          ^pkgconf@2.3.0%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   i6xdaje      ^numdiff@5.9.0%gcc@13.3.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   qtzjptw      ^platoanalyze@develop%gcc@13.3.0~amgx~cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
- -   ufxdw7o          ^arborx@v1.1%gcc@13.3.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
- -   cwc6yfh          ^netlib-lapack@3.12.0%gcc@13.3.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   mdi5owt          ^trilinos@15.0.0%gcc@13.3.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex~cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
- -   2d4wdpz              ^cgns@4.4.0%gcc@13.3.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   ie45eza              ^matio@1.5.26%gcc@13.3.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   p4c4src              ^metis@5.1.0%gcc@13.3.0~gdb~int64~ipo~no_warning~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
- -   zjcd6rb              ^netcdf-c@4.9.2%gcc@13.3.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
- -   sxklcr2                  ^c-blosc@1.21.5%gcc@13.3.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   oq6dqea                      ^lz4@1.10.0%gcc@13.3.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   ohgthxu                      ^snappy@1.2.1%gcc@13.3.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   zencesk                  ^libaec@1.0.6%gcc@13.3.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   fb3sht3                  ^zstd@1.5.6%gcc@13.3.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   3r3ob7u              ^openblas@0.3.28%gcc@13.3.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
- -   j7dxq4h              ^parallel-netcdf@1.14.0%gcc@13.3.0~burstbuffer+cxx~examples+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   okfaqfo              ^parmetis@4.0.3%gcc@13.3.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
- -   gu4egx4              ^zlib@1.3.1%gcc@13.3.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   l35nke2      ^platoengine@develop%gcc@13.3.0~albany_tests+analyze_tests~cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
+ -   n5jfvrh      ^gmake@4.4.1%gcc@13.3.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   tlmbfnp      ^hdf5@1.12.2%gcc@13.3.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
+ -   4ajmq7u          ^openmpi@5.0.6%gcc@13.3.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
+ -   5jrmmlv              ^autoconf@2.72%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   peoatpp                  ^m4@1.4.19%gcc@13.3.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
+ -   qv3twkx                      ^libsigsegv@2.14%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ht2jur2              ^automake@1.16.5%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   a25w7wk              ^hwloc@2.11.1%gcc@13.3.0~cairo~cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   zdd65z2                  ^libpciaccess@0.17%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   4la254r                      ^util-macros@1.20.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   jy2rbtl              ^libevent@2.1.12%gcc@13.3.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   tlceowo              ^libtool@2.4.7%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   evyocc2                  ^findutils@4.10.0%gcc@13.3.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
+ -   mpos7cu              ^numactl@2.0.18%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   le36dez              ^openssh@9.9p1%gcc@13.3.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   2k45zo5                  ^krb5@1.21.3%gcc@13.3.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   2bl45a2                      ^bison@3.8.2%gcc@13.3.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   pokosli                  ^libedit@3.1-20240808%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   n32xipr              ^perl@5.40.0%gcc@13.3.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   kol6nqe                  ^berkeley-db@18.1.40%gcc@13.3.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
+ -   55obusn              ^pmix@5.0.5%gcc@13.3.0~munge~python build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   vhm743y          ^pkgconf@2.3.0%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   hwvusvv      ^numdiff@5.9.0%gcc@13.3.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   r5pzjei      ^platoanalyze@develop%gcc@13.3.0~amgx~cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
+ -   p3e4uc2          ^arborx@v1.1%gcc@13.3.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
+ -   ettrqck          ^netlib-lapack@3.12.0%gcc@13.3.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   54s24qk          ^trilinos@15.0.0%gcc@13.3.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex~cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
+ -   vqauaqq              ^cgns@4.4.0%gcc@13.3.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   wjakgfy              ^matio@1.5.26%gcc@13.3.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   qcjy7ys              ^metis@5.1.0%gcc@13.3.0~gdb~int64~ipo~no_warning~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
+ -   sblizd4              ^netcdf-c@4.9.2%gcc@13.3.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
+ -   xl2x7n6                  ^c-blosc@1.21.5%gcc@13.3.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   c4bybdr                      ^lz4@1.10.0%gcc@13.3.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   psmssrd                      ^snappy@1.2.1%gcc@13.3.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   5vvkhds                  ^libaec@1.0.6%gcc@13.3.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   esc6zen                  ^zstd@1.5.6%gcc@13.3.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   zjc2f7h              ^openblas@0.3.28%gcc@13.3.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
+ -   bdzxuak              ^parallel-netcdf@1.14.0%gcc@13.3.0~burstbuffer+cxx~examples+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   juzpaad              ^parmetis@4.0.3%gcc@13.3.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
+ -   mnweqzh              ^zlib@1.3.1%gcc@13.3.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   bkgp6c7      ^platoengine@develop%gcc@13.3.0~albany_tests+analyze_tests~cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
  -   fdvfbab          ^boost@1.86.0%gcc@13.3.0~atomic~charconv~chrono~clanglibcpp~cobalt~container~context~contract~coroutine~date_time~debug+exception~fiber+filesystem+graph~graph_parallel~icu~iostreams~json~locale~log+math~mpi+multithreaded~nowide~numpy~pic+program_options~python~random+regex+serialization+shared~signals~singlethreaded+stacktrace+system~taggedlayout~test~thread~timer~type_erasure~url~versionedlayout~wave build_system=generic cxxstd=11 patches=a440f96 visibility=hidden arch=linux-ubuntu24.04-cascadelake
- -   f7rzo7g          ^googletest@1.15.2%gcc@13.3.0~absl+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=14 generator=make arch=linux-ubuntu24.04-cascadelake
- -   yqa3t7n          ^ipopt@3.14.5%gcc@13.3.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   dyi6hei              ^Tpmumps@3.0.4%gcc@13.3.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   36gjw6t          ^jsoncpp@1.9.6%gcc@13.3.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   xprqjow          ^nlopt@2.9.1%gcc@13.3.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   ibwnr4m              ^python-venv@1.0%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   fihf4t2              ^swig@4.1.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   hlnazxm                  ^pcre2@10.44%gcc@13.3.0~jit+multibyte+pic build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   3usiso2          ^py-numpy@2.2.0%gcc@13.3.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
- -   cfuk3nc              ^py-cython@3.0.11%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   skzqc7e                  ^py-setuptools@69.2.0%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   fugeeht              ^py-meson-python@0.16.0%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   xrnzdqi                  ^meson@1.5.1%gcc@13.3.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
- -   qrawoy5                      ^ninja@1.12.1%gcc@13.3.0+re2c build_system=generic patches=93f4bb3 arch=linux-ubuntu24.04-cascadelake
- -   5p7qnvk                          ^re2c@3.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   esemrmw                  ^py-packaging@24.2%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   z6flz22                      ^py-flit-core@3.9.0%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   nt2rqo6                  ^py-pyproject-metadata@0.7.1%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   4ysjyzy              ^py-pip@24.3.1%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   tugoohk              ^py-wheel@0.41.2%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   glf4xu4          ^googletest@1.15.2%gcc@13.3.0~absl+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=14 generator=make arch=linux-ubuntu24.04-cascadelake
+ -   v4xkmbx          ^ipopt@3.14.5%gcc@13.3.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   cc5ozr6              ^Tpmumps@3.0.4%gcc@13.3.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   6gapklb          ^jsoncpp@1.9.6%gcc@13.3.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   ramu2gj          ^nlopt@2.9.1%gcc@13.3.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   ekxs23e              ^python-venv@1.0%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   gorntuv              ^swig@4.1.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   3hvyeqd                  ^pcre2@10.44%gcc@13.3.0~jit+multibyte+pic build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   zdjafhk          ^py-numpy@2.2.0%gcc@13.3.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
+ -   nlp6akr              ^py-cython@3.0.11%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   n5z6bt5                  ^py-setuptools@69.2.0%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   omdn4gz              ^py-meson-python@0.16.0%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   fpd5o3d                  ^meson@1.5.1%gcc@13.3.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
+ -   6isjvqk                      ^ninja@1.12.1%gcc@13.3.0+re2c build_system=generic patches=93f4bb3 arch=linux-ubuntu24.04-cascadelake
+ -   6c2h3zt                          ^re2c@3.1%gcc@13.3.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   fkt4ft5                  ^py-packaging@24.2%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   k7swl5p                      ^py-flit-core@3.9.0%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   ivmxw5z                  ^py-pyproject-metadata@0.7.1%gcc@13.3.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   clolg44              ^py-pip@24.3.1%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   fny7hkl              ^py-wheel@0.41.2%gcc@13.3.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
 
 + return 0
 + spack install
@@ -880,7 +880,7 @@ Building MORIS-Free Plato!
 ==> No patches needed for gcc-runtime
 ==> gcc-runtime: Executing phase: 'install'
 ==> gcc-runtime: Successfully installed gcc-runtime-13.3.0-fl2y33t5tft3saiqwevib3k5jqrxs64e
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.05s.  Total: 0.09s
+  Stage: 0.00s.  Install: 0.07s.  Post-install: 0.04s.  Total: 0.13s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gcc-runtime-13.3.0-fl2y33t5tft3saiqwevib3k5jqrxs64e
 ==> Installing ca-certificates-mozilla-2023-05-30-5qt7u6dg6skmqqtrn4wujs3srn2o3fpq [3/91]
 ==> No binary for ca-certificates-mozilla-2023-05-30-5qt7u6dg6skmqqtrn4wujs3srn2o3fpq found: installing from source
@@ -888,7 +888,7 @@ Building MORIS-Free Plato!
 ==> No patches needed for ca-certificates-mozilla
 ==> ca-certificates-mozilla: Executing phase: 'install'
 ==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-5qt7u6dg6skmqqtrn4wujs3srn2o3fpq
-  Stage: 0.54s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.56s
+  Stage: 0.86s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.87s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ca-certificates-mozilla-2023-05-30-5qt7u6dg6skmqqtrn4wujs3srn2o3fpq
 ==> Installing boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7 [4/91]
 ==> No binary for boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7 found: installing from source
@@ -897,104 +897,126 @@ Building MORIS-Free Plato!
 ==> Ran patch() for boost
 ==> boost: Executing phase: 'install'
 ==> boost: Successfully installed boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7
-  Stage: 40.59s.  Install: 1m 1.94s.  Post-install: 2.06s.  Total: 1m 44.61s
+  Stage: 40.42s.  Install: 1m 2.11s.  Post-install: 2.04s.  Total: 1m 44.61s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7
-==> Installing gmake-4.4.1-oiihpzbfgjxr5jcjxyt352tqzbtetiix [5/91]
-==> No binary for gmake-4.4.1-oiihpzbfgjxr5jcjxyt352tqzbtetiix found: installing from source
+==> Installing gmake-4.4.1-n5jfvrhh4wsjcangbpvpbix2ghom6uqh [5/91]
+==> No binary for gmake-4.4.1-n5jfvrhh4wsjcangbpvpbix2ghom6uqh found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
 ==> No patches needed for gmake
 ==> gmake: Executing phase: 'install'
-==> gmake: Successfully installed gmake-4.4.1-oiihpzbfgjxr5jcjxyt352tqzbtetiix
-  Stage: 1.00s.  Install: 9.13s.  Post-install: 0.01s.  Total: 10.15s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gmake-4.4.1-oiihpzbfgjxr5jcjxyt352tqzbtetiix
-==> Installing openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5bv [6/91]
-==> No binary for openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5bv found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
-==> openblas: Executing phase: 'edit'
-==> openblas: Executing phase: 'build'
-==> openblas: Executing phase: 'install'
-==> openblas: Successfully installed openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5bv
-  Stage: 6.20s.  Edit: 0.00s.  Build: 3m 10.52s.  Install: 1.56s.  Post-install: 0.09s.  Total: 3m 18.40s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5bv
-==> Installing pkgconf-2.3.0-s24xwefezat7aqeqylik5zy6vs5i7j6o [7/91]
-==> No binary for pkgconf-2.3.0-s24xwefezat7aqeqylik5zy6vs5i7j6o found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3a/3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b.tar.xz
-==> No patches needed for pkgconf
-==> pkgconf: Executing phase: 'autoreconf'
-==> pkgconf: Executing phase: 'configure'
-==> pkgconf: Executing phase: 'build'
-==> pkgconf: Executing phase: 'install'
-==> pkgconf: Successfully installed pkgconf-2.3.0-s24xwefezat7aqeqylik5zy6vs5i7j6o
-  Stage: 0.73s.  Autoreconf: 0.00s.  Configure: 1.64s.  Build: 0.85s.  Install: 0.14s.  Post-install: 0.01s.  Total: 3.40s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pkgconf-2.3.0-s24xwefezat7aqeqylik5zy6vs5i7j6o
-==> Installing zlib-ng-2.2.3-x2gdd7s4ww3fe4vwfqt4jd3bwbc6rggm [8/91]
-==> No binary for zlib-ng-2.2.3-x2gdd7s4ww3fe4vwfqt4jd3bwbc6rggm found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2fb245c35082fe9ea7a22b332730f63cf1d42f04d84fe48294207d033cba4dd.tar.gz
-==> No patches needed for zlib-ng
-==> zlib-ng: Executing phase: 'autoreconf'
-==> zlib-ng: Executing phase: 'configure'
-==> zlib-ng: Executing phase: 'build'
-==> zlib-ng: Executing phase: 'install'
-==> zlib-ng: Successfully installed zlib-ng-2.2.3-x2gdd7s4ww3fe4vwfqt4jd3bwbc6rggm
-  Stage: 1.13s.  Autoreconf: 0.00s.  Configure: 2.41s.  Build: 1.08s.  Install: 0.06s.  Post-install: 0.01s.  Total: 4.73s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-ng-2.2.3-x2gdd7s4ww3fe4vwfqt4jd3bwbc6rggm
-==> Installing util-macros-1.20.1-u3yvostbbtudbr3yr63dnk67zrxyqllv [9/91]
-==> No binary for util-macros-1.20.1-u3yvostbbtudbr3yr63dnk67zrxyqllv found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
-==> No patches needed for util-macros
-==> util-macros: Executing phase: 'autoreconf'
-==> util-macros: Executing phase: 'configure'
-==> util-macros: Executing phase: 'build'
-==> util-macros: Executing phase: 'install'
-==> util-macros: Successfully installed util-macros-1.20.1-u3yvostbbtudbr3yr63dnk67zrxyqllv
-  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.61s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-macros-1.20.1-u3yvostbbtudbr3yr63dnk67zrxyqllv
-==> Installing libffi-3.4.6-bo7bthqrrndidbucuzvycumg2q7n7dec [10/91]
-==> No binary for libffi-3.4.6-bo7bthqrrndidbucuzvycumg2q7n7dec found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
-==> No patches needed for libffi
-==> libffi: Executing phase: 'autoreconf'
-==> libffi: Executing phase: 'configure'
-==> libffi: Executing phase: 'build'
-==> libffi: Executing phase: 'install'
-==> libffi: Successfully installed libffi-3.4.6-bo7bthqrrndidbucuzvycumg2q7n7dec
-  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 2.60s.  Build: 1.03s.  Install: 0.15s.  Post-install: 0.01s.  Total: 4.68s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libffi-3.4.6-bo7bthqrrndidbucuzvycumg2q7n7dec
-==> Installing pcre2-10.44-hlnazxmicjldtvpdxz7x2ppqr6jbwwft [11/91]
-==> No binary for pcre2-10.44-hlnazxmicjldtvpdxz7x2ppqr6jbwwft found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
-==> No patches needed for pcre2
-==> pcre2: Executing phase: 'autoreconf'
-==> pcre2: Executing phase: 'configure'
-==> pcre2: Executing phase: 'build'
-==> pcre2: Executing phase: 'install'
-==> pcre2: Successfully installed pcre2-10.44-hlnazxmicjldtvpdxz7x2ppqr6jbwwft
-  Stage: 1.29s.  Autoreconf: 0.00s.  Configure: 2.28s.  Build: 9.13s.  Install: 0.37s.  Post-install: 0.04s.  Total: 13.13s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pcre2-10.44-hlnazxmicjldtvpdxz7x2ppqr6jbwwft
-==> Installing libmd-1.0.4-clzr2xr2zttp5q572iuvbdftp4oekz53 [12/91]
-==> No binary for libmd-1.0.4-clzr2xr2zttp5q572iuvbdftp4oekz53 found: installing from source
+==> gmake: Successfully installed gmake-4.4.1-n5jfvrhh4wsjcangbpvpbix2ghom6uqh
+  Stage: 1.16s.  Install: 9.04s.  Post-install: 0.01s.  Total: 10.23s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gmake-4.4.1-n5jfvrhh4wsjcangbpvpbix2ghom6uqh
+==> Installing lz4-1.10.0-c4bybdrappvwnro6fgjrb7tz2dvfxki5 [6/91]
+==> No binary for lz4-1.10.0-c4bybdrappvwnro6fgjrb7tz2dvfxki5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
+==> Ran patch() for lz4
+==> lz4: Executing phase: 'edit'
+==> lz4: Executing phase: 'build'
+==> lz4: Executing phase: 'install'
+==> lz4: Successfully installed lz4-1.10.0-c4bybdrappvwnro6fgjrb7tz2dvfxki5
+  Stage: 1.15s.  Edit: 0.00s.  Build: 7.37s.  Install: 0.06s.  Post-install: 0.01s.  Total: 8.60s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/lz4-1.10.0-c4bybdrappvwnro6fgjrb7tz2dvfxki5
+==> Installing libmd-1.0.4-xghhf5su63lyawlbne24cvjnkmzhvrvk [7/91]
+==> No binary for libmd-1.0.4-xghhf5su63lyawlbne24cvjnkmzhvrvk found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
 ==> No patches needed for libmd
 ==> libmd: Executing phase: 'autoreconf'
 ==> libmd: Executing phase: 'configure'
 ==> libmd: Executing phase: 'build'
 ==> libmd: Executing phase: 'install'
-==> libmd: Successfully installed libmd-1.0.4-clzr2xr2zttp5q572iuvbdftp4oekz53
-  Stage: 0.51s.  Autoreconf: 0.00s.  Configure: 2.10s.  Build: 0.53s.  Install: 0.12s.  Post-install: 0.01s.  Total: 3.29s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libmd-1.0.4-clzr2xr2zttp5q572iuvbdftp4oekz53
-==> Installing lz4-1.10.0-oq6dqeampehqevkne2tnwctw74wurlod [13/91]
-==> No binary for lz4-1.10.0-oq6dqeampehqevkne2tnwctw74wurlod found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
-==> Ran patch() for lz4
-==> lz4: Executing phase: 'edit'
-==> lz4: Executing phase: 'build'
-==> lz4: Executing phase: 'install'
-==> lz4: Successfully installed lz4-1.10.0-oq6dqeampehqevkne2tnwctw74wurlod
-  Stage: 0.55s.  Edit: 0.00s.  Build: 7.43s.  Install: 0.07s.  Post-install: 0.01s.  Total: 8.07s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/lz4-1.10.0-oq6dqeampehqevkne2tnwctw74wurlod
-==> Installing berkeley-db-18.1.40-7pbovocdr7hrspo7skd3pxtnbynwcxkz [14/91]
-==> No binary for berkeley-db-18.1.40-7pbovocdr7hrspo7skd3pxtnbynwcxkz found: installing from source
+==> libmd: Successfully installed libmd-1.0.4-xghhf5su63lyawlbne24cvjnkmzhvrvk
+  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 2.12s.  Build: 0.52s.  Install: 0.12s.  Post-install: 0.01s.  Total: 3.41s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libmd-1.0.4-xghhf5su63lyawlbne24cvjnkmzhvrvk
+==> Installing zlib-1.3.1-mnweqzh675surs6oxeuqkxkr234lawah [8/91]
+==> No binary for zlib-1.3.1-mnweqzh675surs6oxeuqkxkr234lawah found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
+==> No patches needed for zlib
+==> zlib: Executing phase: 'edit'
+==> zlib: Executing phase: 'build'
+==> zlib: Executing phase: 'install'
+==> zlib: Successfully installed zlib-1.3.1-mnweqzh675surs6oxeuqkxkr234lawah
+  Stage: 1.03s.  Edit: 0.26s.  Build: 0.49s.  Install: 0.87s.  Post-install: 0.01s.  Total: 2.68s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-mnweqzh675surs6oxeuqkxkr234lawah
+==> Installing libffi-3.4.6-hjz2iona54dsk5j3bmqzqvctesvwdxi4 [9/91]
+==> No binary for libffi-3.4.6-hjz2iona54dsk5j3bmqzqvctesvwdxi4 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
+==> No patches needed for libffi
+==> libffi: Executing phase: 'autoreconf'
+==> libffi: Executing phase: 'configure'
+==> libffi: Executing phase: 'build'
+==> libffi: Executing phase: 'install'
+==> libffi: Successfully installed libffi-3.4.6-hjz2iona54dsk5j3bmqzqvctesvwdxi4
+  Stage: 0.95s.  Autoreconf: 0.00s.  Configure: 2.58s.  Build: 1.02s.  Install: 0.16s.  Post-install: 0.01s.  Total: 4.74s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libffi-3.4.6-hjz2iona54dsk5j3bmqzqvctesvwdxi4
+==> Installing libiconv-1.17-f3ubtpkahl6da2moykiy4pnwm4wbr3eb [10/91]
+==> No binary for libiconv-1.17-f3ubtpkahl6da2moykiy4pnwm4wbr3eb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
+==> No patches needed for libiconv
+==> libiconv: Executing phase: 'autoreconf'
+==> libiconv: Executing phase: 'configure'
+==> libiconv: Executing phase: 'build'
+==> libiconv: Executing phase: 'install'
+==> libiconv: Successfully installed libiconv-1.17-f3ubtpkahl6da2moykiy4pnwm4wbr3eb
+  Stage: 1.76s.  Autoreconf: 0.00s.  Configure: 7.96s.  Build: 7.58s.  Install: 0.37s.  Post-install: 0.03s.  Total: 17.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libiconv-1.17-f3ubtpkahl6da2moykiy4pnwm4wbr3eb
+==> Installing pcre2-10.44-3hvyeqdafec6txhmp7p6r7eewabq5vab [11/91]
+==> No binary for pcre2-10.44-3hvyeqdafec6txhmp7p6r7eewabq5vab found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
+==> No patches needed for pcre2
+==> pcre2: Executing phase: 'autoreconf'
+==> pcre2: Executing phase: 'configure'
+==> pcre2: Executing phase: 'build'
+==> pcre2: Executing phase: 'install'
+==> pcre2: Successfully installed pcre2-10.44-3hvyeqdafec6txhmp7p6r7eewabq5vab
+  Stage: 1.20s.  Autoreconf: 0.00s.  Configure: 2.25s.  Build: 9.15s.  Install: 0.37s.  Post-install: 0.04s.  Total: 13.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pcre2-10.44-3hvyeqdafec6txhmp7p6r7eewabq5vab
+==> Installing xz-5.4.6-nancxv75gyh35yfpdmzrezlnwkdbsew7 [12/91]
+==> No binary for xz-5.4.6-nancxv75gyh35yfpdmzrezlnwkdbsew7 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
+==> No patches needed for xz
+==> xz: Executing phase: 'autoreconf'
+==> xz: Executing phase: 'configure'
+==> xz: Executing phase: 'build'
+==> xz: Executing phase: 'install'
+==> xz: Successfully installed xz-5.4.6-nancxv75gyh35yfpdmzrezlnwkdbsew7
+  Stage: 1.28s.  Autoreconf: 0.00s.  Configure: 4.70s.  Build: 2.72s.  Install: 0.74s.  Post-install: 0.05s.  Total: 9.51s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/xz-5.4.6-nancxv75gyh35yfpdmzrezlnwkdbsew7
+==> Installing util-macros-1.20.1-4la254r4jmcazsxtjqb3jdsezelahoxu [13/91]
+==> No binary for util-macros-1.20.1-4la254r4jmcazsxtjqb3jdsezelahoxu found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
+==> No patches needed for util-macros
+==> util-macros: Executing phase: 'autoreconf'
+==> util-macros: Executing phase: 'configure'
+==> util-macros: Executing phase: 'build'
+==> util-macros: Executing phase: 'install'
+==> util-macros: Successfully installed util-macros-1.20.1-4la254r4jmcazsxtjqb3jdsezelahoxu
+  Stage: 0.48s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.69s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-macros-1.20.1-4la254r4jmcazsxtjqb3jdsezelahoxu
+==> Installing zlib-ng-2.2.3-hohvj5m4nf7bp3deyzx4qhefmc4eljcp [14/91]
+==> No binary for zlib-ng-2.2.3-hohvj5m4nf7bp3deyzx4qhefmc4eljcp found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2fb245c35082fe9ea7a22b332730f63cf1d42f04d84fe48294207d033cba4dd.tar.gz
+==> No patches needed for zlib-ng
+==> zlib-ng: Executing phase: 'autoreconf'
+==> zlib-ng: Executing phase: 'configure'
+==> zlib-ng: Executing phase: 'build'
+==> zlib-ng: Executing phase: 'install'
+==> zlib-ng: Successfully installed zlib-ng-2.2.3-hohvj5m4nf7bp3deyzx4qhefmc4eljcp
+  Stage: 1.19s.  Autoreconf: 0.00s.  Configure: 2.36s.  Build: 1.08s.  Install: 0.06s.  Post-install: 0.01s.  Total: 4.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-ng-2.2.3-hohvj5m4nf7bp3deyzx4qhefmc4eljcp
+==> Installing pkgconf-2.3.0-vhm743ygditbczvocaerakreu65wqdsl [15/91]
+==> No binary for pkgconf-2.3.0-vhm743ygditbczvocaerakreu65wqdsl found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3a/3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b.tar.xz
+==> No patches needed for pkgconf
+==> pkgconf: Executing phase: 'autoreconf'
+==> pkgconf: Executing phase: 'configure'
+==> pkgconf: Executing phase: 'build'
+==> pkgconf: Executing phase: 'install'
+==> pkgconf: Successfully installed pkgconf-2.3.0-vhm743ygditbczvocaerakreu65wqdsl
+  Stage: 0.73s.  Autoreconf: 0.00s.  Configure: 1.62s.  Build: 0.85s.  Install: 0.14s.  Post-install: 0.01s.  Total: 3.37s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pkgconf-2.3.0-vhm743ygditbczvocaerakreu65wqdsl
+==> Installing berkeley-db-18.1.40-kol6nqe4lrno73pudocozeaefpvdlwag [16/91]
+==> No binary for berkeley-db-18.1.40-kol6nqe4lrno73pudocozeaefpvdlwag found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/tls.patch
@@ -1003,166 +1025,198 @@ Building MORIS-Free Plato!
 ==> berkeley-db: Executing phase: 'configure'
 ==> berkeley-db: Executing phase: 'build'
 ==> berkeley-db: Executing phase: 'install'
-==> berkeley-db: Successfully installed berkeley-db-18.1.40-7pbovocdr7hrspo7skd3pxtnbynwcxkz
-  Stage: 12.29s.  Autoreconf: 0.00s.  Configure: 7.78s.  Build: 5.73s.  Install: 0.23s.  Post-install: 0.02s.  Total: 26.08s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/berkeley-db-18.1.40-7pbovocdr7hrspo7skd3pxtnbynwcxkz
-==> Installing libsigsegv-2.14-glv3bzwwk7uqrsl722pmirgftt7yx5n3 [15/91]
-==> No binary for libsigsegv-2.14-glv3bzwwk7uqrsl722pmirgftt7yx5n3 found: installing from source
+==> berkeley-db: Successfully installed berkeley-db-18.1.40-kol6nqe4lrno73pudocozeaefpvdlwag
+  Stage: 7.08s.  Autoreconf: 0.00s.  Configure: 7.71s.  Build: 5.70s.  Install: 0.23s.  Post-install: 0.02s.  Total: 20.77s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/berkeley-db-18.1.40-kol6nqe4lrno73pudocozeaefpvdlwag
+==> Installing zstd-1.5.6-esc6zenliqebx6nws56jhwk7vfhbs5rq [17/91]
+==> No binary for zstd-1.5.6-esc6zenliqebx6nws56jhwk7vfhbs5rq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
+==> No patches needed for zstd
+==> zstd: Executing phase: 'edit'
+==> zstd: Executing phase: 'build'
+==> zstd: Executing phase: 'install'
+==> zstd: Successfully installed zstd-1.5.6-esc6zenliqebx6nws56jhwk7vfhbs5rq
+  Stage: 1.15s.  Edit: 0.00s.  Build: 0.00s.  Install: 15.13s.  Post-install: 0.01s.  Total: 16.32s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zstd-1.5.6-esc6zenliqebx6nws56jhwk7vfhbs5rq
+==> Installing libsigsegv-2.14-qv3twkxfniyjljd35s6hapavp2jrbspf [18/91]
+==> No binary for libsigsegv-2.14-qv3twkxfniyjljd35s6hapavp2jrbspf found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
 ==> No patches needed for libsigsegv
 ==> libsigsegv: Executing phase: 'autoreconf'
 ==> libsigsegv: Executing phase: 'configure'
 ==> libsigsegv: Executing phase: 'build'
 ==> libsigsegv: Executing phase: 'install'
-==> libsigsegv: Successfully installed libsigsegv-2.14-glv3bzwwk7uqrsl722pmirgftt7yx5n3
-  Stage: 0.59s.  Autoreconf: 0.00s.  Configure: 2.58s.  Build: 0.47s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.76s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libsigsegv-2.14-glv3bzwwk7uqrsl722pmirgftt7yx5n3
-==> Installing libiconv-1.17-7rzijy6toonyhxm7dd2ssjxdf42p3j7k [16/91]
-==> No binary for libiconv-1.17-7rzijy6toonyhxm7dd2ssjxdf42p3j7k found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
-==> No patches needed for libiconv
-==> libiconv: Executing phase: 'autoreconf'
-==> libiconv: Executing phase: 'configure'
-==> libiconv: Executing phase: 'build'
-==> libiconv: Executing phase: 'install'
-==> libiconv: Successfully installed libiconv-1.17-7rzijy6toonyhxm7dd2ssjxdf42p3j7k
-  Stage: 1.72s.  Autoreconf: 0.00s.  Configure: 8.03s.  Build: 7.57s.  Install: 0.38s.  Post-install: 0.03s.  Total: 17.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libiconv-1.17-7rzijy6toonyhxm7dd2ssjxdf42p3j7k
-==> Installing xz-5.4.6-ttazwf26tprodht7guio6addywdnjjym [17/91]
-==> No binary for xz-5.4.6-ttazwf26tprodht7guio6addywdnjjym found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
-==> No patches needed for xz
-==> xz: Executing phase: 'autoreconf'
-==> xz: Executing phase: 'configure'
-==> xz: Executing phase: 'build'
-==> xz: Executing phase: 'install'
-==> xz: Successfully installed xz-5.4.6-ttazwf26tprodht7guio6addywdnjjym
-  Stage: 1.16s.  Autoreconf: 0.00s.  Configure: 4.74s.  Build: 2.75s.  Install: 0.76s.  Post-install: 0.04s.  Total: 9.48s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/xz-5.4.6-ttazwf26tprodht7guio6addywdnjjym
-==> Installing numdiff-5.9.0-i6xdajecbzlv76y5omufqabna7iyigec [18/91]
-==> No binary for numdiff-5.9.0-i6xdajecbzlv76y5omufqabna7iyigec found: installing from source
+==> libsigsegv: Successfully installed libsigsegv-2.14-qv3twkxfniyjljd35s6hapavp2jrbspf
+  Stage: 0.74s.  Autoreconf: 0.00s.  Configure: 2.50s.  Build: 0.47s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libsigsegv-2.14-qv3twkxfniyjljd35s6hapavp2jrbspf
+==> Installing openblas-0.3.28-zjc2f7hru6u2esuaiz6ytdald7ccfszi [19/91]
+==> No binary for openblas-0.3.28-zjc2f7hru6u2esuaiz6ytdald7ccfszi found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
+==> openblas: Executing phase: 'edit'
+==> openblas: Executing phase: 'build'
+==> openblas: Executing phase: 'install'
+==> openblas: Successfully installed openblas-0.3.28-zjc2f7hru6u2esuaiz6ytdald7ccfszi
+  Stage: 6.13s.  Edit: 0.00s.  Build: 3m 11.76s.  Install: 1.53s.  Post-install: 0.09s.  Total: 3m 19.53s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-zjc2f7hru6u2esuaiz6ytdald7ccfszi
+==> Installing numdiff-5.9.0-hwvusvvq25sdvrlemp5fetrblolzeyvi [20/91]
+==> No binary for numdiff-5.9.0-hwvusvvq25sdvrlemp5fetrblolzeyvi found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
 ==> No patches needed for numdiff
 ==> numdiff: Executing phase: 'autoreconf'
 ==> numdiff: Executing phase: 'configure'
 ==> numdiff: Executing phase: 'build'
 ==> numdiff: Executing phase: 'install'
-==> numdiff: Successfully installed numdiff-5.9.0-i6xdajecbzlv76y5omufqabna7iyigec
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 2.56s.  Build: 0.14s.  Install: 0.26s.  Post-install: 0.01s.  Total: 3.66s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numdiff-5.9.0-i6xdajecbzlv76y5omufqabna7iyigec
-==> Installing zstd-1.5.6-fb3sht37kv5r2tuifptstknftr5tlpnq [19/91]
-==> No binary for zstd-1.5.6-fb3sht37kv5r2tuifptstknftr5tlpnq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
-==> No patches needed for zstd
-==> zstd: Executing phase: 'edit'
-==> zstd: Executing phase: 'build'
-==> zstd: Executing phase: 'install'
-==> zstd: Successfully installed zstd-1.5.6-fb3sht37kv5r2tuifptstknftr5tlpnq
-  Stage: 1.03s.  Edit: 0.00s.  Build: 0.00s.  Install: 15.25s.  Post-install: 0.01s.  Total: 16.31s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zstd-1.5.6-fb3sht37kv5r2tuifptstknftr5tlpnq
-==> Installing zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta [20/91]
-==> No binary for zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
-==> No patches needed for zlib
-==> zlib: Executing phase: 'edit'
-==> zlib: Executing phase: 'build'
-==> zlib: Executing phase: 'install'
-==> zlib: Successfully installed zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta
-  Stage: 0.91s.  Edit: 0.27s.  Build: 0.50s.  Install: 0.08s.  Post-install: 0.01s.  Total: 1.79s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta
-==> Installing ncurses-6.5-mg2kbczfyfda3v7vmfdvnrdjarhvetyy [21/91]
-==> No binary for ncurses-6.5-mg2kbczfyfda3v7vmfdvnrdjarhvetyy found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
-==> ncurses: Executing phase: 'autoreconf'
-==> ncurses: Executing phase: 'configure'
-==> ncurses: Executing phase: 'build'
-==> ncurses: Executing phase: 'install'
-==> ncurses: Successfully installed ncurses-6.5-mg2kbczfyfda3v7vmfdvnrdjarhvetyy
-  Stage: 1.28s.  Autoreconf: 0.00s.  Configure: 19.85s.  Build: 14.23s.  Install: 3.71s.  Post-install: 0.35s.  Total: 39.46s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ncurses-6.5-mg2kbczfyfda3v7vmfdvnrdjarhvetyy
-==> Installing util-linux-uuid-2.40.2-jfh2rwirpmqjnjai37r2evn2seoggw2l [22/91]
-==> No binary for util-linux-uuid-2.40.2-jfh2rwirpmqjnjai37r2evn2seoggw2l found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
-==> No patches needed for util-linux-uuid
-==> util-linux-uuid: Executing phase: 'autoreconf'
-==> util-linux-uuid: Executing phase: 'configure'
-==> util-linux-uuid: Executing phase: 'build'
-==> util-linux-uuid: Executing phase: 'install'
-==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-jfh2rwirpmqjnjai37r2evn2seoggw2l
-  Stage: 4.69s.  Autoreconf: 0.00s.  Configure: 9.88s.  Build: 0.57s.  Install: 0.28s.  Post-install: 0.03s.  Total: 15.48s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-linux-uuid-2.40.2-jfh2rwirpmqjnjai37r2evn2seoggw2l
-==> Installing pigz-2.8-3xrtixbqyfwgj7ugvlwbbxwujy2uwo6x [23/91]
-==> No binary for pigz-2.8-3xrtixbqyfwgj7ugvlwbbxwujy2uwo6x found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
-==> No patches needed for pigz
-==> pigz: Executing phase: 'edit'
-==> pigz: Executing phase: 'build'
-==> pigz: Executing phase: 'install'
-==> pigz: Successfully installed pigz-2.8-3xrtixbqyfwgj7ugvlwbbxwujy2uwo6x
-  Stage: 0.56s.  Edit: 0.00s.  Build: 1.29s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.88s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pigz-2.8-3xrtixbqyfwgj7ugvlwbbxwujy2uwo6x
-==> Installing libpciaccess-0.17-btyi4crtcm6pi2mrqbxg45zrlrnwnm6h [24/91]
-==> No binary for libpciaccess-0.17-btyi4crtcm6pi2mrqbxg45zrlrnwnm6h found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
-==> No patches needed for libpciaccess
-==> libpciaccess: Executing phase: 'autoreconf'
-==> libpciaccess: Executing phase: 'configure'
-==> libpciaccess: Executing phase: 'build'
-==> libpciaccess: Executing phase: 'install'
-==> libpciaccess: Successfully installed libpciaccess-0.17-btyi4crtcm6pi2mrqbxg45zrlrnwnm6h
-  Stage: 0.57s.  Autoreconf: 0.00s.  Configure: 2.54s.  Build: 0.71s.  Install: 0.11s.  Post-install: 0.01s.  Total: 3.97s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libpciaccess-0.17-btyi4crtcm6pi2mrqbxg45zrlrnwnm6h
-==> Installing swig-4.1.1-fihf4t2zow4zfzhy6iusy4tbcsh5uzzx [25/91]
-==> No binary for swig-4.1.1-fihf4t2zow4zfzhy6iusy4tbcsh5uzzx found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
-==> No patches needed for swig
-==> swig: Executing phase: 'autoreconf'
-==> swig: Executing phase: 'configure'
-==> swig: Executing phase: 'build'
-==> swig: Executing phase: 'install'
-==> swig: Successfully installed swig-4.1.1-fihf4t2zow4zfzhy6iusy4tbcsh5uzzx
-  Stage: 2.55s.  Autoreconf: 0.00s.  Configure: 3.79s.  Build: 3.65s.  Install: 1.82s.  Post-install: 0.11s.  Total: 11.95s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/swig-4.1.1-fihf4t2zow4zfzhy6iusy4tbcsh5uzzx
-==> Installing libbsd-0.12.2-ju6gejee5coj42jova34g2vkpfb76mar [26/91]
-==> No binary for libbsd-0.12.2-ju6gejee5coj42jova34g2vkpfb76mar found: installing from source
+==> numdiff: Successfully installed numdiff-5.9.0-hwvusvvq25sdvrlemp5fetrblolzeyvi
+  Stage: 0.88s.  Autoreconf: 0.00s.  Configure: 2.53s.  Build: 0.13s.  Install: 0.26s.  Post-install: 0.01s.  Total: 3.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numdiff-5.9.0-hwvusvvq25sdvrlemp5fetrblolzeyvi
+==> Installing libbsd-0.12.2-yz4ofrfofjiy54g2d6kiode372vg7hkn [21/91]
+==> No binary for libbsd-0.12.2-yz4ofrfofjiy54g2d6kiode372vg7hkn found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
 ==> No patches needed for libbsd
 ==> libbsd: Executing phase: 'autoreconf'
 ==> libbsd: Executing phase: 'configure'
 ==> libbsd: Executing phase: 'build'
 ==> libbsd: Executing phase: 'install'
-==> libbsd: Successfully installed libbsd-0.12.2-ju6gejee5coj42jova34g2vkpfb76mar
-  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 3.83s.  Build: 1.07s.  Install: 0.19s.  Post-install: 0.05s.  Total: 5.74s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libbsd-0.12.2-ju6gejee5coj42jova34g2vkpfb76mar
-==> Installing diffutils-3.10-ihujcy2keog4afn3oq2ksupo5zzjlzmw [27/91]
-==> No binary for diffutils-3.10-ihujcy2keog4afn3oq2ksupo5zzjlzmw found: installing from source
+==> libbsd: Successfully installed libbsd-0.12.2-yz4ofrfofjiy54g2d6kiode372vg7hkn
+  Stage: 0.72s.  Autoreconf: 0.00s.  Configure: 3.82s.  Build: 1.06s.  Install: 0.19s.  Post-install: 0.04s.  Total: 5.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libbsd-0.12.2-yz4ofrfofjiy54g2d6kiode372vg7hkn
+==> Installing diffutils-3.10-umsjoykxgcbfsypk5qzdwvgpmvvddqhr [22/91]
+==> No binary for diffutils-3.10-umsjoykxgcbfsypk5qzdwvgpmvvddqhr found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/90/90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e.tar.xz
 ==> No patches needed for diffutils
 ==> diffutils: Executing phase: 'autoreconf'
 ==> diffutils: Executing phase: 'configure'
 ==> diffutils: Executing phase: 'build'
 ==> diffutils: Executing phase: 'install'
-==> diffutils: Successfully installed diffutils-3.10-ihujcy2keog4afn3oq2ksupo5zzjlzmw
-  Stage: 1.12s.  Autoreconf: 0.00s.  Configure: 18.07s.  Build: 1.45s.  Install: 0.33s.  Post-install: 0.02s.  Total: 21.03s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/diffutils-3.10-ihujcy2keog4afn3oq2ksupo5zzjlzmw
-==> Installing libxml2-2.13.5-yyfgcsinlrmu7r4665ayg4z74pu3lg7a [28/91]
-==> No binary for libxml2-2.13.5-yyfgcsinlrmu7r4665ayg4z74pu3lg7a found: installing from source
+==> diffutils: Successfully installed diffutils-3.10-umsjoykxgcbfsypk5qzdwvgpmvvddqhr
+  Stage: 1.00s.  Autoreconf: 0.00s.  Configure: 17.94s.  Build: 1.46s.  Install: 0.34s.  Post-install: 0.02s.  Total: 20.80s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/diffutils-3.10-umsjoykxgcbfsypk5qzdwvgpmvvddqhr
+==> Installing pigz-2.8-j6twjqoy2y2c66b4v2vta7ldrvlncqd5 [23/91]
+==> No binary for pigz-2.8-j6twjqoy2y2c66b4v2vta7ldrvlncqd5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
+==> No patches needed for pigz
+==> pigz: Executing phase: 'edit'
+==> pigz: Executing phase: 'build'
+==> pigz: Executing phase: 'install'
+==> pigz: Successfully installed pigz-2.8-j6twjqoy2y2c66b4v2vta7ldrvlncqd5
+  Stage: 0.68s.  Edit: 0.00s.  Build: 1.29s.  Install: 0.00s.  Post-install: 0.01s.  Total: 2.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pigz-2.8-j6twjqoy2y2c66b4v2vta7ldrvlncqd5
+==> Installing libpciaccess-0.17-zdd65z2urubyws66ush4mydagovtoxhr [24/91]
+==> No binary for libpciaccess-0.17-zdd65z2urubyws66ush4mydagovtoxhr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
+==> No patches needed for libpciaccess
+==> libpciaccess: Executing phase: 'autoreconf'
+==> libpciaccess: Executing phase: 'configure'
+==> libpciaccess: Executing phase: 'build'
+==> libpciaccess: Executing phase: 'install'
+==> libpciaccess: Successfully installed libpciaccess-0.17-zdd65z2urubyws66ush4mydagovtoxhr
+  Stage: 0.90s.  Autoreconf: 0.00s.  Configure: 2.54s.  Build: 0.70s.  Install: 0.11s.  Post-install: 0.01s.  Total: 4.28s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libpciaccess-0.17-zdd65z2urubyws66ush4mydagovtoxhr
+==> Installing ncurses-6.5-hzjq7u6uxvf22irufsnebpgfi5lmacpc [25/91]
+==> No binary for ncurses-6.5-hzjq7u6uxvf22irufsnebpgfi5lmacpc found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
+==> ncurses: Executing phase: 'autoreconf'
+==> ncurses: Executing phase: 'configure'
+==> ncurses: Executing phase: 'build'
+==> ncurses: Executing phase: 'install'
+==> ncurses: Successfully installed ncurses-6.5-hzjq7u6uxvf22irufsnebpgfi5lmacpc
+  Stage: 1.37s.  Autoreconf: 0.00s.  Configure: 19.82s.  Build: 14.19s.  Install: 3.69s.  Post-install: 0.35s.  Total: 39.46s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ncurses-6.5-hzjq7u6uxvf22irufsnebpgfi5lmacpc
+==> Installing swig-4.1.1-gorntuvembt7qjzhpvned2zadofffnzi [26/91]
+==> No binary for swig-4.1.1-gorntuvembt7qjzhpvned2zadofffnzi found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
+==> No patches needed for swig
+==> swig: Executing phase: 'autoreconf'
+==> swig: Executing phase: 'configure'
+==> swig: Executing phase: 'build'
+==> swig: Executing phase: 'install'
+==> swig: Successfully installed swig-4.1.1-gorntuvembt7qjzhpvned2zadofffnzi
+  Stage: 2.49s.  Autoreconf: 0.00s.  Configure: 3.72s.  Build: 3.63s.  Install: 1.79s.  Post-install: 0.11s.  Total: 11.77s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/swig-4.1.1-gorntuvembt7qjzhpvned2zadofffnzi
+==> Installing libxml2-2.13.5-ypt4dhgvati5go3zcyp2qbtn62dja7e2 [27/91]
+==> No binary for libxml2-2.13.5-ypt4dhgvati5go3zcyp2qbtn62dja7e2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/74/74fc163217a3964257d3be39af943e08861263c4231f9ef5b496b6f6d4c7b2b6.tar.xz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
 ==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-xmlts-yyfgcsinlrmu7r4665ayg4z74pu3lg7a/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.5-yyfgcsinlrmu7r4665ayg4z74pu3lg7a/spack-src/xmlconf
+	source: /tmp/hansen/spack-stage/resource-xmlts-ypt4dhgvati5go3zcyp2qbtn62dja7e2/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.5-ypt4dhgvati5go3zcyp2qbtn62dja7e2/spack-src/xmlconf
 ==> Ran patch() for libxml2
 ==> libxml2: Executing phase: 'autoreconf'
 ==> libxml2: Executing phase: 'configure'
 ==> libxml2: Executing phase: 'build'
 ==> libxml2: Executing phase: 'install'
-==> libxml2: Successfully installed libxml2-2.13.5-yyfgcsinlrmu7r4665ayg4z74pu3lg7a
-  Stage: 7.26s.  Autoreconf: 0.00s.  Configure: 2.29s.  Build: 5.53s.  Install: 0.18s.  Post-install: 0.03s.  Total: 15.32s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxml2-2.13.5-yyfgcsinlrmu7r4665ayg4z74pu3lg7a
-==> Installing readline-8.2-5mcoi2uk6tn2zksto6cy7tmup4t67jmn [29/91]
-==> No binary for readline-8.2-5mcoi2uk6tn2zksto6cy7tmup4t67jmn found: installing from source
+==> libxml2: Successfully installed libxml2-2.13.5-ypt4dhgvati5go3zcyp2qbtn62dja7e2
+  Stage: 2.23s.  Autoreconf: 0.00s.  Configure: 2.27s.  Build: 5.50s.  Install: 0.18s.  Post-install: 0.03s.  Total: 10.24s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxml2-2.13.5-ypt4dhgvati5go3zcyp2qbtn62dja7e2
+==> Installing util-linux-uuid-2.40.2-24bc2fica6fqjtvvc7lg5gufmpfucdqo [28/91]
+==> No binary for util-linux-uuid-2.40.2-24bc2fica6fqjtvvc7lg5gufmpfucdqo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
+==> No patches needed for util-linux-uuid
+==> util-linux-uuid: Executing phase: 'autoreconf'
+==> util-linux-uuid: Executing phase: 'configure'
+==> util-linux-uuid: Executing phase: 'build'
+==> util-linux-uuid: Executing phase: 'install'
+==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-24bc2fica6fqjtvvc7lg5gufmpfucdqo
+  Stage: 4.95s.  Autoreconf: 0.00s.  Configure: 9.82s.  Build: 0.57s.  Install: 0.27s.  Post-install: 0.03s.  Total: 15.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-linux-uuid-2.40.2-24bc2fica6fqjtvvc7lg5gufmpfucdqo
+==> Installing expat-2.6.4-byjoxqke4ipgmecee3gg3uqto3axmq3q [29/91]
+==> No binary for expat-2.6.4-byjoxqke4ipgmecee3gg3uqto3axmq3q found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
+==> No patches needed for expat
+==> expat: Executing phase: 'autoreconf'
+==> expat: Executing phase: 'configure'
+==> expat: Executing phase: 'build'
+==> expat: Executing phase: 'install'
+==> expat: Successfully installed expat-2.6.4-byjoxqke4ipgmecee3gg3uqto3axmq3q
+  Stage: 1.06s.  Autoreconf: 0.00s.  Configure: 2.81s.  Build: 3.62s.  Install: 0.17s.  Post-install: 0.01s.  Total: 7.69s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/expat-2.6.4-byjoxqke4ipgmecee3gg3uqto3axmq3q
+==> Installing nghttp2-1.64.0-6hz6b2cg7r2p54u3goybo7exmiefyxlt [30/91]
+==> No binary for nghttp2-1.64.0-6hz6b2cg7r2p54u3goybo7exmiefyxlt found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/20/20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8.tar.gz
+==> No patches needed for nghttp2
+==> nghttp2: Executing phase: 'autoreconf'
+==> nghttp2: Executing phase: 'configure'
+==> nghttp2: Executing phase: 'build'
+==> nghttp2: Executing phase: 'install'
+==> nghttp2: Successfully installed nghttp2-1.64.0-6hz6b2cg7r2p54u3goybo7exmiefyxlt
+  Stage: 1.11s.  Autoreconf: 0.00s.  Configure: 5.95s.  Build: 2.59s.  Install: 0.18s.  Post-install: 0.01s.  Total: 9.87s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nghttp2-1.64.0-6hz6b2cg7r2p54u3goybo7exmiefyxlt
+==> Installing m4-1.4.19-peoatppcqczovdqelzrxvmrr37mi4rqu [31/91]
+==> No binary for m4-1.4.19-peoatppcqczovdqelzrxvmrr37mi4rqu found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.2.patch
+==> Ran patch() for m4
+==> m4: Executing phase: 'autoreconf'
+==> m4: Executing phase: 'configure'
+==> m4: Executing phase: 'build'
+==> m4: Executing phase: 'install'
+==> m4: Successfully installed m4-1.4.19-peoatppcqczovdqelzrxvmrr37mi4rqu
+  Stage: 1.53s.  Autoreconf: 0.00s.  Configure: 22.03s.  Build: 3.26s.  Install: 0.39s.  Post-install: 0.02s.  Total: 27.26s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/m4-1.4.19-peoatppcqczovdqelzrxvmrr37mi4rqu
+==> Installing bzip2-1.0.8-awmb4enuju4hyltpcv5b5ntugfzwroz2 [32/91]
+==> No binary for bzip2-1.0.8-awmb4enuju4hyltpcv5b5ntugfzwroz2 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
+==> Ran patch() for bzip2
+==> bzip2: Executing phase: 'install'
+==> bzip2: Successfully installed bzip2-1.0.8-awmb4enuju4hyltpcv5b5ntugfzwroz2
+  Stage: 1.66s.  Install: 1.77s.  Post-install: 0.01s.  Total: 3.46s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bzip2-1.0.8-awmb4enuju4hyltpcv5b5ntugfzwroz2
+==> Installing libedit-3.1-20240808-pokoslinrbljehmaeafnqwgbuywzn75z [33/91]
+==> No binary for libedit-3.1-20240808-pokoslinrbljehmaeafnqwgbuywzn75z found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5f0573349d77c4a48967191cdd6634dd7aa5f6398c6a57fe037cc02696d6099f.tar.gz
+==> No patches needed for libedit
+==> libedit: Executing phase: 'autoreconf'
+==> libedit: Executing phase: 'configure'
+==> libedit: Executing phase: 'build'
+==> libedit: Executing phase: 'install'
+==> libedit: Successfully installed libedit-3.1-20240808-pokoslinrbljehmaeafnqwgbuywzn75z
+  Stage: 0.97s.  Autoreconf: 0.00s.  Configure: 3.17s.  Build: 1.70s.  Install: 0.14s.  Post-install: 0.01s.  Total: 6.02s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libedit-3.1-20240808-pokoslinrbljehmaeafnqwgbuywzn75z
+==> Installing readline-8.2-5vnfbljxzuy6f4wluyemtmgmrwnrpi4x [34/91]
+==> No binary for readline-8.2-5vnfbljxzuy6f4wluyemtmgmrwnrpi4x found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
 ==> Fetching https://mirror.spack.io/_source-cache/archive/e0/e06503822c62f7bc0d9f387d4c78c09e0ce56e53872011363c74786c7cd4c053
@@ -1194,208 +1248,165 @@ Building MORIS-Free Plato!
 ==> readline: Executing phase: 'configure'
 ==> readline: Executing phase: 'build'
 ==> readline: Executing phase: 'install'
-==> readline: Successfully installed readline-8.2-5mcoi2uk6tn2zksto6cy7tmup4t67jmn
-  Stage: 6.20s.  Autoreconf: 0.00s.  Configure: 3.52s.  Build: 1.16s.  Install: 0.09s.  Post-install: 0.02s.  Total: 11.02s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/readline-8.2-5mcoi2uk6tn2zksto6cy7tmup4t67jmn
-==> Installing libedit-3.1-20240808-sfjqjchp7o7laycp7d5g5g6wnsrummly [30/91]
-==> No binary for libedit-3.1-20240808-sfjqjchp7o7laycp7d5g5g6wnsrummly found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5f0573349d77c4a48967191cdd6634dd7aa5f6398c6a57fe037cc02696d6099f.tar.gz
-==> No patches needed for libedit
-==> libedit: Executing phase: 'autoreconf'
-==> libedit: Executing phase: 'configure'
-==> libedit: Executing phase: 'build'
-==> libedit: Executing phase: 'install'
-==> libedit: Successfully installed libedit-3.1-20240808-sfjqjchp7o7laycp7d5g5g6wnsrummly
-  Stage: 0.61s.  Autoreconf: 0.00s.  Configure: 3.19s.  Build: 1.71s.  Install: 0.14s.  Post-install: 0.01s.  Total: 5.70s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libedit-3.1-20240808-sfjqjchp7o7laycp7d5g5g6wnsrummly
-==> Installing expat-2.6.4-jvwyfrtjodergxnvkkowdemlok2scu7x [31/91]
-==> No binary for expat-2.6.4-jvwyfrtjodergxnvkkowdemlok2scu7x found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
-==> No patches needed for expat
-==> expat: Executing phase: 'autoreconf'
-==> expat: Executing phase: 'configure'
-==> expat: Executing phase: 'build'
-==> expat: Executing phase: 'install'
-==> expat: Successfully installed expat-2.6.4-jvwyfrtjodergxnvkkowdemlok2scu7x
-  Stage: 5.68s.  Autoreconf: 0.00s.  Configure: 2.85s.  Build: 3.62s.  Install: 0.16s.  Post-install: 0.02s.  Total: 12.36s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/expat-2.6.4-jvwyfrtjodergxnvkkowdemlok2scu7x
-==> Installing bzip2-1.0.8-5idlvj4kpylapwu732pa3bqlw547jbzl [32/91]
-==> No binary for bzip2-1.0.8-5idlvj4kpylapwu732pa3bqlw547jbzl found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
-==> Ran patch() for bzip2
-==> bzip2: Executing phase: 'install'
-==> bzip2: Successfully installed bzip2-1.0.8-5idlvj4kpylapwu732pa3bqlw547jbzl
-  Stage: 0.65s.  Install: 1.76s.  Post-install: 0.01s.  Total: 2.43s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bzip2-1.0.8-5idlvj4kpylapwu732pa3bqlw547jbzl
-==> Installing nghttp2-1.64.0-uuvpxfnbzidtnnevi3lgow5rfxkq4wh2 [33/91]
-==> No binary for nghttp2-1.64.0-uuvpxfnbzidtnnevi3lgow5rfxkq4wh2 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/20/20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8.tar.gz
-==> No patches needed for nghttp2
-==> nghttp2: Executing phase: 'autoreconf'
-==> nghttp2: Executing phase: 'configure'
-==> nghttp2: Executing phase: 'build'
-==> nghttp2: Executing phase: 'install'
-==> nghttp2: Successfully installed nghttp2-1.64.0-uuvpxfnbzidtnnevi3lgow5rfxkq4wh2
-  Stage: 1.22s.  Autoreconf: 0.00s.  Configure: 6.04s.  Build: 2.64s.  Install: 0.18s.  Post-install: 0.01s.  Total: 10.12s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nghttp2-1.64.0-uuvpxfnbzidtnnevi3lgow5rfxkq4wh2
-==> Installing m4-1.4.19-nse6neojttigqspnpzl2jdtthucqhkai [34/91]
-==> No binary for m4-1.4.19-nse6neojttigqspnpzl2jdtthucqhkai found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.2.patch
-==> Ran patch() for m4
-==> m4: Executing phase: 'autoreconf'
-==> m4: Executing phase: 'configure'
-==> m4: Executing phase: 'build'
-==> m4: Executing phase: 'install'
-==> m4: Successfully installed m4-1.4.19-nse6neojttigqspnpzl2jdtthucqhkai
-  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 21.76s.  Build: 3.21s.  Install: 0.38s.  Post-install: 0.02s.  Total: 26.66s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/m4-1.4.19-nse6neojttigqspnpzl2jdtthucqhkai
-==> Installing hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3 [35/91]
-==> No binary for hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3 found: installing from source
+==> readline: Successfully installed readline-8.2-5vnfbljxzuy6f4wluyemtmgmrwnrpi4x
+  Stage: 6.28s.  Autoreconf: 0.00s.  Configure: 3.39s.  Build: 1.19s.  Install: 0.09s.  Post-install: 0.02s.  Total: 11.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/readline-8.2-5vnfbljxzuy6f4wluyemtmgmrwnrpi4x
+==> Installing hwloc-2.11.1-a25w7wkxfshihuh6icqsqxqedom3rdln [35/91]
+==> No binary for hwloc-2.11.1-a25w7wkxfshihuh6icqsqxqedom3rdln found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/9f/9f320925cfd0daeaf3a3d724c93e127ecac63750c623654dca0298504aac4c2c.tar.gz
 ==> No patches needed for hwloc
 ==> hwloc: Executing phase: 'autoreconf'
 ==> hwloc: Executing phase: 'configure'
 ==> hwloc: Executing phase: 'build'
 ==> hwloc: Executing phase: 'install'
-==> hwloc: Successfully installed hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3
-  Stage: 1.79s.  Autoreconf: 0.00s.  Configure: 7.32s.  Build: 5.86s.  Install: 0.44s.  Post-install: 0.08s.  Total: 15.59s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3
-==> Installing sqlite-3.46.0-tuem2jipaqutmexutdwamaxsmuxqo6ss [36/91]
-==> No binary for sqlite-3.46.0-tuem2jipaqutmexutdwamaxsmuxqo6ss found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/6f/6f8e6a7b335273748816f9b3b62bbdc372a889de8782d7f048c653a447417a7d.tar.gz
-==> No patches needed for sqlite
-==> sqlite: Executing phase: 'autoreconf'
-==> sqlite: Executing phase: 'configure'
-==> sqlite: Executing phase: 'build'
-==> sqlite: Executing phase: 'install'
-==> sqlite: Successfully installed sqlite-3.46.0-tuem2jipaqutmexutdwamaxsmuxqo6ss
-  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 2.04s.  Build: 1m 5.94s.  Install: 0.14s.  Post-install: 0.04s.  Total: 1m 9.44s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/sqlite-3.46.0-tuem2jipaqutmexutdwamaxsmuxqo6ss
-==> Installing gdbm-1.23-knnhhsadyf63hhfxw6pthjifjesua4iq [37/91]
-==> No binary for gdbm-1.23-knnhhsadyf63hhfxw6pthjifjesua4iq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
-==> No patches needed for gdbm
-==> gdbm: Executing phase: 'autoreconf'
-==> gdbm: Executing phase: 'configure'
-==> gdbm: Executing phase: 'build'
-==> gdbm: Executing phase: 'install'
-==> gdbm: Successfully installed gdbm-1.23-knnhhsadyf63hhfxw6pthjifjesua4iq
-  Stage: 0.82s.  Autoreconf: 0.00s.  Configure: 2.70s.  Build: 1.67s.  Install: 0.37s.  Post-install: 0.06s.  Total: 5.66s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gdbm-1.23-knnhhsadyf63hhfxw6pthjifjesua4iq
-==> Installing tar-1.35-nx3eevr2t33tbidklslapnop6veochgl [38/91]
-==> No binary for tar-1.35-nx3eevr2t33tbidklslapnop6veochgl found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/14/14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e.tar.gz
-==> No patches needed for tar
-==> tar: Executing phase: 'autoreconf'
-==> tar: Executing phase: 'configure'
-==> tar: Executing phase: 'build'
-==> tar: Executing phase: 'install'
-==> tar: Successfully installed tar-1.35-nx3eevr2t33tbidklslapnop6veochgl
-  Stage: 1.67s.  Autoreconf: 0.00s.  Configure: 21.39s.  Build: 2.30s.  Install: 0.28s.  Post-install: 0.01s.  Total: 25.74s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tar-1.35-nx3eevr2t33tbidklslapnop6veochgl
-==> Installing bison-3.8.2-4yd4umvhgo7zduszj2amgdquzu6mkwd5 [39/91]
-==> No binary for bison-3.8.2-4yd4umvhgo7zduszj2amgdquzu6mkwd5 found: installing from source
+==> hwloc: Successfully installed hwloc-2.11.1-a25w7wkxfshihuh6icqsqxqedom3rdln
+  Stage: 1.87s.  Autoreconf: 0.00s.  Configure: 7.28s.  Build: 5.86s.  Install: 0.44s.  Post-install: 0.08s.  Total: 15.62s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hwloc-2.11.1-a25w7wkxfshihuh6icqsqxqedom3rdln
+==> Installing bison-3.8.2-2bl45a2ovvgukn6l6umg5j3gloyxpilb [36/91]
+==> No binary for bison-3.8.2-2bl45a2ovvgukn6l6umg5j3gloyxpilb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
 ==> No patches needed for bison
 ==> bison: Executing phase: 'autoreconf'
 ==> bison: Executing phase: 'configure'
 ==> bison: Executing phase: 'build'
 ==> bison: Executing phase: 'install'
-==> bison: Successfully installed bison-3.8.2-4yd4umvhgo7zduszj2amgdquzu6mkwd5
-  Stage: 1.78s.  Autoreconf: 0.00s.  Configure: 17.04s.  Build: 1.66s.  Install: 0.61s.  Post-install: 0.05s.  Total: 21.19s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bison-3.8.2-4yd4umvhgo7zduszj2amgdquzu6mkwd5
-==> Installing perl-5.40.0-tr7tumx5d3u4lxo2lbmxi32u3twfr3af [40/91]
-==> No binary for perl-5.40.0-tr7tumx5d3u4lxo2lbmxi32u3twfr3af found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/c7/c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f.tar.gz
-==> Fetching https://mirror.spack.io/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
-==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-cpanm-tr7tumx5d3u4lxo2lbmxi32u3twfr3af/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-tr7tumx5d3u4lxo2lbmxi32u3twfr3af/spack-src/cpanm/cpanm
-==> Ran patch() for perl
-==> perl: Executing phase: 'configure'
-==> perl: Executing phase: 'build'
-==> perl: Executing phase: 'install'
-==> perl: Successfully installed perl-5.40.0-tr7tumx5d3u4lxo2lbmxi32u3twfr3af
-  Stage: 5.65s.  Configure: 34.06s.  Build: 25.83s.  Install: 15.26s.  Post-install: 0.43s.  Total: 1m 21.26s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/perl-5.40.0-tr7tumx5d3u4lxo2lbmxi32u3twfr3af
-==> Installing gettext-0.23.1-gv7nymlphp6rgzkeez7uilo2jzzoquqp [41/91]
-==> No binary for gettext-0.23.1-gv7nymlphp6rgzkeez7uilo2jzzoquqp found: installing from source
+==> bison: Successfully installed bison-3.8.2-2bl45a2ovvgukn6l6umg5j3gloyxpilb
+  Stage: 1.97s.  Autoreconf: 0.00s.  Configure: 17.05s.  Build: 1.65s.  Install: 0.60s.  Post-install: 0.10s.  Total: 21.41s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bison-3.8.2-2bl45a2ovvgukn6l6umg5j3gloyxpilb
+==> Installing tar-1.35-ykc4zwuanznq7rk4dzqw2lqyaokpf4ii [37/91]
+==> No binary for tar-1.35-ykc4zwuanznq7rk4dzqw2lqyaokpf4ii found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/14/14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e.tar.gz
+==> No patches needed for tar
+==> tar: Executing phase: 'autoreconf'
+==> tar: Executing phase: 'configure'
+==> tar: Executing phase: 'build'
+==> tar: Executing phase: 'install'
+==> tar: Successfully installed tar-1.35-ykc4zwuanznq7rk4dzqw2lqyaokpf4ii
+  Stage: 1.51s.  Autoreconf: 0.00s.  Configure: 21.11s.  Build: 2.29s.  Install: 0.29s.  Post-install: 0.01s.  Total: 25.30s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tar-1.35-ykc4zwuanznq7rk4dzqw2lqyaokpf4ii
+==> Installing sqlite-3.46.0-pty2wtwnh4mhboadry7vmflkon3wn6wv [38/91]
+==> No binary for sqlite-3.46.0-pty2wtwnh4mhboadry7vmflkon3wn6wv found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/6f/6f8e6a7b335273748816f9b3b62bbdc372a889de8782d7f048c653a447417a7d.tar.gz
+==> No patches needed for sqlite
+==> sqlite: Executing phase: 'autoreconf'
+==> sqlite: Executing phase: 'configure'
+==> sqlite: Executing phase: 'build'
+==> sqlite: Executing phase: 'install'
+==> sqlite: Successfully installed sqlite-3.46.0-pty2wtwnh4mhboadry7vmflkon3wn6wv
+  Stage: 1.48s.  Autoreconf: 0.00s.  Configure: 1.99s.  Build: 1m 6.14s.  Install: 0.13s.  Post-install: 0.04s.  Total: 1m 9.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/sqlite-3.46.0-pty2wtwnh4mhboadry7vmflkon3wn6wv
+==> Installing gdbm-1.23-balma6cudnx7upi33g4jw5mhhamqiml3 [39/91]
+==> No binary for gdbm-1.23-balma6cudnx7upi33g4jw5mhhamqiml3 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
+==> No patches needed for gdbm
+==> gdbm: Executing phase: 'autoreconf'
+==> gdbm: Executing phase: 'configure'
+==> gdbm: Executing phase: 'build'
+==> gdbm: Executing phase: 'install'
+==> gdbm: Successfully installed gdbm-1.23-balma6cudnx7upi33g4jw5mhhamqiml3
+  Stage: 0.95s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 1.63s.  Install: 0.37s.  Post-install: 0.02s.  Total: 5.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gdbm-1.23-balma6cudnx7upi33g4jw5mhhamqiml3
+==> Installing gettext-0.23.1-35ltbjwbh2adoqj6fisoqihd6zz7csv6 [40/91]
+==> No binary for gettext-0.23.1-35ltbjwbh2adoqj6fisoqihd6zz7csv6 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/c1/c1f97a72a7385b7e71dd07b5fea6cdaf12c9b88b564976b23bd8c11857af2970.tar.xz
 ==> Ran patch() for gettext
 ==> gettext: Executing phase: 'autoreconf'
 ==> gettext: Executing phase: 'configure'
 ==> gettext: Executing phase: 'build'
 ==> gettext: Executing phase: 'install'
-==> gettext: Successfully installed gettext-0.23.1-gv7nymlphp6rgzkeez7uilo2jzzoquqp
-  Stage: 3.45s.  Autoreconf: 0.00s.  Configure: 1m 19.45s.  Build: 1m 15.36s.  Install: 7.66s.  Post-install: 0.30s.  Total: 2m 46.28s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gettext-0.23.1-gv7nymlphp6rgzkeez7uilo2jzzoquqp
-==> Installing libxcrypt-4.4.35-msltbg4z5xywk2y7pdqckxtf6td56msc [42/91]
-==> No binary for libxcrypt-4.4.35-msltbg4z5xywk2y7pdqckxtf6td56msc found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
-==> libxcrypt: Executing phase: 'autoreconf'
-==> libxcrypt: Executing phase: 'configure'
-==> libxcrypt: Executing phase: 'build'
-==> libxcrypt: Executing phase: 'install'
-==> libxcrypt: Successfully installed libxcrypt-4.4.35-msltbg4z5xywk2y7pdqckxtf6td56msc
-  Stage: 0.75s.  Autoreconf: 0.00s.  Configure: 3.04s.  Build: 1.63s.  Install: 0.13s.  Post-install: 0.02s.  Total: 5.61s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxcrypt-4.4.35-msltbg4z5xywk2y7pdqckxtf6td56msc
-==> Installing openssl-3.4.0-t47xljpwajqcvzzsjyoneizic7k32uag [43/91]
-==> No binary for openssl-3.4.0-t47xljpwajqcvzzsjyoneizic7k32uag found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
-==> Ran patch() for openssl
-==> openssl: Executing phase: 'install'
-==> openssl: Successfully installed openssl-3.4.0-t47xljpwajqcvzzsjyoneizic7k32uag
-  Stage: 4.40s.  Install: 33.91s.  Post-install: 0.05s.  Total: 38.41s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssl-3.4.0-t47xljpwajqcvzzsjyoneizic7k32uag
-==> Installing autoconf-2.72-xpmb54uw2dx7nfxsjm6nsna4jznkc7ru [44/91]
-==> No binary for autoconf-2.72-xpmb54uw2dx7nfxsjm6nsna4jznkc7ru found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
-==> Ran patch() for autoconf
-==> autoconf: Executing phase: 'autoreconf'
-==> autoconf: Executing phase: 'configure'
-==> autoconf: Executing phase: 'build'
-==> autoconf: Executing phase: 'install'
-==> autoconf: Successfully installed autoconf-2.72-xpmb54uw2dx7nfxsjm6nsna4jznkc7ru
-  Stage: 1.13s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.13s.  Install: 0.07s.  Post-install: 0.03s.  Total: 2.56s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/autoconf-2.72-xpmb54uw2dx7nfxsjm6nsna4jznkc7ru
-==> Installing findutils-4.10.0-qauki7jggsidj7uylvyttdhmb3ao66sl [45/91]
-==> No binary for findutils-4.10.0-qauki7jggsidj7uylvyttdhmb3ao66sl found: installing from source
+==> gettext: Successfully installed gettext-0.23.1-35ltbjwbh2adoqj6fisoqihd6zz7csv6
+  Stage: 3.31s.  Autoreconf: 0.00s.  Configure: 1m 18.90s.  Build: 1m 15.04s.  Install: 7.50s.  Post-install: 0.30s.  Total: 2m 45.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gettext-0.23.1-35ltbjwbh2adoqj6fisoqihd6zz7csv6
+==> Installing perl-5.40.0-n32xiprrjpcmllzm3fo7rmv44rqzfvsc [41/91]
+==> No binary for perl-5.40.0-n32xiprrjpcmllzm3fo7rmv44rqzfvsc found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/c7/c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f.tar.gz
+==> Fetching https://mirror.spack.io/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
+==> Moving resource stage
+	source: /tmp/hansen/spack-stage/resource-cpanm-n32xiprrjpcmllzm3fo7rmv44rqzfvsc/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-n32xiprrjpcmllzm3fo7rmv44rqzfvsc/spack-src/cpanm/cpanm
+==> Ran patch() for perl
+==> perl: Executing phase: 'configure'
+==> perl: Executing phase: 'build'
+==> perl: Executing phase: 'install'
+==> perl: Successfully installed perl-5.40.0-n32xiprrjpcmllzm3fo7rmv44rqzfvsc
+  Stage: 6.25s.  Configure: 34.39s.  Build: 25.79s.  Install: 16.25s.  Post-install: 0.42s.  Total: 1m 23.13s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/perl-5.40.0-n32xiprrjpcmllzm3fo7rmv44rqzfvsc
+==> Installing findutils-4.10.0-evyocc22bhalygucc5ghcxjt5mkkp2r2 [42/91]
+==> No binary for findutils-4.10.0-evyocc22bhalygucc5ghcxjt5mkkp2r2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/13/1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5.tar.xz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
 ==> findutils: Executing phase: 'autoreconf'
 ==> findutils: Executing phase: 'configure'
 ==> findutils: Executing phase: 'build'
 ==> findutils: Executing phase: 'install'
-==> findutils: Successfully installed findutils-4.10.0-qauki7jggsidj7uylvyttdhmb3ao66sl
-  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 25.91s.  Build: 2.77s.  Install: 0.77s.  Post-install: 0.03s.  Total: 30.77s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/findutils-4.10.0-qauki7jggsidj7uylvyttdhmb3ao66sl
-==> Installing libevent-2.1.12-q56y2pqnbltgi67y6t6gtmimmpna7mlq [46/91]
-==> No binary for libevent-2.1.12-q56y2pqnbltgi67y6t6gtmimmpna7mlq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
-==> Ran patch() for libevent
-==> libevent: Executing phase: 'autoreconf'
-==> libevent: Executing phase: 'configure'
-==> libevent: Executing phase: 'build'
-==> libevent: Executing phase: 'install'
-==> libevent: Successfully installed libevent-2.1.12-q56y2pqnbltgi67y6t6gtmimmpna7mlq
-  Stage: 0.84s.  Autoreconf: 0.00s.  Configure: 6.41s.  Build: 3.25s.  Install: 0.32s.  Post-install: 0.03s.  Total: 10.89s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libevent-2.1.12-q56y2pqnbltgi67y6t6gtmimmpna7mlq
-==> Installing curl-8.11.1-hxacouevflzxuavdjeeccs5atdfpty4s [47/91]
-==> No binary for curl-8.11.1-hxacouevflzxuavdjeeccs5atdfpty4s found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/e9/e9773ad1dfa21aedbfe8e1ef24c9478fa780b1b3d4f763c98dd04629b5e43485.tar.bz2
-==> No patches needed for curl
-==> curl: Executing phase: 'autoreconf'
-==> curl: Executing phase: 'configure'
-==> curl: Executing phase: 'build'
-==> curl: Executing phase: 'install'
-==> curl: Successfully installed curl-8.11.1-hxacouevflzxuavdjeeccs5atdfpty4s
-  Stage: 1.72s.  Autoreconf: 0.00s.  Configure: 11.18s.  Build: 5.30s.  Install: 0.37s.  Post-install: 0.02s.  Total: 18.62s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/curl-8.11.1-hxacouevflzxuavdjeeccs5atdfpty4s
-==> Installing python-3.11.7-5s3ryvm47tsurypxgjynkoqavgdjal2b [48/91]
-==> No binary for python-3.11.7-5s3ryvm47tsurypxgjynkoqavgdjal2b found: installing from source
+==> findutils: Successfully installed findutils-4.10.0-evyocc22bhalygucc5ghcxjt5mkkp2r2
+  Stage: 1.43s.  Autoreconf: 0.00s.  Configure: 25.99s.  Build: 2.76s.  Install: 0.75s.  Post-install: 0.03s.  Total: 31.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/findutils-4.10.0-evyocc22bhalygucc5ghcxjt5mkkp2r2
+==> Installing libxcrypt-4.4.35-hnppug6hmnby3krdglnq2aj7fhxiiisg [43/91]
+==> No binary for libxcrypt-4.4.35-hnppug6hmnby3krdglnq2aj7fhxiiisg found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
+==> libxcrypt: Executing phase: 'autoreconf'
+==> libxcrypt: Executing phase: 'configure'
+==> libxcrypt: Executing phase: 'build'
+==> libxcrypt: Executing phase: 'install'
+==> libxcrypt: Successfully installed libxcrypt-4.4.35-hnppug6hmnby3krdglnq2aj7fhxiiisg
+  Stage: 0.67s.  Autoreconf: 0.00s.  Configure: 3.03s.  Build: 1.62s.  Install: 0.13s.  Post-install: 0.02s.  Total: 5.52s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxcrypt-4.4.35-hnppug6hmnby3krdglnq2aj7fhxiiisg
+==> Installing autoconf-2.72-5jrmmlvpj74yqshahbvk5nyc6orq5n2b [44/91]
+==> No binary for autoconf-2.72-5jrmmlvpj74yqshahbvk5nyc6orq5n2b found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
+==> Ran patch() for autoconf
+==> autoconf: Executing phase: 'autoreconf'
+==> autoconf: Executing phase: 'configure'
+==> autoconf: Executing phase: 'build'
+==> autoconf: Executing phase: 'install'
+==> autoconf: Successfully installed autoconf-2.72-5jrmmlvpj74yqshahbvk5nyc6orq5n2b
+  Stage: 0.95s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.13s.  Install: 0.06s.  Post-install: 0.02s.  Total: 2.38s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/autoconf-2.72-5jrmmlvpj74yqshahbvk5nyc6orq5n2b
+==> Installing openssl-3.4.0-5sytgcmgz5sf6c5owouttpr4hq6jp3jl [45/91]
+==> No binary for openssl-3.4.0-5sytgcmgz5sf6c5owouttpr4hq6jp3jl found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
+==> Ran patch() for openssl
+==> openssl: Executing phase: 'install'
+==> openssl: Successfully installed openssl-3.4.0-5sytgcmgz5sf6c5owouttpr4hq6jp3jl
+  Stage: 4.54s.  Install: 33.83s.  Post-install: 0.05s.  Total: 38.46s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssl-3.4.0-5sytgcmgz5sf6c5owouttpr4hq6jp3jl
+==> Installing libtool-2.4.7-tlceowobqzh45byntzfkffhmsu75aiad [46/91]
+==> No binary for libtool-2.4.7-tlceowobqzh45byntzfkffhmsu75aiad found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
+==> Ran patch() for libtool
+==> libtool: Executing phase: 'autoreconf'
+==> libtool: Executing phase: 'configure'
+==> libtool: Executing phase: 'build'
+==> libtool: Executing phase: 'install'
+==> libtool: Successfully installed libtool-2.4.7-tlceowobqzh45byntzfkffhmsu75aiad
+  Stage: 1.19s.  Autoreconf: 0.00s.  Configure: 3.54s.  Build: 0.97s.  Install: 0.22s.  Post-install: 0.02s.  Total: 5.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libtool-2.4.7-tlceowobqzh45byntzfkffhmsu75aiad
+==> Installing automake-1.16.5-ht2jur2pqoiauurhc4yrgxyvcbgasbd4 [47/91]
+==> No binary for automake-1.16.5-ht2jur2pqoiauurhc4yrgxyvcbgasbd4 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
+==> Ran patch() for automake
+==> automake: Executing phase: 'autoreconf'
+==> automake: Executing phase: 'configure'
+==> automake: Executing phase: 'build'
+==> automake: Executing phase: 'install'
+==> automake: Successfully installed automake-1.16.5-ht2jur2pqoiauurhc4yrgxyvcbgasbd4
+  Stage: 1.01s.  Autoreconf: 0.00s.  Configure: 1.23s.  Build: 0.22s.  Install: 0.09s.  Post-install: 0.03s.  Total: 2.61s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/automake-1.16.5-ht2jur2pqoiauurhc4yrgxyvcbgasbd4
+==> Installing krb5-1.21.3-2k45zo5m47nc643r7baywz6yogzxuzx2 [48/91]
+==> No binary for krb5-1.21.3-2k45zo5m47nc643r7baywz6yogzxuzx2 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b7/b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35.tar.gz
+==> Ran patch() for krb5
+==> krb5: Executing phase: 'autoreconf'
+==> krb5: Executing phase: 'configure'
+==> krb5: Executing phase: 'build'
+==> krb5: Executing phase: 'install'
+==> krb5: Successfully installed krb5-1.21.3-2k45zo5m47nc643r7baywz6yogzxuzx2
+  Stage: 2.57s.  Autoreconf: 0.00s.  Configure: 7.95s.  Build: 10.63s.  Install: 0.59s.  Post-install: 0.05s.  Total: 21.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/krb5-1.21.3-2k45zo5m47nc643r7baywz6yogzxuzx2
+==> Installing python-3.11.7-ega7656j7eqflpttr324pajfmlizgsj5 [49/91]
+==> No binary for python-3.11.7-ega7656j7eqflpttr324pajfmlizgsj5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/06/068c05f82262e57641bd93458dfa883128858f5f4997aad7a36fd25b13b29209.tgz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
@@ -1405,163 +1416,185 @@ Building MORIS-Free Plato!
 ==> python: Executing phase: 'configure'
 ==> python: Executing phase: 'build'
 ==> python: Executing phase: 'install'
-==> python: Successfully installed python-3.11.7-5s3ryvm47tsurypxgjynkoqavgdjal2b
-  Stage: 6.11s.  Configure: 20.03s.  Build: 19.56s.  Install: 4.60s.  Post-install: 1.18s.  Total: 51.56s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-3.11.7-5s3ryvm47tsurypxgjynkoqavgdjal2b
-==> Installing automake-1.16.5-j2spmc3hwobta4p3kfwtcws6szg6d6jo [49/91]
-==> No binary for automake-1.16.5-j2spmc3hwobta4p3kfwtcws6szg6d6jo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
-==> Ran patch() for automake
-==> automake: Executing phase: 'autoreconf'
-==> automake: Executing phase: 'configure'
-==> automake: Executing phase: 'build'
-==> automake: Executing phase: 'install'
-==> automake: Successfully installed automake-1.16.5-j2spmc3hwobta4p3kfwtcws6szg6d6jo
-  Stage: 1.15s.  Autoreconf: 0.00s.  Configure: 1.23s.  Build: 0.22s.  Install: 0.09s.  Post-install: 0.03s.  Total: 2.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/automake-1.16.5-j2spmc3hwobta4p3kfwtcws6szg6d6jo
-==> Installing krb5-1.21.3-yuck6pqzgrlosgpjleua2bj2zx5cau3e [50/91]
-==> No binary for krb5-1.21.3-yuck6pqzgrlosgpjleua2bj2zx5cau3e found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b7/b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35.tar.gz
-==> Ran patch() for krb5
-==> krb5: Executing phase: 'autoreconf'
-==> krb5: Executing phase: 'configure'
-==> krb5: Executing phase: 'build'
-==> krb5: Executing phase: 'install'
-==> krb5: Successfully installed krb5-1.21.3-yuck6pqzgrlosgpjleua2bj2zx5cau3e
-  Stage: 2.51s.  Autoreconf: 0.00s.  Configure: 8.32s.  Build: 10.70s.  Install: 0.59s.  Post-install: 0.05s.  Total: 22.23s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/krb5-1.21.3-yuck6pqzgrlosgpjleua2bj2zx5cau3e
-==> Installing libtool-2.4.7-psns2gbon4fedivlxyclpvss2bjlpghd [51/91]
-==> No binary for libtool-2.4.7-psns2gbon4fedivlxyclpvss2bjlpghd found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
-==> Ran patch() for libtool
-==> libtool: Executing phase: 'autoreconf'
-==> libtool: Executing phase: 'configure'
-==> libtool: Executing phase: 'build'
-==> libtool: Executing phase: 'install'
-==> libtool: Successfully installed libtool-2.4.7-psns2gbon4fedivlxyclpvss2bjlpghd
-  Stage: 0.96s.  Autoreconf: 0.00s.  Configure: 3.57s.  Build: 0.99s.  Install: 0.22s.  Post-install: 0.02s.  Total: 5.81s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libtool-2.4.7-psns2gbon4fedivlxyclpvss2bjlpghd
-==> Installing pmix-5.0.5-wbfbafrsuzekhya5kriadckv7vfsj3r2 [52/91]
-==> No binary for pmix-5.0.5-wbfbafrsuzekhya5kriadckv7vfsj3r2 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/a1/a12e148c8ec4b032593a2c465a762e93c43ad715f3ceb9fbc038525613b0c70d.tar.bz2
-==> No patches needed for pmix
-==> pmix: Executing phase: 'autoreconf'
-==> pmix: Executing phase: 'configure'
-==> pmix: Executing phase: 'build'
-==> pmix: Executing phase: 'install'
-==> pmix: Successfully installed pmix-5.0.5-wbfbafrsuzekhya5kriadckv7vfsj3r2
-  Stage: 3.45s.  Autoreconf: 0.00s.  Configure: 12.35s.  Build: 42.20s.  Install: 1.81s.  Post-install: 0.09s.  Total: 59.95s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pmix-5.0.5-wbfbafrsuzekhya5kriadckv7vfsj3r2
-==> Installing cmake-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd [53/91]
-==> No binary for cmake-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/42/42abb3f48f37dbd739cdfeb19d3712db0c5935ed5c2aef6c340f9ae9114238a2.tar.gz
-==> No patches needed for cmake
-==> cmake: Executing phase: 'bootstrap'
-==> cmake: Executing phase: 'build'
-==> cmake: Executing phase: 'install'
-==> cmake: Successfully installed cmake-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd
-  Stage: 3.34s.  Bootstrap: 42.16s.  Build: 2m 3.97s.  Install: 2.21s.  Post-install: 1.90s.  Total: 2m 53.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd
-==> Installing python-venv-1.0-ibwnr4mf55qzimrf7yvtxc42dhiq4eyh [54/91]
-==> No binary for python-venv-1.0-ibwnr4mf55qzimrf7yvtxc42dhiq4eyh found: installing from source
-==> No patches needed for python-venv
-==> python-venv: Executing phase: 'install'
-==> python-venv: Successfully installed python-venv-1.0-ibwnr4mf55qzimrf7yvtxc42dhiq4eyh
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.02s.  Total: 0.10s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-venv-1.0-ibwnr4mf55qzimrf7yvtxc42dhiq4eyh
-==> Installing re2c-3.1-5p7qnvkxlmu6qlzwq32skri3z5flky3x [55/91]
-==> No binary for re2c-3.1-5p7qnvkxlmu6qlzwq32skri3z5flky3x found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0ac299ad359e3f512b06a99397d025cfff81d3be34464ded0656f8a96676c029.tar.xz
-==> No patches needed for re2c
-==> re2c: Executing phase: 'autoreconf'
-==> re2c: Executing phase: 'configure'
-==> re2c: Executing phase: 'build'
-==> re2c: Executing phase: 'install'
-==> re2c: Successfully installed re2c-3.1-5p7qnvkxlmu6qlzwq32skri3z5flky3x
-  Stage: 1.01s.  Autoreconf: 0.00s.  Configure: 2.34s.  Build: 15.16s.  Install: 0.22s.  Post-install: 0.10s.  Total: 18.90s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/re2c-3.1-5p7qnvkxlmu6qlzwq32skri3z5flky3x
-==> Installing esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2 [56/91]
-==> No binary for esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2 found: installing from source
-==> Fetching https://acdl.mit.edu/ESP/archive/ESP121Lin.tgz
-==> No patches needed for esp
-==> esp: Executing phase: 'install'
-==> esp: Successfully installed esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2
-  Stage: 1m 42.29s.  Install: 0.34s.  Post-install: 0.84s.  Total: 1m 43.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2
-==> Installing openssh-9.9p1-jvlfflppkeo23rs6ybidr2b3fvwymhk4 [57/91]
-==> No binary for openssh-9.9p1-jvlfflppkeo23rs6ybidr2b3fvwymhk4 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b3/b343fbcdbff87f15b1986e6e15d6d4fc9a7d36066be6b7fb507087ba8f966c02.tar.gz
-==> Ran patch() for openssh
-==> openssh: Executing phase: 'autoreconf'
-==> openssh: Executing phase: 'configure'
-==> openssh: Executing phase: 'build'
-==> openssh: Executing phase: 'install'
-==> openssh: Successfully installed openssh-9.9p1-jvlfflppkeo23rs6ybidr2b3fvwymhk4
-  Stage: 1.14s.  Autoreconf: 0.00s.  Configure: 21.86s.  Build: 3.29s.  Install: 0.28s.  Post-install: 0.03s.  Total: 26.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssh-9.9p1-jvlfflppkeo23rs6ybidr2b3fvwymhk4
-==> Installing numactl-2.0.18-ozczmnzuw43dwaoxdaltutkq2x7wmq6y [58/91]
-==> No binary for numactl-2.0.18-ozczmnzuw43dwaoxdaltutkq2x7wmq6y found: installing from source
+==> python: Successfully installed python-3.11.7-ega7656j7eqflpttr324pajfmlizgsj5
+  Stage: 6.19s.  Configure: 19.96s.  Build: 19.60s.  Install: 4.53s.  Post-install: 1.19s.  Total: 51.54s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-3.11.7-ega7656j7eqflpttr324pajfmlizgsj5
+==> Installing libevent-2.1.12-jy2rbtl3hu7hmydaux2anrnav55lvptb [50/91]
+==> No binary for libevent-2.1.12-jy2rbtl3hu7hmydaux2anrnav55lvptb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
+==> Ran patch() for libevent
+==> libevent: Executing phase: 'autoreconf'
+==> libevent: Executing phase: 'configure'
+==> libevent: Executing phase: 'build'
+==> libevent: Executing phase: 'install'
+==> libevent: Successfully installed libevent-2.1.12-jy2rbtl3hu7hmydaux2anrnav55lvptb
+  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 6.34s.  Build: 3.23s.  Install: 0.33s.  Post-install: 0.03s.  Total: 10.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libevent-2.1.12-jy2rbtl3hu7hmydaux2anrnav55lvptb
+==> Installing curl-8.11.1-5wb6zr6wwz3kaewism3tglhq63zpxcgn [51/91]
+==> No binary for curl-8.11.1-5wb6zr6wwz3kaewism3tglhq63zpxcgn found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/e9/e9773ad1dfa21aedbfe8e1ef24c9478fa780b1b3d4f763c98dd04629b5e43485.tar.bz2
+==> No patches needed for curl
+==> curl: Executing phase: 'autoreconf'
+==> curl: Executing phase: 'configure'
+==> curl: Executing phase: 'build'
+==> curl: Executing phase: 'install'
+==> curl: Successfully installed curl-8.11.1-5wb6zr6wwz3kaewism3tglhq63zpxcgn
+  Stage: 1.65s.  Autoreconf: 0.00s.  Configure: 11.08s.  Build: 6.24s.  Install: 0.37s.  Post-install: 0.02s.  Total: 19.40s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/curl-8.11.1-5wb6zr6wwz3kaewism3tglhq63zpxcgn
+==> Installing numactl-2.0.18-mpos7cuvcsi4q6y4v564g4vc2ctlpyfd [52/91]
+==> No binary for numactl-2.0.18-mpos7cuvcsi4q6y4v564g4vc2ctlpyfd found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
 ==> No patches needed for numactl
 ==> numactl: Executing phase: 'autoreconf'
 ==> numactl: Executing phase: 'configure'
 ==> numactl: Executing phase: 'build'
 ==> numactl: Executing phase: 'install'
-==> numactl: Successfully installed numactl-2.0.18-ozczmnzuw43dwaoxdaltutkq2x7wmq6y
-  Stage: 0.49s.  Autoreconf: 3.18s.  Configure: 1.47s.  Build: 1.32s.  Install: 0.18s.  Post-install: 0.02s.  Total: 6.72s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numactl-2.0.18-ozczmnzuw43dwaoxdaltutkq2x7wmq6y
-==> Installing googletest-1.15.2-f7rzo7g7ycz4k5run5qrhiwsyfvxxjjr [59/91]
-==> No binary for googletest-1.15.2-f7rzo7g7ycz4k5run5qrhiwsyfvxxjjr found: installing from source
+==> numactl: Successfully installed numactl-2.0.18-mpos7cuvcsi4q6y4v564g4vc2ctlpyfd
+  Stage: 0.68s.  Autoreconf: 3.14s.  Configure: 1.46s.  Build: 1.28s.  Install: 0.17s.  Post-install: 0.02s.  Total: 6.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numactl-2.0.18-mpos7cuvcsi4q6y4v564g4vc2ctlpyfd
+==> Installing openssh-9.9p1-le36dezv6tnctigsgunqebs6n3t4vyux [53/91]
+==> No binary for openssh-9.9p1-le36dezv6tnctigsgunqebs6n3t4vyux found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b3/b343fbcdbff87f15b1986e6e15d6d4fc9a7d36066be6b7fb507087ba8f966c02.tar.gz
+==> Ran patch() for openssh
+==> openssh: Executing phase: 'autoreconf'
+==> openssh: Executing phase: 'configure'
+==> openssh: Executing phase: 'build'
+==> openssh: Executing phase: 'install'
+==> openssh: Successfully installed openssh-9.9p1-le36dezv6tnctigsgunqebs6n3t4vyux
+  Stage: 1.12s.  Autoreconf: 0.00s.  Configure: 21.64s.  Build: 3.28s.  Install: 0.48s.  Post-install: 0.03s.  Total: 26.61s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssh-9.9p1-le36dezv6tnctigsgunqebs6n3t4vyux
+==> Installing esp-121Lin-7slcahe72flpx6fk6wtblewto4hsfva7 [54/91]
+==> No binary for esp-121Lin-7slcahe72flpx6fk6wtblewto4hsfva7 found: installing from source
+==> Fetching https://acdl.mit.edu/ESP/archive/ESP121Lin.tgz
+==> No patches needed for esp
+==> esp: Executing phase: 'install'
+==> esp: Successfully installed esp-121Lin-7slcahe72flpx6fk6wtblewto4hsfva7
+  Stage: 1m 24.10s.  Install: 0.32s.  Post-install: 0.84s.  Total: 1m 25.30s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/esp-121Lin-7slcahe72flpx6fk6wtblewto4hsfva7
+==> Installing python-venv-1.0-ekxs23erbzbsrd6brwenga7gpdjatxid [55/91]
+==> No binary for python-venv-1.0-ekxs23erbzbsrd6brwenga7gpdjatxid found: installing from source
+==> No patches needed for python-venv
+==> python-venv: Executing phase: 'install'
+==> python-venv: Successfully installed python-venv-1.0-ekxs23erbzbsrd6brwenga7gpdjatxid
+  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.02s.  Total: 0.10s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-venv-1.0-ekxs23erbzbsrd6brwenga7gpdjatxid
+==> Installing re2c-3.1-6c2h3ztxwuden26pmvv2wxvx5jjtr2wt [56/91]
+==> No binary for re2c-3.1-6c2h3ztxwuden26pmvv2wxvx5jjtr2wt found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0ac299ad359e3f512b06a99397d025cfff81d3be34464ded0656f8a96676c029.tar.xz
+==> No patches needed for re2c
+==> re2c: Executing phase: 'autoreconf'
+==> re2c: Executing phase: 'configure'
+==> re2c: Executing phase: 'build'
+==> re2c: Executing phase: 'install'
+==> re2c: Successfully installed re2c-3.1-6c2h3ztxwuden26pmvv2wxvx5jjtr2wt
+  Stage: 1.10s.  Autoreconf: 0.00s.  Configure: 2.38s.  Build: 15.03s.  Install: 0.21s.  Post-install: 0.10s.  Total: 18.89s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/re2c-3.1-6c2h3ztxwuden26pmvv2wxvx5jjtr2wt
+==> Installing pmix-5.0.5-55obusn35nw3urqhbkowkbc4wi3j6xfm [57/91]
+==> No binary for pmix-5.0.5-55obusn35nw3urqhbkowkbc4wi3j6xfm found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/a1/a12e148c8ec4b032593a2c465a762e93c43ad715f3ceb9fbc038525613b0c70d.tar.bz2
+==> No patches needed for pmix
+==> pmix: Executing phase: 'autoreconf'
+==> pmix: Executing phase: 'configure'
+==> pmix: Executing phase: 'build'
+==> pmix: Executing phase: 'install'
+==> pmix: Successfully installed pmix-5.0.5-55obusn35nw3urqhbkowkbc4wi3j6xfm
+  Stage: 3.34s.  Autoreconf: 0.00s.  Configure: 12.58s.  Build: 42.00s.  Install: 1.81s.  Post-install: 0.09s.  Total: 59.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pmix-5.0.5-55obusn35nw3urqhbkowkbc4wi3j6xfm
+==> Installing cmake-3.31.4-ofgj57d4ust3kviwak3ribpmuz6g4uak [58/91]
+==> No binary for cmake-3.31.4-ofgj57d4ust3kviwak3ribpmuz6g4uak found: installing from source
+==> Fetching https://github.com/Kitware/CMake/releases/download/v3.31.4/cmake-3.31.4.tar.gz
+==> No patches needed for cmake
+==> cmake: Executing phase: 'bootstrap'
+==> cmake: Executing phase: 'build'
+==> cmake: Executing phase: 'install'
+==> cmake: Successfully installed cmake-3.31.4-ofgj57d4ust3kviwak3ribpmuz6g4uak
+  Stage: 4.58s.  Bootstrap: 42.54s.  Build: 2m 1.81s.  Install: 2.17s.  Post-install: 1.86s.  Total: 2m 53.02s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.31.4-ofgj57d4ust3kviwak3ribpmuz6g4uak
+==> Installing py-pip-24.3.1-clolg444hnfzza7oh3bg7la5jtd3zwio [59/91]
+==> No binary for py-pip-24.3.1-clolg444hnfzza7oh3bg7la5jtd3zwio found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/37/3790624780082365f47549d032f3770eeb2b1e8bd1f7b2e02dace1afa361b4ed.whl
+==> No patches needed for py-pip
+==> py-pip: Executing phase: 'install'
+==> py-pip: Successfully installed py-pip-24.3.1-clolg444hnfzza7oh3bg7la5jtd3zwio
+  Stage: 1.12s.  Install: 1.66s.  Post-install: 0.13s.  Total: 2.96s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pip-24.3.1-clolg444hnfzza7oh3bg7la5jtd3zwio
+==> Installing ninja-1.12.1-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya [60/91]
+==> No binary for ninja-1.12.1-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
+==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
+==> Fetching https://mirror.spack.io/_source-cache/archive/93/93f4bb3234c3af04e2454c6f0ef2eca3107edd4537a70151ea66f1a1d4c22dad
+==> Moving resource stage
+	source: /tmp/hansen/spack-stage/resource-googletest-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-ninja-1.12.1-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya/spack-src/gtest
+==> Applied patch https://github.com/ninja-build/ninja/commit/f14a949534d673f847c407644441c8f37e130ce9.patch?full_index=1
+==> ninja: Executing phase: 'configure'
+==> ninja: Executing phase: 'install'
+==> ninja: Successfully installed ninja-1.12.1-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya
+  Stage: 1.87s.  Configure: 17.81s.  Install: 0.01s.  Post-install: 0.03s.  Total: 19.77s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ninja-1.12.1-6isjvqkuwt4dodm4qp4ocz3ea2qy7vya
+==> Installing openmpi-5.0.6-4ajmq7u2sk4fl4pulklhifegzmj7e7aa [61/91]
+==> No binary for openmpi-5.0.6-4ajmq7u2sk4fl4pulklhifegzmj7e7aa found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/bd/bd4183fcbc43477c254799b429df1a6e576c042e74a2d2f8b37d537b2ff98157.tar.bz2
+==> No patches needed for openmpi
+==> openmpi: Executing phase: 'autoreconf'
+==> openmpi: Executing phase: 'configure'
+==> openmpi: Executing phase: 'build'
+==> openmpi: Executing phase: 'install'
+==> openmpi: Successfully installed openmpi-5.0.6-4ajmq7u2sk4fl4pulklhifegzmj7e7aa
+  Stage: 10.35s.  Autoreconf: 0.00s.  Configure: 51.90s.  Build: 1m 38.39s.  Install: 9.51s.  Post-install: 0.40s.  Total: 2m 50.70s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openmpi-5.0.6-4ajmq7u2sk4fl4pulklhifegzmj7e7aa
+==> Installing googletest-1.15.2-glf4xu4ju2grfwvcwteb24dj25nkuxii [62/91]
+==> No binary for googletest-1.15.2-glf4xu4ju2grfwvcwteb24dj25nkuxii found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926.tar.gz
 ==> No patches needed for googletest
 ==> googletest: Executing phase: 'cmake'
 ==> googletest: Executing phase: 'build'
 ==> googletest: Executing phase: 'install'
-==> googletest: Successfully installed googletest-1.15.2-f7rzo7g7ycz4k5run5qrhiwsyfvxxjjr
-  Stage: 0.94s.  Cmake: 0.29s.  Build: 12.17s.  Install: 0.05s.  Post-install: 0.03s.  Total: 13.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.15.2-f7rzo7g7ycz4k5run5qrhiwsyfvxxjjr
-==> Installing libaec-1.0.6-zenceskfcz3jdfutrp23ilrg3hnphpvz [60/91]
-==> No binary for libaec-1.0.6-zenceskfcz3jdfutrp23ilrg3hnphpvz found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
-==> No patches needed for libaec
-==> libaec: Executing phase: 'cmake'
-==> libaec: Executing phase: 'build'
-==> libaec: Executing phase: 'install'
-==> libaec: Successfully installed libaec-1.0.6-zenceskfcz3jdfutrp23ilrg3hnphpvz
-  Stage: 1.22s.  Cmake: 0.29s.  Build: 0.64s.  Install: 0.04s.  Post-install: 0.02s.  Total: 2.26s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libaec-1.0.6-zenceskfcz3jdfutrp23ilrg3hnphpvz
-==> Installing netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw [61/91]
-==> No binary for netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw found: installing from source
+==> googletest: Successfully installed googletest-1.15.2-glf4xu4ju2grfwvcwteb24dj25nkuxii
+  Stage: 0.79s.  Cmake: 0.29s.  Build: 12.08s.  Install: 0.05s.  Post-install: 0.03s.  Total: 13.28s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.15.2-glf4xu4ju2grfwvcwteb24dj25nkuxii
+==> Installing netlib-lapack-3.12.0-ettrqck4u3gwi6i7igv2ve2xjwpgdow7 [63/91]
+==> No binary for netlib-lapack-3.12.0-ettrqck4u3gwi6i7igv2ve2xjwpgdow7 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/ea/eac9570f8e0ad6f30ce4b963f4f033f0f643e7c3912fc9ee6cd99120675ad48b.tar.gz
 ==> Ran patch() for netlib-lapack
 ==> netlib-lapack: Executing phase: 'cmake'
 ==> netlib-lapack: Executing phase: 'build'
 ==> netlib-lapack: Executing phase: 'install'
-==> netlib-lapack: Successfully installed netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw
-  Stage: 2.29s.  Cmake: 2.60s.  Build: 35.27s.  Install: 0.70s.  Post-install: 0.05s.  Total: 40.97s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw
-==> Installing arborx-v1.1-ufxdw7obuxbb6d3v7kfpr62fjmnzhvpw [62/91]
-==> No binary for arborx-v1.1-ufxdw7obuxbb6d3v7kfpr62fjmnzhvpw found: installing from source
+==> netlib-lapack: Successfully installed netlib-lapack-3.12.0-ettrqck4u3gwi6i7igv2ve2xjwpgdow7
+  Stage: 2.46s.  Cmake: 2.60s.  Build: 35.03s.  Install: 0.69s.  Post-install: 0.05s.  Total: 40.90s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-ettrqck4u3gwi6i7igv2ve2xjwpgdow7
+==> Installing arborx-v1.1-p3e4uc22rxcq4exx7d5nv3af7l22ky4t [64/91]
+==> No binary for arborx-v1.1-p3e4uc22rxcq4exx7d5nv3af7l22ky4t found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/plato/packages/arborx/v1.1-header_only.patch
 ==> arborx: Executing phase: 'cmake'
 ==> arborx: Executing phase: 'build'
 ==> arborx: Executing phase: 'install'
-==> arborx: Successfully installed arborx-v1.1-ufxdw7obuxbb6d3v7kfpr62fjmnzhvpw
-  Stage: 1.01s.  Cmake: 0.14s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 1.25s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/arborx-v1.1-ufxdw7obuxbb6d3v7kfpr62fjmnzhvpw
-==> Installing jsoncpp-1.9.6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x [63/91]
-==> No binary for jsoncpp-1.9.6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x found: installing from source
+==> arborx: Successfully installed arborx-v1.1-p3e4uc22rxcq4exx7d5nv3af7l22ky4t
+  Stage: 0.73s.  Cmake: 0.15s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 0.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/arborx-v1.1-p3e4uc22rxcq4exx7d5nv3af7l22ky4t
+==> Installing jsoncpp-1.9.6-6gapklbdrg4hujcyy5o7cowcvaff2hqw [65/91]
+==> No binary for jsoncpp-1.9.6-6gapklbdrg4hujcyy5o7cowcvaff2hqw found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f9/f93b6dd7ce796b13d02c108bc9f79812245a82e577581c4c9aabe57075c90ea2.tar.gz
 ==> No patches needed for jsoncpp
 ==> jsoncpp: Executing phase: 'cmake'
 ==> jsoncpp: Executing phase: 'build'
 ==> jsoncpp: Executing phase: 'install'
-==> jsoncpp: Successfully installed jsoncpp-1.9.6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x
-  Stage: 0.67s.  Cmake: 0.53s.  Build: 2.58s.  Install: 0.04s.  Post-install: 0.03s.  Total: 3.90s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/jsoncpp-1.9.6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x
-==> Installing metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd [64/91]
-==> No binary for metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd found: installing from source
+==> jsoncpp: Successfully installed jsoncpp-1.9.6-6gapklbdrg4hujcyy5o7cowcvaff2hqw
+  Stage: 0.48s.  Cmake: 0.58s.  Build: 2.59s.  Install: 0.04s.  Post-install: 0.03s.  Total: 3.76s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/jsoncpp-1.9.6-6gapklbdrg4hujcyy5o7cowcvaff2hqw
+==> Installing libaec-1.0.6-5vvkhdshfc2sriuow6xg6goil2aju4rn [66/91]
+==> No binary for libaec-1.0.6-5vvkhdshfc2sriuow6xg6goil2aju4rn found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
+==> No patches needed for libaec
+==> libaec: Executing phase: 'cmake'
+==> libaec: Executing phase: 'build'
+==> libaec: Executing phase: 'install'
+==> libaec: Successfully installed libaec-1.0.6-5vvkhdshfc2sriuow6xg6goil2aju4rn
+  Stage: 1.04s.  Cmake: 0.27s.  Build: 0.63s.  Install: 0.04s.  Post-install: 0.02s.  Total: 2.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libaec-1.0.6-5vvkhdshfc2sriuow6xg6goil2aju4rn
+==> Installing metis-5.1.0-qcjy7ysaekwp2nirs47bygp63bb2z5qp [67/91]
+==> No binary for metis-5.1.0-qcjy7ysaekwp2nirs47bygp63bb2z5qp found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/install_gklib_defs_rename.patch
@@ -1570,112 +1603,69 @@ Building MORIS-Free Plato!
 ==> metis: Executing phase: 'cmake'
 ==> metis: Executing phase: 'build'
 ==> metis: Executing phase: 'install'
-==> metis: Successfully installed metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd
-  Stage: 1.82s.  Cmake: 0.37s.  Build: 1.64s.  Install: 0.07s.  Post-install: 0.02s.  Total: 3.95s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd
-==> Installing snappy-1.2.1-ohgthxufuxz6imgxysorqcnnrfgztc7e [65/91]
-==> No binary for snappy-1.2.1-ohgthxufuxz6imgxysorqcnnrfgztc7e found: installing from source
+==> metis: Successfully installed metis-5.1.0-qcjy7ysaekwp2nirs47bygp63bb2z5qp
+  Stage: 1.63s.  Cmake: 0.37s.  Build: 1.61s.  Install: 0.07s.  Post-install: 0.02s.  Total: 3.74s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-qcjy7ysaekwp2nirs47bygp63bb2z5qp
+==> Installing snappy-1.2.1-psmssrdv4pgo7yzkluvdz2yjpx5u2533 [68/91]
+==> No binary for snappy-1.2.1-psmssrdv4pgo7yzkluvdz2yjpx5u2533 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/73/736aeb64d86566d2236ddffa2865ee5d7a82d26c9016b36218fcc27ea4f09f86.tar.gz
 ==> No patches needed for snappy
 ==> snappy: Executing phase: 'cmake'
 ==> snappy: Executing phase: 'build'
 ==> snappy: Executing phase: 'install'
-==> snappy: Successfully installed snappy-1.2.1-ohgthxufuxz6imgxysorqcnnrfgztc7e
-  Stage: 0.79s.  Cmake: 1.79s.  Build: 1.38s.  Install: 0.03s.  Post-install: 0.02s.  Total: 4.05s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/snappy-1.2.1-ohgthxufuxz6imgxysorqcnnrfgztc7e
-==> Installing py-pip-24.3.1-4ysjyzy6qtqxolvox3c5fdwpimtbkjsb [66/91]
-==> No binary for py-pip-24.3.1-4ysjyzy6qtqxolvox3c5fdwpimtbkjsb found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/37/3790624780082365f47549d032f3770eeb2b1e8bd1f7b2e02dace1afa361b4ed.whl
-==> No patches needed for py-pip
-==> py-pip: Executing phase: 'install'
-==> py-pip: Successfully installed py-pip-24.3.1-4ysjyzy6qtqxolvox3c5fdwpimtbkjsb
-  Stage: 0.97s.  Install: 1.64s.  Post-install: 0.14s.  Total: 2.80s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pip-24.3.1-4ysjyzy6qtqxolvox3c5fdwpimtbkjsb
-==> Installing ninja-1.12.1-qrawoy5crdnqfxk5am6f4hvbfne2fm3c [67/91]
-==> No binary for ninja-1.12.1-qrawoy5crdnqfxk5am6f4hvbfne2fm3c found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
-==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
-==> Fetching https://mirror.spack.io/_source-cache/archive/93/93f4bb3234c3af04e2454c6f0ef2eca3107edd4537a70151ea66f1a1d4c22dad
-==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-googletest-qrawoy5crdnqfxk5am6f4hvbfne2fm3c/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-ninja-1.12.1-qrawoy5crdnqfxk5am6f4hvbfne2fm3c/spack-src/gtest
-==> Applied patch https://github.com/ninja-build/ninja/commit/f14a949534d673f847c407644441c8f37e130ce9.patch?full_index=1
-==> ninja: Executing phase: 'configure'
-==> ninja: Executing phase: 'install'
-==> ninja: Successfully installed ninja-1.12.1-qrawoy5crdnqfxk5am6f4hvbfne2fm3c
-  Stage: 1.76s.  Configure: 17.90s.  Install: 0.01s.  Post-install: 0.03s.  Total: 19.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ninja-1.12.1-qrawoy5crdnqfxk5am6f4hvbfne2fm3c
-==> Installing openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev [68/91]
-==> No binary for openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/bd/bd4183fcbc43477c254799b429df1a6e576c042e74a2d2f8b37d537b2ff98157.tar.bz2
-==> No patches needed for openmpi
-==> openmpi: Executing phase: 'autoreconf'
-==> openmpi: Executing phase: 'configure'
-==> openmpi: Executing phase: 'build'
-==> openmpi: Executing phase: 'install'
-==> openmpi: Successfully installed openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev
-  Stage: 10.44s.  Autoreconf: 0.00s.  Configure: 52.53s.  Build: 1m 38.97s.  Install: 9.58s.  Post-install: 0.41s.  Total: 2m 52.07s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev
-==> Installing Tpmumps-3.0.4-dyi6heiyaqgckfpvglfbw26vlq5i2plm [69/91]
-==> No binary for Tpmumps-3.0.4-dyi6heiyaqgckfpvglfbw26vlq5i2plm found: installing from source
-==> No patches needed for Tpmumps
-==> Tpmumps: Executing phase: 'autoreconf'
-==> Tpmumps: Executing phase: 'configure'
-==> Tpmumps: Executing phase: 'build'
-==> Tpmumps: Executing phase: 'install'
-==> Tpmumps: Successfully installed Tpmumps-3.0.4-dyi6heiyaqgckfpvglfbw26vlq5i2plm
-  Stage: 1.52s.  Autoreconf: 1.75s.  Configure: 2.23s.  Build: 12.55s.  Install: 0.07s.  Post-install: 0.02s.  Total: 18.21s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/Tpmumps-3.0.4-dyi6heiyaqgckfpvglfbw26vlq5i2plm
-==> Installing c-blosc-1.21.5-sxklcr2ytbiimv66e4zf65je3jhawokh [70/91]
-==> No binary for c-blosc-1.21.5-sxklcr2ytbiimv66e4zf65je3jhawokh found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
-==> No patches needed for c-blosc
-==> c-blosc: Executing phase: 'cmake'
-==> c-blosc: Executing phase: 'build'
-==> c-blosc: Executing phase: 'install'
-==> c-blosc: Successfully installed c-blosc-1.21.5-sxklcr2ytbiimv66e4zf65je3jhawokh
-  Stage: 1.10s.  Cmake: 0.22s.  Build: 0.75s.  Install: 0.03s.  Post-install: 0.02s.  Total: 2.16s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/c-blosc-1.21.5-sxklcr2ytbiimv66e4zf65je3jhawokh
-==> Installing py-setuptools-69.2.0-skzqc7eww7r4onawldumjpmivqzpyrqm [71/91]
-==> No binary for py-setuptools-69.2.0-skzqc7eww7r4onawldumjpmivqzpyrqm found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
-==> No patches needed for py-setuptools
-==> py-setuptools: Executing phase: 'install'
-==> py-setuptools: Successfully installed py-setuptools-69.2.0-skzqc7eww7r4onawldumjpmivqzpyrqm
-  Stage: 0.66s.  Install: 0.65s.  Post-install: 0.08s.  Total: 1.45s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-setuptools-69.2.0-skzqc7eww7r4onawldumjpmivqzpyrqm
-==> Installing py-wheel-0.41.2-tugoohkdr4oysvf2uglvfar7wkgh2btx [72/91]
-==> No binary for py-wheel-0.41.2-tugoohkdr4oysvf2uglvfar7wkgh2btx found: installing from source
+==> snappy: Successfully installed snappy-1.2.1-psmssrdv4pgo7yzkluvdz2yjpx5u2533
+  Stage: 0.80s.  Cmake: 1.77s.  Build: 1.38s.  Install: 0.02s.  Post-install: 0.02s.  Total: 4.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/snappy-1.2.1-psmssrdv4pgo7yzkluvdz2yjpx5u2533
+==> Installing py-wheel-0.41.2-fny7hklyrwyzff2hl562xl7lxumex3sd [69/91]
+==> No binary for py-wheel-0.41.2-fny7hklyrwyzff2hl562xl7lxumex3sd found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8.whl
 ==> No patches needed for py-wheel
 ==> py-wheel: Executing phase: 'install'
-==> py-wheel: Successfully installed py-wheel-0.41.2-tugoohkdr4oysvf2uglvfar7wkgh2btx
-  Stage: 0.38s.  Install: 0.33s.  Post-install: 0.03s.  Total: 0.79s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-wheel-0.41.2-tugoohkdr4oysvf2uglvfar7wkgh2btx
-==> Installing parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5 [73/91]
-==> No binary for parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5 found: installing from source
+==> py-wheel: Successfully installed py-wheel-0.41.2-fny7hklyrwyzff2hl562xl7lxumex3sd
+  Stage: 0.46s.  Install: 0.34s.  Post-install: 0.03s.  Total: 0.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-wheel-0.41.2-fny7hklyrwyzff2hl562xl7lxumex3sd
+==> Installing py-setuptools-69.2.0-n5z6bt5llbme3zgonp63vbqzu52stifx [70/91]
+==> No binary for py-setuptools-69.2.0-n5z6bt5llbme3zgonp63vbqzu52stifx found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
+==> No patches needed for py-setuptools
+==> py-setuptools: Executing phase: 'install'
+==> py-setuptools: Successfully installed py-setuptools-69.2.0-n5z6bt5llbme3zgonp63vbqzu52stifx
+  Stage: 0.74s.  Install: 0.65s.  Post-install: 0.08s.  Total: 1.52s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-setuptools-69.2.0-n5z6bt5llbme3zgonp63vbqzu52stifx
+==> Installing parallel-netcdf-1.14.0-bdzxuaklkcdcbtsdqzdd5pb6i7plo2tf [71/91]
+==> No binary for parallel-netcdf-1.14.0-bdzxuaklkcdcbtsdqzdd5pb6i7plo2tf found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/57/575f189fb01c53f93b3d6ae0e506f46e19694807c81af0b9548e947995acf704.tar.gz
 ==> No patches needed for parallel-netcdf
 ==> parallel-netcdf: Executing phase: 'autoreconf'
 ==> parallel-netcdf: Executing phase: 'configure'
 ==> parallel-netcdf: Executing phase: 'build'
 ==> parallel-netcdf: Executing phase: 'install'
-==> parallel-netcdf: Successfully installed parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5
-  Stage: 1.11s.  Autoreconf: 0.00s.  Configure: 10.33s.  Build: 33.18s.  Install: 0.51s.  Post-install: 0.05s.  Total: 45.25s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5
-==> Installing hdf5-1.12.2-umowyp6upxciu3of2uku466nhmifmdkv [74/91]
-==> No binary for hdf5-1.12.2-umowyp6upxciu3of2uku466nhmifmdkv found: installing from source
+==> parallel-netcdf: Successfully installed parallel-netcdf-1.14.0-bdzxuaklkcdcbtsdqzdd5pb6i7plo2tf
+  Stage: 0.99s.  Autoreconf: 0.00s.  Configure: 10.36s.  Build: 33.13s.  Install: 0.50s.  Post-install: 0.05s.  Total: 45.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netcdf-1.14.0-bdzxuaklkcdcbtsdqzdd5pb6i7plo2tf
+==> Installing hdf5-1.12.2-tlmbfnp7mxgwpfcqvu2vsxmki2ynnusi [72/91]
+==> No binary for hdf5-1.12.2-tlmbfnp7mxgwpfcqvu2vsxmki2ynnusi found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/hdf5/find_package_zlib.patch
 ==> Ran patch() for hdf5
 ==> hdf5: Executing phase: 'cmake'
 ==> hdf5: Executing phase: 'build'
 ==> hdf5: Executing phase: 'install'
-==> hdf5: Successfully installed hdf5-1.12.2-umowyp6upxciu3of2uku466nhmifmdkv
-  Stage: 3.55s.  Cmake: 9.32s.  Build: 26.62s.  Install: 0.51s.  Post-install: 0.37s.  Total: 40.46s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hdf5-1.12.2-umowyp6upxciu3of2uku466nhmifmdkv
-==> Installing parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy [75/91]
-==> No binary for parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy found: installing from source
+==> hdf5: Successfully installed hdf5-1.12.2-tlmbfnp7mxgwpfcqvu2vsxmki2ynnusi
+  Stage: 3.55s.  Cmake: 9.30s.  Build: 26.66s.  Install: 0.50s.  Post-install: 0.37s.  Total: 40.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hdf5-1.12.2-tlmbfnp7mxgwpfcqvu2vsxmki2ynnusi
+==> Installing Tpmumps-3.0.4-cc5ozr6yxa7zxhxggfrlsdknw3tlpb4s [73/91]
+==> No binary for Tpmumps-3.0.4-cc5ozr6yxa7zxhxggfrlsdknw3tlpb4s found: installing from source
+==> No patches needed for Tpmumps
+==> Tpmumps: Executing phase: 'autoreconf'
+==> Tpmumps: Executing phase: 'configure'
+==> Tpmumps: Executing phase: 'build'
+==> Tpmumps: Executing phase: 'install'
+==> Tpmumps: Successfully installed Tpmumps-3.0.4-cc5ozr6yxa7zxhxggfrlsdknw3tlpb4s
+  Stage: 1.68s.  Autoreconf: 20.30s.  Configure: 2.24s.  Build: 12.52s.  Install: 0.07s.  Post-install: 0.02s.  Total: 36.90s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/Tpmumps-3.0.4-cc5ozr6yxa7zxhxggfrlsdknw3tlpb4s
+==> Installing parmetis-4.0.3-juzpaadws73o5reqnjtz4olvgqgzd473 [74/91]
+==> No binary for parmetis-4.0.3-juzpaadws73o5reqnjtz4olvgqgzd473 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/enable_external_metis.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-1c1a9fd0f408dc4d42c57f5c3ee6ace411eb222b.patch
@@ -1683,46 +1673,77 @@ Building MORIS-Free Plato!
 ==> parmetis: Executing phase: 'cmake'
 ==> parmetis: Executing phase: 'build'
 ==> parmetis: Executing phase: 'install'
-==> parmetis: Successfully installed parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy
-  Stage: 1.86s.  Cmake: 0.30s.  Build: 1.29s.  Install: 0.06s.  Post-install: 0.03s.  Total: 3.60s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy
-==> Installing ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj [76/91]
-==> No binary for ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj found: installing from source
+==> parmetis: Successfully installed parmetis-4.0.3-juzpaadws73o5reqnjtz4olvgqgzd473
+  Stage: 1.89s.  Cmake: 0.30s.  Build: 1.31s.  Install: 0.05s.  Post-install: 0.03s.  Total: 3.66s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-juzpaadws73o5reqnjtz4olvgqgzd473
+==> Installing c-blosc-1.21.5-xl2x7n6bwmoz6byxsrtk3xvy6224gntv [75/91]
+==> No binary for c-blosc-1.21.5-xl2x7n6bwmoz6byxsrtk3xvy6224gntv found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
+==> No patches needed for c-blosc
+==> c-blosc: Executing phase: 'cmake'
+==> c-blosc: Executing phase: 'build'
+==> c-blosc: Executing phase: 'install'
+==> c-blosc: Successfully installed c-blosc-1.21.5-xl2x7n6bwmoz6byxsrtk3xvy6224gntv
+  Stage: 1.12s.  Cmake: 0.21s.  Build: 0.70s.  Install: 0.03s.  Post-install: 0.02s.  Total: 2.13s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/c-blosc-1.21.5-xl2x7n6bwmoz6byxsrtk3xvy6224gntv
+==> Installing py-flit-core-3.9.0-k7swl5p7ecar66bympquqzxnhbhw2jt5 [76/91]
+==> No binary for py-flit-core-3.9.0-k7swl5p7ecar66bympquqzxnhbhw2jt5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
+==> No patches needed for py-flit-core
+==> py-flit-core: Executing phase: 'install'
+==> py-flit-core: Successfully installed py-flit-core-3.9.0-k7swl5p7ecar66bympquqzxnhbhw2jt5
+  Stage: 0.37s.  Install: 0.49s.  Post-install: 0.04s.  Total: 0.95s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-flit-core-3.9.0-k7swl5p7ecar66bympquqzxnhbhw2jt5
+==> Installing py-cython-3.0.11-nlp6akrxgqc4rfx46ntruoxts3dzgqkb [77/91]
+==> No binary for py-cython-3.0.11-nlp6akrxgqc4rfx46ntruoxts3dzgqkb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
+==> No patches needed for py-cython
+==> py-cython: Executing phase: 'install'
+==> py-cython: Successfully installed py-cython-3.0.11-nlp6akrxgqc4rfx46ntruoxts3dzgqkb
+  Stage: 1.29s.  Install: 2m 47.08s.  Post-install: 0.12s.  Total: 2m 48.55s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-cython-3.0.11-nlp6akrxgqc4rfx46ntruoxts3dzgqkb
+==> Installing meson-1.5.1-fpd5o3dgfjkoqgguqumfvw7tc7qday5k [78/91]
+==> No binary for meson-1.5.1-fpd5o3dgfjkoqgguqumfvw7tc7qday5k found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
+==> meson: Executing phase: 'install'
+==> meson: Successfully installed meson-1.5.1-fpd5o3dgfjkoqgguqumfvw7tc7qday5k
+  Stage: 1.65s.  Install: 1.40s.  Post-install: 0.08s.  Total: 3.19s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/meson-1.5.1-fpd5o3dgfjkoqgguqumfvw7tc7qday5k
+==> Installing cgns-4.4.0-vqauaqqw5aoqxdfqonmifdeanidvtxsr [79/91]
+==> No binary for cgns-4.4.0-vqauaqqw5aoqxdfqonmifdeanidvtxsr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-vqauaqqw5aoqxdfqonmifdeanidvtxsr
+  Stage: 0.91s.  Cmake: 0.86s.  Build: 26.59s.  Install: 0.09s.  Post-install: 0.04s.  Total: 28.56s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-vqauaqqw5aoqxdfqonmifdeanidvtxsr
+==> Installing matio-1.5.26-wjakgfy5yfkbx7gvrolhzt44webq2ky4 [80/91]
+==> No binary for matio-1.5.26-wjakgfy5yfkbx7gvrolhzt44webq2ky4 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
+==> Ran patch() for matio
+==> matio: Executing phase: 'autoreconf'
+==> matio: Executing phase: 'configure'
+==> matio: Executing phase: 'build'
+==> matio: Executing phase: 'install'
+==> matio: Successfully installed matio-1.5.26-wjakgfy5yfkbx7gvrolhzt44webq2ky4
+  Stage: 2.59s.  Autoreconf: 0.00s.  Configure: 3.66s.  Build: 16.92s.  Install: 0.12s.  Post-install: 0.04s.  Total: 23.42s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/matio-1.5.26-wjakgfy5yfkbx7gvrolhzt44webq2ky4
+==> Installing ipopt-3.14.5-v4xkmbxj2ucjc4fcegodsiuyj4cnjfx7 [81/91]
+==> No binary for ipopt-3.14.5-v4xkmbxj2ucjc4fcegodsiuyj4cnjfx7 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
 ==> No patches needed for ipopt
 ==> ipopt: Executing phase: 'autoreconf'
 ==> ipopt: Executing phase: 'configure'
 ==> ipopt: Executing phase: 'build'
 ==> ipopt: Executing phase: 'install'
-==> ipopt: Successfully installed ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj
-  Stage: 0.93s.  Autoreconf: 0.00s.  Configure: 4.31s.  Build: 1m 32.92s.  Install: 0.46s.  Post-install: 0.03s.  Total: 1m 38.70s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj
-==> Installing py-cython-3.0.11-cfuk3nczovhzev62t44uzmdez32bziqo [77/91]
-==> No binary for py-cython-3.0.11-cfuk3nczovhzev62t44uzmdez32bziqo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
-==> No patches needed for py-cython
-==> py-cython: Executing phase: 'install'
-==> py-cython: Successfully installed py-cython-3.0.11-cfuk3nczovhzev62t44uzmdez32bziqo
-  Stage: 1.24s.  Install: 2m 46.94s.  Post-install: 0.12s.  Total: 2m 48.35s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-cython-3.0.11-cfuk3nczovhzev62t44uzmdez32bziqo
-==> Installing meson-1.5.1-xrnzdqi7swi4s5ytgk6qb5i2xtlifz2r [78/91]
-==> No binary for meson-1.5.1-xrnzdqi7swi4s5ytgk6qb5i2xtlifz2r found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
-==> meson: Executing phase: 'install'
-==> meson: Successfully installed meson-1.5.1-xrnzdqi7swi4s5ytgk6qb5i2xtlifz2r
-  Stage: 1.68s.  Install: 1.39s.  Post-install: 0.09s.  Total: 3.21s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/meson-1.5.1-xrnzdqi7swi4s5ytgk6qb5i2xtlifz2r
-==> Installing py-flit-core-3.9.0-z6flz22zkthx6kkskdbcbnhdty5kmjrz [79/91]
-==> No binary for py-flit-core-3.9.0-z6flz22zkthx6kkskdbcbnhdty5kmjrz found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
-==> No patches needed for py-flit-core
-==> py-flit-core: Executing phase: 'install'
-==> py-flit-core: Successfully installed py-flit-core-3.9.0-z6flz22zkthx6kkskdbcbnhdty5kmjrz
-  Stage: 0.43s.  Install: 0.50s.  Post-install: 0.04s.  Total: 1.03s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-flit-core-3.9.0-z6flz22zkthx6kkskdbcbnhdty5kmjrz
-==> Installing netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc [80/91]
-==> No binary for netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc found: installing from source
+==> ipopt: Successfully installed ipopt-3.14.5-v4xkmbxj2ucjc4fcegodsiuyj4cnjfx7
+  Stage: 1.09s.  Autoreconf: 0.00s.  Configure: 4.28s.  Build: 1m 32.60s.  Install: 0.46s.  Post-install: 0.03s.  Total: 1m 38.51s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-v4xkmbxj2ucjc4fcegodsiuyj4cnjfx7
+==> Installing netcdf-c-4.9.2-sblizd4zzhwk67eswccmmi5kt43zjpml [82/91]
+==> No binary for netcdf-c-4.9.2-sblizd4zzhwk67eswccmmi5kt43zjpml found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
 ==> Applied patch https://github.com/Unidata/netcdf-c/commit/f8904d5a1d89420dde0f9d2c0e051ba08d08e086.patch?full_index=1
@@ -1730,1786 +1751,98 @@ Building MORIS-Free Plato!
 ==> netcdf-c: Executing phase: 'configure'
 ==> netcdf-c: Executing phase: 'build'
 ==> netcdf-c: Executing phase: 'install'
-==> netcdf-c: Successfully installed netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc
-  Stage: 4.95s.  Autoreconf: 0.00s.  Configure: 9.17s.  Build: 12.11s.  Install: 0.59s.  Post-install: 0.04s.  Total: 26.96s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc
-==> Installing cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj [81/91]
-==> No binary for cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
-==> No patches needed for cgns
-==> cgns: Executing phase: 'cmake'
-==> cgns: Executing phase: 'build'
-==> cgns: Executing phase: 'install'
-==> cgns: Successfully installed cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj
-  Stage: 1.21s.  Cmake: 0.88s.  Build: 26.72s.  Install: 0.09s.  Post-install: 0.04s.  Total: 29.01s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj
-==> Installing matio-1.5.26-ie45eza6yhymvcg2syf2n7w2ycooumyg [82/91]
-==> No binary for matio-1.5.26-ie45eza6yhymvcg2syf2n7w2ycooumyg found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
-==> Ran patch() for matio
-==> matio: Executing phase: 'autoreconf'
-==> matio: Executing phase: 'configure'
-==> matio: Executing phase: 'build'
-==> matio: Executing phase: 'install'
-==> matio: Successfully installed matio-1.5.26-ie45eza6yhymvcg2syf2n7w2ycooumyg
-  Stage: 2.70s.  Autoreconf: 0.00s.  Configure: 3.76s.  Build: 16.89s.  Install: 0.12s.  Post-install: 0.04s.  Total: 23.59s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/matio-1.5.26-ie45eza6yhymvcg2syf2n7w2ycooumyg
-==> Installing py-packaging-24.2-esemrmwodvfnrpxdwjmlthy2boizmt2w [83/91]
-==> No binary for py-packaging-24.2-esemrmwodvfnrpxdwjmlthy2boizmt2w found: installing from source
+==> netcdf-c: Successfully installed netcdf-c-4.9.2-sblizd4zzhwk67eswccmmi5kt43zjpml
+  Stage: 5.09s.  Autoreconf: 0.00s.  Configure: 9.12s.  Build: 12.08s.  Install: 0.58s.  Post-install: 0.04s.  Total: 27.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-sblizd4zzhwk67eswccmmi5kt43zjpml
+==> Installing py-packaging-24.2-fkt4ft5pazzrpcza3naylaphjryewjkq [83/91]
+==> No binary for py-packaging-24.2-fkt4ft5pazzrpcza3naylaphjryewjkq found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/c2/c228a6dc5e932d346bc5739379109d49e8853dd8223571c7c5b55260edc0b97f.tar.gz
 ==> No patches needed for py-packaging
 ==> py-packaging: Executing phase: 'install'
-==> py-packaging: Successfully installed py-packaging-24.2-esemrmwodvfnrpxdwjmlthy2boizmt2w
-  Stage: 0.63s.  Install: 0.48s.  Post-install: 0.02s.  Total: 1.19s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-packaging-24.2-esemrmwodvfnrpxdwjmlthy2boizmt2w
-==> Installing trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs [84/91]
-==> No binary for trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs found: installing from source
+==> py-packaging: Successfully installed py-packaging-24.2-fkt4ft5pazzrpcza3naylaphjryewjkq
+  Stage: 0.60s.  Install: 0.48s.  Post-install: 0.02s.  Total: 1.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-packaging-24.2-fkt4ft5pazzrpcza3naylaphjryewjkq
+==> Installing trilinos-15.0.0-54s24qkn6jzyzjoogop4jzpxrbtzzp3h [84/91]
+==> No binary for trilinos-15.0.0-54s24qkn6jzyzjoogop4jzpxrbtzzp3h found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/56/5651f1f967217a807f2c418a73b7e649532824dbf2742fa517951d6cc11518fb.tar.gz
 ==> No patches needed for trilinos
 ==> trilinos: Executing phase: 'cmake'
 ==> trilinos: Executing phase: 'build'
 ==> trilinos: Executing phase: 'install'
-==> trilinos: Successfully installed trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs
-  Stage: 38.96s.  Cmake: 10.03s.  Build: 13m 31.45s.  Install: 3.41s.  Post-install: 3.00s.  Total: 14m 27.23s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs
-==> Installing py-pyproject-metadata-0.7.1-nt2rqo6s5hdf7iekklmw4k62ye274dd4 [85/91]
-==> No binary for py-pyproject-metadata-0.7.1-nt2rqo6s5hdf7iekklmw4k62ye274dd4 found: installing from source
+==> trilinos: Successfully installed trilinos-15.0.0-54s24qkn6jzyzjoogop4jzpxrbtzzp3h
+  Stage: 38.90s.  Cmake: 10.31s.  Build: 13m 26.56s.  Install: 3.36s.  Post-install: 2.97s.  Total: 14m 22.45s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-54s24qkn6jzyzjoogop4jzpxrbtzzp3h
+==> Installing py-pyproject-metadata-0.7.1-ivmxw5zolfjxcuusamlucsdwv6ycedot [85/91]
+==> No binary for py-pyproject-metadata-0.7.1-ivmxw5zolfjxcuusamlucsdwv6ycedot found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
 ==> No patches needed for py-pyproject-metadata
 ==> py-pyproject-metadata: Executing phase: 'install'
-==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-nt2rqo6s5hdf7iekklmw4k62ye274dd4
-  Stage: 0.57s.  Install: 0.59s.  Post-install: 0.02s.  Total: 1.25s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pyproject-metadata-0.7.1-nt2rqo6s5hdf7iekklmw4k62ye274dd4
-==> Installing py-meson-python-0.16.0-fugeehtb2zmpxqok4l57ne6ijtkuhonu [86/91]
-==> No binary for py-meson-python-0.16.0-fugeehtb2zmpxqok4l57ne6ijtkuhonu found: installing from source
+==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-ivmxw5zolfjxcuusamlucsdwv6ycedot
+  Stage: 0.45s.  Install: 0.59s.  Post-install: 0.02s.  Total: 1.12s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pyproject-metadata-0.7.1-ivmxw5zolfjxcuusamlucsdwv6ycedot
+==> Installing py-meson-python-0.16.0-omdn4gz4qor66ctvdtwsj6jnspgjogmx [86/91]
+==> No binary for py-meson-python-0.16.0-omdn4gz4qor66ctvdtwsj6jnspgjogmx found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/90/9068c17e36c89d6c7ff709fffb2a8a9925e8cd0b02629728e5ceaf2ec505cb5f.tar.gz
 ==> No patches needed for py-meson-python
 ==> py-meson-python: Executing phase: 'install'
-==> py-meson-python: Successfully installed py-meson-python-0.16.0-fugeehtb2zmpxqok4l57ne6ijtkuhonu
-  Stage: 0.53s.  Install: 0.92s.  Post-install: 0.02s.  Total: 1.53s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-meson-python-0.16.0-fugeehtb2zmpxqok4l57ne6ijtkuhonu
-==> Installing py-numpy-2.2.0-3usiso2r6ga4rqkx6nbx3a3mdvkp6mrq [87/91]
-==> No binary for py-numpy-2.2.0-3usiso2r6ga4rqkx6nbx3a3mdvkp6mrq found: installing from source
+==> py-meson-python: Successfully installed py-meson-python-0.16.0-omdn4gz4qor66ctvdtwsj6jnspgjogmx
+  Stage: 0.48s.  Install: 0.92s.  Post-install: 0.02s.  Total: 1.49s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-meson-python-0.16.0-omdn4gz4qor66ctvdtwsj6jnspgjogmx
+==> Installing py-numpy-2.2.0-zdjafhk6ax2h53vbjsoivrvfqoatplc5 [87/91]
+==> No binary for py-numpy-2.2.0-zdjafhk6ax2h53vbjsoivrvfqoatplc5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/14/140dd80ff8981a583a60980be1a655068f8adebf7a45a06a6858c873fcdcd4a0.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
 ==> py-numpy: Executing phase: 'install'
-==> py-numpy: Successfully installed py-numpy-2.2.0-3usiso2r6ga4rqkx6nbx3a3mdvkp6mrq
-  Stage: 4.77s.  Install: 49.58s.  Post-install: 0.25s.  Total: 54.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-numpy-2.2.0-3usiso2r6ga4rqkx6nbx3a3mdvkp6mrq
-==> Installing nlopt-2.9.1-xprqjowow5y2a4bdems4ijfpwpvaux7u [88/91]
-==> No binary for nlopt-2.9.1-xprqjowow5y2a4bdems4ijfpwpvaux7u found: installing from source
+==> py-numpy: Successfully installed py-numpy-2.2.0-zdjafhk6ax2h53vbjsoivrvfqoatplc5
+  Stage: 4.75s.  Install: 49.87s.  Post-install: 0.25s.  Total: 54.93s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-numpy-2.2.0-zdjafhk6ax2h53vbjsoivrvfqoatplc5
+==> Installing nlopt-2.9.1-ramu2gjm2jdlnyoq6g6h6msve7slsote [88/91]
+==> No binary for nlopt-2.9.1-ramu2gjm2jdlnyoq6g6h6msve7slsote found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/1e/1e6c33f8cbdc4138d525f3326c231f14ed50d99345561e85285638c49b64ee93.tar.gz
 ==> No patches needed for nlopt
 ==> nlopt: Executing phase: 'cmake'
 ==> nlopt: Executing phase: 'build'
 ==> nlopt: Executing phase: 'install'
-==> nlopt: Successfully installed nlopt-2.9.1-xprqjowow5y2a4bdems4ijfpwpvaux7u
-  Stage: 1.10s.  Cmake: 1.59s.  Build: 5.90s.  Install: 0.05s.  Post-install: 0.03s.  Total: 8.76s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nlopt-2.9.1-xprqjowow5y2a4bdems4ijfpwpvaux7u
-==> Installing platoengine-develop-l35nke2djzgkl2fx2gsn2stobyyojfro [89/91]
-==> No binary for platoengine-develop-l35nke2djzgkl2fx2gsn2stobyyojfro found: installing from source
+==> nlopt: Successfully installed nlopt-2.9.1-ramu2gjm2jdlnyoq6g6h6msve7slsote
+  Stage: 0.94s.  Cmake: 1.48s.  Build: 5.85s.  Install: 0.05s.  Post-install: 0.03s.  Total: 8.44s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nlopt-2.9.1-ramu2gjm2jdlnyoq6g6h6msve7slsote
+==> Installing platoengine-develop-bkgp6c7b4m5io2j5yjdxcb6r7rahq7y2 [89/91]
+==> No binary for platoengine-develop-bkgp6c7b4m5io2j5yjdxcb6r7rahq7y2 found: installing from source
 ==> No patches needed for platoengine
 ==> platoengine: Executing phase: 'cmake'
 ==> platoengine: Executing phase: 'build'
-==> Error: ProcessError: Command exited with status 2:
-    '/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gmake-4.4.1-oiihpzbfgjxr5jcjxyt352tqzbtetiix/bin/make' '-j16'
-
-5 errors found in build log:
-     1549                     from /projects/NT_Morph/engine/base/src/input_gen
-             erator/unittest/XMLGeneratorLaunchScript_UnitTester.cpp:1:
-     1550    /usr/include/c++/13/bits/basic_string.h:3637:5: note: declared her
-             e
-     1551     3637 |     operator+(basic_string<_CharT, _Traits, _Alloc>&& __lh
-             s,
-     1552          |     ^~~~~~~~
-     1553    In file included from /projects/NT_Morph/engine/apps/services/unit
-             test/Plato_Test_Hessian.cpp:51:
-     1554    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp: In function 'void PlatoTest::printVector(const Plato::Vect
-             or<ScalarType, OrdinalType>&)':
-  >> 1555    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp:70:27: error: 'setprecision' is not a member of 'std'
-     1556       70 |         std::cout << std::setprecision(10) << "X(" << tInd
-             ex << ") = " << aInput[tIndex] << "\n" << std::flush;
-     1557          |                           ^~~~~~~~~~~~
-     1558    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp:61:1: note: 'std::setprecision' is defined in header '<ioma
-             nip>'; did you forget to '#include <iomanip>'?
-     1559       60 | #include <Plato_FreeFunctions.hpp>
-     1560      +++ |+#include <iomanip>
-     1561       61 |
-     1562    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp: In function 'void PlatoTest::printMultiVector(const Plato:
-             :MultiVector<ScalarType, OrdinalType>&)':
-  >> 1563    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp:82:31: error: 'setprecision' is not a member of 'std'
-     1564       82 |             std::cout << std::setprecision(10) << "X(" << 
-             tVectorIndex << ", " << tElementIndex << ") = "
-     1565          |                               ^~~~~~~~~~~~
-     1566    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp:82:31: note: 'std::setprecision' is defined in header '<iom
-             anip>'; did you forget to '#include <iomanip>'?
-     1567    [ 43%] Building CXX object apps/services/unittest/CMakeFiles/Plato
-             MainUnitTester.dir/Plato_Test_SimpleRocket.cpp.o
-     1568    cd /projects/NT_Morph/engine/build/apps/services/unittest && /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin/mpic++ -DB
-             OOST_SERIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LIB -DBUILD_I
-             N_SIERRA -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRUNE -DESP_EN
-             ABLED -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DKOKKOS_DEPENDENCE -DSTK
-             _ENABLED -I/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2/i
-             nclude -I/projects/NT_Morph/engine/apps -I/projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-y
-             qa3t7nymh2ylibygcz3hm55ork6hrvj/include -I/projects/NT_Morph/engin
-             e/base/src/analyze -I/projects/NT_Morph/engine/base/src/optimize -
-             I/projects/NT_Morph/engine/base/src/operations -I/projects/NT_Morp
-             h/engine/base/src/tools -I/projects/NT_Morph/engine/base/src/proxy
-              -I/projects/NT_Morph/engine/base/src/models -I/projects/NT_Morph/
-             engine/base/src/data_layer -I/projects/NT_Morph/engine/base/src/in
-             put_generator -I/projects/NT_Morph/engine/base/src/Filters -I/proj
-             ects/NT_Morph/engine/base/src/interface -I/projects/NT_Morph/engin
-             e/base/src/geometry/ESP -I/projects/NT_Morph/engine/base/src/Engin
-             eInterfaceToPlatoSubproblemLibrary -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/Agent -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/BoundedSupportFunction -I/projects/NT
-             _Morph/engine/base/src/PlatoSubproblemLibrary/DiscreteGlobalOptimi
-             zation -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary
-             /Example -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibra
-             ry/Filter -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibr
-             ary/Geometry -I/projects/NT_Morph/engine/base/src/PlatoSubproblemL
-             ibrary/Helper -I/projects/NT_Morph/engine/base/src/PlatoSubproblem
-             Library/ParameterData -I/projects/NT_Morph/engine/base/src/PlatoSu
-             bproblemLibrary/SpatialSearching -I/projects/NT_Morph/engine/base/
-             src/xtk -I/projects/NT_Morph/engine/apps/services/unittest -I/proj
-             ects/NT_Morph/engine/base/src/prune/main -I/projects/NT_Morph/engi
-             ne/base/src/support_structure/main -I/projects/NT_Morph/engine/bas
-             e/src/DecomposeMesh -I/projects/NT_Morph/engine/apps/services -I/p
-             rojects/NT_Morph/engine/apps/services/proxy -I/projects/NT_Morph/e
-             ngine/base/src/PlatoSubproblemLibraryInterface -I/projects/NT_Morp
-             h/engine/base/src/PlatoSubproblemLibrary/AbstractInterface -I/proj
-             ects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/ActivationFun
-             ction -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/
-             DataLossFunction -I/projects/NT_Morph/engine/base/src/PlatoSubprob
-             lemLibrary/DataOrganizer -I/projects/NT_Morph/engine/base/src/Plat
-             oSubproblemLibrary/DecisionMetric -I/projects/NT_Morph/engine/base
-             /src/PlatoSubproblemLibrary/DistanceVoting -I/projects/NT_Morph/en
-             gine/base/src/PlatoSubproblemLibrary/Eigen -I/projects/NT_Morph/en
-             gine/base/src/PlatoSubproblemLibrary/Graph -I/projects/NT_Morph/en
-             gine/base/src/PlatoSubproblemLibrary/InputOutput -I/projects/NT_Mo
-             rph/engine/base/src/PlatoSubproblemLibrary/InvertibleUnitRange -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/LearningP
-             reprocessor -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLi
-             brary/NeighborsSearching -I/projects/NT_Morph/engine/base/src/Plat
-             oSubproblemLibrary/NodeSetMatching -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/SupervisedLearning -I/projects/NT_Mor
-             ph/engine/base/src/PlatoSubproblemLibrary/VectorKernel -isystem /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/include -
-             isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/in
-             clude -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c
-             77tlgc/include -isystem /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2
-             dy7fzlkniwue3/include -isystem /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umz
-             lgiggxo2iampego2a3da5bv/include -isystem /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3
-             .12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw/include -isystem /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd/include -isystem /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/include -isy
-             stem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta/include
-              -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6e
-             rdoo546t5/include -isystem /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2rom
-             u3fhtsyyfbvcpj/include -isystem /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.15.2-f7rzo7
-             g7ycz4k5run5qrhiwsyfvxxjjr/include -march=skylake-avx512 -mtune=sk
-             ylake-avx512   -fPIC -fpermissive -lgfortran -O2 -g -DNDEBUG -marc
-             h=skylake-avx512 -mtune=skylake-avx512 -MD -MT apps/services/unitt
-             est/CMakeFiles/PlatoMainUnitTester.dir/Plato_Test_SimpleRocket.cpp
-             .o -MF CMakeFiles/PlatoMainUnitTester.dir/Plato_Test_SimpleRocket.
-             cpp.o.d -o CMakeFiles/PlatoMainUnitTester.dir/Plato_Test_SimpleRoc
-             ket.cpp.o -c /projects/NT_Morph/engine/apps/services/unittest/Plat
-             o_Test_SimpleRocket.cpp
-  >> 1569    make[2]: *** [apps/services/unittest/CMakeFiles/PlatoMainUnitTeste
-             r.dir/build.make:208: apps/services/unittest/CMakeFiles/PlatoMainU
-             nitTester.dir/Plato_Test_Hessian.cpp.o] Error 1
-     1570    make[2]: *** Waiting for unfinished jobs....
-     1571    [ 43%] Building CXX object base/src/input_generator/CMakeFiles/XML
-             Generator.dir/XMLGeneratorParseMaterial.cpp.o
-     1572    cd /projects/NT_Morph/engine/build/base/src/input_generator && /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin/mpic++ -
-             DBOOST_SERIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LIB -DBUILD
-             _IN_SIERRA -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRUNE -DESP_
-             ENABLED -DKOKKOS_DEPENDENCE -DSTK_ENABLED -DUSING_OPEN_MPI -I/proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/esp-121Lin-3ano4g7i2dzuiaj4czfh3u3qx2pv2lj2/include -I/projec
-             ts/NT_Morph/engine/apps -I/projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibyg
-             cz3hm55ork6hrvj/include -I/projects/NT_Morph/engine/base/src/analy
-             ze -I/projects/NT_Morph/engine/base/src/optimize -I/projects/NT_Mo
-             rph/engine/base/src/operations -I/projects/NT_Morph/engine/base/sr
-             c/tools -I/projects/NT_Morph/engine/base/src/proxy -I/projects/NT_
-             Morph/engine/base/src/models -I/projects/NT_Morph/engine/base/src/
-             data_layer -I/projects/NT_Morph/engine/base/src/input_generator -I
-             /projects/NT_Morph/engine/base/src/Filters -I/projects/NT_Morph/en
-             gine/base/src/interface -I/projects/NT_Morph/engine/base/src/geome
-             try/ESP -I/projects/NT_Morph/engine/base/src/EngineInterfaceToPlat
-             oSubproblemLibrary -I/projects/NT_Morph/engine/base/src/PlatoSubpr
-             oblemLibrary/Agent -I/projects/NT_Morph/engine/base/src/PlatoSubpr
-             oblemLibrary/BoundedSupportFunction -I/projects/NT_Morph/engine/ba
-             se/src/PlatoSubproblemLibrary/DiscreteGlobalOptimization -I/projec
-             ts/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Example -I/proj
-             ects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Filter -I/pro
-             jects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Geometry -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Helper -I
-             /projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Paramete
-             rData -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/
-             SpatialSearching -I/projects/NT_Morph/engine/base/src/xtk -I/proje
-             cts/NT_Morph/engine/apps/services/unittest -I/projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/jsoncpp-1.9
-             .6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x/include -isystem /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tri
-             linos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/include -isystem /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/include -is
-             ystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/incl
-             ude -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwu
-             e3/include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iam
-             pego2a3da5bv/include -isystem /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-cwc6y
-             fhgiulhyjgiqnegrdjk6aywfprw/include -isystem /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0
-             -p4c4srcqugzwppkdlazyv7u6xsh6gbdd/include -isystem /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parme
-             tis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/include -isystem /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta/include -isystem /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-13.3.0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/i
-             nclude -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbv
-             cpj/include -march=skylake-avx512 -mtune=skylake-avx512   -fPIC -f
-             permissive -lgfortran -O2 -g -DNDEBUG -march=skylake-avx512 -mtune
-             =skylake-avx512 -MD -MT base/src/input_generator/CMakeFiles/XMLGen
-             erator.dir/XMLGeneratorParseMaterial.cpp.o -MF CMakeFiles/XMLGener
-             ator.dir/XMLGeneratorParseMaterial.cpp.o.d -o CMakeFiles/XMLGenera
-             tor.dir/XMLGeneratorParseMaterial.cpp.o -c /projects/NT_Morph/engi
-             ne/base/src/input_generator/XMLGeneratorParseMaterial.cpp
-     1573    [ 43%] Linking CXX executable PlatoStatics
-     1574    cd /projects/NT_Morph/engine/build/apps/statics && /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake
-             -3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd/bin/cmake -E cmake_link_s
-             cript CMakeFiles/PlatoStatics.dir/link.txt --verbose=1
-     1575    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin/mpic+
-             +  -march=skylake-avx512 -mtune=skylake-avx512   -fPIC -fpermissiv
-             e -lgfortran -O2 -g -DNDEBUG -DKOKKOS_DEPENDENCE -march=skylake-av
-             x512 -mtune=skylake-avx512 -Wl,--dependency-file=CMakeFiles/PlatoS
-             tatics.dir/link.d CMakeFiles/PlatoStatics.dir/main.cpp.o -o PlatoS
-             tatics  -Wl,-rpath,/projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55
-             ork6hrvj/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjx
-             r7/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/
-             lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj/lib:/pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/lib:/project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.
-             0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/lib:/pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/lib:/project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.
-             0/metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd/lib:/projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-
-             1.3.1-gu4egx466spvhmcxmqr5fpodishbjnta/lib:/projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack
-             -3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw/lib:/projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.
-             3.28-3r3ob7umzlgiggxo2iampego2a3da5bv/lib:/projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hwloc-2.11.1-c
-             24vg2omsracl4e4cl2dy7fzlkniwue3/lib:::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::: /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa
-             3t7nymh2ylibygcz3hm55ork6hrvj/lib/libipopt.so ../../base/src/tools
-             /libPlatoParser.a ../../base/src/tools/libPlatoExceptions.a ../../
-             base/src/tools/libPlatoConsole.a ../../base/src/analyze/libPlatoAn
-             alyze.a ../../base/src/data_layer/libPlatoDataLayer.a ../../base/s
-             rc/Filters/libPlatoFilters.a ../../base/src/interface/libPlatoInte
-             rface.a ../../base/src/models/libPlatoPenaltyModels.a ../../base/s
-             rc/optimize/libPlatoOptimizer.a ../../base/src/proxy/libPlatoProxy
-             .a ../../base/src/PlatoSubproblemLibrary/Agent/libPlatoPSLAgent.a 
-             ../../base/src/PlatoSubproblemLibraryInterface/libPlatoPlatoKernel
-             LibraryInterface.a ../../base/src/PlatoSubproblemLibrary/SpatialSe
-             arching/libPlatoPSLSpatialSearching.a ../../base/src/PlatoSubprobl
-             emLibrary/AbstractInterface/libPlatoPSLAbstractInterface.a ../../b
-             ase/src/PlatoSubproblemLibrary/BoundedSupportFunction/libPlatoPSLB
-             oundedSupportFunction.a ../../base/src/PlatoSubproblemLibrary/Disc
-             reteGlobalOptimization/libPlatoPSLDiscreteGlobalOptimization.a ../
-             ../base/src/PlatoSubproblemLibrary/Example/libPlatoPSLExample.a ..
-             /../base/src/PlatoSubproblemLibrary/Filter/libPlatoPSLFilter.a ../
-             ../base/src/PlatoSubproblemLibrary/Geometry/libPlatoPSLGeometry.a 
-             ../../base/src/PlatoSubproblemLibrary/Helper/libPlatoPSLHelper.a .
-             ./../base/src/PlatoSubproblemLibrary/ParameterData/libPlatoPSLPara
-             meterData.a ../../base/src/operations/libPlatoOperations.a ../../b
-             ase/src/operations/libPlatoOperations.a ../../base/src/prune/main/
-             libPrune.a ../../base/src/geometry/ESP/libPlatoGeometryESP.a ../..
-             /base/src/geometry/ESP/libPlatoGeometryESP.a ../../base/src/suppor
-             t_structure/main/libSupportStructureLib.a ../../base/src/Decompose
-             Mesh/libPlatoDecomposeMesh.a ../../base/src/DecomposeMesh/libPlato
-             DecomposeMesh.a /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork
-             6hrvj/lib/libipopt.so ../../base/src/tools/libPlatoParser.a ../../
-             base/src/tools/libPlatoExceptions.a ../../base/src/tools/libPlatoC
-             onsole.a ../../base/src/analyze/libPlatoAnalyze.a ../../base/src/d
-             ata_layer/libPlatoDataLayer.a ../../base/src/Filters/libPlatoFilte
-             rs.a ../../base/src/interface/libPlatoInterface.a ../../base/src/m
-             odels/libPlatoPenaltyModels.a ../../base/src/optimize/libPlatoOpti
-             mizer.a ../../base/src/proxy/libPlatoProxy.a ../../base/src/PlatoS
-             ubproblemLibrary/Agent/libPlatoPSLAgent.a ../../base/src/PlatoSubp
-             roblemLibraryInterface/libPlatoPlatoKernelLibraryInterface.a ../..
-             /base/src/PlatoSubproblemLibrary/SpatialSearching/libPlatoPSLSpati
-             alSearching.a ../../base/src/PlatoSubproblemLibrary/AbstractInterf
-             ace/libPlatoPSLAbstractInterface.a ../../base/src/PlatoSubproblemL
-             ibrary/BoundedSupportFunction/libPlatoPSLBoundedSupportFunction.a 
-             ../../base/src/PlatoSubproblemLibrary/DiscreteGlobalOptimization/l
-             ibPlatoPSLDiscreteGlobalOptimization.a ../../base/src/PlatoSubprob
-             lemLibrary/Example/libPlatoPSLExample.a ../../base/src/PlatoSubpro
-             blemLibrary/Filter/libPlatoPSLFilter.a ../../base/src/PlatoSubprob
-             lemLibrary/Geometry/libPlatoPSLGeometry.a ../../base/src/PlatoSubp
-             roblemLibrary/Helper/libPlatoPSLHelper.a ../../base/src/PlatoSubpr
-             oblemLibrary/ParameterData/libPlatoPSLParameterData.a ../../base/s
-             rc/operations/libPlatoOperations.a ../../base/src/operations/libPl
-             atoOperations.a ../../base/src/prune/main/libPrune.a ../../base/sr
-             c/geometry/ESP/libPlatoGeometryESP.a ../../base/src/geometry/ESP/l
-             ibPlatoGeometryESP.a ../../base/src/support_structure/main/libSupp
-             ortStructureLib.a ../../base/src/DecomposeMesh/libPlatoDecomposeMe
-             sh.a ../../base/src/DecomposeMesh/libPlatoDecomposeMesh.a ../../ba
-             se/src/Filters/libPlatoFilters.a ../../base/src/data_layer/libPlat
-             oDataLayer.a ../../base/src/tools/libPlatoParser.a ../../base/src/
-             tools/libPlatoExceptions.a ../../base/src/tools/libPlatoConsole.a 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/lib/libipo
-             pt.so ../../base/src/analyze/libPlatoAnalyze.a ../services/libPlat
-             oApp.a /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib
-             /libboost_serialization.so.1.86.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5ow
-             tsec5gurayd47ft2rgk6ooy7vs/lib/libmuelu-adapters.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libmuelu.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libpercept.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libstk_emend.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_balance_lib.so.15.0 /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk
-             _tools_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libstk_transfer_utils_lib.so.15.0 /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilin
-             os-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_io_util.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libstk_io.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libstk_mesh_base.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0
-             -mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_transfer.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_
-             search.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk
-             6ooy7vs/lib/libstk_topology.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5
-             owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_expreval.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_math.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs
-             /lib/libstk_coupling.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libstk_util_command_line.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_uti
-             l_diag.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk
-             6ooy7vs/lib/libstk_util_registry.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0
-             -mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_env.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_
-             util_parallel.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd4
-             7ft2rgk6ooy7vs/lib/libstk_util_util.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libintrepid2.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libintr
-             epid.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libifpack2.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libanasazitpetra.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trili
-             nos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libModeLaplace.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libanasaziepetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gu
-             rayd47ft2rgk6ooy7vs/lib/libanasazi.so.15.0 /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0
-             .0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libmapvarlib.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsupli
-             b_cpp.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libsuplib_c.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libsuplib.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsupes.so.15.0 /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libaprepr
-             o_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libchaco.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5g
-             urayd47ft2rgk6ooy7vs/lib/libio_info_lib.so.15.0 /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos
-             -15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIonit.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIotr
-             .so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7v
-             s/lib/libIohb.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd4
-             7ft2rgk6ooy7vs/lib/libIogs.so.15.0 /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5o
-             wtsec5gurayd47ft2rgk6ooy7vs/lib/libIotm.so.15.0 /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos
-             -15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIogn.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIovs.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs
-             /lib/libIonull.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libIocgns.so.15.0 /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-md
-             i5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIopg.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trili
-             nos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIoexnl.so.15.0 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/lib
-             Ioex.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libIoss.so.15.0 /projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu
-             3fhtsyyfbvcpj/lib/libcgns.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libnemesis.so.15.0 /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15
-             .0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libexoIIv2for32.so.15.0 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/lib
-             exodus_for.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libexodus.so.15.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-zjcd6rb
-             tdnnveof3xnqutugt5c77tlgc/lib/libnetcdf.so /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netc
-             df-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/lib/libpnetcdf.so /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libameso
-             s2.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy
-             7vs/lib/libtacho.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gura
-             yd47ft2rgk6ooy7vs/lib/libbelosxpetra.so.15.0 /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15
-             .0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libbelostpetra.so.15.0 /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libb
-             elosepetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libbelos.so.15.0 /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owt
-             sec5gurayd47ft2rgk6ooy7vs/lib/libml.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libifpack.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libzoltan2
-             .so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7v
-             s/lib/libpamgen_extras.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libpamgen.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libamesos.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libgaler
-             i-xpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2r
-             gk6ooy7vs/lib/libgaleri-epetra.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libaztecoo.so.15.0 /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/t
-             rilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libxpetra-sup.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs
-             /lib/libxpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libtrilinosss.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetraext.so.15.0 /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetra
-             inout.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libtpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libtpetraclassic.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trili
-             nos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libkokkostsqr.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libepetraext.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd4
-             7ft2rgk6ooy7vs/lib/libtriutils.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libshards.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tr
-             ilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libzoltan.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/lib/l
-             ibparmetis.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gb
-             dd/lib/libmetis.so -lm /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5fp
-             odishbjnta/lib/libz.so /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libepetra.so.15.0 /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-md
-             i5owtsec5gurayd47ft2rgk6ooy7vs/lib/libminitensor.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsacado.so
-             .15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/l
-             ib/libkokkoskernels.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppkd
-             lazyv7u6xsh6gbdd/lib/libmetis.so /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owt
-             sec5gurayd47ft2rgk6ooy7vs/lib/libteuchoskokkoscomm.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchos
-             kokkoscompat.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libteuchosremainder.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosnumerics.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfpr
-             w/lib/liblapack.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iamp
-             ego2a3da5bv/lib/libopenblas.so /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libteuchoscomm.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trili
-             nos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosparamete
-             rlist.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libteuchosparser.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5
-             owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchoscore.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktr
-             ace_from_exception-mt.so /projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflf
-             pqnukfjvjxjxr7/lib/libboost_stacktrace_from_exception.so /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_filesy
-             stem-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7
-             /lib/libboost_filesystem.so /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadznc
-             flfpqnukfjvjxjxr7/lib/libboost_graph-mt.so /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-
-             fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_graph.so /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/b
-             oost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_program_
-             options-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxj
-             xr7/lib/libboost_program_options.so /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbab
-             o2nadzncflfpqnukfjvjxjxr7/lib/libboost_regex-mt.so /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost
-             -1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_regex.so /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_
-             serialization-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnuk
-             fjvjxjxr7/lib/libboost_serialization.so /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdv
-             fbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_wserialization-mt.so /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost
-             _wserialization.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukf
-             jvjxjxr7/lib/libboost_stacktrace_addr2line-mt.so /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1
-             .86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_add
-             r2line.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/
-             lib/libboost_stacktrace_backtrace-mt.so /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdv
-             fbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_backtrace.so
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-13.3.0/boost-1.86.0-[ 43%] Building CXX object base/src/input_
-             generator/CMakeFiles/XMLGenerator.dir/XMLGeneratorParseAssembly.cp
-             p.o
-
-     ...
-
-     1877                     from /projects/NT_Morph/engine/base/src/input_gen
-             erator/XMLG_Macros.hpp:9,
-     1878                     from /projects/NT_Morph/engine/base/src/input_gen
-             erator/XMLGeneratorServiceUtilities.cpp:8:
-     1879    /usr/include/c++/13/bits/basic_string.h:3637:5: note: declared her
-             e
-     1880     3637 |     operator+(basic_string<_CharT, _Traits, _Alloc>&& __lh
-             s,
-     1881          |     ^~~~~~~~
-     1882    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-  >> 1883    make[1]: *** [CMakeFiles/Makefile2:2854: apps/services/unittest/CM
-             akeFiles/PlatoMainUnitTester.dir/all] Error 2
-     1884    make[1]: *** Waiting for unfinished jobs....
-     1885    [ 47%] Building CXX object base/src/input_generator/unittest/CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorXTKOperationFil
-             e_UnitTester.cpp.o
-     1886    cd /projects/NT_Morph/engine/build/base/src/input_generator/unitte
-             st && /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin
-             /mpic++ -DBOOST_SERIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LI
-             B -DBUILD_IN_SIERRA -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRU
-             NE -DESP_ENABLED -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DKOKKOS_DEPEN
-             DENCE -DSTK_ENABLED -DUSING_OPEN_MPI -I/projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/esp-121Lin-3ano4g
-             7i2dzuiaj4czfh3u3qx2pv2lj2/include -I/projects/NT_Morph/engine/app
-             s -I/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/includ
-             e -I/projects/NT_Morph/engine/base/src/analyze -I/projects/NT_Morp
-             h/engine/base/src/optimize -I/projects/NT_Morph/engine/base/src/op
-             erations -I/projects/NT_Morph/engine/base/src/tools -I/projects/NT
-             _Morph/engine/base/src/proxy -I/projects/NT_Morph/engine/base/src/
-             models -I/projects/NT_Morph/engine/base/src/data_layer -I/projects
-             /NT_Morph/engine/base/src/input_generator -I/projects/NT_Morph/eng
-             ine/base/src/Filters -I/projects/NT_Morph/engine/base/src/interfac
-             e -I/projects/NT_Morph/engine/base/src/geometry/ESP -I/projects/NT
-             _Morph/engine/base/src/EngineInterfaceToPlatoSubproblemLibrary -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Agent -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/BoundedSu
-             pportFunction -I/projects/NT_Morph/engine/base/src/PlatoSubproblem
-             Library/DiscreteGlobalOptimization -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/Example -I/projects/NT_Morph/engine/b
-             ase/src/PlatoSubproblemLibrary/Filter -I/projects/NT_Morph/engine/
-             base/src/PlatoSubproblemLibrary/Geometry -I/projects/NT_Morph/engi
-             ne/base/src/PlatoSubproblemLibrary/Helper -I/projects/NT_Morph/eng
-             ine/base/src/PlatoSubproblemLibrary/ParameterData -I/projects/NT_M
-             orph/engine/base/src/PlatoSubproblemLibrary/SpatialSearching -I/pr
-             ojects/NT_Morph/engine/base/src/xtk -I/projects/NT_Morph/engine/ap
-             ps/services/unittest -I/projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/jsoncpp-1.9.6-36gjw6thg32qa7a3byf
-             qmzkcbp7qmy4x/include -I/projects/NT_Morph/engine/base/src/input_g
-             enerator/unittest/.. -isystem /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec
-             5gurayd47ft2rgk6ooy7vs/include -isystem /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.15.
-             2-f7rzo7g7ycz4k5run5qrhiwsyfvxxjjr/include -isystem /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netc
-             df-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/include -isystem /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/include -isyste
-             m /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3/include 
-             -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5b
-             v/include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgi
-             qnegrdjk6aywfprw/include -isystem /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqug
-             zwppkdlazyv7u6xsh6gbdd/include -isystem /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-o
-             kfaqfoxn3ndcfxnmfk3pmffrrxlilgy/include -isystem /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.
-             3.1-gu4egx466spvhmcxmqr5fpodishbjnta/include -isystem /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pa
-             rallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/include -isy
-             stem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj/include
-              -march=skylake-avx512 -mtune=skylake-avx512   -fPIC -fpermissive 
-             -lgfortran -O2 -g -DNDEBUG -march=skylake-avx512 -mtune=skylake-av
-             x512 -MD -MT base/src/input_generator/unittest/CMakeFiles/PlatoXML
-             Generator_UnitTester.dir/XMLGeneratorXTKOperationFile_UnitTester.c
-             pp.o -MF CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorX
-             TKOperationFile_UnitTester.cpp.o.d -o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/XMLGeneratorXTKOperationFile_UnitTester.cpp.o -c /
-             projects/NT_Morph/engine/base/src/input_generator/unittest/XMLGene
-             ratorXTKOperationFile_UnitTester.cpp
-     1887    [ 47%] Linking CXX executable PlatoMain
-     1888    cd /projects/NT_Morph/engine/build/apps/services && /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmak
-             e-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd/bin/cmake -E cmake_link_
-             script CMakeFiles/PlatoMain.dir/link.txt --verbose=1
-     1889    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin/mpic+
-             +  -march=skylake-avx512 -mtune=skylake-avx512   -fPIC -fpermissiv
-             e -lgfortran -O2 -g -DNDEBUG -DKOKKOS_DEPENDENCE -march=skylake-av
-             x512 -mtune=skylake-avx512 -Wl,--dependency-file=CMakeFiles/PlatoM
-             ain.dir/link.d CMakeFiles/PlatoMain.dir/Plato_Main.cpp.o CMakeFile
-             s/PlatoMain.dir/PlatoApp.cpp.o -o PlatoMain  -Wl,-rpath,/projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/lib:/projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-
-             1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib:/projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib:/projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4w
-             dpzpnwazpb2romu3fhtsyyfbvcpj/lib:/projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-zjcd6rbt
-             dnnveof3xnqutugt5c77tlgc/lib:/projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netcdf-1.14.0-j7dx
-             q4hxjay34o3raem6r6erdoo546t5/lib:/projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-okfaqfox
-             n3ndcfxnmfk3pmffrrxlilgy/lib:/projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppk
-             dlazyv7u6xsh6gbdd/lib:/projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5fpo
-             dishbjnta/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegr
-             djk6aywfprw/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iampego
-             2a3da5bv/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwu
-             e3/lib::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             :::::::::: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj
-             /lib/libipopt.so ../../base/src/tools/libPlatoParser.a ../../base/
-             src/tools/libPlatoExceptions.a ../../base/src/tools/libPlatoConsol
-             e.a ../../base/src/analyze/libPlatoAnalyze.a ../../base/src/data_l
-             ayer/libPlatoDataLayer.a ../../base/src/Filters/libPlatoFilters.a 
-             ../../base/src/interface/libPlatoInterface.a ../../base/src/models
-             /libPlatoPenaltyModels.a ../../base/src/optimize/libPlatoOptimizer
-             .a ../../base/src/proxy/libPlatoProxy.a ../../base/src/PlatoSubpro
-             blemLibrary/Agent/libPlatoPSLAgent.a ../../base/src/PlatoSubproble
-             mLibraryInterface/libPlatoPlatoKernelLibraryInterface.a ../../base
-             /src/PlatoSubproblemLibrary/SpatialSearching/libPlatoPSLSpatialSea
-             rching.a ../../base/src/PlatoSubproblemLibrary/AbstractInterface/l
-             ibPlatoPSLAbstractInterface.a ../../base/src/PlatoSubproblemLibrar
-             y/BoundedSupportFunction/libPlatoPSLBoundedSupportFunction.a ../..
-             /base/src/PlatoSubproblemLibrary/DiscreteGlobalOptimization/libPla
-             toPSLDiscreteGlobalOptimization.a ../../base/src/PlatoSubproblemLi
-             brary/Example/libPlatoPSLExample.a ../../base/src/PlatoSubproblemL
-             ibrary/Filter/libPlatoPSLFilter.a ../../base/src/PlatoSubproblemLi
-             brary/Geometry/libPlatoPSLGeometry.a ../../base/src/PlatoSubproble
-             mLibrary/Helper/libPlatoPSLHelper.a ../../base/src/PlatoSubproblem
-             Library/ParameterData/libPlatoPSLParameterData.a ../../base/src/op
-             erations/libPlatoOperations.a ../../base/src/operations/libPlatoOp
-             erations.a ../../base/src/prune/main/libPrune.a ../../base/src/geo
-             metry/ESP/libPlatoGeometryESP.a ../../base/src/geometry/ESP/libPla
-             toGeometryESP.a ../../base/src/support_structure/main/libSupportSt
-             ructureLib.a ../../base/src/DecomposeMesh/libPlatoDecomposeMesh.a 
-             ../../base/src/DecomposeMesh/libPlatoDecomposeMesh.a /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipo
-             pt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/lib/libipopt.so ../../b
-             ase/src/tools/libPlatoParser.a ../../base/src/tools/libPlatoExcept
-             ions.a ../../base/src/tools/libPlatoConsole.a ../../base/src/analy
-             ze/libPlatoAnalyze.a ../../base/src/data_layer/libPlatoDataLayer.a
-              ../../base/src/Filters/libPlatoFilters.a ../../base/src/interface
-             /libPlatoInterface.a ../../base/src/models/libPlatoPenaltyModels.a
-              ../../base/src/optimize/libPlatoOptimizer.a ../../base/src/proxy/
-             libPlatoProxy.a ../../base/src/PlatoSubproblemLibrary/Agent/libPla
-             toPSLAgent.a ../../base/src/PlatoSubproblemLibraryInterface/libPla
-             toPlatoKernelLibraryInterface.a ../../base/src/PlatoSubproblemLibr
-             ary/SpatialSearching/libPlatoPSLSpatialSearching.a ../../base/src/
-             PlatoSubproblemLibrary/AbstractInterface/libPlatoPSLAbstractInterf
-             ace.a ../../base/src/PlatoSubproblemLibrary/BoundedSupportFunction
-             /libPlatoPSLBoundedSupportFunction.a ../../base/src/PlatoSubproble
-             mLibrary/DiscreteGlobalOptimization/libPlatoPSLDiscreteGlobalOptim
-             ization.a ../../base/src/PlatoSubproblemLibrary/Example/libPlatoPS
-             LExample.a ../../base/src/PlatoSubproblemLibrary/Filter/libPlatoPS
-             LFilter.a ../../base/src/PlatoSubproblemLibrary/Geometry/libPlatoP
-             SLGeometry.a ../../base/src/PlatoSubproblemLibrary/Helper/libPlato
-             PSLHelper.a ../../base/src/PlatoSubproblemLibrary/ParameterData/li
-             bPlatoPSLParameterData.a ../../base/src/operations/libPlatoOperati
-             ons.a ../../base/src/operations/libPlatoOperations.a ../../base/sr
-             c/prune/main/libPrune.a ../../base/src/geometry/ESP/libPlatoGeomet
-             ryESP.a ../../base/src/geometry/ESP/libPlatoGeometryESP.a ../../ba
-             se/src/support_structure/main/libSupportStructureLib.a ../../base/
-             src/DecomposeMesh/libPlatoDecomposeMesh.a ../../base/src/Decompose
-             Mesh/libPlatoDecomposeMesh.a ../../base/src/Filters/libPlatoFilter
-             s.a ../../base/src/data_layer/libPlatoDataLayer.a ../../base/src/t
-             ools/libPlatoParser.a ../../base/src/tools/libPlatoExceptions.a ..
-             /../base/src/tools/libPlatoConsole.a /projects/NT_Morph/spack/opt/
-             spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa3t7
-             nymh2ylibygcz3hm55ork6hrvj/lib/libipopt.so ../../base/src/analyze/
-             libPlatoAnalyze.a libPlatoApp.a /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2na
-             dzncflfpqnukfjvjxjxr7/lib/libboost_serialization.so.1.86.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libmuelu-a
-             dapters.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libmuelu.so.15.0 /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec
-             5gurayd47ft2rgk6ooy7vs/lib/libpercept.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_emend.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libst
-             k_balance_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd4
-             7ft2rgk6ooy7vs/lib/libstk_tools_lib.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_transfer_utils_lib
-             .so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7v
-             s/lib/libstk_io_util.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libstk_io.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_mesh_base.so.15.0 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/lib
-             stk_transfer.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libstk_search.so.15.0 /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-
-             mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_topology.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_e
-             xpreval.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libstk_math.so.15.0 /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owt
-             sec5gurayd47ft2rgk6ooy7vs/lib/libstk_coupling.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tr
-             ilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_com
-             mand_line.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2
-             rgk6ooy7vs/lib/libstk_util_diag.so.15.0 /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-
-             mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_registry.so.15.0 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/lib
-             stk_util_env.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libstk_util_parallel.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_util.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/
-             libintrepid2.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libintrepid.so.15.0 /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-md
-             i5owtsec5gurayd47ft2rgk6ooy7vs/lib/libifpack2.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tr
-             ilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libanasazitpetr
-             a.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7
-             vs/lib/libModeLaplace.so.15.0 /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec
-             5gurayd47ft2rgk6ooy7vs/lib/libanasaziepetra.so.15.0 /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tril
-             inos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libanasazi.so.15.
-             0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/l
-             ibmapvarlib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47f
-             t2rgk6ooy7vs/lib/libsuplib_cpp.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsuplib_c.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsuplib.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libsupes.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libaprepro_lib.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libchaco.so.15.0 /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tri
-             linos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libio_info_lib.s
-             o.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/
-             lib/libIonit.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47
-             ft2rgk6ooy7vs/lib/libIotr.so.15.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5ow
-             tsec5gurayd47ft2rgk6ooy7vs/lib/libIohb.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIogs.so.15.0 /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIotm.s
-             o.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/
-             lib/libIogn.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47f
-             t2rgk6ooy7vs/lib/libIovs.so.15.0 /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owt
-             sec5gurayd47ft2rgk6ooy7vs/lib/libIonull.so.15.0 /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos
-             -15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIocgns.so.15.0 /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIop
-             g.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7
-             vs/lib/libIoexnl.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gura
-             yd47ft2rgk6ooy7vs/lib/libIoex.so.15.0 /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-md
-             i5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIoss.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-
-             4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj/lib/libcgns.so /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tr
-             ilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libnemesis.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libexoIIv2for32.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gura
-             yd47ft2rgk6ooy7vs/lib/libexodus_for.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libexodus.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/lib/libnetcdf.s
-             o /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t
-             5/lib/libpnetcdf.so /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47f
-             t2rgk6ooy7vs/lib/libamesos2.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5
-             owtsec5gurayd47ft2rgk6ooy7vs/lib/libtacho.so.15.0 /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilin
-             os-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libbelosxpetra.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libbelostpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5guray
-             d47ft2rgk6ooy7vs/lib/libbelosepetra.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.
-             0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libbelos.so.15.0 /project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.
-             0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libml.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/
-             libifpack.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2
-             rgk6ooy7vs/lib/libzoltan2.so.15.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5ow
-             tsec5gurayd47ft2rgk6ooy7vs/lib/libpamgen_extras.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libpamgen.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libamesos.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47f
-             t2rgk6ooy7vs/lib/libgaleri-xpetra.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libgaleri-epetra.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libaz
-             tecoo.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libxpetra-sup.so.15.0 /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owt
-             sec5gurayd47ft2rgk6ooy7vs/lib/libxpetra.so.15.0 /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos
-             -15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtrilinosss.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/li
-             btpetraext.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libtpetrainout.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetra.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tr
-             ilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetraclassi
-             c.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7
-             vs/lib/libkokkostsqr.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libepetraext.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtriutils.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsh
-             ards.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libzoltan.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-okfaqfoxn3ndc
-             fxnmfk3pmffrrxlilgy/lib/libparmetis.so /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4s
-             rcqugzwppkdlazyv7u6xsh6gbdd/lib/libmetis.so -lm /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.3
-             .1-gu4egx466spvhmcxmqr5fpodishbjnta/lib/libz.so /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos
-             -15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libepetra.so.15.0 /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libmin
-             itensor.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libsacado.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libkokkoskernels.so.15.0 /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/met
-             is-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd/lib/libmetis.so /project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.
-             0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosk
-             okkoscomm.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2
-             rgk6ooy7vs/lib/libteuchoskokkoscompat.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosremainder.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libteuchosnumerics.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.12.0-cwc6yf
-             hgiulhyjgiqnegrdjk6aywfprw/lib/liblapack.so /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3
-             .28-3r3ob7umzlgiggxo2iampego2a3da5bv/lib/libopenblas.so /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchoscom
-             m.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7
-             vs/lib/libteuchosparameterlist.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosparser.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuch
-             oscore.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjx
-             jxr7/lib/libboost_stacktrace_from_exception-mt.so /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-
-             1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_fr
-             om_exception.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvj
-             xjxr7/lib/libboost_filesystem-mt.so /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbab
-             o2nadzncflfpqnukfjvjxjxr7/lib/libboost_filesystem.so /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boo
-             st-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_graph-mt.s
-             o /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libb
-             oost_graph.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxj
-             xr7/lib/libboost_program_options-mt.so /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvf
-             babo2nadzncflfpqnukfjvjxjxr7/lib/libboost_program_options.so /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_re
-             gex-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/
-             lib/libboost_regex.so /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqn
-             ukfjvjxjxr7/lib/libboost_serialization-mt.so /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.
-             0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_serialization.so /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboos
-             t_wserialization-mt.so /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpq
-             nukfjvjxjxr7/lib/libboost_wserialization.so /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0
-             -fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_addr2lin
-             e-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/li
-             b/libboost_stacktrace_addr2line.so /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo
-             2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_backtrace-mt.so /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboos
-             t_stacktrace_backtrace.so /projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake[ 47%] Building CXX object base/src/input_
-             generator/unittest/CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XML
-             GeneratorManufacturingCriteria_UnitTester.cpp.o
-
-     ...
-
-     6484    [ 91%] Linking CXX executable PlatoXMLGenerator_UnitTester
-     6485    cd /projects/NT_Morph/engine/build/base/src/input_generator/unitte
-             st && /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/cmake-3.31.2-u375bfb4d3q3o4nqo34ka5rv7mh6rztd/bin/
-             cmake -E cmake_link_script CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/link.txt --verbose=1
-     6486    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/openmpi-5.0.6-s6xacc7lbx6anwempd4mtjztoqn7brev/bin/mpic+
-             +  -march=skylake-avx512 -mtune=skylake-avx512   -fPIC -fpermissiv
-             e -lgfortran -O2 -g -DNDEBUG -DKOKKOS_DEPENDENCE -march=skylake-av
-             x512 -mtune=skylake-avx512 -Wl,--dependency-file=CMakeFiles/PlatoX
-             MLGenerator_UnitTester.dir/link.d CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/XMLGenerator.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/XMLGenerator_UnitMain.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/XMLGenerator_UnitTester.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/UnitTesterTools_UnitTester.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/Plato_Test_XMLGenerator.cpp.o
-              CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorSrom_Unit
-             Tester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGenera
-             torPrune_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.
-             dir/XMLGeneratorLaunch_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/XMLGeneratorDefineFile_UnitTester.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorDakotaDriver_UnitT
-             ester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGenerat
-             orLaunchScript_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitT
-             ester.dir/XMLGeneratorParseMetaData_UnitTester.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/XMLGeneratorInterfaceFile_UnitTeste
-             r.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorAu
-             gLagCriterion_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/XMLGeneratorRandomInterfaceFile_UnitTester.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorPlatoMainInputDeck
-             File_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             XMLGeneratorPlatoMainOperationFile_UnitTester.cpp.o CMakeFiles/Pla
-             toXMLGenerator_UnitTester.dir/XMLGeneratorPlatoAnalyzeInputFile_Un
-             itTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGene
-             ratorPlatoAnalyzeOperationsFile_UnitTester.cpp.o CMakeFiles/PlatoX
-             MLGenerator_UnitTester.dir/XMLGeneratorXTKInputDeck_UnitTester.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorXTKOper
-             ationFile_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/XMLGeneratorManufacturingCriteria_UnitTester.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/XMLGeneratorAnalyzeInputDeckDefi
-             nitions_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/XMLGeneratorProblem.cpp.o CMakeFiles/PlatoXMLGenerator_UnitT
-             ester.dir/__/XMLGeneratorParseRun.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/XMLGeneratorUtilities.cpp.o CMakeFiles/PlatoX
-             MLGenerator_UnitTester.dir/__/XMLGeneratorDataStruct.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseBlock.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPars
-             eLoads.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGen
-             eratorParseOutput.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.di
-             r/__/XMLGeneratorRunMetadata.cpp.o CMakeFiles/PlatoXMLGenerator_Un
-             itTester.dir/__/XMLGeneratorParseAssembly.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/XMLGeneratorParseScenario.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseService
-             s.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenerato
-             rParseMaterial.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/XMLGeneratorParseCriteria.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/XMLGeneratorOutputMetadata.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/XMLGeneratorParseObjective.cpp.o CMak
-             eFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorOutputUtili
-             ties.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGener
-             atorStagesUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.
-             dir/__/XMLGeneratorParserUtilities.cpp.o CMakeFiles/PlatoXMLGenera
-             tor_UnitTester.dir/__/XMLGeneratorParseConstraint.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorServiceMetadata.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPr
-             oblemUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/XMLGeneratorServiceUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/__/XMLGeneratorParseUncertainty.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/__/XMLGeneratorScenarioMetadata.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlat
-             oXTKInputFile.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__
-             /XMLGeneratorConstraintMetadata.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/XMLGeneratorSharedDataUtilities.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPerformersUtilit
-             ies.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenera
-             torUncertaintyMetadata.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTest
-             er.dir/__/XMLGeneratorDefinesFileUtilities.cpp.o CMakeFiles/PlatoX
-             MLGenerator_UnitTester.dir/__/XMLGeneratorPlatoXTKOperationFile.cp
-             p.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPla
-             toAnalyzeUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/XMLGeneratorLaunchUtilities.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/XMLGeneratorInterfaceFileUtilities.cpp.o CMak
-             eFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorGradBasedOp
-             timizerOptions.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/XMLGeneratorStagesOperationsUtilities.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/XMLGeneratorMaterialFunctionInterface.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPl
-             atoESPInputFileUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/XMLGeneratorPlatoMainInputFileUtilities.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseOptimizati
-             onParameters.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             XMLGeneratorAnalyzeLoadFunctionInterface.cpp.o CMakeFiles/PlatoXML
-             Generator_UnitTester.dir/__/XMLGeneratorRandomInterfaceFileUtiliti
-             es.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenerat
-             orAnalyzeMaterialModelUtilities.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/XMLGeneratorOptimizationParametersMetadata.cpp.
-             o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlato
-             ESPOperationsFileUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/__/XMLGeneratorPlatoMainOperationFileUtilities.cpp.o CM
-             akeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseEsse
-             ntialBoundaryCondition.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTest
-             er.dir/__/XMLGeneratorAnalyzeLoadTagFunctionInterface.cpp.o CMakeF
-             iles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseMethodIn
-             putOptionsUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.
-             dir/__/XMLGeneratorPlatoAnalyzeOperationsFileUtilities.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorLaunchScript
-             Utilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XML
-             GeneratorPlatoMainConstraintValueOperationInterface.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoMainConstr
-             aintGradientOperationInterface.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/__/metadata/XMLGeneratorLinearSolverMetadata.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rInverseProblem.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/analyze/XMLGeneratorSupportedCriteria.cpp.o CMakeFiles/PlatoXML
-             Generator_UnitTester.dir/__/analyze/XMLGeneratorFactoryCriterion.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGen
-             eratorCriterionEvaluatorEnsemble.cpp.o CMakeFiles/PlatoXMLGenerato
-             r_UnitTester.dir/__/analyze/XMLGeneratorCriterionEvaluatorObjectiv
-             e.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XML
-             GeneratorCriterionEvaluatorConstraint.cpp.o CMakeFiles/PlatoXMLGen
-             erator_UnitTester.dir/__/analyze/XMLGeneratorCriterionEvaluatorMul
-             tiScenarios.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/a
-             nalyze/XMLGeneratorCriterionEvaluatorSingleConstraint.cpp.o CMakeF
-             iles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrite
-             rionEvaluatorWeightedSumObjective.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/analyze/XMLGeneratorCriterionBase.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrit
-             erionMass.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/ana
-             lyze/XMLGeneratorCriterionPnorm.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/analyze/XMLGeneratorCriterionVolume.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrit
-             erionInverse.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             analyze/XMLGeneratorCriterionUtilities.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionStateMisfit
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLG
-             eneratorCriterionDisplacement.cpp.o CMakeFiles/PlatoXMLGenerator_U
-             nitTester.dir/__/analyze/XMLGeneratorCriterionStateResponse.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rCriterionVolumeAverage.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorCriterionScalarFunction.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrit
-             erionMassProperties.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.
-             dir/__/analyze/XMLGeneratorCriterionLocalConstraint.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriteri
-             onSharpnessControl.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/analyze/XMLGeneratorCriterionPowerSurfaceDensity.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrit
-             erionElasticEnergyPotential.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/analyze/XMLGeneratorCriterionLocalOverhangAngleCont
-             rol.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/X
-             MLGeneratorCriterionGlobalOverhangAngleControl.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionThe
-             rmoMechanicalCompliance.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorCriterionTwoPhasePowerSurfaceDensit
-             y.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XML
-             GeneratorCriterionStressConstraintMassMinimization.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorSupporte
-             dMaterials.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/an
-             alyze/XMLGeneratorFactoryMaterialModel.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialBase.cpp.o C
-             MakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerator
-             MaterialIsotropicThermal.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/analyze/XMLGeneratorMaterialIsotropicElastic.cpp.o CMa
-             keFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorMa
-             terialOrthotropicElastic.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/analyze/XMLGeneratorMaterialIsotropicElectrical.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rMaterialIsotropicHyperElastic.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/__/analyze/XMLGeneratorMaterialIsotropicThermoElast
-             ic.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XM
-             LGeneratorMaterialIsotropicElectroThermal.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialTwoPhaseI
-             sotropicThermal.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/analyze/XMLGeneratorMaterialIsotropicThermoHyperElastic.cpp.o C
-             MakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerator
-             MaterialTwoPhaseIsotropicElectrical.cpp.o CMakeFiles/PlatoXMLGener
-             ator_UnitTester.dir/__/analyze/XMLGeneratorMaterialTwoPhaseIsotrop
-             icElectroThermal.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/analyze/XMLGeneratorSupportedProcedures.cpp.o CMakeFiles/Plato
-             XMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorFactoryResidual
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLG
-             eneratorResidualBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/__/analyze/XMLGeneratorResidualMonolithic.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorResidualElec
-             troThermal.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/an
-             alyze/XMLGeneratorResidualLinearThermoMechanical.cpp.o CMakeFiles/
-             PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorResidualNo
-             nlinearThermoMechanical.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorSupportedNeumannBoundaryConditions.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGe
-             neratorFactoryNeumannBCs.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/analyze/XMLGeneratorNeumannScalarValued.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorNeumann
-             VectorValued.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             analyze/XMLGeneratorNeumannThermalRadiation.cpp.o CMakeFiles/Plato
-             XMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorNeumannConvecti
-             veThermalFlux.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__
-             /analyze/XMLGeneratorNeumannInterfaceAnalyze.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorSupportedDiric
-             hletBoundaryConditions.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTest
-             er.dir/__/analyze/XMLGeneratorFactoryDirichletBCs.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorDirichlet
-             Base.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/
-             XMLGeneratorDirichletFixedValue.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/analyze/XMLGeneratorDirichletTimeFunction.cpp.o
-              CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerat
-             orDirichletInterfaceAnalyze.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/analyze/XMLGeneratorSupportedVolumeForces.cpp.o CMa
-             keFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorFa
-             ctoryVolumeForce.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/analyze/XMLGeneratorVolumeForceBase.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/analyze/XMLGeneratorVolumeForceJouleHea
-             ting.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/
-             XMLGeneratorVolumeForceCurrentSource.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/analyze/XMLGeneratorVolumeForceTwoPhaseCur
-             rentSource.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/an
-             alyze/XMLGeneratorSupportedVolumeForceEvaluators.cpp.o CMakeFiles/
-             PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorVolumeForc
-             eEvaluatorBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/analyze/XMLGeneratorVolumeForceEvaluatorAnalyze.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorVolumeFor
-             ceEvaluatorBodyLoads.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/__/analyze/XMLGeneratorVolumeForceEvaluatorHeatSources.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rVolumeForceEvaluatorWeightedSum.cpp.o CMakeFiles/PlatoXMLGenerato
-             r_UnitTester.dir/__/analyze/XMLGeneratorSupportedOutputQoIs.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rSimulatorBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/analyze/XMLGeneratorSimulatorAnalyze.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/analyze/XMLGeneratorFactorySolver.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerato
-             rSolverBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/a
-             nalyze/XMLGeneratorSolverNewtonRaphson.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/analyze/XMLGeneratorConcentratedLoad.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGenera
-             torMetaData.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/p
-             arser/XMLGeneratorReadMetaData.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/__/parser/XMLGeneratorParsePrune.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/__/parser/XMLGeneratorParseLimits.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGen
-             eratorParseWriteVars.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/__/parser/XMLGeneratorParseVariables.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/parser/XMLGeneratorParseLinearSolver.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGen
-             eratorParseNewtonRaphson.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/solver/XMLGeneratorLinearEquationSolver.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/solver/XMLGeneratorSupporte
-             dTpetraOptions.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/solver/XMLGeneratorLinearEquationSolverAmgX.cpp.o CMakeFiles/Pla
-             toXMLGenerator_UnitTester.dir/__/solver/XMLGeneratorLinearEquation
-             SolverTacho.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/s
-             olver/XMLGeneratorLinearEquationSolverTpetra.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaProblem.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGene
-             ratorDakotaUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/__/dakota/XMLGeneratorDakotaMethodBase.cpp.o CMakeFiles/Plato
-             XMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaMethodMDPS
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGe
-             neratorDakotaMethodMOGA.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/dakota/XMLGeneratorDakotaMethodSBGO.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaProcedu
-             reBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota
-             /XMLGeneratorDakotaMethodSampling.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/dakota/XMLGeneratorFactoryDakotaProcedure.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGenera
-             torDakotaProcedureSurrogateBasedGlobalOptimization.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaPro
-             cedureDesignExperiments.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/dakota/XMLGeneratorDakotaProcedureMultiDimParamStudy.cp
-             p.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGener
-             atorDakotaInterfaceFileUtilities.cpp.o CMakeFiles/PlatoXMLGenerato
-             r_UnitTester.dir/__/dakota/XMLGeneratorDakotaDriverInputFileUtilit
-             ies.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/utilities
-             /XMLGeneratorDefaultOperationsUtilities.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/XMLGeneratorJasonCpp_UnitTester.cpp.o -o P
-             latoXMLGenerator_UnitTester  -Wl,-rpath,/projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-yqa
-             3t7nymh2ylibygcz3hm55ork6hrvj/lib:/projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.15.2-f7rz
-             o7g7ycz4k5run5qrhiwsyfvxxjjr/lib:/projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2n
-             adzncflfpqnukfjvjxjxr7/lib:/projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gu
-             rayd47ft2rgk6ooy7vs/lib:/projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-gu4egx466spvhmcxmqr5f
-             podishbjnta/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/cgns-4.4.0-2d4wdpzpnwazpb2romu3fhtsyyfbv
-             cpj/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/parmetis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/
-             lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd/lib:/pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/parallel-netcdf-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/lib
-             :/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-13.3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/lib:/pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw/lib:/
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iampego2a3da5bv/lib:/pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3/lib:::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/lib/libipopt.so 
-             ../../tools/libPlatoParser.a ../../tools/libPlatoExceptions.a ../.
-             ./tools/libPlatoConsole.a ../../analyze/libPlatoAnalyze.a ../../da
-             ta_layer/libPlatoDataLayer.a ../../Filters/libPlatoFilters.a ../..
-             /interface/libPlatoInterface.a ../../models/libPlatoPenaltyModels.
-             a ../../optimize/libPlatoOptimizer.a ../../proxy/libPlatoProxy.a .
-             ./../PlatoSubproblemLibrary/Agent/libPlatoPSLAgent.a ../../PlatoSu
-             bproblemLibraryInterface/libPlatoPlatoKernelLibraryInterface.a ../
-             ../PlatoSubproblemLibrary/SpatialSearching/libPlatoPSLSpatialSearc
-             hing.a ../../PlatoSubproblemLibrary/AbstractInterface/libPlatoPSLA
-             bstractInterface.a ../../PlatoSubproblemLibrary/BoundedSupportFunc
-             tion/libPlatoPSLBoundedSupportFunction.a ../../PlatoSubproblemLibr
-             ary/DiscreteGlobalOptimization/libPlatoPSLDiscreteGlobalOptimizati
-             on.a ../../PlatoSubproblemLibrary/Example/libPlatoPSLExample.a ../
-             ../PlatoSubproblemLibrary/Filter/libPlatoPSLFilter.a ../../PlatoSu
-             bproblemLibrary/Geometry/libPlatoPSLGeometry.a ../../PlatoSubprobl
-             emLibrary/Helper/libPlatoPSLHelper.a ../../PlatoSubproblemLibrary/
-             ParameterData/libPlatoPSLParameterData.a ../../tools/libPlatoParse
-             r.a -L/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/jsoncpp-1.9.6-36gjw6thg32qa7a3byfqmzkcbp7qmy4x/lib
-              -ljsoncpp /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/googletest-1.15.2-f7rzo7g7ycz4k5run5qrhiwsyfv
-             xxjjr/lib/libgtest.so.1.15.2 ../../Filters/libPlatoFilters.a ../..
-             /data_layer/libPlatoDataLayer.a ../../tools/libPlatoParser.a ../..
-             /tools/libPlatoExceptions.a ../../tools/libPlatoConsole.a /project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.
-             0/ipopt-3.14.5-yqa3t7nymh2ylibygcz3hm55ork6hrvj/lib/libipopt.so ..
-             /../analyze/libPlatoAnalyze.a /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadz
-             ncflfpqnukfjvjxjxr7/lib/libboost_serialization.so.1.86.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libmuelu-ada
-             pters.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libmuelu.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5g
-             urayd47ft2rgk6ooy7vs/lib/libintrepid2.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libifpack2.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libames
-             os2.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6oo
-             y7vs/lib/libml.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libgaleri-xpetra.so.15.0 /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15
-             .0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libgaleri-epetra.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/li
-             bifpack.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libamesos.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libtrilinosss.so.15.0 /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilin
-             os-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libpercept.so.15.0 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/lib
-             intrepid.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2r
-             gk6ooy7vs/lib/libstk_expreval.so.15.0 /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-md
-             i5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_emend.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_balanc
-             e_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libstk_tools_lib.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5
-             owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_transfer_utils_lib.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/li
-             bstk_transfer.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd4
-             7ft2rgk6ooy7vs/lib/libstk_io_util.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_io.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_mesh_
-             base.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libshards.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5g
-             urayd47ft2rgk6ooy7vs/lib/libstk_search.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_math.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libst
-             k_topology.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libzoltan2.so.15.0 /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5o
-             wtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_coupling.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_c
-             ommand_line.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47f
-             t2rgk6ooy7vs/lib/libstk_util_diag.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_registry.so.15.
-             0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/l
-             ibstk_util_env.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libstk_util_parallel.so.15.0 /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilino
-             s-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libstk_util_util.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libanasazitpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gu
-             rayd47ft2rgk6ooy7vs/lib/libModeLaplace.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libanasaziepetra.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/
-             libanasazi.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libbelosxpetra.so.15.0 /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-m
-             di5owtsec5gurayd47ft2rgk6ooy7vs/lib/libbelostpetra.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libbelosep
-             etra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libbelos.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gu
-             rayd47ft2rgk6ooy7vs/lib/libaztecoo.so.15.0 /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0
-             .0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libxpetra-sup.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libxpet
-             ra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy
-             7vs/lib/libepetraext.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libtriutils.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libnemesis.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libio_i
-             nfo_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libIonit.so.15.0 /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec
-             5gurayd47ft2rgk6ooy7vs/lib/libIotr.so.15.0 /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0
-             .0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIohb.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIogs.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/
-             libIotm.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libIogn.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libIovs.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIonull.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIocgns.so
-             .15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/l
-             ib/libIopg.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft
-             2rgk6ooy7vs/lib/libIoexnl.so.15.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5ow
-             tsec5gurayd47ft2rgk6ooy7vs/lib/libIoex.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-
-             15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libIoss.so.15.0 /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.
-             3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libpamgen
-             _extras.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libpamgen.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtse
-             c5gurayd47ft2rgk6ooy7vs/lib/libzoltan.so.15.0 -lm /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1
-             .3.1-gu4egx466spvhmcxmqr5fpodishbjnta/lib/libz.so /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4
-             .4.0-2d4wdpzpnwazpb2romu3fhtsyyfbvcpj/lib/libcgns.so /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/par
-             metis-4.0.3-okfaqfoxn3ndcfxnmfk3pmffrrxlilgy/lib/libparmetis.so /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -13.3.0/metis-5.1.0-p4c4srcqugzwppkdlazyv7u6xsh6gbdd/lib/libmetis.
-             so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/
-             libaprepro_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libmapvarlib.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0
-             -mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsuplib.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsupes.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libexodus_for.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd
-             47ft2rgk6ooy7vs/lib/libsuplib_cpp.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.
-             0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libsuplib_c.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libchaco.s
-             o.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/
-             lib/libexoIIv2for32.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5g
-             urayd47ft2rgk6ooy7vs/lib/libexodus.so.15.0 /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netc
-             df-1.14.0-j7dxq4hxjay34o3raem6r6erdoo546t5/lib/libpnetcdf.so /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/netcdf-c-4.9.2-zjcd6rbtdnnveof3xnqutugt5c77tlgc/lib/libnetcdf
-             .so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib
-             /libtacho.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2
-             rgk6ooy7vs/lib/libtpetraext.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5
-             owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetrainout.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/
-             trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libtpetra.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/li
-             b/libtpetraclassic.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gu
-             rayd47ft2rgk6ooy7vs/lib/libkokkostsqr.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libepetra.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libminit
-             ensor.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6
-             ooy7vs/lib/libsacado.so.15.0 /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5
-             gurayd47ft2rgk6ooy7vs/lib/libteuchoskokkoscomm.so.15.0 /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/t
-             rilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchoskokk
-             oscompat.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2r
-             gk6ooy7vs/lib/libteuchosnumerics.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0
-             -mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchoscomm.so.15.0 /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13
-             .3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuch
-             osparameterlist.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5guray
-             d47ft2rgk6ooy7vs/lib/libteuchosparser.so.15.0 /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-1
-             5.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libkokkoskernels.so.15.
-             0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/netlib-lapack-3.12.0-cwc6yfhgiulhyjgiqnegrdjk6aywfprw/
-             lib/liblapack.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-13.3.0/openblas-0.3.28-3r3ob7umzlgiggxo2iampeg
-             o2a3da5bv/lib/libopenblas.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-p4c4srcqugzwppk
-             dlazyv7u6xsh6gbdd/lib/libmetis.so /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5ow
-             tsec5gurayd47ft2rgk6ooy7vs/lib/libteuchosremainder.so.15.0 /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libteuchos
-             core.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6o
-             oy7vs/lib/libkokkossimd.so.15.0 /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owts
-             ec5gurayd47ft2rgk6ooy7vs/lib/libkokkosalgorithms.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0
-             /trilinos-15.0.0-mdi5owtsec5gurayd47ft2rgk6ooy7vs/lib/libkokkoscon
-             tainers.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/trilinos-15.0.0-mdi5owtsec5gurayd47ft2rg
-             k6ooy7vs/lib/libkokkoscore.so.15.0 /usr/lib/x86_64-linux-gnu/libdl
-             .a /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/hwloc-2.11.1-c24vg2omsracl4e4cl2dy7fzlkniwue3/lib/lib
-             hwloc.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/l
-             ib/libboost_stacktrace_from_exception-mt.so /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0
-             -fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_from_exc
-             eption.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cas
-             cadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/
-             lib/libboost_filesystem-mt.so /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadz
-             ncflfpqnukfjvjxjxr7/lib/libboost_filesystem.so /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.8
-             6.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_graph-mt.so /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             3.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_g
-             raph.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/li
-             b/libboost_program_options-mt.so /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2n
-             adzncflfpqnukfjvjxjxr7/lib/libboost_program_options.so /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/b
-             oost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_regex-mt
-             .so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/li
-             bboost_regex.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvj
-             xjxr7/lib/libboost_serialization-mt.so /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvf
-             babo2nadzncflfpqnukfjvjxjxr7/lib/libboost_serialization.so /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_wser
-             ialization-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjv
-             jxjxr7/lib/libboost_wserialization.so /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfb
-             abo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_addr2line-mt.s
-             o /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libb
-             oost_stacktrace_addr2line.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzn
-             cflfpqnukfjvjxjxr7/lib/libboost_stacktrace_backtrace-mt.so /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3
-             .0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stac
-             ktrace_backtrace.so /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnuk
-             fjvjxjxr7/lib/libboost_stacktrace_basic-mt.so /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86
-             .0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_stacktrace_basic.
-             so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/lib
-             boost_stacktrace_noop-mt.so /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-fdvfbabo2nadznc
-             flfpqnukfjvjxjxr7/lib/libboost_stacktrace_noop.so /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-
-             1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboost_system-mt.so 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-13.3.0/boost-1.86.0-fdvfbabo2nadzncflfpqnukfjvjxjxr7/lib/libboo
-             st_system.so
-     6487    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-     6488    [ 91%] Built target PlatoXMLGenerator_UnitTester
-     6489    make[1]: Leaving directory '/projects/NT_Morph/engine/build'
-  >> 6490    make: *** [Makefile:149: all] Error 2
-
-See build log for details:
-  /tmp/hansen/spack-stage/spack-stage-platoengine-develop-l35nke2djzgkl2fx2gsn2stobyyojfro/spack-build-out.txt
-
-==> Warning: Skipping build of platoanalyze-develop-qtzjptwkxvdn35miruamhvs4y6tcgnq4 since platoengine-develop-l35nke2djzgkl2fx2gsn2stobyyojfro failed
-==> Warning: Skipping build of morphormtests-main-rh3d3mlgxcdg7bcytmmxyjhlwmyblmeg since platoanalyze-develop-qtzjptwkxvdn35miruamhvs4y6tcgnq4 failed
-==> Error: morphormtests-main-rh3d3mlgxcdg7bcytmmxyjhlwmyblmeg: Package was not installed
-==> Error: Installation request failed.  Refer to reported errors for failing package(s).
+==> platoengine: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-bkgp6c7b4m5io2j5yjdxcb6r7rahq7y2/.spack/archived-files/errors.txt
+==> platoengine: Successfully installed platoengine-develop-bkgp6c7b4m5io2j5yjdxcb6r7rahq7y2
+  Stage: 0.00s.  Cmake: 1.96s.  Build: 2m 10.22s.  Install: 0.75s.  Post-install: 1.00s.  Total: 2m 14.15s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-bkgp6c7b4m5io2j5yjdxcb6r7rahq7y2
+==> Installing platoanalyze-develop-r5pzjeiulyitaqtbbh6gcwdyasmb55op [90/91]
+==> No binary for platoanalyze-develop-r5pzjeiulyitaqtbbh6gcwdyasmb55op found: installing from source
+==> No patches needed for platoanalyze
+==> platoanalyze: Executing phase: 'cmake'
+==> platoanalyze: Executing phase: 'build'
+==> platoanalyze: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-r5pzjeiulyitaqtbbh6gcwdyasmb55op/.spack/archived-files/errors.txt
+==> platoanalyze: Successfully installed platoanalyze-develop-r5pzjeiulyitaqtbbh6gcwdyasmb55op
+  Stage: 0.00s.  Cmake: 1.85s.  Build: 14m 41.82s.  Install: 2.15s.  Post-install: 3.43s.  Total: 14m 49.47s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-r5pzjeiulyitaqtbbh6gcwdyasmb55op
+==> Installing morphormtests-main-lfg67efy5clmhmvvf6dsru555mqtiehz [91/91]
+==> No binary for morphormtests-main-lfg67efy5clmhmvvf6dsru555mqtiehz found: installing from source
+==> No patches needed for morphormtests
+==> morphormtests: Executing phase: 'cmake'
+==> morphormtests: Executing phase: 'build'
+==> morphormtests: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/morphormtests-main-lfg67efy5clmhmvvf6dsru555mqtiehz/.spack/archived-files/errors.txt
+==> morphormtests: Successfully installed morphormtests-main-lfg67efy5clmhmvvf6dsru555mqtiehz
+  Stage: 0.00s.  Cmake: 0.70s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.05s.  Total: 0.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/morphormtests-main-lfg67efy5clmhmvvf6dsru555mqtiehz
 ==> Updating view at /projects/NT_Morph/.spack-env/view
-+ return 1
-+ '[' 1 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MF Build","message":"Failed","color":"red"}'
++ return 0
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MF Build","message":"Passing","color":"green"}'
 + ENG_BUILD_DIR=/projects/NT_Morph/engine/build
 + echo ''
 
@@ -3521,62 +1854,25 @@ Test location is /projects/NT_Morph/engine/build
 Internal ctest changing into directory: /projects/NT_Morph/engine/build
 Test project /projects/NT_Morph/engine/build
     Start 1: PlatoTools_UnitTester
-1/5 Test #1: PlatoTools_UnitTester ............   Passed    0.04 sec
+1/5 Test #1: PlatoTools_UnitTester ............   Passed    0.05 sec
     Start 2: PlatoXMLGenerator_UnitTester
 2/5 Test #2: PlatoXMLGenerator_UnitTester .....   Passed    0.57 sec
     Start 3: Plato_Operations_UnitTester
 3/5 Test #3: Plato_Operations_UnitTester ......   Passed    0.05 sec
     Start 4: PlatoSu2ToExodus_UnitTester
-4/5 Test #4: PlatoSu2ToExodus_UnitTester ......   Passed    0.00 sec
+4/5 Test #4: PlatoSu2ToExodus_UnitTester ......   Passed    0.01 sec
     Start 5: PlatoMainUnitTester
-Could not find executable /projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-Looked in the following places:
-/projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-Unable to find executable: /projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-5/5 Test #5: PlatoMainUnitTester ..............***Not Run   0.00 sec
+5/5 Test #5: PlatoMainUnitTester ..............   Passed   12.22 sec
 
-80% tests passed, 1 tests failed out of 5
+100% tests passed, 0 tests failed out of 5
 
 Label Time Summary:
-large    =   0.00 sec*proc (1 test)
+large    =  12.22 sec*proc (1 test)
 small    =   0.67 sec*proc (4 tests)
 
-Total Test time (real) =   0.67 sec
-
-The following tests FAILED:
-	  5 - PlatoMainUnitTester (Not Run)
-Errors while running CTest
-Output from these tests are in: /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log
-Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
-+ '[' 8 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MFEng Tests","message":"Failed","color":"red"}'
+Total Test time (real) =  12.89 sec
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MFEng Tests","message":"Passing","color":"green"}'
 + MFMORPH_BUILD_DIR=/projects/NT_Morph/morphormtests/build
 + echo ''
 
@@ -3586,12 +1882,208 @@ Test location is /projects/NT_Morph/morphormtests/build
 
 + ctest --test-dir /projects/NT_Morph/morphormtests/build
 Internal ctest changing into directory: /projects/NT_Morph/morphormtests/build
-Failed to change working directory to "/projects/NT_Morph/morphormtests/build" : No such file or directory
-+ '[' 1 -ne 0 ']'
+Test project /projects/NT_Morph/morphormtests/build
+      Start  1: runPlatoXMLGeneratorUnitTester
+ 1/91 Test  #1: runPlatoXMLGeneratorUnitTester ........................   Passed    0.59 sec
+      Start  2: runPlatoMainUnitTester
+ 2/91 Test  #2: runPlatoMainUnitTester ................................   Passed   12.11 sec
+      Start  3: runPlatoOperationsUnitTester
+ 3/91 Test  #3: runPlatoOperationsUnitTester ..........................   Passed    0.05 sec
+      Start  4: runPlatoSu2ToExodusUnitTester
+ 4/91 Test  #4: runPlatoSu2ToExodusUnitTester .........................   Passed    0.00 sec
+      Start  5: runPlatoToolsUnitTester
+ 5/91 Test  #5: runPlatoToolsUnitTester ...............................   Passed    0.03 sec
+      Start  6: Analyze_CompMin3D_Restart_OC
+ 6/91 Test  #6: Analyze_CompMin3D_Restart_OC ..........................   Passed   16.70 sec
+      Start  7: Analyze_MassProp3D_MMA
+ 7/91 Test  #7: Analyze_MassProp3D_MMA ................................   Passed  149.68 sec
+      Start  8: Analyze_CompMin2D_OC
+ 8/91 Test  #8: Analyze_CompMin2D_OC ..................................   Passed    4.91 sec
+      Start  9: Analyze_PruneRefine_2D
+ 9/91 Test  #9: Analyze_PruneRefine_2D ................................   Passed    7.63 sec
+      Start 10: Analyze_PruneRefine_3D
+10/91 Test #10: Analyze_PruneRefine_3D ................................   Passed   73.58 sec
+      Start 11: Analyze_LocalConstraint_3D
+11/91 Test #11: Analyze_LocalConstraint_3D ............................   Passed   13.12 sec
+      Start 12: Analyze_CompMin3D_2Load_OC
+12/91 Test #12: Analyze_CompMin3D_2Load_OC ............................   Passed   39.51 sec
+      Start 13: Analyze_CompMin3D_MultiBlock_OC
+13/91 Test #13: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.77 sec
+      Start 14: Analyze_CompMin3D_Orthotropic_OC
+14/91 Test #14: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   49.88 sec
+      Start 15: Analyze_CompMin3D_2_constraints_MMA
+15/91 Test #15: Analyze_CompMin3D_2_constraints_MMA ...................   Passed  212.12 sec
+      Start 16: Analyze_CompMin3D_2Loads_1Performer_OC
+16/91 Test #16: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    7.24 sec
+      Start 17: Analyze_DisplacementCriterion_MMA
+17/91 Test #17: Analyze_DisplacementCriterion_MMA .....................   Passed  518.20 sec
+      Start 18: Analyze_FixedBlocks_NoEnforceBounds_OC
+18/91 Test #18: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  127.14 sec
+      Start 19: Analyze_FixedBlocks_DefaultEnforceBounds_OC
+19/91 Test #19: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  127.85 sec
+      Start 20: Analyze_Helmholtz3D_Projection_OC
+20/91 Test #20: Analyze_Helmholtz3D_Projection_OC .....................   Passed   18.04 sec
+      Start 21: Analyze_Helmholtz3D_SurfaceLengthScale_OC
+21/91 Test #21: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............   Passed  345.29 sec
+      Start 22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+22/91 Test #22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...   Passed  160.08 sec
+      Start 23: Analyze_NLMech2D_MMA
+23/91 Test #23: Analyze_NLMech2D_MMA ..................................   Passed  102.67 sec
+      Start 24: Analyze_Thermal_Opt_MMA
+24/91 Test #24: Analyze_Thermal_Opt_MMA ...............................   Passed   37.83 sec
+      Start 25: Analyze_Tmech_Opt_MMA
+25/91 Test #25: Analyze_Tmech_Opt_MMA .................................   Passed  139.59 sec
+      Start 26: Analyze_VolAvgTensile_MMA
+26/91 Test #26: Analyze_VolAvgTensile_MMA .............................   Passed    6.97 sec
+      Start 27: Analyze_Thermomechanics_MMA_IPOPT
+27/91 Test #27: Analyze_Thermomechanics_MMA_IPOPT .....................   Passed   88.80 sec
+      Start 28: Analyze_MultiScenario
+28/91 Test #28: Analyze_MultiScenario .................................   Passed  163.44 sec
+      Start 29: Analyze_Mech2D_Inverse_MMA
+29/91 Test #29: Analyze_Mech2D_Inverse_MMA ............................   Passed    5.34 sec
+      Start 30: Analyze_NLThermoMech2D_MMA
+30/91 Test #30: Analyze_NLThermoMech2D_MMA ............................   Passed  102.98 sec
+      Start 31: Analyze_Thermal_Radiation_MMA
+31/91 Test #31: Analyze_Thermal_Radiation_MMA .........................   Passed   40.86 sec
+      Start 32: Analyze_ParallelESP_MMA
+32/91 Test #32: Analyze_ParallelESP_MMA ...............................***Failed    0.30 sec
+      Start 33: Elastic_Tet4_timing
+33/91 Test #33: Elastic_Tet4_timing ...................................   Passed    0.00 sec
+      Start 34: Elastic_Tet4_regression
+34/91 Test #34: Elastic_Tet4_regression ...............................   Passed   49.53 sec
+      Start 35: Elastic_Tet4_regression_parallel
+35/91 Test #35: Elastic_Tet4_regression_parallel ......................   Passed   14.72 sec
+      Start 36: Elastic_Tri3_timing
+36/91 Test #36: Elastic_Tri3_timing ...................................   Passed    0.00 sec
+      Start 37: Elastic_Tri3_regression
+37/91 Test #37: Elastic_Tri3_regression ...............................   Passed    0.17 sec
+      Start 38: Elastic_Tri3_regression_parallel
+38/91 Test #38: Elastic_Tri3_regression_parallel ......................   Passed    0.31 sec
+      Start 39: JouleHeating_Tet4_timing
+39/91 Test #39: JouleHeating_Tet4_timing ..............................   Passed    0.00 sec
+      Start 40: JouleHeating_Tet4_regression
+40/91 Test #40: JouleHeating_Tet4_regression ..........................   Passed    0.28 sec
+      Start 41: Electrostatics_Tet4_timing
+41/91 Test #41: Electrostatics_Tet4_timing ............................   Passed    0.00 sec
+      Start 42: Electrostatics_Tet4_regression
+42/91 Test #42: Electrostatics_Tet4_regression ........................   Passed    0.23 sec
+      Start 43: Electrostatics_Tet4_regression_parallel
+43/91 Test #43: Electrostatics_Tet4_regression_parallel ...............   Passed    0.36 sec
+      Start 44: ThermalConvection_Tri3_timing
+44/91 Test #44: ThermalConvection_Tri3_timing .........................   Passed    0.00 sec
+      Start 45: ThermalConvection_Tri3_regression
+45/91 Test #45: ThermalConvection_Tri3_regression .....................   Passed    0.30 sec
+      Start 46: ThermalConvection_Tri3_regression_parallel
+46/91 Test #46: ThermalConvection_Tri3_regression_parallel ............   Passed    0.38 sec
+      Start 47: Thermoelastic_Tet4_timing
+47/91 Test #47: Thermoelastic_Tet4_timing .............................   Passed    0.00 sec
+      Start 48: Thermoelastic_Tet4_regression
+48/91 Test #48: Thermoelastic_Tet4_regression .........................   Passed   85.27 sec
+      Start 49: Thermoelastic_Tet4_regression_parallel
+49/91 Test #49: Thermoelastic_Tet4_regression_parallel ................   Passed   25.09 sec
+      Start 50: Thermoelastic_Tet4_Expr_timing
+50/91 Test #50: Thermoelastic_Tet4_Expr_timing ........................   Passed    0.00 sec
+      Start 51: Thermoelastic_Tet4_Expr_regression
+51/91 Test #51: Thermoelastic_Tet4_Expr_regression ....................   Passed   85.88 sec
+      Start 52: Thermoelastic_Tet4_Expr_regression_parallel
+52/91 Test #52: Thermoelastic_Tet4_Expr_regression_parallel ...........   Passed   25.12 sec
+      Start 53: MechTotalLagrangian_Hex8_timing
+53/91 Test #53: MechTotalLagrangian_Hex8_timing .......................   Passed    0.00 sec
+      Start 54: MechTotalLagrangian_Hex8_regression
+54/91 Test #54: MechTotalLagrangian_Hex8_regression ...................   Passed    0.16 sec
+      Start 55: ThermoMechTotalLagrangian_Hex8_timing
+55/91 Test #55: ThermoMechTotalLagrangian_Hex8_timing .................   Passed    0.00 sec
+      Start 56: ThermoMechTotalLagrangian_Hex8_regression
+56/91 Test #56: ThermoMechTotalLagrangian_Hex8_regression .............   Passed    0.16 sec
+      Start 57: runRealArrayUnitTests
+57/91 Test #57: runRealArrayUnitTests .................................   Passed    0.04 sec
+      Start 58: runExpressionParserUnitTests
+58/91 Test #58: runExpressionParserUnitTests ..........................   Passed    0.03 sec
+      Start 59: runBLASUnitTests
+59/91 Test #59: runBLASUnitTests ......................................   Passed    0.15 sec
+      Start 60: runPlatoMathHelpersUnitTests
+60/91 Test #60: runPlatoMathHelpersUnitTests ..........................   Passed    0.17 sec
+      Start 61: runCrsMatrixUtilsUnitTests
+61/91 Test #61: runCrsMatrixUtilsUnitTests ............................   Passed    0.12 sec
+      Start 62: runElementUnitTests
+62/91 Test #62: runElementUnitTests ...................................   Passed    0.14 sec
+      Start 63: runLinearMaterialModelUnitTests
+63/91 Test #63: runLinearMaterialModelUnitTests .......................   Passed    0.13 sec
+      Start 64: runMaterialBasisUnitTests
+64/91 Test #64: runMaterialBasisUnitTests .............................   Passed    0.03 sec
+      Start 65: runMeshMapUnitTests
+65/91 Test #65: runMeshMapUnitTests ...................................   Passed    7.42 sec
+      Start 66: runPlatoMaterialModelUnitTests
+66/91 Test #66: runPlatoMaterialModelUnitTests ........................   Passed    0.13 sec
+      Start 67: runPlatoMathTypesUnitTests
+67/91 Test #67: runPlatoMathTypesUnitTests ............................   Passed    0.03 sec
+      Start 68: runPlatoSpatialModelUnitTests
+68/91 Test #68: runPlatoSpatialModelUnitTests .........................   Passed    0.15 sec
+      Start 69: runReadDataUnitTests
+69/91 Test #69: runReadDataUnitTests ..................................   Passed    0.13 sec
+      Start 70: runTensorNormUnitTests
+70/91 Test #70: runTensorNormUnitTests ................................   Passed    0.03 sec
+      Start 71: runReadWriteUtilitiesUnitTests
+71/91 Test #71: runReadWriteUtilitiesUnitTests ........................   Passed    0.13 sec
+      Start 72: runManufacturingCriteriaUnitTests
+72/91 Test #72: runManufacturingCriteriaUnitTests .....................   Passed    0.22 sec
+      Start 73: runAugmentedLagrangianCriterionUnitTests
+73/91 Test #73: runAugmentedLagrangianCriterionUnitTests ..............   Passed    0.73 sec
+      Start 74: runAugLagStressUnitTests
+74/91 Test #74: runAugLagStressUnitTests ..............................   Passed    0.19 sec
+      Start 75: runCriterionStateResponseUnitTests
+75/91 Test #75: runCriterionStateResponseUnitTests ....................   Passed    0.17 sec
+      Start 76: runEllipticNitscheUnitTests
+76/91 Test #76: runEllipticNitscheUnitTests ...........................   Passed    0.16 sec
+      Start 77: runElastic_Tet10UnitTests
+77/91 Test #77: runElastic_Tet10UnitTests .............................   Passed    0.18 sec
+      Start 78: runElastostaticTotalLagrangianUnitTests
+78/91 Test #78: runElastostaticTotalLagrangianUnitTests ...............   Passed    0.16 sec
+      Start 79: runElastostaticUnitTests
+79/91 Test #79: runElastostaticUnitTests ..............................   Passed    0.17 sec
+      Start 80: runElectroelasticUnitTests
+80/91 Test #80: runElectroelasticUnitTests ............................   Passed    0.14 sec
+      Start 81: runElectrostaticsUnitTests
+81/91 Test #81: runElectrostaticsUnitTests ............................   Passed    0.15 sec
+      Start 82: runElectroThermalUnitTests
+82/91 Test #82: runElectroThermalUnitTests ............................   Passed    0.15 sec
+      Start 83: runMultipointConstraintUnitTests
+83/91 Test #83: runMultipointConstraintUnitTests ......................   Passed    0.13 sec
+      Start 84: runSolutionFunctionUnitTests
+84/91 Test #84: runSolutionFunctionUnitTests ..........................   Passed    0.13 sec
+      Start 85: runSolverInterfaceUnitTests
+85/91 Test #85: runSolverInterfaceUnitTests ...........................   Passed    0.17 sec
+      Start 86: runThermoelasticUnitTests
+86/91 Test #86: runThermoelasticUnitTests .............................   Passed    0.15 sec
+      Start 87: runThermoelastostaticTotalLagrangianUnitTests
+87/91 Test #87: runThermoelastostaticTotalLagrangianUnitTests .........   Passed    0.16 sec
+      Start 88: runThermostaticUnitTests
+88/91 Test #88: runThermostaticUnitTests ..............................   Passed    0.16 sec
+      Start 89: runVolumeAverageCriterionUnitTests
+89/91 Test #89: runVolumeAverageCriterionUnitTests ....................   Passed    0.19 sec
+      Start 90: runTachoSolverUnitTests
+90/91 Test #90: runTachoSolverUnitTests ...............................   Passed    0.12 sec
+      Start 91: runHelmholtzFilterUnitTests
+91/91 Test #91: runHelmholtzFilterUnitTests ...........................   Passed    0.21 sec
+
+99% tests passed, 1 tests failed out of 91
+
+Label Time Summary:
+large     = 568.08 sec*proc (2 tests)
+medium    = 1167.03 sec*proc (13 tests)
+small     =  20.98 sec*proc (3 tests)
+
+Total Test time (real) = 2880.00 sec
+
+The following tests FAILED:
+	 32 - Analyze_ParallelESP_MMA (Failed)
+Errors while running CTest
+Output from these tests are in: /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
++ '[' 8 -ne 0 ']'
 + echo '{"schemaVersion":1,"label":"MFMorp Tests","message":"Failed","color":"red"}'
 + cp /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFEngine_tests.md
 + cp /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFMorphorm_tests.md
-cp: cannot stat '/projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log': No such file or directory
 + echo 'Building CUDA Plato!'
 Building CUDA Plato!
 + cd /projects/NT_Morph
@@ -3645,11 +2137,11 @@ Building CUDA Plato!
 + cd moris
 + rm -rf 'build*'
 + cd morphormtests
-+ rm -rf 'build*'
++ rm -rf build build-linux-ubuntu24.04-cascadelake-lfg67ef
 + cd engine
-+ rm -rf build build-linux-ubuntu24.04-cascadelake-l35nke2
++ rm -rf build build-linux-ubuntu24.04-cascadelake-bkgp6c7
 + cd analyze
-+ rm -rf 'build*'
++ rm -rf build build-linux-ubuntu24.04-cascadelake-r5pzjei
 + spack rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
 + : the real spack script is here: /projects/NT_Morph/spack/bin/spack
@@ -3845,100 +2337,100 @@ Building CUDA Plato!
 + case $_sp_subcommand in
 + command spack concretize -f -U
 ==> Concretized 1 spec:
- -   owiffgv  morphormtests@main%gcc@11.4.0+analyze_tests+cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
- -   t3chhei      ^cmake@3.31.2%gcc@11.4.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo arch=linux-ubuntu24.04-cascadelake
- -   3p4ta2z          ^curl@8.11.1%gcc@11.4.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
- -   llf77qn              ^nghttp2@1.64.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   tcbdtvc                  ^diffutils@3.10%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   3wa6iqz              ^openssl@3.4.0%gcc@11.4.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
+ -   t3hoawy  morphormtests@main%gcc@11.4.0+analyze_tests+cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
+ -   3rrnouh      ^cmake@3.31.4%gcc@11.4.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo arch=linux-ubuntu24.04-cascadelake
+ -   v2ionmx          ^curl@8.11.1%gcc@11.4.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
+ -   mmangws              ^nghttp2@1.64.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   jtto57w                  ^diffutils@3.10%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   47df7fa              ^openssl@3.4.0%gcc@11.4.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
  -   6uksmti                  ^ca-certificates-mozilla@2023-05-30%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   mnnkm5i          ^ncurses@6.5%gcc@11.4.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
- -   fee66bp          ^zlib-ng@2.2.3%gcc@11.4.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   uiawpsk      ^cuda@11.6.2%gcc@11.4.0~allow-unsupported-compilers~dev build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   rvtke7y          ^libxml2@2.13.5%gcc@11.4.0~http+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   wiw23t3              ^libiconv@1.17%gcc@11.4.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   npt5525              ^xz@5.4.6%gcc@11.4.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   if72u3m      ^esp@121Lin%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   dywhtfj          ^python@3.11.7%gcc@11.4.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
- -   okkd53l              ^bzip2@1.0.8%gcc@11.4.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   yh47db5              ^expat@2.6.4%gcc@11.4.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   6lzvt5i                  ^libbsd@0.12.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   rnbimj2                      ^libmd@1.0.4%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   myq2kj7              ^gdbm@1.23%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   iibwvqp              ^gettext@0.23.1%gcc@11.4.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   f4woecs                  ^tar@1.35%gcc@11.4.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
- -   cwctv5e                      ^pigz@2.8%gcc@11.4.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   rvle77j              ^libffi@3.4.6%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   63v44vw              ^libxcrypt@4.4.35%gcc@11.4.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
- -   ikgen2o              ^readline@8.2%gcc@11.4.0 build_system=autotools patches=1ea4349,24f587b,3d9885e,5911a5b,622ba38,6c8adf8,758e2ec,79572ee,a177edc,bbf97f1,c7b45ff,e0013d9,e065038 arch=linux-ubuntu24.04-cascadelake
- -   lgth4xk              ^sqlite@3.46.0%gcc@11.4.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   iqusx67              ^util-linux-uuid@2.40.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   poyrbcf          ^ncurses@6.5%gcc@11.4.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
+ -   eqphhrk          ^zlib-ng@2.2.3%gcc@11.4.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   dw66mo5      ^cuda@11.6.2%gcc@11.4.0~allow-unsupported-compilers~dev build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   qmv3rmp          ^libxml2@2.13.5%gcc@11.4.0~http+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   35ceylh              ^libiconv@1.17%gcc@11.4.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   pn3zg3b              ^xz@5.4.6%gcc@11.4.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   5cv3aq7      ^esp@121Lin%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   dmljjrl          ^python@3.11.7%gcc@11.4.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
+ -   brpsdiw              ^bzip2@1.0.8%gcc@11.4.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   pvz7fsz              ^expat@2.6.4%gcc@11.4.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   yn4eeh3                  ^libbsd@0.12.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   276kqdg                      ^libmd@1.0.4%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   pg4ifiz              ^gdbm@1.23%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   uufw7sy              ^gettext@0.23.1%gcc@11.4.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   lkzcjlc                  ^tar@1.35%gcc@11.4.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
+ -   qwqx7vw                      ^pigz@2.8%gcc@11.4.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   mkhapxx              ^libffi@3.4.6%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   iq65i44              ^libxcrypt@4.4.35%gcc@11.4.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
+ -   4b7cyve              ^readline@8.2%gcc@11.4.0 build_system=autotools patches=1ea4349,24f587b,3d9885e,5911a5b,622ba38,6c8adf8,758e2ec,79572ee,a177edc,bbf97f1,c7b45ff,e0013d9,e065038 arch=linux-ubuntu24.04-cascadelake
+ -   dv7akvy              ^sqlite@3.46.0%gcc@11.4.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   liprqg4              ^util-linux-uuid@2.40.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
  -   5uz7uoj      ^gcc-runtime@11.4.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
 [e]  tjzktbr      ^glibc@2.39%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   jmtjg7v      ^gmake@4.4.1%gcc@11.4.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   n6joqij      ^hdf5@1.12.2%gcc@11.4.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
- -   hiad6hx          ^openmpi@5.0.6%gcc@11.4.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
- -   2if77co              ^autoconf@2.72%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   tt2tbil                  ^m4@1.4.19%gcc@11.4.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
- -   vgpsiy2                      ^libsigsegv@2.14%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   kthkvnl              ^automake@1.16.5%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   6p462t5              ^hwloc@2.11.1%gcc@11.4.0~cairo+cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools cuda_arch=86 libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   t5s2afa                  ^libpciaccess@0.17%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   cslxk3x                      ^util-macros@1.20.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   qvh47uw              ^libevent@2.1.12%gcc@11.4.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   3lm3gce              ^libtool@2.4.7%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   t6rlj6p                  ^findutils@4.10.0%gcc@11.4.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
- -   bcsz6eh              ^numactl@2.0.18%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   er3acfz              ^openssh@9.9p1%gcc@11.4.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   lkeajph                  ^krb5@1.21.3%gcc@11.4.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   akwole7                      ^bison@3.8.2%gcc@11.4.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   cmvzezq                  ^libedit@3.1-20240808%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ubtfiz7              ^perl@5.40.0%gcc@11.4.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   zvomhrs                  ^berkeley-db@18.1.40%gcc@11.4.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
- -   ezowhgy              ^pmix@5.0.5%gcc@11.4.0~munge~python build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   55ygkz4          ^pkgconf@2.3.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   nkhc46w      ^numdiff@5.9.0%gcc@11.4.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   td7mtyn      ^platoanalyze@develop%gcc@11.4.0+amgx+cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
- -   oa6vjr6          ^amgx@2.3.0%gcc@11.4.0+cuda~ipo~magma~mkl+mpi build_system=cmake build_type=RelWithDebInfo cuda_arch=86 generator=make arch=linux-ubuntu24.04-cascadelake
- -   p5ldijw          ^arborx@v1.1%gcc@11.4.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
- -   lcamqvz          ^netlib-lapack@3.12.0%gcc@11.4.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   cn2atgp          ^trilinos@15.0.0%gcc@11.4.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex+cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~uvm+wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cuda_arch=86 cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
- -   6r4qj5z              ^cgns@4.4.0%gcc@11.4.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   kead26j              ^kokkos-nvcc-wrapper@4.4.01%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   k52urj4              ^matio@1.5.26%gcc@11.4.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   7i6j6au              ^metis@5.1.0%gcc@11.4.0~gdb~int64~ipo~no_warning~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
- -   e5fgq6b              ^netcdf-c@4.9.2%gcc@11.4.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
- -   r2ydwom                  ^c-blosc@1.21.5%gcc@11.4.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   ebv55ce                      ^lz4@1.10.0%gcc@11.4.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   5ndkaq5                      ^snappy@1.2.1%gcc@11.4.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   e5lvqcq                  ^libaec@1.0.6%gcc@11.4.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   j3jsdw4                  ^zstd@1.5.6%gcc@11.4.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   rzrngv3              ^openblas@0.3.28%gcc@11.4.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
- -   or677zq              ^parallel-netcdf@1.14.0%gcc@11.4.0~burstbuffer+cxx~examples+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   dl7qtix              ^parmetis@4.0.3%gcc@11.4.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
- -   7a4jd4k              ^zlib@1.3.1%gcc@11.4.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   nuszvid      ^platoengine@develop%gcc@11.4.0~albany_tests+analyze_tests+cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
+ -   wydpp3y      ^gmake@4.4.1%gcc@11.4.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   c3zlinz      ^hdf5@1.12.2%gcc@11.4.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
+ -   gcdlxa3          ^openmpi@5.0.6%gcc@11.4.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
+ -   cphgcs7              ^autoconf@2.72%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   krsw2dx                  ^m4@1.4.19%gcc@11.4.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
+ -   evjrw6h                      ^libsigsegv@2.14%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   eznp5jx              ^automake@1.16.5%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   hkijl7m              ^hwloc@2.11.1%gcc@11.4.0~cairo+cuda~gl~level_zero~libudev+libxml2~nvml~opencl+pci~rocm build_system=autotools cuda_arch=86 libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   ahz25gk                  ^libpciaccess@0.17%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   azke4en                      ^util-macros@1.20.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   j4qyisn              ^libevent@2.1.12%gcc@11.4.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   wguln2t              ^libtool@2.4.7%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   4ljosyc                  ^findutils@4.10.0%gcc@11.4.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
+ -   d5aeuyp              ^numactl@2.0.18%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   l3ub534              ^openssh@9.9p1%gcc@11.4.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   7fbp245                  ^krb5@1.21.3%gcc@11.4.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   mftatzl                      ^bison@3.8.2%gcc@11.4.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   l4ygdj7                  ^libedit@3.1-20240808%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   czrhnyd              ^perl@5.40.0%gcc@11.4.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   sqvw7ao                  ^berkeley-db@18.1.40%gcc@11.4.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
+ -   pil3j3t              ^pmix@5.0.5%gcc@11.4.0~munge~python build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   n5v677f          ^pkgconf@2.3.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ssm7cws      ^numdiff@5.9.0%gcc@11.4.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   oqhfam2      ^platoanalyze@develop%gcc@11.4.0+amgx+cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
+ -   x33wxu6          ^amgx@2.3.0%gcc@11.4.0+cuda~ipo~magma~mkl+mpi build_system=cmake build_type=RelWithDebInfo cuda_arch=86 generator=make arch=linux-ubuntu24.04-cascadelake
+ -   juc7zao          ^arborx@v1.1%gcc@11.4.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
+ -   mc3lzxa          ^netlib-lapack@3.12.0%gcc@11.4.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   zdyqpoo          ^trilinos@15.0.0%gcc@11.4.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex+cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~uvm+wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cuda_arch=86 cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
+ -   yifmrol              ^cgns@4.4.0%gcc@11.4.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   iutcjw2              ^kokkos-nvcc-wrapper@4.4.01%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   2rjhp5d              ^matio@1.5.26%gcc@11.4.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   cu4nxyp              ^metis@5.1.0%gcc@11.4.0~gdb~int64~ipo~no_warning~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
+ -   bxdl3xb              ^netcdf-c@4.9.2%gcc@11.4.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
+ -   hrv3atc                  ^c-blosc@1.21.5%gcc@11.4.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   m6dzfdd                      ^lz4@1.10.0%gcc@11.4.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   2zd44kr                      ^snappy@1.2.1%gcc@11.4.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   eqg4h2s                  ^libaec@1.0.6%gcc@11.4.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   xeptz4h                  ^zstd@1.5.6%gcc@11.4.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   i2s6wu4              ^openblas@0.3.28%gcc@11.4.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
+ -   6fbdrfn              ^parallel-netcdf@1.14.0%gcc@11.4.0~burstbuffer+cxx~examples+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   xr2c2zv              ^parmetis@4.0.3%gcc@11.4.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
+ -   rsgojj2              ^zlib@1.3.1%gcc@11.4.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   fcw3xn3      ^platoengine@develop%gcc@11.4.0~albany_tests+analyze_tests+cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
  -   ydrgrzx          ^boost@1.86.0%gcc@11.4.0~atomic~charconv~chrono~clanglibcpp~cobalt~container~context~contract~coroutine~date_time~debug+exception~fiber+filesystem+graph~graph_parallel~icu~iostreams~json~locale~log+math~mpi+multithreaded~nowide~numpy~pic+program_options~python~random+regex+serialization+shared~signals~singlethreaded+stacktrace+system~taggedlayout~test~thread~timer~type_erasure~url~versionedlayout~wave build_system=generic cxxstd=11 patches=a440f96 visibility=hidden arch=linux-ubuntu24.04-cascadelake
- -   kla5xxe          ^googletest@1.15.2%gcc@11.4.0~absl+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=14 generator=make arch=linux-ubuntu24.04-cascadelake
- -   n2elef7          ^ipopt@3.14.5%gcc@11.4.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   w74o3ku              ^Tpmumps@3.0.4%gcc@11.4.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   gwn5iwc          ^jsoncpp@1.9.6%gcc@11.4.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   nrzhyey          ^nlopt@2.9.1%gcc@11.4.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   bhm43xq              ^python-venv@1.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   q2qukjn              ^swig@4.1.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   mzvb45h                  ^pcre2@10.44%gcc@11.4.0~jit+multibyte+pic build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   putipw5          ^py-numpy@2.2.0%gcc@11.4.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
- -   q2p6sli              ^py-cython@3.0.11%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   cu7l6ga                  ^py-setuptools@69.2.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   q3qeba5              ^py-meson-python@0.16.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   poqclit                  ^meson@1.5.1%gcc@11.4.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
- -   lbexbjb                      ^ninja@1.12.1%gcc@11.4.0+re2c build_system=generic patches=93f4bb3 arch=linux-ubuntu24.04-cascadelake
- -   znu2v3y                          ^re2c@3.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   qvuzk3g                  ^py-packaging@24.2%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   qzykykh                      ^py-flit-core@3.9.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   3jdeq7l                  ^py-pyproject-metadata@0.7.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   jzrtudv              ^py-pip@24.3.1%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   3qwwio5              ^py-wheel@0.41.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   nw35hdv          ^googletest@1.15.2%gcc@11.4.0~absl+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=14 generator=make arch=linux-ubuntu24.04-cascadelake
+ -   ug7l63b          ^ipopt@3.14.5%gcc@11.4.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   37hopsn              ^Tpmumps@3.0.4%gcc@11.4.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   emrqntk          ^jsoncpp@1.9.6%gcc@11.4.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   6omhdiw          ^nlopt@2.9.1%gcc@11.4.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   q26jttz              ^python-venv@1.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   zhm4gnq              ^swig@4.1.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   dm374kk                  ^pcre2@10.44%gcc@11.4.0~jit+multibyte+pic build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   xt6jlf4          ^py-numpy@2.2.0%gcc@11.4.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
+ -   l66cldf              ^py-cython@3.0.11%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   p5kebeo                  ^py-setuptools@69.2.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   v764ck5              ^py-meson-python@0.16.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   dnj4zjn                  ^meson@1.5.1%gcc@11.4.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
+ -   by4mkie                      ^ninja@1.12.1%gcc@11.4.0+re2c build_system=generic patches=93f4bb3 arch=linux-ubuntu24.04-cascadelake
+ -   lbvjuvz                          ^re2c@3.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   qew7mvb                  ^py-packaging@24.2%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   3kmropg                      ^py-flit-core@3.9.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   jf5eoe6                  ^py-pyproject-metadata@0.7.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   usvonj6              ^py-pip@24.3.1%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   mxcb6kl              ^py-wheel@0.41.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
 
 + return 0
 + spack install
@@ -3969,79 +2461,78 @@ Building CUDA Plato!
 ==> No patches needed for gcc-runtime
 ==> gcc-runtime: Executing phase: 'install'
 ==> gcc-runtime: Successfully installed gcc-runtime-11.4.0-5uz7uojbovt25pp2hey7hlsk5bilgd2d
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.03s.  Total: 0.07s
+  Stage: 0.00s.  Install: 0.05s.  Post-install: 0.03s.  Total: 0.09s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-5uz7uojbovt25pp2hey7hlsk5bilgd2d
-==> Installing gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz [3/94]
-==> No binary for gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz found: installing from source
+==> Installing gmake-4.4.1-wydpp3yil2spqvepibdp6qtea3mco5uu [3/94]
+==> No binary for gmake-4.4.1-wydpp3yil2spqvepibdp6qtea3mco5uu found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
 ==> No patches needed for gmake
 ==> gmake: Executing phase: 'install'
-==> gmake: Successfully installed gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz
-  Stage: 0.06s.  Install: 8.41s.  Post-install: 0.01s.  Total: 8.48s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz
-==> Installing ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo [4/94]
-==> No binary for ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
-==> No patches needed for ca-certificates-mozilla
-==> ca-certificates-mozilla: Executing phase: 'install'
-==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo
-  Stage: 0.00s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.02s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo
-==> Installing boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64 [5/94]
+==> gmake: Successfully installed gmake-4.4.1-wydpp3yil2spqvepibdp6qtea3mco5uu
+  Stage: 0.05s.  Install: 8.43s.  Post-install: 0.01s.  Total: 8.50s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gmake-4.4.1-wydpp3yil2spqvepibdp6qtea3mco5uu
+==> Installing boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64 [4/94]
 ==> No binary for boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/1b/1bed88e40401b2cb7a1f76d4bab499e352fa4d0c5f31c0dbae64e24d34d7513b.tar.bz2
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/boost/bootstrap-compiler.patch
 ==> Ran patch() for boost
 ==> boost: Executing phase: 'install'
 ==> boost: Successfully installed boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64
-  Stage: 14.71s.  Install: 59.74s.  Post-install: 2.09s.  Total: 1m 16.57s
+  Stage: 14.70s.  Install: 59.99s.  Post-install: 2.12s.  Total: 1m 16.84s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64
-==> Installing libiconv-1.17-wiw23t3lldjzey5kg5nkzltpzsyshxyr [6/94]
-==> No binary for libiconv-1.17-wiw23t3lldjzey5kg5nkzltpzsyshxyr found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
-==> No patches needed for libiconv
-==> libiconv: Executing phase: 'autoreconf'
-==> libiconv: Executing phase: 'configure'
-==> libiconv: Executing phase: 'build'
-==> libiconv: Executing phase: 'install'
-==> libiconv: Successfully installed libiconv-1.17-wiw23t3lldjzey5kg5nkzltpzsyshxyr
-  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.75s.  Build: 6.65s.  Install: 0.38s.  Post-install: 0.03s.  Total: 14.95s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libiconv-1.17-wiw23t3lldjzey5kg5nkzltpzsyshxyr
-==> Installing zlib-ng-2.2.3-fee66bphgi6vvktq5447ber3qq3poomd [7/94]
-==> No binary for zlib-ng-2.2.3-fee66bphgi6vvktq5447ber3qq3poomd found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f2/f2fb245c35082fe9ea7a22b332730f63cf1d42f04d84fe48294207d033cba4dd.tar.gz
-==> No patches needed for zlib-ng
-==> zlib-ng: Executing phase: 'autoreconf'
-==> zlib-ng: Executing phase: 'configure'
-==> zlib-ng: Executing phase: 'build'
-==> zlib-ng: Executing phase: 'install'
-==> zlib-ng: Successfully installed zlib-ng-2.2.3-fee66bphgi6vvktq5447ber3qq3poomd
-  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 2.00s.  Build: 0.89s.  Install: 0.07s.  Post-install: 0.01s.  Total: 3.04s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-ng-2.2.3-fee66bphgi6vvktq5447ber3qq3poomd
-==> Installing numdiff-5.9.0-nkhc46wixgii3w5sycindxqbndcs2cjw [8/94]
-==> No binary for numdiff-5.9.0-nkhc46wixgii3w5sycindxqbndcs2cjw found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
-==> No patches needed for numdiff
-==> numdiff: Executing phase: 'autoreconf'
-==> numdiff: Executing phase: 'configure'
-==> numdiff: Executing phase: 'build'
-==> numdiff: Executing phase: 'install'
-==> numdiff: Successfully installed numdiff-5.9.0-nkhc46wixgii3w5sycindxqbndcs2cjw
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.42s.  Build: 0.12s.  Install: 0.26s.  Post-install: 0.01s.  Total: 2.87s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-nkhc46wixgii3w5sycindxqbndcs2cjw
-==> Installing libffi-3.4.6-rvle77j6lclfxdwmzzj4wb47qecsd7hk [9/94]
-==> No binary for libffi-3.4.6-rvle77j6lclfxdwmzzj4wb47qecsd7hk found: installing from source
+==> Installing ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo [5/94]
+==> No binary for ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
+==> No patches needed for ca-certificates-mozilla
+==> ca-certificates-mozilla: Executing phase: 'install'
+==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo
+  Stage: 0.01s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-6uksmtildlszzuac64n6jydr3qtxucvo
+==> Installing libsigsegv-2.14-evjrw6hp6cwizm3woly5cqxqvjuzcsoq [6/94]
+==> No binary for libsigsegv-2.14-evjrw6hp6cwizm3woly5cqxqvjuzcsoq found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
+==> No patches needed for libsigsegv
+==> libsigsegv: Executing phase: 'autoreconf'
+==> libsigsegv: Executing phase: 'configure'
+==> libsigsegv: Executing phase: 'build'
+==> libsigsegv: Executing phase: 'install'
+==> libsigsegv: Successfully installed libsigsegv-2.14-evjrw6hp6cwizm3woly5cqxqvjuzcsoq
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.44s.  Build: 0.45s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.01s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libsigsegv-2.14-evjrw6hp6cwizm3woly5cqxqvjuzcsoq
+==> Installing libffi-3.4.6-mkhapxxfab44q7tosotuyfjgk5urtkpg [7/94]
+==> No binary for libffi-3.4.6-mkhapxxfab44q7tosotuyfjgk5urtkpg found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
 ==> No patches needed for libffi
 ==> libffi: Executing phase: 'autoreconf'
 ==> libffi: Executing phase: 'configure'
 ==> libffi: Executing phase: 'build'
 ==> libffi: Executing phase: 'install'
-==> libffi: Successfully installed libffi-3.4.6-rvle77j6lclfxdwmzzj4wb47qecsd7hk
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 0.88s.  Install: 0.16s.  Post-install: 0.01s.  Total: 3.77s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libffi-3.4.6-rvle77j6lclfxdwmzzj4wb47qecsd7hk
-==> Installing berkeley-db-18.1.40-zvomhrsz6eq2eheahcltf5geqg4qvgy4 [10/94]
-==> No binary for berkeley-db-18.1.40-zvomhrsz6eq2eheahcltf5geqg4qvgy4 found: installing from source
+==> libffi: Successfully installed libffi-3.4.6-mkhapxxfab44q7tosotuyfjgk5urtkpg
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.52s.  Build: 0.88s.  Install: 0.16s.  Post-install: 0.01s.  Total: 3.62s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libffi-3.4.6-mkhapxxfab44q7tosotuyfjgk5urtkpg
+==> Installing lz4-1.10.0-m6dzfdd2to2o5kpup5upgmggi5borl4n [8/94]
+==> No binary for lz4-1.10.0-m6dzfdd2to2o5kpup5upgmggi5borl4n found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
+==> Ran patch() for lz4
+==> lz4: Executing phase: 'edit'
+==> lz4: Executing phase: 'build'
+==> lz4: Executing phase: 'install'
+==> lz4: Successfully installed lz4-1.10.0-m6dzfdd2to2o5kpup5upgmggi5borl4n
+  Stage: 0.01s.  Edit: 0.00s.  Build: 5.82s.  Install: 0.07s.  Post-install: 0.01s.  Total: 5.92s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/lz4-1.10.0-m6dzfdd2to2o5kpup5upgmggi5borl4n
+==> Installing libiconv-1.17-35ceylhll2ub7uz5e4cmytw2on4wc5zw [9/94]
+==> No binary for libiconv-1.17-35ceylhll2ub7uz5e4cmytw2on4wc5zw found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
+==> No patches needed for libiconv
+==> libiconv: Executing phase: 'autoreconf'
+==> libiconv: Executing phase: 'configure'
+==> libiconv: Executing phase: 'build'
+==> libiconv: Executing phase: 'install'
+==> libiconv: Successfully installed libiconv-1.17-35ceylhll2ub7uz5e4cmytw2on4wc5zw
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.81s.  Build: 6.63s.  Install: 0.37s.  Post-install: 0.03s.  Total: 14.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libiconv-1.17-35ceylhll2ub7uz5e4cmytw2on4wc5zw
+==> Installing berkeley-db-18.1.40-sqvw7aornttmgveo7rqpdzqihvluc7bt [10/94]
+==> No binary for berkeley-db-18.1.40-sqvw7aornttmgveo7rqpdzqihvluc7bt found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/tls.patch
@@ -4050,227 +2541,209 @@ Building CUDA Plato!
 ==> berkeley-db: Executing phase: 'configure'
 ==> berkeley-db: Executing phase: 'build'
 ==> berkeley-db: Executing phase: 'install'
-==> berkeley-db: Successfully installed berkeley-db-18.1.40-zvomhrsz6eq2eheahcltf5geqg4qvgy4
-  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 7.47s.  Build: 5.11s.  Install: 0.24s.  Post-install: 0.02s.  Total: 13.45s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/berkeley-db-18.1.40-zvomhrsz6eq2eheahcltf5geqg4qvgy4
-==> Installing pcre2-10.44-mzvb45hdhjjwljeqmaocjk2v6r2kerzq [11/94]
-==> No binary for pcre2-10.44-mzvb45hdhjjwljeqmaocjk2v6r2kerzq found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
-==> No patches needed for pcre2
-==> pcre2: Executing phase: 'autoreconf'
-==> pcre2: Executing phase: 'configure'
-==> pcre2: Executing phase: 'build'
-==> pcre2: Executing phase: 'install'
-==> pcre2: Successfully installed pcre2-10.44-mzvb45hdhjjwljeqmaocjk2v6r2kerzq
-  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 2.21s.  Build: 11.31s.  Install: 0.37s.  Post-install: 0.04s.  Total: 14.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pcre2-10.44-mzvb45hdhjjwljeqmaocjk2v6r2kerzq
-==> Installing openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa [12/94]
-==> No binary for openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
-==> openblas: Executing phase: 'edit'
-==> openblas: Executing phase: 'build'
-==> openblas: Executing phase: 'install'
-==> openblas: Successfully installed openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa
-  Stage: 0.72s.  Edit: 0.00s.  Build: 2m 59.15s.  Install: 1.29s.  Post-install: 0.09s.  Total: 3m 1.28s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa
-==> Installing xz-5.4.6-npt5525jxv3ludjpij6itprnddg7svjv [13/94]
-==> No binary for xz-5.4.6-npt5525jxv3ludjpij6itprnddg7svjv found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
-==> No patches needed for xz
-==> xz: Executing phase: 'autoreconf'
-==> xz: Executing phase: 'configure'
-==> xz: Executing phase: 'build'
-==> xz: Executing phase: 'install'
-==> xz: Successfully installed xz-5.4.6-npt5525jxv3ludjpij6itprnddg7svjv
-  Stage: 0.25s.  Autoreconf: 0.00s.  Configure: 4.50s.  Build: 2.54s.  Install: 0.76s.  Post-install: 0.04s.  Total: 8.11s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/xz-5.4.6-npt5525jxv3ludjpij6itprnddg7svjv
-==> Installing zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy [14/94]
-==> No binary for zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy found: installing from source
+==> berkeley-db: Successfully installed berkeley-db-18.1.40-sqvw7aornttmgveo7rqpdzqihvluc7bt
+  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 7.41s.  Build: 5.11s.  Install: 0.23s.  Post-install: 0.02s.  Total: 13.37s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/berkeley-db-18.1.40-sqvw7aornttmgveo7rqpdzqihvluc7bt
+==> Installing numdiff-5.9.0-ssm7cwsof6pqxc6qdtqlrcpvj6ovzwp3 [11/94]
+==> No binary for numdiff-5.9.0-ssm7cwsof6pqxc6qdtqlrcpvj6ovzwp3 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
+==> No patches needed for numdiff
+==> numdiff: Executing phase: 'autoreconf'
+==> numdiff: Executing phase: 'configure'
+==> numdiff: Executing phase: 'build'
+==> numdiff: Executing phase: 'install'
+==> numdiff: Successfully installed numdiff-5.9.0-ssm7cwsof6pqxc6qdtqlrcpvj6ovzwp3
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.38s.  Build: 0.12s.  Install: 0.26s.  Post-install: 0.01s.  Total: 2.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-ssm7cwsof6pqxc6qdtqlrcpvj6ovzwp3
+==> Installing zlib-1.3.1-rsgojj25exjv3jqoqfdermlwanne7bhr [12/94]
+==> No binary for zlib-1.3.1-rsgojj25exjv3jqoqfdermlwanne7bhr found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
 ==> No patches needed for zlib
 ==> zlib: Executing phase: 'edit'
 ==> zlib: Executing phase: 'build'
 ==> zlib: Executing phase: 'install'
-==> zlib: Successfully installed zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy
-  Stage: 0.03s.  Edit: 0.23s.  Build: 0.43s.  Install: 0.08s.  Post-install: 0.01s.  Total: 0.80s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy
-==> Installing libmd-1.0.4-rnbimj2xsf57phj5gy5i2kiera6taiou [15/94]
-==> No binary for libmd-1.0.4-rnbimj2xsf57phj5gy5i2kiera6taiou found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
-==> No patches needed for libmd
-==> libmd: Executing phase: 'autoreconf'
-==> libmd: Executing phase: 'configure'
-==> libmd: Executing phase: 'build'
-==> libmd: Executing phase: 'install'
-==> libmd: Successfully installed libmd-1.0.4-rnbimj2xsf57phj5gy5i2kiera6taiou
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.00s.  Build: 0.49s.  Install: 0.12s.  Post-install: 0.01s.  Total: 2.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libmd-1.0.4-rnbimj2xsf57phj5gy5i2kiera6taiou
-==> Installing lz4-1.10.0-ebv55ce24as2bo7i24u4qwx35vkuh3vy [16/94]
-==> No binary for lz4-1.10.0-ebv55ce24as2bo7i24u4qwx35vkuh3vy found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
-==> Ran patch() for lz4
-==> lz4: Executing phase: 'edit'
-==> lz4: Executing phase: 'build'
-==> lz4: Executing phase: 'install'
-==> lz4: Successfully installed lz4-1.10.0-ebv55ce24as2bo7i24u4qwx35vkuh3vy
-  Stage: 0.02s.  Edit: 0.00s.  Build: 5.80s.  Install: 0.06s.  Post-install: 0.01s.  Total: 5.91s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/lz4-1.10.0-ebv55ce24as2bo7i24u4qwx35vkuh3vy
-==> Installing util-macros-1.20.1-cslxk3xwk3mha2zyjcuxqlmlf3q6unpp [17/94]
-==> No binary for util-macros-1.20.1-cslxk3xwk3mha2zyjcuxqlmlf3q6unpp found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
-==> No patches needed for util-macros
-==> util-macros: Executing phase: 'autoreconf'
-==> util-macros: Executing phase: 'configure'
-==> util-macros: Executing phase: 'build'
-==> util-macros: Executing phase: 'install'
-==> util-macros: Successfully installed util-macros-1.20.1-cslxk3xwk3mha2zyjcuxqlmlf3q6unpp
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.21s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-macros-1.20.1-cslxk3xwk3mha2zyjcuxqlmlf3q6unpp
-==> Installing zstd-1.5.6-j3jsdw4cegr3665kb2lyf7xnhd7izihl [18/94]
-==> No binary for zstd-1.5.6-j3jsdw4cegr3665kb2lyf7xnhd7izihl found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
-==> No patches needed for zstd
-==> zstd: Executing phase: 'edit'
-==> zstd: Executing phase: 'build'
-==> zstd: Executing phase: 'install'
-==> zstd: Successfully installed zstd-1.5.6-j3jsdw4cegr3665kb2lyf7xnhd7izihl
-  Stage: 0.05s.  Edit: 0.00s.  Build: 0.00s.  Install: 12.21s.  Post-install: 0.01s.  Total: 12.29s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zstd-1.5.6-j3jsdw4cegr3665kb2lyf7xnhd7izihl
-==> Installing libsigsegv-2.14-vgpsiy222rpyomihzovsebwtmgokv263 [19/94]
-==> No binary for libsigsegv-2.14-vgpsiy222rpyomihzovsebwtmgokv263 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
-==> No patches needed for libsigsegv
-==> libsigsegv: Executing phase: 'autoreconf'
-==> libsigsegv: Executing phase: 'configure'
-==> libsigsegv: Executing phase: 'build'
-==> libsigsegv: Executing phase: 'install'
-==> libsigsegv: Successfully installed libsigsegv-2.14-vgpsiy222rpyomihzovsebwtmgokv263
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.48s.  Build: 0.44s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.05s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libsigsegv-2.14-vgpsiy222rpyomihzovsebwtmgokv263
-==> Installing pkgconf-2.3.0-55ygkz4qqoy24rwqj7ec4trubo5qvoto [20/94]
-==> No binary for pkgconf-2.3.0-55ygkz4qqoy24rwqj7ec4trubo5qvoto found: installing from source
+==> zlib: Successfully installed zlib-1.3.1-rsgojj25exjv3jqoqfdermlwanne7bhr
+  Stage: 0.03s.  Edit: 0.25s.  Build: 0.42s.  Install: 0.08s.  Post-install: 0.01s.  Total: 0.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-rsgojj25exjv3jqoqfdermlwanne7bhr
+==> Installing pkgconf-2.3.0-n5v677fpkjzdosl46nbtuv4gavxoo6x3 [13/94]
+==> No binary for pkgconf-2.3.0-n5v677fpkjzdosl46nbtuv4gavxoo6x3 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3a/3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b.tar.xz
 ==> No patches needed for pkgconf
 ==> pkgconf: Executing phase: 'autoreconf'
 ==> pkgconf: Executing phase: 'configure'
 ==> pkgconf: Executing phase: 'build'
 ==> pkgconf: Executing phase: 'install'
-==> pkgconf: Successfully installed pkgconf-2.3.0-55ygkz4qqoy24rwqj7ec4trubo5qvoto
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 1.56s.  Build: 0.80s.  Install: 0.14s.  Post-install: 0.01s.  Total: 2.56s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pkgconf-2.3.0-55ygkz4qqoy24rwqj7ec4trubo5qvoto
-==> Installing diffutils-3.10-tcbdtvcizdorbpcs2nrzpucscmhhh3bf [21/94]
-==> No binary for diffutils-3.10-tcbdtvcizdorbpcs2nrzpucscmhhh3bf found: installing from source
+==> pkgconf: Successfully installed pkgconf-2.3.0-n5v677fpkjzdosl46nbtuv4gavxoo6x3
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 1.58s.  Build: 0.80s.  Install: 0.14s.  Post-install: 0.01s.  Total: 2.58s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pkgconf-2.3.0-n5v677fpkjzdosl46nbtuv4gavxoo6x3
+==> Installing openblas-0.3.28-i2s6wu457asfz6hlrrud5izpfscab2vb [14/94]
+==> No binary for openblas-0.3.28-i2s6wu457asfz6hlrrud5izpfscab2vb found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
+==> openblas: Executing phase: 'edit'
+==> openblas: Executing phase: 'build'
+==> openblas: Executing phase: 'install'
+==> openblas: Successfully installed openblas-0.3.28-i2s6wu457asfz6hlrrud5izpfscab2vb
+  Stage: 0.71s.  Edit: 0.00s.  Build: 2m 58.75s.  Install: 1.29s.  Post-install: 0.09s.  Total: 3m 0.87s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openblas-0.3.28-i2s6wu457asfz6hlrrud5izpfscab2vb
+==> Installing pcre2-10.44-dm374kkwsm6ybh73242bvbye56te5fsk [15/94]
+==> No binary for pcre2-10.44-dm374kkwsm6ybh73242bvbye56te5fsk found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
+==> No patches needed for pcre2
+==> pcre2: Executing phase: 'autoreconf'
+==> pcre2: Executing phase: 'configure'
+==> pcre2: Executing phase: 'build'
+==> pcre2: Executing phase: 'install'
+==> pcre2: Successfully installed pcre2-10.44-dm374kkwsm6ybh73242bvbye56te5fsk
+  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 2.19s.  Build: 11.20s.  Install: 0.37s.  Post-install: 0.04s.  Total: 14.07s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pcre2-10.44-dm374kkwsm6ybh73242bvbye56te5fsk
+==> Installing libmd-1.0.4-276kqdgo5a3j3xhnrnfspeshwcv3f375 [16/94]
+==> No binary for libmd-1.0.4-276kqdgo5a3j3xhnrnfspeshwcv3f375 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
+==> No patches needed for libmd
+==> libmd: Executing phase: 'autoreconf'
+==> libmd: Executing phase: 'configure'
+==> libmd: Executing phase: 'build'
+==> libmd: Executing phase: 'install'
+==> libmd: Successfully installed libmd-1.0.4-276kqdgo5a3j3xhnrnfspeshwcv3f375
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.02s.  Build: 0.49s.  Install: 0.12s.  Post-install: 0.01s.  Total: 2.69s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libmd-1.0.4-276kqdgo5a3j3xhnrnfspeshwcv3f375
+==> Installing util-macros-1.20.1-azke4enrfhki2iqrztowlqqdkk532ckv [17/94]
+==> No binary for util-macros-1.20.1-azke4enrfhki2iqrztowlqqdkk532ckv found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
+==> No patches needed for util-macros
+==> util-macros: Executing phase: 'autoreconf'
+==> util-macros: Executing phase: 'configure'
+==> util-macros: Executing phase: 'build'
+==> util-macros: Executing phase: 'install'
+==> util-macros: Successfully installed util-macros-1.20.1-azke4enrfhki2iqrztowlqqdkk532ckv
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.21s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-macros-1.20.1-azke4enrfhki2iqrztowlqqdkk532ckv
+==> Installing zlib-ng-2.2.3-eqphhrksonfvxhm4buhmu4k4zv7uagej [18/94]
+==> No binary for zlib-ng-2.2.3-eqphhrksonfvxhm4buhmu4k4zv7uagej found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f2/f2fb245c35082fe9ea7a22b332730f63cf1d42f04d84fe48294207d033cba4dd.tar.gz
+==> No patches needed for zlib-ng
+==> zlib-ng: Executing phase: 'autoreconf'
+==> zlib-ng: Executing phase: 'configure'
+==> zlib-ng: Executing phase: 'build'
+==> zlib-ng: Executing phase: 'install'
+==> zlib-ng: Successfully installed zlib-ng-2.2.3-eqphhrksonfvxhm4buhmu4k4zv7uagej
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 1.96s.  Build: 0.87s.  Install: 0.07s.  Post-install: 0.01s.  Total: 2.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-ng-2.2.3-eqphhrksonfvxhm4buhmu4k4zv7uagej
+==> Installing xz-5.4.6-pn3zg3b3pfnvegd7b4wczkwk7cwq72n3 [19/94]
+==> No binary for xz-5.4.6-pn3zg3b3pfnvegd7b4wczkwk7cwq72n3 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
+==> No patches needed for xz
+==> xz: Executing phase: 'autoreconf'
+==> xz: Executing phase: 'configure'
+==> xz: Executing phase: 'build'
+==> xz: Executing phase: 'install'
+==> xz: Successfully installed xz-5.4.6-pn3zg3b3pfnvegd7b4wczkwk7cwq72n3
+  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 4.41s.  Build: 2.52s.  Install: 0.75s.  Post-install: 0.04s.  Total: 7.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/xz-5.4.6-pn3zg3b3pfnvegd7b4wczkwk7cwq72n3
+==> Installing zstd-1.5.6-xeptz4hqiujqpeb7vjzd2cb3oociy3yo [20/94]
+==> No binary for zstd-1.5.6-xeptz4hqiujqpeb7vjzd2cb3oociy3yo found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
+==> No patches needed for zstd
+==> zstd: Executing phase: 'edit'
+==> zstd: Executing phase: 'build'
+==> zstd: Executing phase: 'install'
+==> zstd: Successfully installed zstd-1.5.6-xeptz4hqiujqpeb7vjzd2cb3oociy3yo
+  Stage: 0.06s.  Edit: 0.00s.  Build: 0.00s.  Install: 11.96s.  Post-install: 0.01s.  Total: 12.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zstd-1.5.6-xeptz4hqiujqpeb7vjzd2cb3oociy3yo
+==> Installing diffutils-3.10-jtto57wkgsjfczxfg5mjfzqledvtztoo [21/94]
+==> No binary for diffutils-3.10-jtto57wkgsjfczxfg5mjfzqledvtztoo found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/90/90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e.tar.xz
 ==> No patches needed for diffutils
 ==> diffutils: Executing phase: 'autoreconf'
 ==> diffutils: Executing phase: 'configure'
 ==> diffutils: Executing phase: 'build'
 ==> diffutils: Executing phase: 'install'
-==> diffutils: Successfully installed diffutils-3.10-tcbdtvcizdorbpcs2nrzpucscmhhh3bf
-  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 17.40s.  Build: 1.35s.  Install: 0.34s.  Post-install: 0.02s.  Total: 19.22s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/diffutils-3.10-tcbdtvcizdorbpcs2nrzpucscmhhh3bf
-==> Installing pigz-2.8-cwctv5e4hl3kg2nkuengjoc7w7nkpdjw [22/94]
-==> No binary for pigz-2.8-cwctv5e4hl3kg2nkuengjoc7w7nkpdjw found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
-==> No patches needed for pigz
-==> pigz: Executing phase: 'edit'
-==> pigz: Executing phase: 'build'
-==> pigz: Executing phase: 'install'
-==> pigz: Successfully installed pigz-2.8-cwctv5e4hl3kg2nkuengjoc7w7nkpdjw
-  Stage: 0.01s.  Edit: 0.00s.  Build: 1.12s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.16s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pigz-2.8-cwctv5e4hl3kg2nkuengjoc7w7nkpdjw
-==> Installing libbsd-0.12.2-6lzvt5i5l74njnvdicvzqrct4deudqs5 [23/94]
-==> No binary for libbsd-0.12.2-6lzvt5i5l74njnvdicvzqrct4deudqs5 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
-==> No patches needed for libbsd
-==> libbsd: Executing phase: 'autoreconf'
-==> libbsd: Executing phase: 'configure'
-==> libbsd: Executing phase: 'build'
-==> libbsd: Executing phase: 'install'
-==> libbsd: Successfully installed libbsd-0.12.2-6lzvt5i5l74njnvdicvzqrct4deudqs5
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 3.71s.  Build: 1.01s.  Install: 0.19s.  Post-install: 0.04s.  Total: 5.00s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libbsd-0.12.2-6lzvt5i5l74njnvdicvzqrct4deudqs5
-==> Installing swig-4.1.1-q2qukjnblb7seipp7vygnou46rjjnwbc [24/94]
-==> No binary for swig-4.1.1-q2qukjnblb7seipp7vygnou46rjjnwbc found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
-==> No patches needed for swig
-==> swig: Executing phase: 'autoreconf'
-==> swig: Executing phase: 'configure'
-==> swig: Executing phase: 'build'
-==> swig: Executing phase: 'install'
-==> swig: Successfully installed swig-4.1.1-q2qukjnblb7seipp7vygnou46rjjnwbc
-  Stage: 0.18s.  Autoreconf: 0.00s.  Configure: 3.65s.  Build: 3.96s.  Install: 1.83s.  Post-install: 0.11s.  Total: 9.76s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/swig-4.1.1-q2qukjnblb7seipp7vygnou46rjjnwbc
-==> Installing libpciaccess-0.17-t5s2afaghledhvd3sz2dgq5uabpfnxcp [25/94]
-==> No binary for libpciaccess-0.17-t5s2afaghledhvd3sz2dgq5uabpfnxcp found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
-==> No patches needed for libpciaccess
-==> libpciaccess: Executing phase: 'autoreconf'
-==> libpciaccess: Executing phase: 'configure'
-==> libpciaccess: Executing phase: 'build'
-==> libpciaccess: Executing phase: 'install'
-==> libpciaccess: Successfully installed libpciaccess-0.17-t5s2afaghledhvd3sz2dgq5uabpfnxcp
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.47s.  Build: 0.66s.  Install: 0.11s.  Post-install: 0.01s.  Total: 3.30s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-t5s2afaghledhvd3sz2dgq5uabpfnxcp
-==> Installing util-linux-uuid-2.40.2-iqusx67def7dqzrfebpspiae27oxuglu [26/94]
-==> No binary for util-linux-uuid-2.40.2-iqusx67def7dqzrfebpspiae27oxuglu found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
-==> No patches needed for util-linux-uuid
-==> util-linux-uuid: Executing phase: 'autoreconf'
-==> util-linux-uuid: Executing phase: 'configure'
-==> util-linux-uuid: Executing phase: 'build'
-==> util-linux-uuid: Executing phase: 'install'
-==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-iqusx67def7dqzrfebpspiae27oxuglu
-  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 9.56s.  Build: 0.54s.  Install: 0.27s.  Post-install: 0.03s.  Total: 10.86s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-linux-uuid-2.40.2-iqusx67def7dqzrfebpspiae27oxuglu
-==> Installing ncurses-6.5-mnnkm5ico2jjjckq63i5ltkytg6qbec7 [27/94]
-==> No binary for ncurses-6.5-mnnkm5ico2jjjckq63i5ltkytg6qbec7 found: installing from source
+==> diffutils: Successfully installed diffutils-3.10-jtto57wkgsjfczxfg5mjfzqledvtztoo
+  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 17.30s.  Build: 1.34s.  Install: 0.34s.  Post-install: 0.02s.  Total: 19.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/diffutils-3.10-jtto57wkgsjfczxfg5mjfzqledvtztoo
+==> Installing ncurses-6.5-poyrbcfhaeyxv6zazx2iab3hbqidlsfm [22/94]
+==> No binary for ncurses-6.5-poyrbcfhaeyxv6zazx2iab3hbqidlsfm found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
 ==> ncurses: Executing phase: 'autoreconf'
 ==> ncurses: Executing phase: 'configure'
 ==> ncurses: Executing phase: 'build'
 ==> ncurses: Executing phase: 'install'
-==> ncurses: Successfully installed ncurses-6.5-mnnkm5ico2jjjckq63i5ltkytg6qbec7
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 19.28s.  Build: 13.17s.  Install: 3.59s.  Post-install: 0.35s.  Total: 36.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ncurses-6.5-mnnkm5ico2jjjckq63i5ltkytg6qbec7
-==> Installing libxml2-2.13.5-rvtke7y2k45foykl6jqywadsgkyvsdlo [28/94]
-==> No binary for libxml2-2.13.5-rvtke7y2k45foykl6jqywadsgkyvsdlo found: installing from source
+==> ncurses: Successfully installed ncurses-6.5-poyrbcfhaeyxv6zazx2iab3hbqidlsfm
+  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 19.27s.  Build: 13.05s.  Install: 3.57s.  Post-install: 0.35s.  Total: 36.36s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ncurses-6.5-poyrbcfhaeyxv6zazx2iab3hbqidlsfm
+==> Installing util-linux-uuid-2.40.2-liprqg4jguaei6ux5ueefdslb7343wss [23/94]
+==> No binary for util-linux-uuid-2.40.2-liprqg4jguaei6ux5ueefdslb7343wss found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
+==> No patches needed for util-linux-uuid
+==> util-linux-uuid: Executing phase: 'autoreconf'
+==> util-linux-uuid: Executing phase: 'configure'
+==> util-linux-uuid: Executing phase: 'build'
+==> util-linux-uuid: Executing phase: 'install'
+==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-liprqg4jguaei6ux5ueefdslb7343wss
+  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 9.43s.  Build: 0.54s.  Install: 0.27s.  Post-install: 0.03s.  Total: 10.74s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-linux-uuid-2.40.2-liprqg4jguaei6ux5ueefdslb7343wss
+==> Installing libbsd-0.12.2-yn4eeh3ef5wvczfw5dlojxujjnxe3fgj [24/94]
+==> No binary for libbsd-0.12.2-yn4eeh3ef5wvczfw5dlojxujjnxe3fgj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
+==> No patches needed for libbsd
+==> libbsd: Executing phase: 'autoreconf'
+==> libbsd: Executing phase: 'configure'
+==> libbsd: Executing phase: 'build'
+==> libbsd: Executing phase: 'install'
+==> libbsd: Successfully installed libbsd-0.12.2-yn4eeh3ef5wvczfw5dlojxujjnxe3fgj
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 3.68s.  Build: 1.00s.  Install: 0.19s.  Post-install: 0.04s.  Total: 4.95s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libbsd-0.12.2-yn4eeh3ef5wvczfw5dlojxujjnxe3fgj
+==> Installing libpciaccess-0.17-ahz25gk6g4wcfrjnnfzpgzyphbp4htzk [25/94]
+==> No binary for libpciaccess-0.17-ahz25gk6g4wcfrjnnfzpgzyphbp4htzk found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
+==> No patches needed for libpciaccess
+==> libpciaccess: Executing phase: 'autoreconf'
+==> libpciaccess: Executing phase: 'configure'
+==> libpciaccess: Executing phase: 'build'
+==> libpciaccess: Executing phase: 'install'
+==> libpciaccess: Successfully installed libpciaccess-0.17-ahz25gk6g4wcfrjnnfzpgzyphbp4htzk
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.48s.  Build: 0.65s.  Install: 0.11s.  Post-install: 0.01s.  Total: 3.30s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-ahz25gk6g4wcfrjnnfzpgzyphbp4htzk
+==> Installing pigz-2.8-qwqx7vwigzthxvako5shpshyjn7cd7lz [26/94]
+==> No binary for pigz-2.8-qwqx7vwigzthxvako5shpshyjn7cd7lz found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
+==> No patches needed for pigz
+==> pigz: Executing phase: 'edit'
+==> pigz: Executing phase: 'build'
+==> pigz: Executing phase: 'install'
+==> pigz: Successfully installed pigz-2.8-qwqx7vwigzthxvako5shpshyjn7cd7lz
+  Stage: 0.01s.  Edit: 0.00s.  Build: 1.12s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pigz-2.8-qwqx7vwigzthxvako5shpshyjn7cd7lz
+==> Installing swig-4.1.1-zhm4gnqzv453lq2btk76qyrhrjkqcp52 [27/94]
+==> No binary for swig-4.1.1-zhm4gnqzv453lq2btk76qyrhrjkqcp52 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
+==> No patches needed for swig
+==> swig: Executing phase: 'autoreconf'
+==> swig: Executing phase: 'configure'
+==> swig: Executing phase: 'build'
+==> swig: Executing phase: 'install'
+==> swig: Successfully installed swig-4.1.1-zhm4gnqzv453lq2btk76qyrhrjkqcp52
+  Stage: 0.18s.  Autoreconf: 0.00s.  Configure: 3.66s.  Build: 3.94s.  Install: 1.81s.  Post-install: 0.11s.  Total: 9.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/swig-4.1.1-zhm4gnqzv453lq2btk76qyrhrjkqcp52
+==> Installing libxml2-2.13.5-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5 [28/94]
+==> No binary for libxml2-2.13.5-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/74/74fc163217a3964257d3be39af943e08861263c4231f9ef5b496b6f6d4c7b2b6.tar.xz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
 ==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-xmlts-rvtke7y2k45foykl6jqywadsgkyvsdlo/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.5-rvtke7y2k45foykl6jqywadsgkyvsdlo/spack-src/xmlconf
+	source: /tmp/hansen/spack-stage/resource-xmlts-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.5-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5/spack-src/xmlconf
 ==> Ran patch() for libxml2
 ==> libxml2: Executing phase: 'autoreconf'
 ==> libxml2: Executing phase: 'configure'
 ==> libxml2: Executing phase: 'build'
 ==> libxml2: Executing phase: 'install'
-==> libxml2: Successfully installed libxml2-2.13.5-rvtke7y2k45foykl6jqywadsgkyvsdlo
-  Stage: 0.41s.  Autoreconf: 0.00s.  Configure: 2.24s.  Build: 4.70s.  Install: 0.18s.  Post-install: 0.03s.  Total: 7.60s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxml2-2.13.5-rvtke7y2k45foykl6jqywadsgkyvsdlo
-==> Installing nghttp2-1.64.0-llf77qntkr6ew7gysopo3utw2bsmeteg [29/94]
-==> No binary for nghttp2-1.64.0-llf77qntkr6ew7gysopo3utw2bsmeteg found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/20/20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8.tar.gz
-==> No patches needed for nghttp2
-==> nghttp2: Executing phase: 'autoreconf'
-==> nghttp2: Executing phase: 'configure'
-==> nghttp2: Executing phase: 'build'
-==> nghttp2: Executing phase: 'install'
-==> nghttp2: Successfully installed nghttp2-1.64.0-llf77qntkr6ew7gysopo3utw2bsmeteg
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 5.79s.  Build: 2.44s.  Install: 0.18s.  Post-install: 0.01s.  Total: 8.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nghttp2-1.64.0-llf77qntkr6ew7gysopo3utw2bsmeteg
-==> Installing bzip2-1.0.8-okkd53l5rh4e3qrdyfjrqjgeu5ym7uv4 [30/94]
-==> No binary for bzip2-1.0.8-okkd53l5rh4e3qrdyfjrqjgeu5ym7uv4 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
-==> Ran patch() for bzip2
-==> bzip2: Executing phase: 'install'
-==> bzip2: Successfully installed bzip2-1.0.8-okkd53l5rh4e3qrdyfjrqjgeu5ym7uv4
-  Stage: 0.03s.  Install: 1.57s.  Post-install: 0.01s.  Total: 1.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-okkd53l5rh4e3qrdyfjrqjgeu5ym7uv4
-==> Installing m4-1.4.19-tt2tbil2775z74srwsmcsuqxclq4tw5j [31/94]
-==> No binary for m4-1.4.19-tt2tbil2775z74srwsmcsuqxclq4tw5j found: installing from source
+==> libxml2: Successfully installed libxml2-2.13.5-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5
+  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 2.21s.  Build: 4.69s.  Install: 0.17s.  Post-install: 0.03s.  Total: 7.54s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxml2-2.13.5-qmv3rmp2dqv7nkw2d5qz3c43lcrwojw5
+==> Installing m4-1.4.19-krsw2dxb4vln5yfygextkmytjoc4d35r [29/94]
+==> No binary for m4-1.4.19-krsw2dxb4vln5yfygextkmytjoc4d35r found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.2.patch
@@ -4279,22 +2752,30 @@ Building CUDA Plato!
 ==> m4: Executing phase: 'configure'
 ==> m4: Executing phase: 'build'
 ==> m4: Executing phase: 'install'
-==> m4: Successfully installed m4-1.4.19-tt2tbil2775z74srwsmcsuqxclq4tw5j
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 21.01s.  Build: 2.89s.  Install: 0.38s.  Post-install: 0.02s.  Total: 24.43s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/m4-1.4.19-tt2tbil2775z74srwsmcsuqxclq4tw5j
-==> Installing expat-2.6.4-yh47db5tdprbrv3c47rf2wcgxvefyohj [32/94]
-==> No binary for expat-2.6.4-yh47db5tdprbrv3c47rf2wcgxvefyohj found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
-==> No patches needed for expat
-==> expat: Executing phase: 'autoreconf'
-==> expat: Executing phase: 'configure'
-==> expat: Executing phase: 'build'
-==> expat: Executing phase: 'install'
-==> expat: Successfully installed expat-2.6.4-yh47db5tdprbrv3c47rf2wcgxvefyohj
-  Stage: 0.08s.  Autoreconf: 0.00s.  Configure: 2.74s.  Build: 3.61s.  Install: 0.17s.  Post-install: 0.01s.  Total: 6.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/expat-2.6.4-yh47db5tdprbrv3c47rf2wcgxvefyohj
-==> Installing readline-8.2-ikgen2ozruy5jk73hn36lv3ksbokuuy3 [33/94]
-==> No binary for readline-8.2-ikgen2ozruy5jk73hn36lv3ksbokuuy3 found: installing from source
+==> m4: Successfully installed m4-1.4.19-krsw2dxb4vln5yfygextkmytjoc4d35r
+  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 20.80s.  Build: 2.88s.  Install: 0.39s.  Post-install: 0.02s.  Total: 24.21s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/m4-1.4.19-krsw2dxb4vln5yfygextkmytjoc4d35r
+==> Installing bzip2-1.0.8-brpsdiwoufwhiwjipjiqm63dhki7yi2q [30/94]
+==> No binary for bzip2-1.0.8-brpsdiwoufwhiwjipjiqm63dhki7yi2q found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
+==> Ran patch() for bzip2
+==> bzip2: Executing phase: 'install'
+==> bzip2: Successfully installed bzip2-1.0.8-brpsdiwoufwhiwjipjiqm63dhki7yi2q
+  Stage: 0.02s.  Install: 1.60s.  Post-install: 0.01s.  Total: 1.64s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-brpsdiwoufwhiwjipjiqm63dhki7yi2q
+==> Installing nghttp2-1.64.0-mmangwshvsfthhb34f5ytmndcjlwxvxh [31/94]
+==> No binary for nghttp2-1.64.0-mmangwshvsfthhb34f5ytmndcjlwxvxh found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/20/20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8.tar.gz
+==> No patches needed for nghttp2
+==> nghttp2: Executing phase: 'autoreconf'
+==> nghttp2: Executing phase: 'configure'
+==> nghttp2: Executing phase: 'build'
+==> nghttp2: Executing phase: 'install'
+==> nghttp2: Successfully installed nghttp2-1.64.0-mmangwshvsfthhb34f5ytmndcjlwxvxh
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 5.75s.  Build: 2.44s.  Install: 0.18s.  Post-install: 0.01s.  Total: 8.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nghttp2-1.64.0-mmangwshvsfthhb34f5ytmndcjlwxvxh
+==> Installing readline-8.2-4b7cyvekdivcljq45l7qrftbla6577zh [32/94]
+==> No binary for readline-8.2-4b7cyvekdivcljq45l7qrftbla6577zh found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e0/e06503822c62f7bc0d9f387d4c78c09e0ce56e53872011363c74786c7cd4c053
@@ -4326,214 +2807,225 @@ Building CUDA Plato!
 ==> readline: Executing phase: 'configure'
 ==> readline: Executing phase: 'build'
 ==> readline: Executing phase: 'install'
-==> readline: Successfully installed readline-8.2-ikgen2ozruy5jk73hn36lv3ksbokuuy3
-  Stage: 0.08s.  Autoreconf: 0.00s.  Configure: 3.25s.  Build: 1.07s.  Install: 0.09s.  Post-install: 0.02s.  Total: 4.53s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/readline-8.2-ikgen2ozruy5jk73hn36lv3ksbokuuy3
-==> Installing libedit-3.1-20240808-cmvzezqfs53uy2rj273rtb2ffyjdaqwb [34/94]
-==> No binary for libedit-3.1-20240808-cmvzezqfs53uy2rj273rtb2ffyjdaqwb found: installing from source
+==> readline: Successfully installed readline-8.2-4b7cyvekdivcljq45l7qrftbla6577zh
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 3.25s.  Build: 1.02s.  Install: 0.09s.  Post-install: 0.02s.  Total: 4.47s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/readline-8.2-4b7cyvekdivcljq45l7qrftbla6577zh
+==> Installing libedit-3.1-20240808-l4ygdj7mgug75ivsmu3s73ttmtvy4pai [33/94]
+==> No binary for libedit-3.1-20240808-l4ygdj7mgug75ivsmu3s73ttmtvy4pai found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5f0573349d77c4a48967191cdd6634dd7aa5f6398c6a57fe037cc02696d6099f.tar.gz
 ==> No patches needed for libedit
 ==> libedit: Executing phase: 'autoreconf'
 ==> libedit: Executing phase: 'configure'
 ==> libedit: Executing phase: 'build'
 ==> libedit: Executing phase: 'install'
-==> libedit: Successfully installed libedit-3.1-20240808-cmvzezqfs53uy2rj273rtb2ffyjdaqwb
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 3.07s.  Build: 1.56s.  Install: 0.14s.  Post-install: 0.02s.  Total: 4.84s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libedit-3.1-20240808-cmvzezqfs53uy2rj273rtb2ffyjdaqwb
-==> Installing cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4 [35/94]
-==> No binary for cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4 found: installing from source
+==> libedit: Successfully installed libedit-3.1-20240808-l4ygdj7mgug75ivsmu3s73ttmtvy4pai
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 3.04s.  Build: 1.56s.  Install: 0.15s.  Post-install: 0.01s.  Total: 4.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libedit-3.1-20240808-l4ygdj7mgug75ivsmu3s73ttmtvy4pai
+==> Installing expat-2.6.4-pvz7fszp6nutdpbigfiqzvddlvd3m6vf [34/94]
+==> No binary for expat-2.6.4-pvz7fszp6nutdpbigfiqzvddlvd3m6vf found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
+==> No patches needed for expat
+==> expat: Executing phase: 'autoreconf'
+==> expat: Executing phase: 'configure'
+==> expat: Executing phase: 'build'
+==> expat: Executing phase: 'install'
+==> expat: Successfully installed expat-2.6.4-pvz7fszp6nutdpbigfiqzvddlvd3m6vf
+  Stage: 0.08s.  Autoreconf: 0.00s.  Configure: 2.73s.  Build: 3.61s.  Install: 0.16s.  Post-install: 0.01s.  Total: 6.62s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/expat-2.6.4-pvz7fszp6nutdpbigfiqzvddlvd3m6vf
+==> Installing cuda-11.6.2-dw66mo5tvp26bgty43nt2d2kcljwkzb4 [35/94]
+==> No binary for cuda-11.6.2-dw66mo5tvp26bgty43nt2d2kcljwkzb4 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/99/99b7a73dcc52a52cef4c1fceb4a60c3015ac9b6404082c1677d9efdaba1d4593
 ==> No patches needed for cuda
 ==> cuda: Executing phase: 'install'
-==> cuda: Successfully installed cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4
-  Stage: 11m 44.32s.  Install: 1m 11.40s.  Post-install: 6.84s.  Total: 13m 2.58s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4
-==> Installing tar-1.35-f4woecszfwsc3pdcfl6wex5mwk4s3wla [36/94]
-==> No binary for tar-1.35-f4woecszfwsc3pdcfl6wex5mwk4s3wla found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/14/14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e.tar.gz
-==> No patches needed for tar
-==> tar: Executing phase: 'autoreconf'
-==> tar: Executing phase: 'configure'
-==> tar: Executing phase: 'build'
-==> tar: Executing phase: 'install'
-==> tar: Successfully installed tar-1.35-f4woecszfwsc3pdcfl6wex5mwk4s3wla
-  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 56.16s.  Build: 2.12s.  Install: 0.30s.  Post-install: 0.01s.  Total: 58.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tar-1.35-f4woecszfwsc3pdcfl6wex5mwk4s3wla
-==> Installing bison-3.8.2-akwole77ewpmq4xlo5j5yldrpxgbo4cv [37/94]
-==> No binary for bison-3.8.2-akwole77ewpmq4xlo5j5yldrpxgbo4cv found: installing from source
+==> cuda: Successfully installed cuda-11.6.2-dw66mo5tvp26bgty43nt2d2kcljwkzb4
+  Stage: 11m 44.44s.  Install: 1m 13.11s.  Post-install: 6.42s.  Total: 13m 3.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-dw66mo5tvp26bgty43nt2d2kcljwkzb4
+==> Installing bison-3.8.2-mftatzlhxvdszm2svmpdny325r7faped [36/94]
+==> No binary for bison-3.8.2-mftatzlhxvdszm2svmpdny325r7faped found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
 ==> No patches needed for bison
 ==> bison: Executing phase: 'autoreconf'
 ==> bison: Executing phase: 'configure'
 ==> bison: Executing phase: 'build'
 ==> bison: Executing phase: 'install'
-==> bison: Successfully installed bison-3.8.2-akwole77ewpmq4xlo5j5yldrpxgbo4cv
-  Stage: 0.19s.  Autoreconf: 0.00s.  Configure: 17.00s.  Build: 1.53s.  Install: 0.62s.  Post-install: 0.05s.  Total: 19.44s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bison-3.8.2-akwole77ewpmq4xlo5j5yldrpxgbo4cv
-==> Installing gdbm-1.23-myq2kj7qudisrixwfvittwlvcgdityjg [38/94]
-==> No binary for gdbm-1.23-myq2kj7qudisrixwfvittwlvcgdityjg found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
-==> No patches needed for gdbm
-==> gdbm: Executing phase: 'autoreconf'
-==> gdbm: Executing phase: 'configure'
-==> gdbm: Executing phase: 'build'
-==> gdbm: Executing phase: 'install'
-==> gdbm: Successfully installed gdbm-1.23-myq2kj7qudisrixwfvittwlvcgdityjg
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.63s.  Build: 1.55s.  Install: 0.37s.  Post-install: 0.02s.  Total: 4.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gdbm-1.23-myq2kj7qudisrixwfvittwlvcgdityjg
-==> Installing sqlite-3.46.0-lgth4xktmqo72x3hmnx4rsfvh3yz3p4q [39/94]
-==> No binary for sqlite-3.46.0-lgth4xktmqo72x3hmnx4rsfvh3yz3p4q found: installing from source
+==> bison: Successfully installed bison-3.8.2-mftatzlhxvdszm2svmpdny325r7faped
+  Stage: 0.19s.  Autoreconf: 0.00s.  Configure: 1m 22.65s.  Build: 1.53s.  Install: 0.61s.  Post-install: 0.05s.  Total: 1m 25.08s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bison-3.8.2-mftatzlhxvdszm2svmpdny325r7faped
+==> Installing tar-1.35-lkzcjlc2gdaqfb4ax6l4mmrkgykgwa7m [37/94]
+==> No binary for tar-1.35-lkzcjlc2gdaqfb4ax6l4mmrkgykgwa7m found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/14/14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e.tar.gz
+==> No patches needed for tar
+==> tar: Executing phase: 'autoreconf'
+==> tar: Executing phase: 'configure'
+==> tar: Executing phase: 'build'
+==> tar: Executing phase: 'install'
+==> tar: Successfully installed tar-1.35-lkzcjlc2gdaqfb4ax6l4mmrkgykgwa7m
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 20.36s.  Build: 2.12s.  Install: 0.30s.  Post-install: 0.01s.  Total: 22.95s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tar-1.35-lkzcjlc2gdaqfb4ax6l4mmrkgykgwa7m
+==> Installing sqlite-3.46.0-dv7akvylj76237w76ecvhicgfrh7gm5w [38/94]
+==> No binary for sqlite-3.46.0-dv7akvylj76237w76ecvhicgfrh7gm5w found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/6f/6f8e6a7b335273748816f9b3b62bbdc372a889de8782d7f048c653a447417a7d.tar.gz
 ==> No patches needed for sqlite
 ==> sqlite: Executing phase: 'autoreconf'
 ==> sqlite: Executing phase: 'configure'
 ==> sqlite: Executing phase: 'build'
 ==> sqlite: Executing phase: 'install'
-==> sqlite: Successfully installed sqlite-3.46.0-lgth4xktmqo72x3hmnx4rsfvh3yz3p4q
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 1.96s.  Build: 1m 0.57s.  Install: 0.13s.  Post-install: 0.04s.  Total: 1m 2.80s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/sqlite-3.46.0-lgth4xktmqo72x3hmnx4rsfvh3yz3p4q
-==> Installing kokkos-nvcc-wrapper-4.4.01-kead26jeidudxxihozli24vh66i2cvp2 [40/94]
-==> No binary for kokkos-nvcc-wrapper-4.4.01-kead26jeidudxxihozli24vh66i2cvp2 found: installing from source
+==> sqlite: Successfully installed sqlite-3.46.0-dv7akvylj76237w76ecvhicgfrh7gm5w
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 1.96s.  Build: 1m 0.66s.  Install: 0.14s.  Post-install: 0.04s.  Total: 1m 2.90s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/sqlite-3.46.0-dv7akvylj76237w76ecvhicgfrh7gm5w
+==> Installing gdbm-1.23-pg4ifizj4t27v4izxkhvd4t2ggnjl5z5 [39/94]
+==> No binary for gdbm-1.23-pg4ifizj4t27v4izxkhvd4t2ggnjl5z5 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
+==> No patches needed for gdbm
+==> gdbm: Executing phase: 'autoreconf'
+==> gdbm: Executing phase: 'configure'
+==> gdbm: Executing phase: 'build'
+==> gdbm: Executing phase: 'install'
+==> gdbm: Successfully installed gdbm-1.23-pg4ifizj4t27v4izxkhvd4t2ggnjl5z5
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.58s.  Build: 1.55s.  Install: 0.37s.  Post-install: 0.02s.  Total: 4.58s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gdbm-1.23-pg4ifizj4t27v4izxkhvd4t2ggnjl5z5
+==> Installing kokkos-nvcc-wrapper-4.4.01-iutcjw2j4spiyigfwcxvmlexncjvxy2v [40/94]
+==> No binary for kokkos-nvcc-wrapper-4.4.01-iutcjw2j4spiyigfwcxvmlexncjvxy2v found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3f7096d17eaaa4004c7497ac082bf1ae3ff47b5104149e54af021a89414c3682.tar.gz
 ==> No patches needed for kokkos-nvcc-wrapper
 ==> kokkos-nvcc-wrapper: Executing phase: 'install'
-==> kokkos-nvcc-wrapper: Successfully installed kokkos-nvcc-wrapper-4.4.01-kead26jeidudxxihozli24vh66i2cvp2
-  Stage: 1.16s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.18s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/kokkos-nvcc-wrapper-4.4.01-kead26jeidudxxihozli24vh66i2cvp2
-==> Installing hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho [41/94]
-==> No binary for hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho found: installing from source
+==> kokkos-nvcc-wrapper: Successfully installed kokkos-nvcc-wrapper-4.4.01-iutcjw2j4spiyigfwcxvmlexncjvxy2v
+  Stage: 1.30s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.32s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/kokkos-nvcc-wrapper-4.4.01-iutcjw2j4spiyigfwcxvmlexncjvxy2v
+==> Installing hwloc-2.11.1-hkijl7mejyfszqnbceofybdmq7naw4ho [41/94]
+==> No binary for hwloc-2.11.1-hkijl7mejyfszqnbceofybdmq7naw4ho found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9f/9f320925cfd0daeaf3a3d724c93e127ecac63750c623654dca0298504aac4c2c.tar.gz
 ==> No patches needed for hwloc
 ==> hwloc: Executing phase: 'autoreconf'
 ==> hwloc: Executing phase: 'configure'
 ==> hwloc: Executing phase: 'build'
 ==> hwloc: Executing phase: 'install'
-==> hwloc: Successfully installed hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho
-  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.42s.  Build: 5.52s.  Install: 0.46s.  Post-install: 0.08s.  Total: 13.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho
-==> Installing gettext-0.23.1-iibwvqp2aui4d72wvnfif3pz26jn47ee [42/94]
-==> No binary for gettext-0.23.1-iibwvqp2aui4d72wvnfif3pz26jn47ee found: installing from source
+==> hwloc: Successfully installed hwloc-2.11.1-hkijl7mejyfszqnbceofybdmq7naw4ho
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.56s.  Build: 5.53s.  Install: 0.45s.  Post-install: 0.08s.  Total: 13.77s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwloc-2.11.1-hkijl7mejyfszqnbceofybdmq7naw4ho
+==> Installing gettext-0.23.1-uufw7syict5h7ciru7becj452rz3lqbt [42/94]
+==> No binary for gettext-0.23.1-uufw7syict5h7ciru7becj452rz3lqbt found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c1/c1f97a72a7385b7e71dd07b5fea6cdaf12c9b88b564976b23bd8c11857af2970.tar.xz
 ==> Ran patch() for gettext
 ==> gettext: Executing phase: 'autoreconf'
 ==> gettext: Executing phase: 'configure'
 ==> gettext: Executing phase: 'build'
 ==> gettext: Executing phase: 'install'
-==> gettext: Successfully installed gettext-0.23.1-iibwvqp2aui4d72wvnfif3pz26jn47ee
-  Stage: 0.67s.  Autoreconf: 0.00s.  Configure: 1m 16.51s.  Build: 1m 9.89s.  Install: 7.64s.  Post-install: 0.30s.  Total: 2m 35.08s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gettext-0.23.1-iibwvqp2aui4d72wvnfif3pz26jn47ee
-==> Installing perl-5.40.0-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp [43/94]
-==> No binary for perl-5.40.0-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp found: installing from source
+==> gettext: Successfully installed gettext-0.23.1-uufw7syict5h7ciru7becj452rz3lqbt
+  Stage: 0.67s.  Autoreconf: 0.00s.  Configure: 1m 16.09s.  Build: 1m 9.95s.  Install: 7.58s.  Post-install: 0.30s.  Total: 2m 34.66s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gettext-0.23.1-uufw7syict5h7ciru7becj452rz3lqbt
+==> Installing perl-5.40.0-czrhnydl2uq5yfub44amwb5cnregkumm [43/94]
+==> No binary for perl-5.40.0-czrhnydl2uq5yfub44amwb5cnregkumm found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c7/c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f.tar.gz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
 ==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-cpanm-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp/spack-src/cpanm/cpanm
+	source: /tmp/hansen/spack-stage/resource-cpanm-czrhnydl2uq5yfub44amwb5cnregkumm/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-czrhnydl2uq5yfub44amwb5cnregkumm/spack-src/cpanm/cpanm
 ==> Ran patch() for perl
 ==> perl: Executing phase: 'configure'
 ==> perl: Executing phase: 'build'
 ==> perl: Executing phase: 'install'
-==> perl: Successfully installed perl-5.40.0-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp
-  Stage: 0.50s.  Configure: 32.96s.  Build: 24.97s.  Install: 15.39s.  Post-install: 0.42s.  Total: 1m 14.28s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/perl-5.40.0-ubtfiz7ko7thunuj3hn7b6ldj6zj7oyp
-==> Installing findutils-4.10.0-t6rlj6pjhpunhbv53bamtgy432qvfbyp [44/94]
-==> No binary for findutils-4.10.0-t6rlj6pjhpunhbv53bamtgy432qvfbyp found: installing from source
+==> perl: Successfully installed perl-5.40.0-czrhnydl2uq5yfub44amwb5cnregkumm
+  Stage: 0.50s.  Configure: 32.90s.  Build: 24.87s.  Install: 15.35s.  Post-install: 0.43s.  Total: 1m 14.08s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/perl-5.40.0-czrhnydl2uq5yfub44amwb5cnregkumm
+==> Installing findutils-4.10.0-4ljosyc447vstxif4sjj7fvqqvqbc5i6 [44/94]
+==> No binary for findutils-4.10.0-4ljosyc447vstxif4sjj7fvqqvqbc5i6 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/13/1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5.tar.xz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
 ==> findutils: Executing phase: 'autoreconf'
 ==> findutils: Executing phase: 'configure'
 ==> findutils: Executing phase: 'build'
 ==> findutils: Executing phase: 'install'
-==> findutils: Successfully installed findutils-4.10.0-t6rlj6pjhpunhbv53bamtgy432qvfbyp
-  Stage: 0.13s.  Autoreconf: 0.00s.  Configure: 25.05s.  Build: 2.61s.  Install: 0.78s.  Post-install: 0.03s.  Total: 28.65s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/findutils-4.10.0-t6rlj6pjhpunhbv53bamtgy432qvfbyp
-==> Installing autoconf-2.72-2if77cocnhn426zuhamho6mu5vnxmjcb [45/94]
-==> No binary for autoconf-2.72-2if77cocnhn426zuhamho6mu5vnxmjcb found: installing from source
+==> findutils: Successfully installed findutils-4.10.0-4ljosyc447vstxif4sjj7fvqqvqbc5i6
+  Stage: 0.13s.  Autoreconf: 0.00s.  Configure: 24.88s.  Build: 2.61s.  Install: 0.79s.  Post-install: 0.03s.  Total: 28.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/findutils-4.10.0-4ljosyc447vstxif4sjj7fvqqvqbc5i6
+==> Installing openssl-3.4.0-47df7faxxagcyl2tbgmedfldy47ymy47 [45/94]
+==> No binary for openssl-3.4.0-47df7faxxagcyl2tbgmedfldy47ymy47 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
+==> Ran patch() for openssl
+==> openssl: Executing phase: 'install'
+==> openssl: Successfully installed openssl-3.4.0-47df7faxxagcyl2tbgmedfldy47ymy47
+  Stage: 0.38s.  Install: 32.41s.  Post-install: 0.05s.  Total: 32.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssl-3.4.0-47df7faxxagcyl2tbgmedfldy47ymy47
+==> Installing autoconf-2.72-cphgcs7v2skcx6n6457qxkimwwtxlsq6 [46/94]
+==> No binary for autoconf-2.72-cphgcs7v2skcx6n6457qxkimwwtxlsq6 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
 ==> Ran patch() for autoconf
 ==> autoconf: Executing phase: 'autoreconf'
 ==> autoconf: Executing phase: 'configure'
 ==> autoconf: Executing phase: 'build'
 ==> autoconf: Executing phase: 'install'
-==> autoconf: Successfully installed autoconf-2.72-2if77cocnhn426zuhamho6mu5vnxmjcb
-  Stage: 0.06s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.13s.  Install: 0.07s.  Post-install: 0.03s.  Total: 1.49s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/autoconf-2.72-2if77cocnhn426zuhamho6mu5vnxmjcb
-==> Installing libxcrypt-4.4.35-63v44vwgwzufyxsns76y7yr5lxtlztnz [46/94]
-==> No binary for libxcrypt-4.4.35-63v44vwgwzufyxsns76y7yr5lxtlztnz found: installing from source
+==> autoconf: Successfully installed autoconf-2.72-cphgcs7v2skcx6n6457qxkimwwtxlsq6
+  Stage: 0.06s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.13s.  Install: 0.06s.  Post-install: 0.03s.  Total: 1.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/autoconf-2.72-cphgcs7v2skcx6n6457qxkimwwtxlsq6
+==> Installing libxcrypt-4.4.35-iq65i44kyjlpce2egsqtawab74xi7zli [47/94]
+==> No binary for libxcrypt-4.4.35-iq65i44kyjlpce2egsqtawab74xi7zli found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
 ==> libxcrypt: Executing phase: 'autoreconf'
 ==> libxcrypt: Executing phase: 'configure'
 ==> libxcrypt: Executing phase: 'build'
 ==> libxcrypt: Executing phase: 'install'
-==> libxcrypt: Successfully installed libxcrypt-4.4.35-63v44vwgwzufyxsns76y7yr5lxtlztnz
-  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 2.94s.  Build: 1.51s.  Install: 0.13s.  Post-install: 0.02s.  Total: 4.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxcrypt-4.4.35-63v44vwgwzufyxsns76y7yr5lxtlztnz
-==> Installing openssl-3.4.0-3wa6iqzckzluw5yf6qzitxrlb3f5stu3 [47/94]
-==> No binary for openssl-3.4.0-3wa6iqzckzluw5yf6qzitxrlb3f5stu3 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
-==> Ran patch() for openssl
-==> openssl: Executing phase: 'install'
-==> openssl: Successfully installed openssl-3.4.0-3wa6iqzckzluw5yf6qzitxrlb3f5stu3
-  Stage: 0.39s.  Install: 32.56s.  Post-install: 0.05s.  Total: 33.05s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssl-3.4.0-3wa6iqzckzluw5yf6qzitxrlb3f5stu3
-==> Installing libtool-2.4.7-3lm3gceze6r667kacarqhcxzmlv4tgzq [48/94]
-==> No binary for libtool-2.4.7-3lm3gceze6r667kacarqhcxzmlv4tgzq found: installing from source
+==> libxcrypt: Successfully installed libxcrypt-4.4.35-iq65i44kyjlpce2egsqtawab74xi7zli
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 2.88s.  Build: 1.52s.  Install: 0.13s.  Post-install: 0.01s.  Total: 4.62s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxcrypt-4.4.35-iq65i44kyjlpce2egsqtawab74xi7zli
+==> Installing libtool-2.4.7-wguln2twnn7phrjz2jk2tq7i4uoavvtd [48/94]
+==> No binary for libtool-2.4.7-wguln2twnn7phrjz2jk2tq7i4uoavvtd found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
 ==> Ran patch() for libtool
 ==> libtool: Executing phase: 'autoreconf'
 ==> libtool: Executing phase: 'configure'
 ==> libtool: Executing phase: 'build'
 ==> libtool: Executing phase: 'install'
-==> libtool: Successfully installed libtool-2.4.7-3lm3gceze6r667kacarqhcxzmlv4tgzq
-  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 3.46s.  Build: 0.90s.  Install: 0.22s.  Post-install: 0.02s.  Total: 4.70s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libtool-2.4.7-3lm3gceze6r667kacarqhcxzmlv4tgzq
-==> Installing automake-1.16.5-kthkvnlpzdizfuuumug7bezmgl4yjpwh [49/94]
-==> No binary for automake-1.16.5-kthkvnlpzdizfuuumug7bezmgl4yjpwh found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
-==> Ran patch() for automake
-==> automake: Executing phase: 'autoreconf'
-==> automake: Executing phase: 'configure'
-==> automake: Executing phase: 'build'
-==> automake: Executing phase: 'install'
-==> automake: Successfully installed automake-1.16.5-kthkvnlpzdizfuuumug7bezmgl4yjpwh
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.22s.  Install: 0.09s.  Post-install: 0.03s.  Total: 1.61s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/automake-1.16.5-kthkvnlpzdizfuuumug7bezmgl4yjpwh
-==> Installing curl-8.11.1-3p4ta2zqekjvuj3wmzjzlocthrnjn77n [50/94]
-==> No binary for curl-8.11.1-3p4ta2zqekjvuj3wmzjzlocthrnjn77n found: installing from source
+==> libtool: Successfully installed libtool-2.4.7-wguln2twnn7phrjz2jk2tq7i4uoavvtd
+  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 3.43s.  Build: 0.91s.  Install: 0.21s.  Post-install: 0.02s.  Total: 4.68s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libtool-2.4.7-wguln2twnn7phrjz2jk2tq7i4uoavvtd
+==> Installing curl-8.11.1-v2ionmx4igub3r4a6serho2r62e6ttbz [49/94]
+==> No binary for curl-8.11.1-v2ionmx4igub3r4a6serho2r62e6ttbz found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e9/e9773ad1dfa21aedbfe8e1ef24c9478fa780b1b3d4f763c98dd04629b5e43485.tar.bz2
 ==> No patches needed for curl
 ==> curl: Executing phase: 'autoreconf'
 ==> curl: Executing phase: 'configure'
 ==> curl: Executing phase: 'build'
 ==> curl: Executing phase: 'install'
-==> curl: Successfully installed curl-8.11.1-3p4ta2zqekjvuj3wmzjzlocthrnjn77n
-  Stage: 0.42s.  Autoreconf: 0.00s.  Configure: 10.78s.  Build: 4.95s.  Install: 0.36s.  Post-install: 0.02s.  Total: 16.59s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/curl-8.11.1-3p4ta2zqekjvuj3wmzjzlocthrnjn77n
-==> Installing krb5-1.21.3-lkeajphman7mmahj4pdcghs3opwz75ro [51/94]
-==> No binary for krb5-1.21.3-lkeajphman7mmahj4pdcghs3opwz75ro found: installing from source
+==> curl: Successfully installed curl-8.11.1-v2ionmx4igub3r4a6serho2r62e6ttbz
+  Stage: 0.42s.  Autoreconf: 0.00s.  Configure: 10.70s.  Build: 4.93s.  Install: 0.37s.  Post-install: 0.02s.  Total: 16.49s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/curl-8.11.1-v2ionmx4igub3r4a6serho2r62e6ttbz
+==> Installing krb5-1.21.3-7fbp245n6oo34za6qt5prg5gzpzp3t7a [50/94]
+==> No binary for krb5-1.21.3-7fbp245n6oo34za6qt5prg5gzpzp3t7a found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b7/b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35.tar.gz
 ==> Ran patch() for krb5
 ==> krb5: Executing phase: 'autoreconf'
 ==> krb5: Executing phase: 'configure'
 ==> krb5: Executing phase: 'build'
 ==> krb5: Executing phase: 'install'
-==> krb5: Successfully installed krb5-1.21.3-lkeajphman7mmahj4pdcghs3opwz75ro
-  Stage: 0.13s.  Autoreconf: 0.00s.  Configure: 7.82s.  Build: 10.23s.  Install: 0.59s.  Post-install: 0.05s.  Total: 18.89s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/krb5-1.21.3-lkeajphman7mmahj4pdcghs3opwz75ro
-==> Installing libevent-2.1.12-qvh47uw2m274dl3ovofrbcrqx7syw5ua [52/94]
-==> No binary for libevent-2.1.12-qvh47uw2m274dl3ovofrbcrqx7syw5ua found: installing from source
+==> krb5: Successfully installed krb5-1.21.3-7fbp245n6oo34za6qt5prg5gzpzp3t7a
+  Stage: 0.14s.  Autoreconf: 0.00s.  Configure: 7.83s.  Build: 10.20s.  Install: 0.59s.  Post-install: 0.05s.  Total: 18.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/krb5-1.21.3-7fbp245n6oo34za6qt5prg5gzpzp3t7a
+==> Installing libevent-2.1.12-j4qyisnybttmrqfu5rms7cdmlwlvcrxb [51/94]
+==> No binary for libevent-2.1.12-j4qyisnybttmrqfu5rms7cdmlwlvcrxb found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
 ==> Ran patch() for libevent
 ==> libevent: Executing phase: 'autoreconf'
 ==> libevent: Executing phase: 'configure'
 ==> libevent: Executing phase: 'build'
 ==> libevent: Executing phase: 'install'
-==> libevent: Successfully installed libevent-2.1.12-qvh47uw2m274dl3ovofrbcrqx7syw5ua
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 6.26s.  Build: 3.04s.  Install: 0.32s.  Post-install: 0.03s.  Total: 9.71s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libevent-2.1.12-qvh47uw2m274dl3ovofrbcrqx7syw5ua
-==> Installing python-3.11.7-dywhtfjir5tltbbwm2pai2k7vlofnhbq [53/94]
-==> No binary for python-3.11.7-dywhtfjir5tltbbwm2pai2k7vlofnhbq found: installing from source
+==> libevent: Successfully installed libevent-2.1.12-j4qyisnybttmrqfu5rms7cdmlwlvcrxb
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 6.02s.  Build: 3.02s.  Install: 0.33s.  Post-install: 0.03s.  Total: 9.47s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libevent-2.1.12-j4qyisnybttmrqfu5rms7cdmlwlvcrxb
+==> Installing automake-1.16.5-eznp5jxa7q4ais5rsdezmjyodj6t76gk [52/94]
+==> No binary for automake-1.16.5-eznp5jxa7q4ais5rsdezmjyodj6t76gk found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
+==> Ran patch() for automake
+==> automake: Executing phase: 'autoreconf'
+==> automake: Executing phase: 'configure'
+==> automake: Executing phase: 'build'
+==> automake: Executing phase: 'install'
+==> automake: Successfully installed automake-1.16.5-eznp5jxa7q4ais5rsdezmjyodj6t76gk
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.22s.  Install: 0.09s.  Post-install: 0.03s.  Total: 1.61s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/automake-1.16.5-eznp5jxa7q4ais5rsdezmjyodj6t76gk
+==> Installing python-3.11.7-dmljjrl7iocs6qiyx2oxa3x35fs77ve7 [53/94]
+==> No binary for python-3.11.7-dmljjrl7iocs6qiyx2oxa3x35fs77ve7 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/06/068c05f82262e57641bd93458dfa883128858f5f4997aad7a36fd25b13b29209.tgz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
@@ -4543,120 +3035,120 @@ Building CUDA Plato!
 ==> python: Executing phase: 'configure'
 ==> python: Executing phase: 'build'
 ==> python: Executing phase: 'install'
-==> python: Successfully installed python-3.11.7-dywhtfjir5tltbbwm2pai2k7vlofnhbq
-  Stage: 0.28s.  Configure: 19.25s.  Build: 17.94s.  Install: 4.60s.  Post-install: 1.19s.  Total: 43.33s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-3.11.7-dywhtfjir5tltbbwm2pai2k7vlofnhbq
-==> Installing numactl-2.0.18-bcsz6eh32eclded5ya6r5kuvleelrfuu [54/94]
-==> No binary for numactl-2.0.18-bcsz6eh32eclded5ya6r5kuvleelrfuu found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
-==> No patches needed for numactl
-==> numactl: Executing phase: 'autoreconf'
-==> numactl: Executing phase: 'configure'
-==> numactl: Executing phase: 'build'
-==> numactl: Executing phase: 'install'
-==> numactl: Successfully installed numactl-2.0.18-bcsz6eh32eclded5ya6r5kuvleelrfuu
-  Stage: 0.01s.  Autoreconf: 3.16s.  Configure: 1.47s.  Build: 1.17s.  Install: 0.17s.  Post-install: 0.02s.  Total: 6.05s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numactl-2.0.18-bcsz6eh32eclded5ya6r5kuvleelrfuu
-==> Installing cmake-3.31.2-t3chheiyltzzgis2qnvg74es4o4fuwl7 [55/94]
-==> No binary for cmake-3.31.2-t3chheiyltzzgis2qnvg74es4o4fuwl7 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/42/42abb3f48f37dbd739cdfeb19d3712db0c5935ed5c2aef6c340f9ae9114238a2.tar.gz
+==> python: Successfully installed python-3.11.7-dmljjrl7iocs6qiyx2oxa3x35fs77ve7
+  Stage: 0.27s.  Configure: 19.50s.  Build: 17.90s.  Install: 4.60s.  Post-install: 1.19s.  Total: 43.54s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-3.11.7-dmljjrl7iocs6qiyx2oxa3x35fs77ve7
+==> Installing cmake-3.31.4-3rrnouhgfahdji3t6n4fjn5ufqbbyqmi [54/94]
+==> No binary for cmake-3.31.4-3rrnouhgfahdji3t6n4fjn5ufqbbyqmi found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a6/a6130bfe75f5ba5c73e672e34359f7c0a1931521957e8393a5c2922c8b0f7f25.tar.gz
 ==> No patches needed for cmake
 ==> cmake: Executing phase: 'bootstrap'
 ==> cmake: Executing phase: 'build'
 ==> cmake: Executing phase: 'install'
-==> cmake: Successfully installed cmake-3.31.2-t3chheiyltzzgis2qnvg74es4o4fuwl7
-  Stage: 0.42s.  Bootstrap: 42.99s.  Build: 2m 3.53s.  Install: 2.27s.  Post-install: 1.94s.  Total: 2m 51.21s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.31.2-t3chheiyltzzgis2qnvg74es4o4fuwl7
-==> Installing openssh-9.9p1-er3acfzc37gmfpkp4m6d2znqohlrsybl [56/94]
-==> No binary for openssh-9.9p1-er3acfzc37gmfpkp4m6d2znqohlrsybl found: installing from source
+==> cmake: Successfully installed cmake-3.31.4-3rrnouhgfahdji3t6n4fjn5ufqbbyqmi
+  Stage: 0.42s.  Bootstrap: 42.82s.  Build: 2m 17.32s.  Install: 2.26s.  Post-install: 1.94s.  Total: 3m 4.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.31.4-3rrnouhgfahdji3t6n4fjn5ufqbbyqmi
+==> Installing openssh-9.9p1-l3ub534aykzzfyh3gj3otqaamsfpqcsn [55/94]
+==> No binary for openssh-9.9p1-l3ub534aykzzfyh3gj3otqaamsfpqcsn found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b3/b343fbcdbff87f15b1986e6e15d6d4fc9a7d36066be6b7fb507087ba8f966c02.tar.gz
 ==> Ran patch() for openssh
 ==> openssh: Executing phase: 'autoreconf'
 ==> openssh: Executing phase: 'configure'
 ==> openssh: Executing phase: 'build'
 ==> openssh: Executing phase: 'install'
-==> openssh: Successfully installed openssh-9.9p1-er3acfzc37gmfpkp4m6d2znqohlrsybl
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 20.46s.  Build: 2.99s.  Install: 0.36s.  Post-install: 0.03s.  Total: 23.97s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssh-9.9p1-er3acfzc37gmfpkp4m6d2znqohlrsybl
-==> Installing pmix-5.0.5-ezowhgylszylj6uf7krzzwlu4mvvyvco [57/94]
-==> No binary for pmix-5.0.5-ezowhgylszylj6uf7krzzwlu4mvvyvco found: installing from source
+==> openssh: Successfully installed openssh-9.9p1-l3ub534aykzzfyh3gj3otqaamsfpqcsn
+  Stage: 0.06s.  Autoreconf: 0.00s.  Configure: 20.35s.  Build: 2.99s.  Install: 0.26s.  Post-install: 0.03s.  Total: 23.76s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssh-9.9p1-l3ub534aykzzfyh3gj3otqaamsfpqcsn
+==> Installing pmix-5.0.5-pil3j3tiw3g4i6kvxtibcvw7fkn3yrgc [56/94]
+==> No binary for pmix-5.0.5-pil3j3tiw3g4i6kvxtibcvw7fkn3yrgc found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a1/a12e148c8ec4b032593a2c465a762e93c43ad715f3ceb9fbc038525613b0c70d.tar.bz2
 ==> No patches needed for pmix
 ==> pmix: Executing phase: 'autoreconf'
 ==> pmix: Executing phase: 'configure'
 ==> pmix: Executing phase: 'build'
 ==> pmix: Executing phase: 'install'
-==> pmix: Successfully installed pmix-5.0.5-ezowhgylszylj6uf7krzzwlu4mvvyvco
-  Stage: 0.82s.  Autoreconf: 0.00s.  Configure: 13.36s.  Build: 39.51s.  Install: 1.84s.  Post-install: 0.09s.  Total: 55.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pmix-5.0.5-ezowhgylszylj6uf7krzzwlu4mvvyvco
-==> Installing re2c-3.1-znu2v3y35zdqxsmbhx3jwmmpombi76h5 [58/94]
-==> No binary for re2c-3.1-znu2v3y35zdqxsmbhx3jwmmpombi76h5 found: installing from source
+==> pmix: Successfully installed pmix-5.0.5-pil3j3tiw3g4i6kvxtibcvw7fkn3yrgc
+  Stage: 0.81s.  Autoreconf: 0.00s.  Configure: 11.95s.  Build: 39.60s.  Install: 1.84s.  Post-install: 0.09s.  Total: 54.35s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pmix-5.0.5-pil3j3tiw3g4i6kvxtibcvw7fkn3yrgc
+==> Installing numactl-2.0.18-d5aeuypnu4sfn4u5hyzg4k5mlbzfyvde [57/94]
+==> No binary for numactl-2.0.18-d5aeuypnu4sfn4u5hyzg4k5mlbzfyvde found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
+==> No patches needed for numactl
+==> numactl: Executing phase: 'autoreconf'
+==> numactl: Executing phase: 'configure'
+==> numactl: Executing phase: 'build'
+==> numactl: Executing phase: 'install'
+==> numactl: Successfully installed numactl-2.0.18-d5aeuypnu4sfn4u5hyzg4k5mlbzfyvde
+  Stage: 0.01s.  Autoreconf: 3.16s.  Configure: 1.46s.  Build: 1.17s.  Install: 0.17s.  Post-install: 0.02s.  Total: 6.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numactl-2.0.18-d5aeuypnu4sfn4u5hyzg4k5mlbzfyvde
+==> Installing esp-121Lin-5cv3aq7x756qiuo23dtaivf6z3og3bdt [58/94]
+==> No binary for esp-121Lin-5cv3aq7x756qiuo23dtaivf6z3og3bdt found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c9/c9ed01f6acf2cc1b0d2a035a563efa8e0ab5b857269fdd6776596abffc98dc89.tgz
+==> No patches needed for esp
+==> esp: Executing phase: 'install'
+==> esp: Successfully installed esp-121Lin-5cv3aq7x756qiuo23dtaivf6z3og3bdt
+  Stage: 6.61s.  Install: 0.34s.  Post-install: 0.85s.  Total: 7.84s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-121Lin-5cv3aq7x756qiuo23dtaivf6z3og3bdt
+==> Installing re2c-3.1-lbvjuvzmqh3g4igg6xtnm23gt7s6jc6d [59/94]
+==> No binary for re2c-3.1-lbvjuvzmqh3g4igg6xtnm23gt7s6jc6d found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0a/0ac299ad359e3f512b06a99397d025cfff81d3be34464ded0656f8a96676c029.tar.xz
 ==> No patches needed for re2c
 ==> re2c: Executing phase: 'autoreconf'
 ==> re2c: Executing phase: 'configure'
 ==> re2c: Executing phase: 'build'
 ==> re2c: Executing phase: 'install'
-==> re2c: Successfully installed re2c-3.1-znu2v3y35zdqxsmbhx3jwmmpombi76h5
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 2.28s.  Build: 14.33s.  Install: 0.21s.  Post-install: 0.10s.  Total: 17.09s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/re2c-3.1-znu2v3y35zdqxsmbhx3jwmmpombi76h5
-==> Installing esp-121Lin-if72u3me6tbabniri5z6ah5ygr6vvdan [59/94]
-==> No binary for esp-121Lin-if72u3me6tbabniri5z6ah5ygr6vvdan found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c9/c9ed01f6acf2cc1b0d2a035a563efa8e0ab5b857269fdd6776596abffc98dc89.tgz
-==> No patches needed for esp
-==> esp: Executing phase: 'install'
-==> esp: Successfully installed esp-121Lin-if72u3me6tbabniri5z6ah5ygr6vvdan
-  Stage: 6.63s.  Install: 0.34s.  Post-install: 0.88s.  Total: 7.90s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-121Lin-if72u3me6tbabniri5z6ah5ygr6vvdan
-==> Installing python-venv-1.0-bhm43xq3zf4tznbqpnhdj4hadogind34 [60/94]
-==> No binary for python-venv-1.0-bhm43xq3zf4tznbqpnhdj4hadogind34 found: installing from source
+==> re2c: Successfully installed re2c-3.1-lbvjuvzmqh3g4igg6xtnm23gt7s6jc6d
+  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 2.40s.  Build: 14.60s.  Install: 0.21s.  Post-install: 0.10s.  Total: 17.53s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/re2c-3.1-lbvjuvzmqh3g4igg6xtnm23gt7s6jc6d
+==> Installing python-venv-1.0-q26jttzspkqviut5ifmkbenc4hitezlb [60/94]
+==> No binary for python-venv-1.0-q26jttzspkqviut5ifmkbenc4hitezlb found: installing from source
 ==> No patches needed for python-venv
 ==> python-venv: Executing phase: 'install'
-==> python-venv: Successfully installed python-venv-1.0-bhm43xq3zf4tznbqpnhdj4hadogind34
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.02s.  Total: 0.10s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-venv-1.0-bhm43xq3zf4tznbqpnhdj4hadogind34
-==> Installing jsoncpp-1.9.6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq [61/94]
-==> No binary for jsoncpp-1.9.6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f9/f93b6dd7ce796b13d02c108bc9f79812245a82e577581c4c9aabe57075c90ea2.tar.gz
-==> No patches needed for jsoncpp
-==> jsoncpp: Executing phase: 'cmake'
-==> jsoncpp: Executing phase: 'build'
-==> jsoncpp: Executing phase: 'install'
-==> jsoncpp: Successfully installed jsoncpp-1.9.6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq
-  Stage: 0.01s.  Cmake: 0.50s.  Build: 2.36s.  Install: 0.04s.  Post-install: 0.03s.  Total: 2.98s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9.6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq
-==> Installing snappy-1.2.1-5ndkaq5ne2z5oiwalkcvbpxtyop25dct [62/94]
-==> No binary for snappy-1.2.1-5ndkaq5ne2z5oiwalkcvbpxtyop25dct found: installing from source
+==> python-venv: Successfully installed python-venv-1.0-q26jttzspkqviut5ifmkbenc4hitezlb
+  Stage: 0.00s.  Install: 0.04s.  Post-install: 0.02s.  Total: 0.15s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-venv-1.0-q26jttzspkqviut5ifmkbenc4hitezlb
+==> Installing snappy-1.2.1-2zd44kry5pxh74lvwovgwtbzg3g2docj [61/94]
+==> No binary for snappy-1.2.1-2zd44kry5pxh74lvwovgwtbzg3g2docj found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/73/736aeb64d86566d2236ddffa2865ee5d7a82d26c9016b36218fcc27ea4f09f86.tar.gz
 ==> No patches needed for snappy
 ==> snappy: Executing phase: 'cmake'
 ==> snappy: Executing phase: 'build'
 ==> snappy: Executing phase: 'install'
-==> snappy: Successfully installed snappy-1.2.1-5ndkaq5ne2z5oiwalkcvbpxtyop25dct
-  Stage: 0.02s.  Cmake: 1.63s.  Build: 1.19s.  Install: 0.02s.  Post-install: 0.02s.  Total: 2.92s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/snappy-1.2.1-5ndkaq5ne2z5oiwalkcvbpxtyop25dct
-==> Installing arborx-v1.1-p5ldijwa5kkbmdywaakgyauvoueb22c5 [63/94]
-==> No binary for arborx-v1.1-p5ldijwa5kkbmdywaakgyauvoueb22c5 found: installing from source
+==> snappy: Successfully installed snappy-1.2.1-2zd44kry5pxh74lvwovgwtbzg3g2docj
+  Stage: 0.02s.  Cmake: 1.61s.  Build: 1.19s.  Install: 0.02s.  Post-install: 0.02s.  Total: 2.90s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/snappy-1.2.1-2zd44kry5pxh74lvwovgwtbzg3g2docj
+==> Installing arborx-v1.1-juc7zaottnrnzybbxf2grou7d3y5vvou [62/94]
+==> No binary for arborx-v1.1-juc7zaottnrnzybbxf2grou7d3y5vvou found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/plato/packages/arborx/v1.1-header_only.patch
 ==> arborx: Executing phase: 'cmake'
 ==> arborx: Executing phase: 'build'
 ==> arborx: Executing phase: 'install'
-==> arborx: Successfully installed arborx-v1.1-p5ldijwa5kkbmdywaakgyauvoueb22c5
+==> arborx: Successfully installed arborx-v1.1-juc7zaottnrnzybbxf2grou7d3y5vvou
   Stage: 0.01s.  Cmake: 0.13s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 0.24s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/arborx-v1.1-p5ldijwa5kkbmdywaakgyauvoueb22c5
-==> Installing netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263 [64/94]
-==> No binary for netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263 found: installing from source
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/arborx-v1.1-juc7zaottnrnzybbxf2grou7d3y5vvou
+==> Installing netlib-lapack-3.12.0-mc3lzxag44co4v7fqbxhhvsxqqm33viq [63/94]
+==> No binary for netlib-lapack-3.12.0-mc3lzxag44co4v7fqbxhhvsxqqm33viq found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ea/eac9570f8e0ad6f30ce4b963f4f033f0f643e7c3912fc9ee6cd99120675ad48b.tar.gz
 ==> Ran patch() for netlib-lapack
 ==> netlib-lapack: Executing phase: 'cmake'
 ==> netlib-lapack: Executing phase: 'build'
 ==> netlib-lapack: Executing phase: 'install'
-==> netlib-lapack: Successfully installed netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263
-  Stage: 0.25s.  Cmake: 2.53s.  Build: 33.11s.  Install: 0.76s.  Post-install: 0.05s.  Total: 36.78s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263
-==> Installing metis-5.1.0-7i6j6aupbjpbichycprrgckxc22fzg33 [65/94]
-==> No binary for metis-5.1.0-7i6j6aupbjpbichycprrgckxc22fzg33 found: installing from source
+==> netlib-lapack: Successfully installed netlib-lapack-3.12.0-mc3lzxag44co4v7fqbxhhvsxqqm33viq
+  Stage: 0.25s.  Cmake: 2.55s.  Build: 38.87s.  Install: 0.74s.  Post-install: 0.05s.  Total: 42.53s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.12.0-mc3lzxag44co4v7fqbxhhvsxqqm33viq
+==> Installing jsoncpp-1.9.6-emrqntkpsxrxqz2qyghtguzlfrg6dynd [64/94]
+==> No binary for jsoncpp-1.9.6-emrqntkpsxrxqz2qyghtguzlfrg6dynd found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f9/f93b6dd7ce796b13d02c108bc9f79812245a82e577581c4c9aabe57075c90ea2.tar.gz
+==> No patches needed for jsoncpp
+==> jsoncpp: Executing phase: 'cmake'
+==> jsoncpp: Executing phase: 'build'
+==> jsoncpp: Executing phase: 'install'
+==> jsoncpp: Successfully installed jsoncpp-1.9.6-emrqntkpsxrxqz2qyghtguzlfrg6dynd
+  Stage: 0.01s.  Cmake: 0.50s.  Build: 2.35s.  Install: 0.05s.  Post-install: 0.03s.  Total: 2.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9.6-emrqntkpsxrxqz2qyghtguzlfrg6dynd
+==> Installing metis-5.1.0-cu4nxypl5uk4homfg3ptt627jiby56uy [65/94]
+==> No binary for metis-5.1.0-cu4nxypl5uk4homfg3ptt627jiby56uy found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/install_gklib_defs_rename.patch
@@ -4665,95 +3157,116 @@ Building CUDA Plato!
 ==> metis: Executing phase: 'cmake'
 ==> metis: Executing phase: 'build'
 ==> metis: Executing phase: 'install'
-==> metis: Successfully installed metis-5.1.0-7i6j6aupbjpbichycprrgckxc22fzg33
-  Stage: 0.10s.  Cmake: 0.38s.  Build: 1.43s.  Install: 0.07s.  Post-install: 0.02s.  Total: 2.04s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-7i6j6aupbjpbichycprrgckxc22fzg33
-==> Installing libaec-1.0.6-e5lvqcqoafyayvuessi6wmg3pkjq5lym [66/94]
-==> No binary for libaec-1.0.6-e5lvqcqoafyayvuessi6wmg3pkjq5lym found: installing from source
+==> metis: Successfully installed metis-5.1.0-cu4nxypl5uk4homfg3ptt627jiby56uy
+  Stage: 0.10s.  Cmake: 0.37s.  Build: 1.44s.  Install: 0.07s.  Post-install: 0.02s.  Total: 2.04s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-cu4nxypl5uk4homfg3ptt627jiby56uy
+==> Installing libaec-1.0.6-eqg4h2syigpci4s3m4jwf5s2vdyujque [66/94]
+==> No binary for libaec-1.0.6-eqg4h2syigpci4s3m4jwf5s2vdyujque found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
 ==> No patches needed for libaec
 ==> libaec: Executing phase: 'cmake'
 ==> libaec: Executing phase: 'build'
 ==> libaec: Executing phase: 'install'
-==> libaec: Successfully installed libaec-1.0.6-e5lvqcqoafyayvuessi6wmg3pkjq5lym
-  Stage: 0.04s.  Cmake: 0.27s.  Build: 0.57s.  Install: 0.05s.  Post-install: 0.02s.  Total: 0.98s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libaec-1.0.6-e5lvqcqoafyayvuessi6wmg3pkjq5lym
-==> Installing googletest-1.15.2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5 [67/94]
-==> No binary for googletest-1.15.2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5 found: installing from source
+==> libaec: Successfully installed libaec-1.0.6-eqg4h2syigpci4s3m4jwf5s2vdyujque
+  Stage: 0.04s.  Cmake: 0.30s.  Build: 0.56s.  Install: 0.04s.  Post-install: 0.02s.  Total: 1.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libaec-1.0.6-eqg4h2syigpci4s3m4jwf5s2vdyujque
+==> Installing googletest-1.15.2-nw35hdv3gtenikyvgeqgku6go3gdhuyr [67/94]
+==> No binary for googletest-1.15.2-nw35hdv3gtenikyvgeqgku6go3gdhuyr found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/7b/7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926.tar.gz
 ==> No patches needed for googletest
 ==> googletest: Executing phase: 'cmake'
 ==> googletest: Executing phase: 'build'
 ==> googletest: Executing phase: 'install'
-==> googletest: Successfully installed googletest-1.15.2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5
-  Stage: 0.02s.  Cmake: 0.27s.  Build: 11.50s.  Install: 0.05s.  Post-install: 0.03s.  Total: 11.91s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/googletest-1.15.2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5
-==> Installing openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno [68/94]
-==> No binary for openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno found: installing from source
+==> googletest: Successfully installed googletest-1.15.2-nw35hdv3gtenikyvgeqgku6go3gdhuyr
+  Stage: 0.02s.  Cmake: 0.27s.  Build: 11.55s.  Install: 0.05s.  Post-install: 0.03s.  Total: 11.96s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/googletest-1.15.2-nw35hdv3gtenikyvgeqgku6go3gdhuyr
+==> Installing openmpi-5.0.6-gcdlxa3tf2ecdqsnnmqiqhfidf4xpder [68/94]
+==> No binary for openmpi-5.0.6-gcdlxa3tf2ecdqsnnmqiqhfidf4xpder found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bd/bd4183fcbc43477c254799b429df1a6e576c042e74a2d2f8b37d537b2ff98157.tar.bz2
 ==> No patches needed for openmpi
 ==> openmpi: Executing phase: 'autoreconf'
 ==> openmpi: Executing phase: 'configure'
 ==> openmpi: Executing phase: 'build'
 ==> openmpi: Executing phase: 'install'
-==> openmpi: Successfully installed openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno
-  Stage: 3.96s.  Autoreconf: 0.00s.  Configure: 50.85s.  Build: 1m 33.43s.  Install: 9.72s.  Post-install: 0.41s.  Total: 2m 38.50s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno
-==> Installing ninja-1.12.1-lbexbjb456e6zrioma65n6puj6oenkpe [69/94]
-==> No binary for ninja-1.12.1-lbexbjb456e6zrioma65n6puj6oenkpe found: installing from source
+==> openmpi: Successfully installed openmpi-5.0.6-gcdlxa3tf2ecdqsnnmqiqhfidf4xpder
+  Stage: 3.98s.  Autoreconf: 0.00s.  Configure: 50.66s.  Build: 1m 33.08s.  Install: 9.66s.  Post-install: 0.40s.  Total: 2m 37.93s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openmpi-5.0.6-gcdlxa3tf2ecdqsnnmqiqhfidf4xpder
+==> Installing ninja-1.12.1-by4mkiezjdl3jhxpw6jl5e5rhv56nz47 [69/94]
+==> No binary for ninja-1.12.1-by4mkiezjdl3jhxpw6jl5e5rhv56nz47 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/93/93f4bb3234c3af04e2454c6f0ef2eca3107edd4537a70151ea66f1a1d4c22dad
 ==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-googletest-lbexbjb456e6zrioma65n6puj6oenkpe/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-ninja-1.12.1-lbexbjb456e6zrioma65n6puj6oenkpe/spack-src/gtest
+	source: /tmp/hansen/spack-stage/resource-googletest-by4mkiezjdl3jhxpw6jl5e5rhv56nz47/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-ninja-1.12.1-by4mkiezjdl3jhxpw6jl5e5rhv56nz47/spack-src/gtest
 ==> Applied patch https://github.com/ninja-build/ninja/commit/f14a949534d673f847c407644441c8f37e130ce9.patch?full_index=1
 ==> ninja: Executing phase: 'configure'
 ==> ninja: Executing phase: 'install'
-==> ninja: Successfully installed ninja-1.12.1-lbexbjb456e6zrioma65n6puj6oenkpe
-  Stage: 0.04s.  Configure: 16.29s.  Install: 0.01s.  Post-install: 0.03s.  Total: 16.42s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ninja-1.12.1-lbexbjb456e6zrioma65n6puj6oenkpe
-==> Installing py-pip-24.3.1-jzrtudva5xtlyuybauk5kaqkiivq33is [70/94]
-==> No binary for py-pip-24.3.1-jzrtudva5xtlyuybauk5kaqkiivq33is found: installing from source
+==> ninja: Successfully installed ninja-1.12.1-by4mkiezjdl3jhxpw6jl5e5rhv56nz47
+  Stage: 0.05s.  Configure: 16.30s.  Install: 0.01s.  Post-install: 0.03s.  Total: 16.43s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ninja-1.12.1-by4mkiezjdl3jhxpw6jl5e5rhv56nz47
+==> Installing py-pip-24.3.1-usvonj62jvxtcczqnowjrkprersoqhtq [70/94]
+==> No binary for py-pip-24.3.1-usvonj62jvxtcczqnowjrkprersoqhtq found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/37/3790624780082365f47549d032f3770eeb2b1e8bd1f7b2e02dace1afa361b4ed.whl
 ==> No patches needed for py-pip
 ==> py-pip: Executing phase: 'install'
-==> py-pip: Successfully installed py-pip-24.3.1-jzrtudva5xtlyuybauk5kaqkiivq33is
-  Stage: 0.01s.  Install: 1.64s.  Post-install: 0.14s.  Total: 1.84s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pip-24.3.1-jzrtudva5xtlyuybauk5kaqkiivq33is
-==> Installing c-blosc-1.21.5-r2ydwomvkdi7qieyo5dhk2cja2o7akza [71/94]
-==> No binary for c-blosc-1.21.5-r2ydwomvkdi7qieyo5dhk2cja2o7akza found: installing from source
+==> py-pip: Successfully installed py-pip-24.3.1-usvonj62jvxtcczqnowjrkprersoqhtq
+  Stage: 0.01s.  Install: 1.64s.  Post-install: 0.14s.  Total: 1.83s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pip-24.3.1-usvonj62jvxtcczqnowjrkprersoqhtq
+==> Installing c-blosc-1.21.5-hrv3atctlkyodvyvrfpcg7ybm7xg6q7a [71/94]
+==> No binary for c-blosc-1.21.5-hrv3atctlkyodvyvrfpcg7ybm7xg6q7a found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
 ==> No patches needed for c-blosc
 ==> c-blosc: Executing phase: 'cmake'
 ==> c-blosc: Executing phase: 'build'
 ==> c-blosc: Executing phase: 'install'
-==> c-blosc: Successfully installed c-blosc-1.21.5-r2ydwomvkdi7qieyo5dhk2cja2o7akza
+==> c-blosc: Successfully installed c-blosc-1.21.5-hrv3atctlkyodvyvrfpcg7ybm7xg6q7a
   Stage: 0.05s.  Cmake: 0.20s.  Build: 0.70s.  Install: 0.04s.  Post-install: 0.02s.  Total: 1.05s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/c-blosc-1.21.5-r2ydwomvkdi7qieyo5dhk2cja2o7akza
-==> Installing Tpmumps-3.0.4-w74o3ku536y2l6ggcqeh3ph6sbh3jsxk [72/94]
-==> No binary for Tpmumps-3.0.4-w74o3ku536y2l6ggcqeh3ph6sbh3jsxk found: installing from source
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/c-blosc-1.21.5-hrv3atctlkyodvyvrfpcg7ybm7xg6q7a
+==> Installing Tpmumps-3.0.4-37hopsnmzj72n5tlohdvsgwonv4xvl42 [72/94]
+==> No binary for Tpmumps-3.0.4-37hopsnmzj72n5tlohdvsgwonv4xvl42 found: installing from source
 ==> No patches needed for Tpmumps
 ==> Tpmumps: Executing phase: 'autoreconf'
 ==> Tpmumps: Executing phase: 'configure'
 ==> Tpmumps: Executing phase: 'build'
 ==> Tpmumps: Executing phase: 'install'
-==> Tpmumps: Successfully installed Tpmumps-3.0.4-w74o3ku536y2l6ggcqeh3ph6sbh3jsxk
-  Stage: 1.59s.  Autoreconf: 1.44s.  Configure: 2.20s.  Build: 11.59s.  Install: 0.08s.  Post-install: 0.02s.  Total: 16.99s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/Tpmumps-3.0.4-w74o3ku536y2l6ggcqeh3ph6sbh3jsxk
-==> Installing parallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56 [73/94]
-==> No binary for parallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56 found: installing from source
+==> Tpmumps: Successfully installed Tpmumps-3.0.4-37hopsnmzj72n5tlohdvsgwonv4xvl42
+  Stage: 2.41s.  Autoreconf: 1.47s.  Configure: 2.16s.  Build: 11.49s.  Install: 0.07s.  Post-install: 0.02s.  Total: 17.70s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/Tpmumps-3.0.4-37hopsnmzj72n5tlohdvsgwonv4xvl42
+==> Installing hdf5-1.12.2-c3zlinz67n4pp25maigtzd5b6w2res2p [73/94]
+==> No binary for hdf5-1.12.2-c3zlinz67n4pp25maigtzd5b6w2res2p found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/hdf5/find_package_zlib.patch
+==> Ran patch() for hdf5
+==> hdf5: Executing phase: 'cmake'
+==> hdf5: Executing phase: 'build'
+==> hdf5: Executing phase: 'install'
+==> hdf5: Successfully installed hdf5-1.12.2-c3zlinz67n4pp25maigtzd5b6w2res2p
+  Stage: 0.20s.  Cmake: 9.15s.  Build: 23.35s.  Install: 0.55s.  Post-install: 0.37s.  Total: 33.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hdf5-1.12.2-c3zlinz67n4pp25maigtzd5b6w2res2p
+==> Installing amgx-2.3.0-x33wxu6lmtedhr3uipvkxt374sngduye [74/94]
+==> No binary for amgx-2.3.0-x33wxu6lmtedhr3uipvkxt374sngduye found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/41/419b3cd5bd3eb3469cbef79d64a8d19d5db88dd5cce809e49cac6fc4fc2edff1.tar.gz
+==> No patches needed for amgx
+==> amgx: Executing phase: 'cmake'
+==> amgx: Executing phase: 'build'
+==> amgx: Executing phase: 'install'
+==> amgx: Successfully installed amgx-2.3.0-x33wxu6lmtedhr3uipvkxt374sngduye
+  Stage: 1.15s.  Cmake: 3.97s.  Build: 6m 27.97s.  Install: 2.88s.  Post-install: 4.47s.  Total: 6m 40.53s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/amgx-2.3.0-x33wxu6lmtedhr3uipvkxt374sngduye
+==> Installing parallel-netcdf-1.14.0-6fbdrfnho626mt337h2slbourr4uxp6a [75/94]
+==> No binary for parallel-netcdf-1.14.0-6fbdrfnho626mt337h2slbourr4uxp6a found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/57/575f189fb01c53f93b3d6ae0e506f46e19694807c81af0b9548e947995acf704.tar.gz
 ==> No patches needed for parallel-netcdf
 ==> parallel-netcdf: Executing phase: 'autoreconf'
 ==> parallel-netcdf: Executing phase: 'configure'
 ==> parallel-netcdf: Executing phase: 'build'
 ==> parallel-netcdf: Executing phase: 'install'
-==> parallel-netcdf: Successfully installed parallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 10.48s.  Build: 31.30s.  Install: 0.51s.  Post-install: 0.05s.  Total: 42.45s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56
-==> Installing parmetis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5 [74/94]
-==> No binary for parmetis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5 found: installing from source
+==> parallel-netcdf: Successfully installed parallel-netcdf-1.14.0-6fbdrfnho626mt337h2slbourr4uxp6a
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 10.15s.  Build: 45.79s.  Install: 2.38s.  Post-install: 0.05s.  Total: 58.49s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.14.0-6fbdrfnho626mt337h2slbourr4uxp6a
+==> Installing parmetis-4.0.3-xr2c2zv2tyjrcjsswj5qmcff7eb5cu2z [76/94]
+==> No binary for parmetis-4.0.3-xr2c2zv2tyjrcjsswj5qmcff7eb5cu2z found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/enable_external_metis.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-1c1a9fd0f408dc4d42c57f5c3ee6ace411eb222b.patch
@@ -4761,70 +3274,59 @@ Building CUDA Plato!
 ==> parmetis: Executing phase: 'cmake'
 ==> parmetis: Executing phase: 'build'
 ==> parmetis: Executing phase: 'install'
-==> parmetis: Successfully installed parmetis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5
-  Stage: 0.07s.  Cmake: 0.28s.  Build: 1.16s.  Install: 0.06s.  Post-install: 0.03s.  Total: 1.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5
-==> Installing hdf5-1.12.2-n6joqijtv2wq7js4nptha4xrs5vxvzj7 [75/94]
-==> No binary for hdf5-1.12.2-n6joqijtv2wq7js4nptha4xrs5vxvzj7 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/hdf5/find_package_zlib.patch
-==> Ran patch() for hdf5
-==> hdf5: Executing phase: 'cmake'
-==> hdf5: Executing phase: 'build'
-==> hdf5: Executing phase: 'install'
-==> hdf5: Successfully installed hdf5-1.12.2-n6joqijtv2wq7js4nptha4xrs5vxvzj7
-  Stage: 0.20s.  Cmake: 9.39s.  Build: 23.51s.  Install: 0.55s.  Post-install: 0.38s.  Total: 34.12s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hdf5-1.12.2-n6joqijtv2wq7js4nptha4xrs5vxvzj7
-==> Installing amgx-2.3.0-oa6vjr6jbkb5eoiarfq3vwf5boip7lle [76/94]
-==> No binary for amgx-2.3.0-oa6vjr6jbkb5eoiarfq3vwf5boip7lle found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/41/419b3cd5bd3eb3469cbef79d64a8d19d5db88dd5cce809e49cac6fc4fc2edff1.tar.gz
-==> No patches needed for amgx
-==> amgx: Executing phase: 'cmake'
-==> amgx: Executing phase: 'build'
-==> amgx: Executing phase: 'install'
-==> amgx: Successfully installed amgx-2.3.0-oa6vjr6jbkb5eoiarfq3vwf5boip7lle
-  Stage: 1.04s.  Cmake: 3.97s.  Build: 5m 45.73s.  Install: 3.75s.  Post-install: 4.44s.  Total: 5m 59.01s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/amgx-2.3.0-oa6vjr6jbkb5eoiarfq3vwf5boip7lle
-==> Installing py-setuptools-69.2.0-cu7l6ga3x3jdnczh67tyfec4tiu3in7t [77/94]
-==> No binary for py-setuptools-69.2.0-cu7l6ga3x3jdnczh67tyfec4tiu3in7t found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
-==> No patches needed for py-setuptools
-==> py-setuptools: Executing phase: 'install'
-==> py-setuptools: Successfully installed py-setuptools-69.2.0-cu7l6ga3x3jdnczh67tyfec4tiu3in7t
-  Stage: 0.01s.  Install: 0.67s.  Post-install: 0.08s.  Total: 0.81s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-setuptools-69.2.0-cu7l6ga3x3jdnczh67tyfec4tiu3in7t
-==> Installing py-wheel-0.41.2-3qwwio5zmcmss4xjso5lndz45lonfoih [78/94]
-==> No binary for py-wheel-0.41.2-3qwwio5zmcmss4xjso5lndz45lonfoih found: installing from source
+==> parmetis: Successfully installed parmetis-4.0.3-xr2c2zv2tyjrcjsswj5qmcff7eb5cu2z
+  Stage: 0.73s.  Cmake: 0.92s.  Build: 1.17s.  Install: 0.06s.  Post-install: 0.03s.  Total: 2.98s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-xr2c2zv2tyjrcjsswj5qmcff7eb5cu2z
+==> Installing py-wheel-0.41.2-mxcb6klgowucfochzncatyoijzliqxxl [77/94]
+==> No binary for py-wheel-0.41.2-mxcb6klgowucfochzncatyoijzliqxxl found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8.whl
 ==> No patches needed for py-wheel
 ==> py-wheel: Executing phase: 'install'
-==> py-wheel: Successfully installed py-wheel-0.41.2-3qwwio5zmcmss4xjso5lndz45lonfoih
+==> py-wheel: Successfully installed py-wheel-0.41.2-mxcb6klgowucfochzncatyoijzliqxxl
   Stage: 0.00s.  Install: 0.33s.  Post-install: 0.03s.  Total: 0.41s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-wheel-0.41.2-3qwwio5zmcmss4xjso5lndz45lonfoih
-==> Installing ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7 [79/94]
-==> No binary for ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7 found: installing from source
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-wheel-0.41.2-mxcb6klgowucfochzncatyoijzliqxxl
+==> Installing py-setuptools-69.2.0-p5kebeovzvr3icjm4t45gkri5lgpj3yz [78/94]
+==> No binary for py-setuptools-69.2.0-p5kebeovzvr3icjm4t45gkri5lgpj3yz found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
+==> No patches needed for py-setuptools
+==> py-setuptools: Executing phase: 'install'
+==> py-setuptools: Successfully installed py-setuptools-69.2.0-p5kebeovzvr3icjm4t45gkri5lgpj3yz
+  Stage: 0.00s.  Install: 0.64s.  Post-install: 0.08s.  Total: 0.78s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-setuptools-69.2.0-p5kebeovzvr3icjm4t45gkri5lgpj3yz
+==> Installing ipopt-3.14.5-ug7l63bmrlrsng3mslrsvyihctczknoz [79/94]
+==> No binary for ipopt-3.14.5-ug7l63bmrlrsng3mslrsvyihctczknoz found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
 ==> No patches needed for ipopt
 ==> ipopt: Executing phase: 'autoreconf'
 ==> ipopt: Executing phase: 'configure'
 ==> ipopt: Executing phase: 'build'
 ==> ipopt: Executing phase: 'install'
-==> ipopt: Successfully installed ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7
-  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 4.16s.  Build: 1m 41.53s.  Install: 0.47s.  Post-install: 0.03s.  Total: 1m 46.29s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7
-==> Installing matio-1.5.26-k52urj4sd53xho4w5pyc5pnstrqyjbkb [80/94]
-==> No binary for matio-1.5.26-k52urj4sd53xho4w5pyc5pnstrqyjbkb found: installing from source
+==> ipopt: Successfully installed ipopt-3.14.5-ug7l63bmrlrsng3mslrsvyihctczknoz
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 4.12s.  Build: 1m 33.11s.  Install: 0.47s.  Post-install: 0.03s.  Total: 1m 37.83s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-ug7l63bmrlrsng3mslrsvyihctczknoz
+==> Installing cgns-4.4.0-yifmrolasepdf5fky4jotrjol3qoprnu [80/94]
+==> No binary for cgns-4.4.0-yifmrolasepdf5fky4jotrjol3qoprnu found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-yifmrolasepdf5fky4jotrjol3qoprnu
+  Stage: 0.03s.  Cmake: 0.87s.  Build: 24.18s.  Install: 0.09s.  Post-install: 0.04s.  Total: 25.28s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cgns-4.4.0-yifmrolasepdf5fky4jotrjol3qoprnu
+==> Installing matio-1.5.26-2rjhp5dclsd6jb3ha5dcw76c7whasans [81/94]
+==> No binary for matio-1.5.26-2rjhp5dclsd6jb3ha5dcw76c7whasans found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
 ==> Ran patch() for matio
 ==> matio: Executing phase: 'autoreconf'
 ==> matio: Executing phase: 'configure'
 ==> matio: Executing phase: 'build'
 ==> matio: Executing phase: 'install'
-==> matio: Successfully installed matio-1.5.26-k52urj4sd53xho4w5pyc5pnstrqyjbkb
-  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 3.65s.  Build: 14.45s.  Install: 0.12s.  Post-install: 0.04s.  Total: 18.43s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/matio-1.5.26-k52urj4sd53xho4w5pyc5pnstrqyjbkb
-==> Installing netcdf-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3 [81/94]
-==> No binary for netcdf-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3 found: installing from source
+==> matio: Successfully installed matio-1.5.26-2rjhp5dclsd6jb3ha5dcw76c7whasans
+  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 3.60s.  Build: 14.49s.  Install: 0.12s.  Post-install: 0.04s.  Total: 18.42s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/matio-1.5.26-2rjhp5dclsd6jb3ha5dcw76c7whasans
+==> Installing netcdf-c-4.9.2-bxdl3xb5pujze72enxxcqxi7kwlbhkco [82/94]
+==> No binary for netcdf-c-4.9.2-bxdl3xb5pujze72enxxcqxi7kwlbhkco found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
 ==> Applied patch https://github.com/Unidata/netcdf-c/commit/f8904d5a1d89420dde0f9d2c0e051ba08d08e086.patch?full_index=1
@@ -4832,1108 +3334,122 @@ Building CUDA Plato!
 ==> netcdf-c: Executing phase: 'configure'
 ==> netcdf-c: Executing phase: 'build'
 ==> netcdf-c: Executing phase: 'install'
-==> netcdf-c: Successfully installed netcdf-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3
-  Stage: 0.23s.  Autoreconf: 0.00s.  Configure: 9.09s.  Build: 11.02s.  Install: 0.60s.  Post-install: 0.04s.  Total: 21.12s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3
-==> Installing cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv [82/94]
-==> No binary for cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
-==> No patches needed for cgns
-==> cgns: Executing phase: 'cmake'
-==> cgns: Executing phase: 'build'
-==> cgns: Executing phase: 'install'
-==> cgns: Successfully installed cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv
-  Stage: 0.03s.  Cmake: 0.87s.  Build: 24.17s.  Install: 0.08s.  Post-install: 0.04s.  Total: 25.32s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv
-==> Installing py-cython-3.0.11-q2p6sli6stc3clnprkwitptsj77bhz7j [83/94]
-==> No binary for py-cython-3.0.11-q2p6sli6stc3clnprkwitptsj77bhz7j found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
-==> No patches needed for py-cython
-==> py-cython: Executing phase: 'install'
-==> py-cython: Successfully installed py-cython-3.0.11-q2p6sli6stc3clnprkwitptsj77bhz7j
-  Stage: 0.05s.  Install: 2m 31.44s.  Post-install: 0.13s.  Total: 2m 31.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-cython-3.0.11-q2p6sli6stc3clnprkwitptsj77bhz7j
-==> Installing meson-1.5.1-poqclitsxkrvs63c7rt4zbxhjlujdw6p [84/94]
-==> No binary for meson-1.5.1-poqclitsxkrvs63c7rt4zbxhjlujdw6p found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
-==> meson: Executing phase: 'install'
-==> meson: Successfully installed meson-1.5.1-poqclitsxkrvs63c7rt4zbxhjlujdw6p
-  Stage: 0.10s.  Install: 1.41s.  Post-install: 0.09s.  Total: 1.71s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/meson-1.5.1-poqclitsxkrvs63c7rt4zbxhjlujdw6p
-==> Installing py-flit-core-3.9.0-qzykykhrklwxde4omtpq63h466fypmik [85/94]
-==> No binary for py-flit-core-3.9.0-qzykykhrklwxde4omtpq63h466fypmik found: installing from source
+==> netcdf-c: Successfully installed netcdf-c-4.9.2-bxdl3xb5pujze72enxxcqxi7kwlbhkco
+  Stage: 0.22s.  Autoreconf: 0.00s.  Configure: 9.09s.  Build: 10.92s.  Install: 0.60s.  Post-install: 0.04s.  Total: 20.96s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-bxdl3xb5pujze72enxxcqxi7kwlbhkco
+==> Installing py-flit-core-3.9.0-3kmropgfzcm3qbc5ydtp2ouggiga2bco [83/94]
+==> No binary for py-flit-core-3.9.0-3kmropgfzcm3qbc5ydtp2ouggiga2bco found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
 ==> No patches needed for py-flit-core
 ==> py-flit-core: Executing phase: 'install'
-==> py-flit-core: Successfully installed py-flit-core-3.9.0-qzykykhrklwxde4omtpq63h466fypmik
-  Stage: 0.01s.  Install: 0.49s.  Post-install: 0.04s.  Total: 0.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-flit-core-3.9.0-qzykykhrklwxde4omtpq63h466fypmik
-==> Installing trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy [86/94]
-==> No binary for trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy found: installing from source
+==> py-flit-core: Successfully installed py-flit-core-3.9.0-3kmropgfzcm3qbc5ydtp2ouggiga2bco
+  Stage: 0.01s.  Install: 0.48s.  Post-install: 0.04s.  Total: 0.58s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-flit-core-3.9.0-3kmropgfzcm3qbc5ydtp2ouggiga2bco
+==> Installing py-cython-3.0.11-l66cldfcdd4nb4doacd7sagapixbijg6 [84/94]
+==> No binary for py-cython-3.0.11-l66cldfcdd4nb4doacd7sagapixbijg6 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
+==> No patches needed for py-cython
+==> py-cython: Executing phase: 'install'
+==> py-cython: Successfully installed py-cython-3.0.11-l66cldfcdd4nb4doacd7sagapixbijg6
+  Stage: 0.05s.  Install: 2m 31.50s.  Post-install: 0.12s.  Total: 2m 31.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-cython-3.0.11-l66cldfcdd4nb4doacd7sagapixbijg6
+==> Installing meson-1.5.1-dnj4zjnf76zghfxezszjuhhjhk53tboa [85/94]
+==> No binary for meson-1.5.1-dnj4zjnf76zghfxezszjuhhjhk53tboa found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
+==> meson: Executing phase: 'install'
+==> meson: Successfully installed meson-1.5.1-dnj4zjnf76zghfxezszjuhhjhk53tboa
+  Stage: 0.11s.  Install: 1.41s.  Post-install: 0.09s.  Total: 1.66s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/meson-1.5.1-dnj4zjnf76zghfxezszjuhhjhk53tboa
+==> Installing trilinos-15.0.0-zdyqpooqswnzsmbb4y3nzn5lbbhej4n4 [86/94]
+==> No binary for trilinos-15.0.0-zdyqpooqswnzsmbb4y3nzn5lbbhej4n4 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/56/5651f1f967217a807f2c418a73b7e649532824dbf2742fa517951d6cc11518fb.tar.gz
 ==> No patches needed for trilinos
 ==> trilinos: Executing phase: 'cmake'
 ==> trilinos: Executing phase: 'build'
 ==> trilinos: Executing phase: 'install'
-==> trilinos: Successfully installed trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-  Stage: 1.97s.  Cmake: 31.39s.  Build: 32m 0.52s.  Install: 31.03s.  Post-install: 4.24s.  Total: 33m 9.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-==> Installing py-packaging-24.2-qvuzk3g7k7oemnbwxmi3guy6sz4gbr76 [87/94]
-==> No binary for py-packaging-24.2-qvuzk3g7k7oemnbwxmi3guy6sz4gbr76 found: installing from source
+==> trilinos: Successfully installed trilinos-15.0.0-zdyqpooqswnzsmbb4y3nzn5lbbhej4n4
+  Stage: 1.97s.  Cmake: 31.15s.  Build: 32m 32.55s.  Install: 30.46s.  Post-install: 4.17s.  Total: 33m 40.76s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-zdyqpooqswnzsmbb4y3nzn5lbbhej4n4
+==> Installing py-packaging-24.2-qew7mvbc72p43q3jkwu5aw3ppejxrp72 [87/94]
+==> No binary for py-packaging-24.2-qew7mvbc72p43q3jkwu5aw3ppejxrp72 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c2/c228a6dc5e932d346bc5739379109d49e8853dd8223571c7c5b55260edc0b97f.tar.gz
 ==> No patches needed for py-packaging
 ==> py-packaging: Executing phase: 'install'
-==> py-packaging: Successfully installed py-packaging-24.2-qvuzk3g7k7oemnbwxmi3guy6sz4gbr76
-  Stage: 0.01s.  Install: 0.48s.  Post-install: 0.02s.  Total: 0.57s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-packaging-24.2-qvuzk3g7k7oemnbwxmi3guy6sz4gbr76
-==> Installing py-pyproject-metadata-0.7.1-3jdeq7lezgunnadk6wtr33y22fbxi5ct [88/94]
-==> No binary for py-pyproject-metadata-0.7.1-3jdeq7lezgunnadk6wtr33y22fbxi5ct found: installing from source
+==> py-packaging: Successfully installed py-packaging-24.2-qew7mvbc72p43q3jkwu5aw3ppejxrp72
+  Stage: 0.01s.  Install: 0.71s.  Post-install: 0.02s.  Total: 0.80s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-packaging-24.2-qew7mvbc72p43q3jkwu5aw3ppejxrp72
+==> Installing py-pyproject-metadata-0.7.1-jf5eoe6zm2xbvptc7jcq6vr53y2irptd [88/94]
+==> No binary for py-pyproject-metadata-0.7.1-jf5eoe6zm2xbvptc7jcq6vr53y2irptd found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
 ==> No patches needed for py-pyproject-metadata
 ==> py-pyproject-metadata: Executing phase: 'install'
-==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-3jdeq7lezgunnadk6wtr33y22fbxi5ct
-  Stage: 0.01s.  Install: 0.58s.  Post-install: 0.02s.  Total: 0.66s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pyproject-metadata-0.7.1-3jdeq7lezgunnadk6wtr33y22fbxi5ct
-==> Installing py-meson-python-0.16.0-q3qeba5vmwde43khwqextz2r7hn3nvwq [89/94]
-==> No binary for py-meson-python-0.16.0-q3qeba5vmwde43khwqextz2r7hn3nvwq found: installing from source
+==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-jf5eoe6zm2xbvptc7jcq6vr53y2irptd
+  Stage: 0.01s.  Install: 0.58s.  Post-install: 0.02s.  Total: 0.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pyproject-metadata-0.7.1-jf5eoe6zm2xbvptc7jcq6vr53y2irptd
+==> Installing py-meson-python-0.16.0-v764ck5ozzcn2zbdlzvmjrncdtc6kb2b [89/94]
+==> No binary for py-meson-python-0.16.0-v764ck5ozzcn2zbdlzvmjrncdtc6kb2b found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/90/9068c17e36c89d6c7ff709fffb2a8a9925e8cd0b02629728e5ceaf2ec505cb5f.tar.gz
 ==> No patches needed for py-meson-python
 ==> py-meson-python: Executing phase: 'install'
-==> py-meson-python: Successfully installed py-meson-python-0.16.0-q3qeba5vmwde43khwqextz2r7hn3nvwq
-  Stage: 0.01s.  Install: 0.89s.  Post-install: 0.02s.  Total: 0.99s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-meson-python-0.16.0-q3qeba5vmwde43khwqextz2r7hn3nvwq
-==> Installing py-numpy-2.2.0-putipw54kemextaks2byf3npdtb63z2e [90/94]
-==> No binary for py-numpy-2.2.0-putipw54kemextaks2byf3npdtb63z2e found: installing from source
+==> py-meson-python: Successfully installed py-meson-python-0.16.0-v764ck5ozzcn2zbdlzvmjrncdtc6kb2b
+  Stage: 0.01s.  Install: 0.89s.  Post-install: 0.02s.  Total: 1.04s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-meson-python-0.16.0-v764ck5ozzcn2zbdlzvmjrncdtc6kb2b
+==> Installing py-numpy-2.2.0-xt6jlf4qohlioddm7vgcjd2jvrxdhyn7 [90/94]
+==> No binary for py-numpy-2.2.0-xt6jlf4qohlioddm7vgcjd2jvrxdhyn7 found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/14/140dd80ff8981a583a60980be1a655068f8adebf7a45a06a6858c873fcdcd4a0.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
 ==> py-numpy: Executing phase: 'install'
-==> py-numpy: Successfully installed py-numpy-2.2.0-putipw54kemextaks2byf3npdtb63z2e
-  Stage: 0.25s.  Install: 46.10s.  Post-install: 0.25s.  Total: 46.67s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-numpy-2.2.0-putipw54kemextaks2byf3npdtb63z2e
-==> Installing nlopt-2.9.1-nrzhyeypo6lowymyzb6zkdh4clmw746e [91/94]
-==> No binary for nlopt-2.9.1-nrzhyeypo6lowymyzb6zkdh4clmw746e found: installing from source
+==> py-numpy: Successfully installed py-numpy-2.2.0-xt6jlf4qohlioddm7vgcjd2jvrxdhyn7
+  Stage: 0.26s.  Install: 46.92s.  Post-install: 0.25s.  Total: 47.50s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-numpy-2.2.0-xt6jlf4qohlioddm7vgcjd2jvrxdhyn7
+==> Installing nlopt-2.9.1-6omhdiwkt7m6xalkxhqmcgcx62ukblov [91/94]
+==> No binary for nlopt-2.9.1-6omhdiwkt7m6xalkxhqmcgcx62ukblov found: installing from source
 ==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/1e/1e6c33f8cbdc4138d525f3326c231f14ed50d99345561e85285638c49b64ee93.tar.gz
 ==> No patches needed for nlopt
 ==> nlopt: Executing phase: 'cmake'
 ==> nlopt: Executing phase: 'build'
 ==> nlopt: Executing phase: 'install'
-==> nlopt: Successfully installed nlopt-2.9.1-nrzhyeypo6lowymyzb6zkdh4clmw746e
-  Stage: 0.02s.  Cmake: 1.47s.  Build: 5.30s.  Install: 0.05s.  Post-install: 0.03s.  Total: 6.96s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nlopt-2.9.1-nrzhyeypo6lowymyzb6zkdh4clmw746e
-==> Installing platoengine-develop-nuszvidlcq45p7edel25j3e557wth73v [92/94]
-==> No binary for platoengine-develop-nuszvidlcq45p7edel25j3e557wth73v found: installing from source
+==> nlopt: Successfully installed nlopt-2.9.1-6omhdiwkt7m6xalkxhqmcgcx62ukblov
+  Stage: 0.02s.  Cmake: 1.46s.  Build: 5.37s.  Install: 0.05s.  Post-install: 0.03s.  Total: 7.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nlopt-2.9.1-6omhdiwkt7m6xalkxhqmcgcx62ukblov
+==> Installing platoengine-develop-fcw3xn3c6tystkcr3xqos7gztma3kea4 [92/94]
+==> No binary for platoengine-develop-fcw3xn3c6tystkcr3xqos7gztma3kea4 found: installing from source
 ==> No patches needed for platoengine
 ==> platoengine: Executing phase: 'cmake'
 ==> platoengine: Executing phase: 'build'
-==> Error: ProcessError: Command exited with status 2:
-    '/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz/bin/make' '-j16'
-
-5 errors found in build log:
-     1290    cd /projects/NT_Morph/engine/build && /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.31.2-t3chh
-             eiyltzzgis2qnvg74es4o4fuwl7/bin/cmake -E cmake_depends "Unix Makef
-             iles" /projects/NT_Morph/engine /projects/NT_Morph/engine/apps/ksa
-             l_proxy /projects/NT_Morph/engine/build /projects/NT_Morph/engine/
-             build/apps/ksal_proxy /projects/NT_Morph/engine/build/apps/ksal_pr
-             oxy/CMakeFiles/KsalProxy.dir/DependInfo.cmake "--color="
-     1291    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-     1292    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz/bin/make  -
-             f apps/ksal_proxy/CMakeFiles/KsalProxy.dir/build.make apps/ksal_pr
-             oxy/CMakeFiles/KsalProxy.dir/build
-     1293    make[2]: Entering directory '/projects/NT_Morph/engine/build'
-     1294    [ 40%] Building CXX object apps/ksal_proxy/CMakeFiles/KsalProxy.di
-             r/KsalProxyMain.cpp.o
-     1295    cd /projects/NT_Morph/engine/build/apps/ksal_proxy && /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/op
-             enmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno/bin/mpic++ -DBOOST_SE
-             RIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LIB -DBUILD_IN_SIERR
-             A -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRUNE -DESP_ENABLED -
-             DKOKKOS_DEPENDENCE -DSTK_ENABLED -I/projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-121Lin-if72u3me6t
-             babniri5z6ah5ygr6vvdan/include -I/projects/NT_Morph/engine/apps -I
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7/include -I
-             /projects/NT_Morph/engine/base/src/analyze -I/projects/NT_Morph/en
-             gine/base/src/optimize -I/projects/NT_Morph/engine/base/src/operat
-             ions -I/projects/NT_Morph/engine/base/src/tools -I/projects/NT_Mor
-             ph/engine/base/src/proxy -I/projects/NT_Morph/engine/base/src/mode
-             ls -I/projects/NT_Morph/engine/base/src/data_layer -I/projects/NT_
-             Morph/engine/base/src/input_generator -I/projects/NT_Morph/engine/
-             base/src/Filters -I/projects/NT_Morph/engine/base/src/interface -I
-             /projects/NT_Morph/engine/base/src/geometry/ESP -I/projects/NT_Mor
-             ph/engine/base/src/EngineInterfaceToPlatoSubproblemLibrary -I/proj
-             ects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Agent -I/proj
-             ects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/BoundedSuppor
-             tFunction -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibr
-             ary/DiscreteGlobalOptimization -I/projects/NT_Morph/engine/base/sr
-             c/PlatoSubproblemLibrary/Example -I/projects/NT_Morph/engine/base/
-             src/PlatoSubproblemLibrary/Filter -I/projects/NT_Morph/engine/base
-             /src/PlatoSubproblemLibrary/Geometry -I/projects/NT_Morph/engine/b
-             ase/src/PlatoSubproblemLibrary/Helper -I/projects/NT_Morph/engine/
-             base/src/PlatoSubproblemLibrary/ParameterData -I/projects/NT_Morph
-             /engine/base/src/PlatoSubproblemLibrary/SpatialSearching -I/projec
-             ts/NT_Morph/engine/base/src/xtk -I/projects/NT_Morph/engine/apps/s
-             ervices/unittest -I/projects/NT_Morph/engine/base/src/prune/main -
-             I/projects/NT_Morph/engine/base/src/support_structure/main -I/proj
-             ects/NT_Morph/engine/base/src/DecomposeMesh -I/projects/NT_Morph/e
-             ngine/apps/services -isystem /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzs
-             qgrybn6a7oyzzwcx3fiwy/include -isystem /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-e5
-             fgq6b523qcnzx7yqouagpcxdjfmyt3/include -isystem /projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.
-             86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/include -isystem /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/h
-             wloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho/include -isystem /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             1.4.0/openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa/include -is
-             ystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-11.4.0/netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4
-             263/include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-7i6j6aupbjpbichycprrgck
-             xc22fzg33/include -isystem /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-dl7qtixst4tzs6
-             cuewiim7awc3lgamj5/include -isystem /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-7a4jd4kjf
-             b4ibj2jxkif5q4bhu7unejy/include -isystem /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf
-             -1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56/include -isystem /project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.
-             0/cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv/include -march=skyla
-             ke-avx512 -mtune=skylake-avx512  -extended-lambda -Wext-lambda-cap
-             tures-this -arch=sm_86   -fPIC -fpermissive --expt-extended-lambda
-              --expt-relaxed-constexpr -lgfortran -O2 -g -DNDEBUG -march=skylak
-             e-avx512 -mtune=skylake-avx512 -extended-lambda -Wext-lambda-captu
-             res-this -arch=sm_86 -MD -MT apps/ksal_proxy/CMakeFiles/KsalProxy.
-             dir/KsalProxyMain.cpp.o -MF CMakeFiles/KsalProxy.dir/KsalProxyMain
-             .cpp.o.d -o CMakeFiles/KsalProxy.dir/KsalProxyMain.cpp.o -c /proje
-             cts/NT_Morph/engine/apps/ksal_proxy/KsalProxyMain.cpp
-  >> 1296    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp(70): error: namespace "std" has no member "setprecision"
-     1297    
-  >> 1298    /projects/NT_Morph/engine/apps/services/unittest/Plato_UnitTestUti
-             ls.hpp(82): error: namespace "std" has no member "setprecision"
-     1299    
-     1300    2 errors detected in the compilation of "/projects/NT_Morph/engine
-             /apps/services/unittest/Plato_Test_Hessian.cpp".
-  >> 1301    make[2]: *** [apps/services/unittest/CMakeFiles/PlatoMainUnitTeste
-             r.dir/build.make:208: apps/services/unittest/CMakeFiles/PlatoMainU
-             nitTester.dir/Plato_Test_Hessian.cpp.o] Error 2
-     1302    make[2]: *** Waiting for unfinished jobs....
-     1303    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz/bin/make  -
-             f apps/rosenbrock/CMakeFiles/RosenbrockProxy.dir/build.make apps/r
-             osenbrock/CMakeFiles/RosenbrockProxy.dir/depend
-     1304    make[2]: Entering directory '/projects/NT_Morph/engine/build'
-     1305    cd /projects/NT_Morph/engine/build && /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.31.2-t3chh
-             eiyltzzgis2qnvg74es4o4fuwl7/bin/cmake -E cmake_depends "Unix Makef
-             iles" /projects/NT_Morph/engine /projects/NT_Morph/engine/apps/ros
-             enbrock /projects/NT_Morph/engine/build /projects/NT_Morph/engine/
-             build/apps/rosenbrock /projects/NT_Morph/engine/build/apps/rosenbr
-             ock/CMakeFiles/RosenbrockProxy.dir/DependInfo.cmake "--color="
-     1306    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-     1307    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz/bin/make  -
-             f apps/rosenbrock/CMakeFiles/RosenbrockProxy.dir/build.make apps/r
-             osenbrock/CMakeFiles/RosenbrockProxy.dir/build
-
-     ...
-
-     1382    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-     1383    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/gmake-4.4.1-jmtjg7vbcut232i573dsiaz4jq3beyuz/bin/make  -
-             f apps/statics/CMakeFiles/PlatoStatics.dir/build.make apps/statics
-             /CMakeFiles/PlatoStatics.dir/build
-     1384    make[2]: Entering directory '/projects/NT_Morph/engine/build'
-     1385    [ 43%] Building CXX object apps/statics/CMakeFiles/PlatoStatics.di
-             r/main.cpp.o
-     1386    cd /projects/NT_Morph/engine/build/apps/statics && /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openm
-             pi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno/bin/mpic++ -DBOOST_SERIA
-             LIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LIB -DBUILD_IN_SIERRA -
-             DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRUNE -DESP_ENABLED -DKO
-             KKOS_DEPENDENCE -DSTK_ENABLED -I/projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-121Lin-if72u3me6tbab
-             niri5z6ah5ygr6vvdan/include -I/projects/NT_Morph/engine/apps -I/pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             11.4.0/ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7/include -I/pr
-             ojects/NT_Morph/engine/base/src/analyze -I/projects/NT_Morph/engin
-             e/base/src/optimize -I/projects/NT_Morph/engine/base/src/operation
-             s -I/projects/NT_Morph/engine/base/src/tools -I/projects/NT_Morph/
-             engine/base/src/proxy -I/projects/NT_Morph/engine/base/src/models 
-             -I/projects/NT_Morph/engine/base/src/data_layer -I/projects/NT_Mor
-             ph/engine/base/src/input_generator -I/projects/NT_Morph/engine/bas
-             e/src/Filters -I/projects/NT_Morph/engine/base/src/interface -I/pr
-             ojects/NT_Morph/engine/base/src/geometry/ESP -I/projects/NT_Morph/
-             engine/base/src/EngineInterfaceToPlatoSubproblemLibrary -I/project
-             s/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Agent -I/project
-             s/NT_Morph/engine/base/src/PlatoSubproblemLibrary/BoundedSupportFu
-             nction -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary
-             /DiscreteGlobalOptimization -I/projects/NT_Morph/engine/base/src/P
-             latoSubproblemLibrary/Example -I/projects/NT_Morph/engine/base/src
-             /PlatoSubproblemLibrary/Filter -I/projects/NT_Morph/engine/base/sr
-             c/PlatoSubproblemLibrary/Geometry -I/projects/NT_Morph/engine/base
-             /src/PlatoSubproblemLibrary/Helper -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/ParameterData -I/projects/NT_Morph/en
-             gine/base/src/PlatoSubproblemLibrary/SpatialSearching -I/projects/
-             NT_Morph/engine/base/src/xtk -I/projects/NT_Morph/engine/apps/serv
-             ices/unittest -I/projects/NT_Morph/engine/base/src/prune/main -I/p
-             rojects/NT_Morph/engine/base/src/support_structure/main -I/project
-             s/NT_Morph/engine/base/src/DecomposeMesh -I/projects/NT_Morph/engi
-             ne/apps/services -isystem /projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgr
-             ybn6a7oyzzwcx3fiwy/include -isystem /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-e5fgq
-             6b523qcnzx7yqouagpcxdjfmyt3/include -isystem /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.
-             0-ydrgrzxij44ld6jc2uxtu3adthbubb64/include -isystem /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwlo
-             c-2.11.1-6p462t5royh767yylbsucsxjcixhdnho/include -isystem /projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4
-             .0/openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa/include -isyst
-             em /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-11.4.0/netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263
-             /include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-11.4.0/metis-5.1.0-7i6j6aupbjpbichycprrgckxc2
-             2fzg33/include -isystem /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-dl7qtixst4tzs6cue
-             wiim7awc3lgamj5/include -isystem /projects/NT_Morph/spack/opt/spac
-             k/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-7a4jd4kjfb4i
-             bj2jxkif5q4bhu7unejy/include -isystem /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.
-             14.0-or677zq2zjpdgkfygc35rzakquqlnq56/include -isystem /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/c
-             gns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv/include -march=skylake-
-             avx512 -mtune=skylake-avx512  -extended-lambda -Wext-lambda-captur
-             es-this -arch=sm_86   -fPIC -fpermissive --expt-extended-lambda --
-             expt-relaxed-constexpr -lgfortran -O2 -g -DNDEBUG -march=skylake-a
-             vx512 -mtune=skylake-avx512 -extended-lambda -Wext-lambda-captures
-             -this -arch=sm_86 -MD -MT apps/statics/CMakeFiles/PlatoStatics.dir
-             /main.cpp.o -MF CMakeFiles/PlatoStatics.dir/main.cpp.o.d -o CMakeF
-             iles/PlatoStatics.dir/main.cpp.o -c /projects/NT_Morph/engine/apps
-             /statics/main.cpp
-     1387    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-  >> 1388    make[1]: *** [CMakeFiles/Makefile2:2854: apps/services/unittest/CM
-             akeFiles/PlatoMainUnitTester.dir/all] Error 2
-     1389    make[1]: *** Waiting for unfinished jobs....
-     1390    [ 44%] Building CXX object base/src/input_generator/unittest/CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorParseMetaData_U
-             nitTester.cpp.o
-     1391    cd /projects/NT_Morph/engine/build/base/src/input_generator/unitte
-             st && /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-11.4.0/openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno/bin
-             /mpic++ -DBOOST_SERIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LI
-             B -DBUILD_IN_SIERRA -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRU
-             NE -DESP_ENABLED -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DKOKKOS_DEPEN
-             DENCE -DSTK_ENABLED -DUSING_OPEN_MPI -I/projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-121Lin-if72u3
-             me6tbabniri5z6ah5ygr6vvdan/include -I/projects/NT_Morph/engine/app
-             s -I/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-11.4.0/ipopt-3.14.5-n2elef7gvouebrulbo76xynizdxumof7/includ
-             e -I/projects/NT_Morph/engine/base/src/analyze -I/projects/NT_Morp
-             h/engine/base/src/optimize -I/projects/NT_Morph/engine/base/src/op
-             erations -I/projects/NT_Morph/engine/base/src/tools -I/projects/NT
-             _Morph/engine/base/src/proxy -I/projects/NT_Morph/engine/base/src/
-             models -I/projects/NT_Morph/engine/base/src/data_layer -I/projects
-             /NT_Morph/engine/base/src/input_generator -I/projects/NT_Morph/eng
-             ine/base/src/Filters -I/projects/NT_Morph/engine/base/src/interfac
-             e -I/projects/NT_Morph/engine/base/src/geometry/ESP -I/projects/NT
-             _Morph/engine/base/src/EngineInterfaceToPlatoSubproblemLibrary -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Agent -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/BoundedSu
-             pportFunction -I/projects/NT_Morph/engine/base/src/PlatoSubproblem
-             Library/DiscreteGlobalOptimization -I/projects/NT_Morph/engine/bas
-             e/src/PlatoSubproblemLibrary/Example -I/projects/NT_Morph/engine/b
-             ase/src/PlatoSubproblemLibrary/Filter -I/projects/NT_Morph/engine/
-             base/src/PlatoSubproblemLibrary/Geometry -I/projects/NT_Morph/engi
-             ne/base/src/PlatoSubproblemLibrary/Helper -I/projects/NT_Morph/eng
-             ine/base/src/PlatoSubproblemLibrary/ParameterData -I/projects/NT_M
-             orph/engine/base/src/PlatoSubproblemLibrary/SpatialSearching -I/pr
-             ojects/NT_Morph/engine/base/src/xtk -I/projects/NT_Morph/engine/ap
-             ps/services/unittest -I/projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9.6-gwn5iwcbgotphe3hnza
-             j5koyjdjuneyq/include -I/projects/NT_Morph/engine/base/src/input_g
-             enerator/unittest/.. -isystem /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrz
-             sqgrybn6a7oyzzwcx3fiwy/include -isystem /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/googletest-1.15.
-             2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5/include -isystem /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netc
-             df-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3/include -isystem /proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11
-             .4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/include -isyste
-             m /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-11.4.0/hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho/include 
-             -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-11.4.0/openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmp
-             a/include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.12.0-lcamqvzslbzgombi
-             d64fij2wsaus4263/include -isystem /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-7i6j6aupbj
-             pbichycprrgckxc22fzg33/include -isystem /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-d
-             l7qtixst4tzs6cuewiim7awc3lgamj5/include -isystem /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.
-             3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy/include -isystem /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pa
-             rallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56/include -isy
-             stem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-11.4.0/cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv/include
-              -march=skylake-avx512 -mtune=skylake-avx512  -extended-lambda -We
-             xt-lambda-captures-this -arch=sm_86   -fPIC -fpermissive --expt-ex
-             tended-lambda --expt-relaxed-constexpr -lgfortran -O2 -g -DNDEBUG 
-             -march=skylake-avx512 -mtune=skylake-avx512 -extended-lambda -Wext
-             -lambda-captures-this -arch=sm_86 -MD -MT base/src/input_generator
-             /unittest/CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGenerator
-             ParseMetaData_UnitTester.cpp.o -MF CMakeFiles/PlatoXMLGenerator_Un
-             itTester.dir/XMLGeneratorParseMetaData_UnitTester.cpp.o.d -o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorParseMetaData_U
-             nitTester.cpp.o -c /projects/NT_Morph/engine/base/src/input_genera
-             tor/unittest/XMLGeneratorParseMetaData_UnitTester.cpp
-     1392    [ 44%] Building CXX object base/src/input_generator/CMakeFiles/XML
-             Generator.dir/XMLGeneratorParseAssembly.cpp.o
-     1393    cd /projects/NT_Morph/engine/build/base/src/input_generator && /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             11.4.0/openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno/bin/mpic++ -
-             DBOOST_SERIALIZATION_DYN_LINK -DBOOST_SERIALIZATION_NO_LIB -DBUILD
-             _IN_SIERRA -DENABLE_IPOPT_FOR_MMA_SUBPROBLEM -DENABLE_PRUNE -DESP_
-             ENABLED -DKOKKOS_DEPENDENCE -DSTK_ENABLED -DUSING_OPEN_MPI -I/proj
-             ects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11
-             .4.0/esp-121Lin-if72u3me6tbabniri5z6ah5ygr6vvdan/include -I/projec
-             ts/NT_Morph/engine/apps -I/projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-n2elef7gvouebrulb
-             o76xynizdxumof7/include -I/projects/NT_Morph/engine/base/src/analy
-             ze -I/projects/NT_Morph/engine/base/src/optimize -I/projects/NT_Mo
-             rph/engine/base/src/operations -I/projects/NT_Morph/engine/base/sr
-             c/tools -I/projects/NT_Morph/engine/base/src/proxy -I/projects/NT_
-             Morph/engine/base/src/models -I/projects/NT_Morph/engine/base/src/
-             data_layer -I/projects/NT_Morph/engine/base/src/input_generator -I
-             /projects/NT_Morph/engine/base/src/Filters -I/projects/NT_Morph/en
-             gine/base/src/interface -I/projects/NT_Morph/engine/base/src/geome
-             try/ESP -I/projects/NT_Morph/engine/base/src/EngineInterfaceToPlat
-             oSubproblemLibrary -I/projects/NT_Morph/engine/base/src/PlatoSubpr
-             oblemLibrary/Agent -I/projects/NT_Morph/engine/base/src/PlatoSubpr
-             oblemLibrary/BoundedSupportFunction -I/projects/NT_Morph/engine/ba
-             se/src/PlatoSubproblemLibrary/DiscreteGlobalOptimization -I/projec
-             ts/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Example -I/proj
-             ects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Filter -I/pro
-             jects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Geometry -I/
-             projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Helper -I
-             /projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/Paramete
-             rData -I/projects/NT_Morph/engine/base/src/PlatoSubproblemLibrary/
-             SpatialSearching -I/projects/NT_Morph/engine/base/src/xtk -I/proje
-             cts/NT_Morph/engine/apps/services/unittest -I/projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9
-             .6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq/include -isystem /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tri
-             linos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/include -isystem /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             11.4.0/netcdf-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3/include -is
-             ystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/incl
-             ude -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-11.4.0/hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdn
-             ho/include -isystem /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-11.4.0/openblas-0.3.28-rzrngv3xo34q3bwyn574
-             sunnrcdvsmpa/include -isystem /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.12.0-lcamq
-             vzslbzgombid64fij2wsaus4263/include -isystem /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0
-             -7i6j6aupbjpbichycprrgckxc22fzg33/include -isystem /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parme
-             tis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5/include -isystem /proje
-             cts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.
-             4.0/zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy/include -isystem /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-11.4.0/parallel-netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56/i
-             nclude -isystem /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-11.4.0/cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5o
-             jiv/include -march=skylake-avx512 -mtune=skylake-avx512  -extended
-             -lambda -Wext-lambda-captures-this -arch=sm_86   -fPIC -fpermissiv
-             e --expt-extended-lambda --expt-relaxed-constexpr -lgfortran -O2 -
-             g -DNDEBUG -march=skylake-avx512 -mtune=skylake-avx512 -extended-l
-             ambda -Wext-lambda-captures-this -arch=sm_86 -MD -MT base/src/inpu
-             t_generator/CMakeFiles/XMLGenerator.dir/XMLGeneratorParseAssembly.
-             cpp.o -MF CMakeFiles/XMLGenerator.dir/XMLGeneratorParseAssembly.cp
-             p.o.d -o CMakeFiles/XMLGenerator.dir/XMLGeneratorParseAssembly.cpp
-             .o -c /projects/NT_Morph/engine/base/src/input_generator/XMLGenera
-             torParseAssembly.cpp
-     1394    [ 44%] Building CXX object base/src/input_generator/unittest/CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorInterfaceFile_U
-             nitTester.cpp.o
-
-     ...
-
-     2075    [ 91%] Linking CXX executable PlatoXMLGenerator_UnitTester
-     2076    cd /projects/NT_Morph/engine/build/base/src/input_generator/unitte
-             st && /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascade
-             lake/gcc-11.4.0/cmake-3.31.2-t3chheiyltzzgis2qnvg74es4o4fuwl7/bin/
-             cmake -E cmake_link_script CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/link.txt --verbose=1
-     2077    /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/openmpi-5.0.6-hiad6hxulut3hjttiay2z444c5pwhmno/bin/mpic+
-             +  -march=skylake-avx512 -mtune=skylake-avx512  -extended-lambda -
-             Wext-lambda-captures-this -arch=sm_86   -fPIC -fpermissive --expt-
-             extended-lambda --expt-relaxed-constexpr -lgfortran -O2 -g -DNDEBU
-             G -DKOKKOS_DEPENDENCE -march=skylake-avx512 -mtune=skylake-avx512 
-             -arch=sm_86 -Wl,--dependency-file=CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/link.d CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             XMLGenerator.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XML
-             Generator_UnitMain.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/XMLGenerator_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/UnitTesterTools_UnitTester.cpp.o CMakeFiles/PlatoXMLGen
-             erator_UnitTester.dir/Plato_Test_XMLGenerator.cpp.o CMakeFiles/Pla
-             toXMLGenerator_UnitTester.dir/XMLGeneratorSrom_UnitTester.cpp.o CM
-             akeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorPrune_UnitTe
-             ster.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGenerato
-             rLaunch_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/XMLGeneratorDefineFile_UnitTester.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/XMLGeneratorDakotaDriver_UnitTester.cpp.o CMa
-             keFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorLaunchScript_
-             UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGe
-             neratorParseMetaData_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/XMLGeneratorInterfaceFile_UnitTester.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorAugLagCriterion_U
-             nitTester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGen
-             eratorRandomInterfaceFile_UnitTester.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/XMLGeneratorPlatoMainInputDeckFile_UnitTester
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorPla
-             toMainOperationFile_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/XMLGeneratorPlatoAnalyzeInputFile_UnitTester.cpp.o 
-             CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGeneratorPlatoAnaly
-             zeOperationsFile_UnitTester.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/XMLGeneratorXTKInputDeck_UnitTester.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/XMLGeneratorXTKOperationFile_UnitT
-             ester.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/XMLGenerat
-             orManufacturingCriteria_UnitTester.cpp.o CMakeFiles/PlatoXMLGenera
-             tor_UnitTester.dir/XMLGeneratorAnalyzeInputDeckDefinitions_UnitTes
-             ter.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenera
-             torProblem.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XM
-             LGeneratorParseRun.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/XMLGeneratorUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/XMLGeneratorDataStruct.cpp.o CMakeFiles/PlatoXMLGen
-             erator_UnitTester.dir/__/XMLGeneratorParseBlock.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseLoads.cpp.o CM
-             akeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseOutp
-             ut.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenerat
-             orRunMetadata.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__
-             /XMLGeneratorParseAssembly.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/__/XMLGeneratorParseScenario.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/XMLGeneratorParseServices.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorParseMaterial.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorP
-             arseCriteria.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             XMLGeneratorOutputMetadata.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/__/XMLGeneratorParseObjective.cpp.o CMakeFiles/PlatoXML
-             Generator_UnitTester.dir/__/XMLGeneratorOutputUtilities.cpp.o CMak
-             eFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorStagesUtili
-             ties.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGener
-             atorParserUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.
-             dir/__/XMLGeneratorParseConstraint.cpp.o CMakeFiles/PlatoXMLGenera
-             tor_UnitTester.dir/__/XMLGeneratorServiceMetadata.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorProblemUtilities.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorS
-             erviceUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/XMLGeneratorParseUncertainty.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/XMLGeneratorScenarioMetadata.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoXTKInputFile.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorCo
-             nstraintMetadata.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/XMLGeneratorSharedDataUtilities.cpp.o CMakeFiles/PlatoXMLGener
-             ator_UnitTester.dir/__/XMLGeneratorPerformersUtilities.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorUncertaintyM
-             etadata.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGe
-             neratorDefinesFileUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_Uni
-             tTester.dir/__/XMLGeneratorPlatoXTKOperationFile.cpp.o CMakeFiles/
-             PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoAnalyzeUtilit
-             ies.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGenera
-             torLaunchUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/XMLGeneratorInterfaceFileUtilities.cpp.o CMakeFiles/PlatoXML
-             Generator_UnitTester.dir/__/XMLGeneratorGradBasedOptimizerOptions.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorS
-             tagesOperationsUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/XMLGeneratorMaterialFunctionInterface.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoESPInputFile
-             Utilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XML
-             GeneratorPlatoMainInputFileUtilities.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/XMLGeneratorParseOptimizationParameters.cp
-             p.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorAna
-             lyzeLoadFunctionInterface.cpp.o CMakeFiles/PlatoXMLGenerator_UnitT
-             ester.dir/__/XMLGeneratorRandomInterfaceFileUtilities.cpp.o CMakeF
-             iles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorAnalyzeMateri
-             alModelUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/XMLGeneratorOptimizationParametersMetadata.cpp.o CMakeFiles/Pl
-             atoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoESPOperationsFi
-             leUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/X
-             MLGeneratorPlatoMainOperationFileUtilities.cpp.o CMakeFiles/PlatoX
-             MLGenerator_UnitTester.dir/__/XMLGeneratorParseEssentialBoundaryCo
-             ndition.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGe
-             neratorAnalyzeLoadTagFunctionInterface.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/XMLGeneratorParseMethodInputOptionsUtili
-             ties.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGener
-             atorPlatoAnalyzeOperationsFileUtilities.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/XMLGeneratorLaunchScriptUtilities.cpp.o
-              CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/XMLGeneratorPlatoM
-             ainConstraintValueOperationInterface.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/XMLGeneratorPlatoMainConstraintGradientOpe
-             rationInterface.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/metadata/XMLGeneratorLinearSolverMetadata.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorInverseProblem
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLG
-             eneratorSupportedCriteria.cpp.o CMakeFiles/PlatoXMLGenerator_UnitT
-             ester.dir/__/analyze/XMLGeneratorFactoryCriterion.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriterion
-             EvaluatorEnsemble.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.di
-             r/__/analyze/XMLGeneratorCriterionEvaluatorObjective.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriter
-             ionEvaluatorConstraint.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTest
-             er.dir/__/analyze/XMLGeneratorCriterionEvaluatorMultiScenarios.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGener
-             atorCriterionEvaluatorSingleConstraint.cpp.o CMakeFiles/PlatoXMLGe
-             nerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionEvaluatorWe
-             ightedSumObjective.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/analyze/XMLGeneratorCriterionBase.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionMass.cpp.o
-              CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenerat
-             orCriterionPnorm.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/analyze/XMLGeneratorCriterionVolume.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionInverse.cp
-             p.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGene
-             ratorCriterionUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorCriterionStateMisfit.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriteri
-             onDisplacement.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/_
-             _/analyze/XMLGeneratorCriterionStateResponse.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionVolum
-             eAverage.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/anal
-             yze/XMLGeneratorCriterionScalarFunction.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionMassProper
-             ties.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/
-             XMLGeneratorCriterionLocalConstraint.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/analyze/XMLGeneratorCriterionSharpnessCont
-             rol.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/X
-             MLGeneratorCriterionPowerSurfaceDensity.cpp.o CMakeFiles/PlatoXMLG
-             enerator_UnitTester.dir/__/analyze/XMLGeneratorCriterionElasticEne
-             rgyPotential.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             analyze/XMLGeneratorCriterionLocalOverhangAngleControl.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCrit
-             erionGlobalOverhangAngleControl.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/analyze/XMLGeneratorCriterionThermoMechanicalCo
-             mpliance.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/anal
-             yze/XMLGeneratorCriterionTwoPhasePowerSurfaceDensity.cpp.o CMakeFi
-             les/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorCriter
-             ionStressConstraintMassMinimization.cpp.o CMakeFiles/PlatoXMLGener
-             ator_UnitTester.dir/__/analyze/XMLGeneratorSupportedMaterials.cpp.
-             o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenera
-             torFactoryMaterialModel.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorMaterialBase.cpp.o CMakeFiles/Plato
-             XMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialIsotrop
-             icThermal.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/ana
-             lyze/XMLGeneratorMaterialIsotropicElastic.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialOrthotrop
-             icElastic.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/ana
-             lyze/XMLGeneratorMaterialIsotropicElectrical.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialIsotro
-             picHyperElastic.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/analyze/XMLGeneratorMaterialIsotropicThermoElastic.cpp.o CMakeF
-             iles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorMater
-             ialIsotropicElectroThermal.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/__/analyze/XMLGeneratorMaterialTwoPhaseIsotropicThermal
-             .cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLG
-             eneratorMaterialIsotropicThermoHyperElastic.cpp.o CMakeFiles/Plato
-             XMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorMaterialTwoPhas
-             eIsotropicElectrical.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester
-             .dir/__/analyze/XMLGeneratorMaterialTwoPhaseIsotropicElectroTherma
-             l.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XML
-             GeneratorSupportedProcedures.cpp.o CMakeFiles/PlatoXMLGenerator_Un
-             itTester.dir/__/analyze/XMLGeneratorFactoryResidual.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorResidua
-             lBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze
-             /XMLGeneratorResidualMonolithic.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/analyze/XMLGeneratorResidualElectroThermal.cpp.
-             o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenera
-             torResidualLinearThermoMechanical.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/analyze/XMLGeneratorResidualNonlinearThermoMe
-             chanical.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/anal
-             yze/XMLGeneratorSupportedNeumannBoundaryConditions.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorFactoryN
-             eumannBCs.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/ana
-             lyze/XMLGeneratorNeumannScalarValued.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/analyze/XMLGeneratorNeumannVectorValued.cp
-             p.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGene
-             ratorNeumannThermalRadiation.cpp.o CMakeFiles/PlatoXMLGenerator_Un
-             itTester.dir/__/analyze/XMLGeneratorNeumannConvectiveThermalFlux.c
-             pp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGen
-             eratorNeumannInterfaceAnalyze.cpp.o CMakeFiles/PlatoXMLGenerator_U
-             nitTester.dir/__/analyze/XMLGeneratorSupportedDirichletBoundaryCon
-             ditions.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analy
-             ze/XMLGeneratorFactoryDirichletBCs.cpp.o CMakeFiles/PlatoXMLGenera
-             tor_UnitTester.dir/__/analyze/XMLGeneratorDirichletBase.cpp.o CMak
-             eFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorDir
-             ichletFixedValue.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir
-             /__/analyze/XMLGeneratorDirichletTimeFunction.cpp.o CMakeFiles/Pla
-             toXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorDirichletInte
-             rfaceAnalyze.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/
-             analyze/XMLGeneratorSupportedVolumeForces.cpp.o CMakeFiles/PlatoXM
-             LGenerator_UnitTester.dir/__/analyze/XMLGeneratorFactoryVolumeForc
-             e.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XML
-             GeneratorVolumeForceBase.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/__/analyze/XMLGeneratorVolumeForceJouleHeating.cpp.o CMak
-             eFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorVol
-             umeForceCurrentSource.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTeste
-             r.dir/__/analyze/XMLGeneratorVolumeForceTwoPhaseCurrentSource.cpp.
-             o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGenera
-             torSupportedVolumeForceEvaluators.cpp.o CMakeFiles/PlatoXMLGenerat
-             or_UnitTester.dir/__/analyze/XMLGeneratorVolumeForceEvaluatorBase.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGe
-             neratorVolumeForceEvaluatorAnalyze.cpp.o CMakeFiles/PlatoXMLGenera
-             tor_UnitTester.dir/__/analyze/XMLGeneratorVolumeForceEvaluatorBody
-             Loads.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze
-             /XMLGeneratorVolumeForceEvaluatorHeatSources.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorVolumeForceEva
-             luatorWeightedSum.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.di
-             r/__/analyze/XMLGeneratorSupportedOutputQoIs.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorSimulatorBase.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGe
-             neratorSimulatorAnalyze.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorFactorySolver.cpp.o CMakeFiles/Plat
-             oXMLGenerator_UnitTester.dir/__/analyze/XMLGeneratorSolverBase.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/analyze/XMLGener
-             atorSolverNewtonRaphson.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTes
-             ter.dir/__/analyze/XMLGeneratorConcentratedLoad.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/__/parser/XMLGeneratorMetaData.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGenera
-             torReadMetaData.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/
-             __/parser/XMLGeneratorParsePrune.cpp.o CMakeFiles/PlatoXMLGenerato
-             r_UnitTester.dir/__/parser/XMLGeneratorParseLimits.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGeneratorParseWrit
-             eVars.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/parser/
-             XMLGeneratorParseVariables.cpp.o CMakeFiles/PlatoXMLGenerator_Unit
-             Tester.dir/__/parser/XMLGeneratorParseLinearSolver.cpp.o CMakeFile
-             s/PlatoXMLGenerator_UnitTester.dir/__/parser/XMLGeneratorParseNewt
-             onRaphson.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/sol
-             ver/XMLGeneratorLinearEquationSolver.cpp.o CMakeFiles/PlatoXMLGene
-             rator_UnitTester.dir/__/solver/XMLGeneratorSupportedTpetraOptions.
-             cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/solver/XMLGen
-             eratorLinearEquationSolverAmgX.cpp.o CMakeFiles/PlatoXMLGenerator_
-             UnitTester.dir/__/solver/XMLGeneratorLinearEquationSolverTacho.cpp
-             .o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/solver/XMLGenera
-             torLinearEquationSolverTpetra.cpp.o CMakeFiles/PlatoXMLGenerator_U
-             nitTester.dir/__/dakota/XMLGeneratorDakotaProblem.cpp.o CMakeFiles
-             /PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaUtil
-             ities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/
-             XMLGeneratorDakotaMethodBase.cpp.o CMakeFiles/PlatoXMLGenerator_Un
-             itTester.dir/__/dakota/XMLGeneratorDakotaMethodMDPS.cpp.o CMakeFil
-             es/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaMe
-             thodMOGA.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dako
-             ta/XMLGeneratorDakotaMethodSBGO.cpp.o CMakeFiles/PlatoXMLGenerator
-             _UnitTester.dir/__/dakota/XMLGeneratorDakotaProcedureBase.cpp.o CM
-             akeFiles/PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDa
-             kotaMethodSampling.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.d
-             ir/__/dakota/XMLGeneratorFactoryDakotaProcedure.cpp.o CMakeFiles/P
-             latoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaProced
-             ureSurrogateBasedGlobalOptimization.cpp.o CMakeFiles/PlatoXMLGener
-             ator_UnitTester.dir/__/dakota/XMLGeneratorDakotaProcedureDesignExp
-             eriments.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.dir/__/dako
-             ta/XMLGeneratorDakotaProcedureMultiDimParamStudy.cpp.o CMakeFiles/
-             PlatoXMLGenerator_UnitTester.dir/__/dakota/XMLGeneratorDakotaInter
-             faceFileUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTester.di
-             r/__/dakota/XMLGeneratorDakotaDriverInputFileUtilities.cpp.o CMake
-             Files/PlatoXMLGenerator_UnitTester.dir/__/utilities/XMLGeneratorDe
-             faultOperationsUtilities.cpp.o CMakeFiles/PlatoXMLGenerator_UnitTe
-             ster.dir/XMLGeneratorJasonCpp_UnitTester.cpp.o -o PlatoXMLGenerato
-             r_UnitTester  -Wl,-rpath,/projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-n2elef7gvouebrulbo
-             76xynizdxumof7/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-11.4.0/googletest-1.15.2-kla5xxeqbrogxx6sp4j
-             bgv5fmgf2ram5/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu2
-             4.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adt
-             hbubb64/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3
-             fiwy/lib:/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-11.4.0/zlib-1.3.1-7a4jd4kjfb4ibj2jxkif5q4bhu7unejy/lib
-             :/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-11.4.0/cgns-4.4.0-6r4qj5zny7bp3dxmzrzz336vecz5ojiv/lib:/projec
-             ts/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4
-             .0/parmetis-4.0.3-dl7qtixst4tzs6cuewiim7awc3lgamj5/lib:/projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/m
-             etis-5.1.0-7i6j6aupbjpbichycprrgckxc22fzg33/lib:/projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel
-             -netcdf-1.14.0-or677zq2zjpdgkfygc35rzakquqlnq56/lib:/projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netc
-             df-c-4.9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3/lib:/projects/NT_Morph
-             /spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-l
-             apack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263/lib:/projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openbl
-             as-0.3.28-rzrngv3xo34q3bwyn574sunnrcdvsmpa/lib:/projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwloc-2.1
-             1.1-6p462t5royh767yylbsucsxjcixhdnho/lib::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-             :::::::::::::::::::::::::::::::::::::::::::: /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.
-             5-n2elef7gvouebrulbo76xynizdxumof7/lib/libipopt.so ../../tools/lib
-             PlatoParser.a ../../tools/libPlatoExceptions.a ../../tools/libPlat
-             oConsole.a ../../analyze/libPlatoAnalyze.a ../../data_layer/libPla
-             toDataLayer.a ../../Filters/libPlatoFilters.a ../../interface/libP
-             latoInterface.a ../../models/libPlatoPenaltyModels.a ../../optimiz
-             e/libPlatoOptimizer.a ../../proxy/libPlatoProxy.a ../../PlatoSubpr
-             oblemLibrary/Agent/libPlatoPSLAgent.a ../../PlatoSubproblemLibrary
-             Interface/libPlatoPlatoKernelLibraryInterface.a ../../PlatoSubprob
-             lemLibrary/SpatialSearching/libPlatoPSLSpatialSearching.a ../../Pl
-             atoSubproblemLibrary/AbstractInterface/libPlatoPSLAbstractInterfac
-             e.a ../../PlatoSubproblemLibrary/BoundedSupportFunction/libPlatoPS
-             LBoundedSupportFunction.a ../../PlatoSubproblemLibrary/DiscreteGlo
-             balOptimization/libPlatoPSLDiscreteGlobalOptimization.a ../../Plat
-             oSubproblemLibrary/Example/libPlatoPSLExample.a ../../PlatoSubprob
-             lemLibrary/Filter/libPlatoPSLFilter.a ../../PlatoSubproblemLibrary
-             /Geometry/libPlatoPSLGeometry.a ../../PlatoSubproblemLibrary/Helpe
-             r/libPlatoPSLHelper.a ../../PlatoSubproblemLibrary/ParameterData/l
-             ibPlatoPSLParameterData.a ../../tools/libPlatoParser.a -L/projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0
-             /jsoncpp-1.9.6-gwn5iwcbgotphe3hnzaj5koyjdjuneyq/lib -ljsoncpp /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             1.4.0/googletest-1.15.2-kla5xxeqbrogxx6sp4jbgv5fmgf2ram5/lib/libgt
-             est.so.1.15.2 ../../Filters/libPlatoFilters.a ../../data_layer/lib
-             PlatoDataLayer.a ../../tools/libPlatoParser.a ../../tools/libPlato
-             Exceptions.a ../../tools/libPlatoConsole.a /projects/NT_Morph/spac
-             k/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-
-             n2elef7gvouebrulbo76xynizdxumof7/lib/libipopt.so ../../analyze/lib
-             PlatoAnalyze.a /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbu
-             bb64/lib/libboost_serialization.so.1.86.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.
-             0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libmuelu-adapters.so.15.0 /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libm
-             uelu.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx
-             3fiwy/lib/libintrepid2.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphr
-             zsqgrybn6a7oyzzwcx3fiwy/lib/libifpack2.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-
-             15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libamesos2.so.15.0 /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libml.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-             /lib/libgaleri-xpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrz
-             sqgrybn6a7oyzzwcx3fiwy/lib/libgaleri-epetra.so.15.0 /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tril
-             inos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libifpack.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/li
-             bamesos.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzz
-             wcx3fiwy/lib/libtrilinosss.so.15.0 /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2at
-             gphrzsqgrybn6a7oyzzwcx3fiwy/lib/libpercept.so.15.0 /projects/NT_Mo
-             rph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trili
-             nos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libintrepid.so.15.
-             0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake
-             /gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/l
-             ibstk_expreval.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ub
-             untu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn
-             6a7oyzzwcx3fiwy/lib/libstk_emend.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_balance_lib.so.15.0 /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libs
-             tk_tools_lib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a
-             7oyzzwcx3fiwy/lib/libstk_transfer_utils_lib.so.15.0 /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tril
-             inos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_transfer.s
-             o.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascad
-             elake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/
-             lib/libstk_io_util.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqg
-             rybn6a7oyzzwcx3fiwy/lib/libstk_io.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.
-             0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_mesh_base.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libsh
-             ards.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx
-             3fiwy/lib/libstk_search.so.15.0 /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgph
-             rzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_math.so.15.0 /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilino
-             s-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_topology.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib
-             /libzoltan2.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7
-             oyzzwcx3fiwy/lib/libstk_coupling.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_util_command_line.so.
-             15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadel
-             ake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/li
-             b/libstk_util_diag.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqg
-             rybn6a7oyzzwcx3fiwy/lib/libstk_util_registry.so.15.0 /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tri
-             linos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_util_env.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-             /lib/libstk_util_parallel.so.15.0 /projects/NT_Morph/spack/opt/spa
-             ck/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atg
-             phrzsqgrybn6a7oyzzwcx3fiwy/lib/libstk_util_util.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/
-             trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libanasazitpe
-             tra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3
-             fiwy/lib/libModeLaplace.so.15.0 /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgph
-             rzsqgrybn6a7oyzzwcx3fiwy/lib/libanasaziepetra.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tr
-             ilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libanasazi.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib
-             /libbelosxpetra.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgryb
-             n6a7oyzzwcx3fiwy/lib/libbelostpetra.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.
-             0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libbelosepetra.so.15.0 /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libbe
-             los.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3
-             fiwy/lib/libaztecoo.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsq
-             grybn6a7oyzzwcx3fiwy/lib/libxpetra-sup.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-
-             15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libxpetra.so.15.0 /pro
-             jects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-1
-             1.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libepet
-             raext.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwc
-             x3fiwy/lib/libtriutils.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphr
-             zsqgrybn6a7oyzzwcx3fiwy/lib/libnemesis.so.15.0 /projects/NT_Morph/
-             spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-
-             15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libio_info_lib.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/li
-             bIonit.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.0
-             4-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzw
-             cx3fiwy/lib/libIotr.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsq
-             grybn6a7oyzzwcx3fiwy/lib/libIohb.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libIogs.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tr
-             ilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libIotm.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/li
-             bIogn.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwc
-             x3fiwy/lib/libIovs.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqg
-             rybn6a7oyzzwcx3fiwy/lib/libIonull.so.15.0 /projects/NT_Morph/spack
-             /opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.
-             0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libIocgns.so.15.0 /projects
-             /NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0
-             /trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libIopg.so.1
-             5.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib
-             /libIoexnl.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7o
-             yzzwcx3fiwy/lib/libIoex.so.15.0 /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgph
-             rzsqgrybn6a7oyzzwcx3fiwy/lib/libIoss.so.15.0 /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15
-             .0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libpamgen_extras.so.15.0
-              /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/
-             gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/li
-             bpamgen.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzz
-             wcx3fiwy/lib/libzoltan.so.15.0 -lm /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-7a4jd4kjfb
-             4ibj2jxkif5q4bhu7unejy/lib/libz.so /projects/NT_Morph/spack/opt/sp
-             ack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cgns-4.4.0-6r4qj5zny7
-             bp3dxmzrzz336vecz5ojiv/lib/libcgns.so /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-dl7
-             qtixst4tzs6cuewiim7awc3lgamj5/lib/libparmetis.so /projects/NT_Morp
-             h/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5
-             .1.0-7i6j6aupbjpbichycprrgckxc22fzg33/lib/libmetis.so /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tr
-             ilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libaprepro_lib.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-             /lib/libmapvarlib.so.15.0 /projects/NT_Morph/spack/opt/spack/linux
-             -ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgr
-             ybn6a7oyzzwcx3fiwy/lib/libsuplib.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libsupes.so.15.0 /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/t
-             rilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libexodus_for.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-             /lib/libsuplib_cpp.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqg
-             rybn6a7oyzzwcx3fiwy/lib/libsuplib_c.so.15.0 /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.
-             0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libchaco.so.15.0 /project
-             s/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.
-             0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libexoIIv2f
-             or32.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-
-             cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx
-             3fiwy/lib/libexodus.so.15.0 /projects/NT_Morph/spack/opt/spack/lin
-             ux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.14.0-or677
-             zq2zjpdgkfygc35rzakquqlnq56/lib/libpnetcdf.so /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4
-             .9.2-e5fgq6b523qcnzx7yqouagpcxdjfmyt3/lib/libnetcdf.so /projects/N
-             T_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/t
-             rilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libtacho.so.15
-             .0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/
-             libtpetraext.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubun
-             tu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a
-             7oyzzwcx3fiwy/lib/libtpetrainout.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libtpetra.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/
-             trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libtpetraclas
-             sic.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3
-             fiwy/lib/libkokkostsqr.so.15.0 /projects/NT_Morph/spack/opt/spack/
-             linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fo
-             bfsb7nxwrf6hg62h6t4/lib64/libcusolver.so /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libepetra.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/
-             trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libminitensor
-             .so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiw
-             y/lib/libsacado.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgryb
-             n6a7oyzzwcx3fiwy/lib/libteuchoskokkoscomm.so.15.0 /projects/NT_Mor
-             ph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilin
-             os-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libteuchoskokkoscom
-             pat.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3
-             fiwy/lib/libteuchosnumerics.so.15.0 /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2a
-             tgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libteuchoscomm.so.15.0 /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/
-             trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libteuchospar
-             ameterlist.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu
-             24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7o
-             yzzwcx3fiwy/lib/libteuchosparser.so.15.0 /projects/NT_Morph/spack/
-             opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0
-             -cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libkokkoskernels.so.15.0 /pr
-             ojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-
-             11.4.0/netlib-lapack-3.12.0-lcamqvzslbzgombid64fij2wsaus4263/lib/l
-             iblapack.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/openblas-0.3.28-rzrngv3xo34q3bwyn574sunnrcdv
-             smpa/lib/libopenblas.so /projects/NT_Morph/spack/opt/spack/linux-u
-             buntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-7i6j6aupbjpbichycprr
-             gckxc22fzg33/lib/libmetis.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzs
-             qgrybn6a7oyzzwcx3fiwy/lib/libteuchosremainder.so.15.0 /projects/NT
-             _Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tr
-             ilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libteuchoscore.
-             so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy
-             /lib/libkokkossimd.so.15.0 /projects/NT_Morph/spack/opt/spack/linu
-             x-ubuntu24.04-cascadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqg
-             rybn6a7oyzzwcx3fiwy/lib/libkokkosalgorithms.so.15.0 /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tril
-             inos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3fiwy/lib/libkokkoscontaine
-             rs.so.15.0 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-ca
-             scadelake/gcc-11.4.0/trilinos-15.0.0-cn2atgphrzsqgrybn6a7oyzzwcx3f
-             iwy/lib/libkokkoscore.so.15.0 /usr/lib/x86_64-linux-gnu/libdl.a /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -11.4.0/hwloc-2.11.1-6p462t5royh767yylbsucsxjcixhdnho/lib/libhwloc
-             .so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadela
-             ke/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4/lib64/l
-             ibcublas.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-c
-             ascadelake/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fobfsb7nxwrf6hg62h6t4
-             /lib64/libcublasLt.so /projects/NT_Morph/spack/opt/spack/linux-ubu
-             ntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fobfsb7nxwr
-             f6hg62h6t4/lib64/libculibos.a /projects/NT_Morph/spack/opt/spack/l
-             inux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-uiawpskp4e2fob
-             fsb7nxwrf6hg62h6t4/lib64/libcufft.so /projects/NT_Morph/spack/opt/
-             spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-uiawpsk
-             p4e2fobfsb7nxwrf6hg62h6t4/lib64/libcudart.so /projects/NT_Morph/sp
-             ack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.
-             0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_stacktrace_from_ex
-             ception-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04
-             -cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbub
-             b64/lib/libboost_stacktrace_from_exception.so /projects/NT_Morph/s
-             pack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86
-             .0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_filesystem-mt.so 
-             /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/g
-             cc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboo
-             st_filesystem.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24
-             .04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adth
-             bubb64/lib/libboost_graph-mt.so /projects/NT_Morph/spack/opt/spack
-             /linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44
-             ld6jc2uxtu3adthbubb64/lib/libboost_graph.so /projects/NT_Morph/spa
-             ck/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0
-             -ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_program_options-mt.
-             so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelak
-             e/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/lib
-             boost_program_options.so /projects/NT_Morph/spack/opt/spack/linux-
-             ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2u
-             xtu3adthbubb64/lib/libboost_regex-mt.so /projects/NT_Morph/spack/o
-             pt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydr
-             grzxij44ld6jc2uxtu3adthbubb64/lib/libboost_regex.so /projects/NT_M
-             orph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boos
-             t-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_serializati
-             on-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casc
-             adelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/l
-             ib/libboost_serialization.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6
-             jc2uxtu3adthbubb64/lib/libboost_wserialization-mt.so /projects/NT_
-             Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boo
-             st-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_wserializa
-             tion.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-casca
-             delake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/li
-             b/libboost_stacktrace_addr2line-mt.so /projects/NT_Morph/spack/opt
-             /spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgr
-             zxij44ld6jc2uxtu3adthbubb64/lib/libboost_stacktrace_addr2line.so /
-             projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gc
-             c-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboos
-             t_stacktrace_backtrace-mt.so /projects/NT_Morph/spack/opt/spack/li
-             nux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6
-             jc2uxtu3adthbubb64/lib/libboost_stacktrace_backtrace.so /projects/
-             NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/
-             boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost_stacktr
-             ace_basic-mt.so /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.
-             04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthb
-             ubb64/lib/libboost_stacktrace_basic.so /projects/NT_Morph/spack/op
-             t/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrg
-             rzxij44ld6jc2uxtu3adthbubb64/lib/libboost_stacktrace_noop-mt.so /p
-             rojects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc
-             -11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3adthbubb64/lib/libboost
-             _stacktrace_noop.so /projects/NT_Morph/spack/opt/spack/linux-ubunt
-             u24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzxij44ld6jc2uxtu3a
-             dthbubb64/lib/libboost_system-mt.so /projects/NT_Morph/spack/opt/s
-             pack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-ydrgrzx
-             ij44ld6jc2uxtu3adthbubb64/lib/libboost_system.so
-     2078    make[2]: Leaving directory '/projects/NT_Morph/engine/build'
-     2079    [ 91%] Built target PlatoXMLGenerator_UnitTester
-     2080    make[1]: Leaving directory '/projects/NT_Morph/engine/build'
-  >> 2081    make: *** [Makefile:149: all] Error 2
-
-See build log for details:
-  /tmp/hansen/spack-stage/spack-stage-platoengine-develop-nuszvidlcq45p7edel25j3e557wth73v/spack-build-out.txt
-
-==> Warning: Skipping build of morphormtests-main-owiffgvbxpr37jnp75nemgue2owoblyp since platoengine-develop-nuszvidlcq45p7edel25j3e557wth73v failed
-==> Warning: Skipping build of platoanalyze-develop-td7mtynafmif5bntawvibi5pra2vsytd since platoengine-develop-nuszvidlcq45p7edel25j3e557wth73v failed
-==> Error: morphormtests-main-owiffgvbxpr37jnp75nemgue2owoblyp: Package was not installed
-==> Error: Installation request failed.  Refer to reported errors for failing package(s).
+==> platoengine: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/platoengine-develop-fcw3xn3c6tystkcr3xqos7gztma3kea4/.spack/archived-files/errors.txt
+==> platoengine: Successfully installed platoengine-develop-fcw3xn3c6tystkcr3xqos7gztma3kea4
+  Stage: 0.00s.  Cmake: 7.46s.  Build: 4m 49.14s.  Install: 4.34s.  Post-install: 1.05s.  Total: 5m 2.17s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/platoengine-develop-fcw3xn3c6tystkcr3xqos7gztma3kea4
+==> Installing platoanalyze-develop-oqhfam2tlgc7edvmcwml7a4iiquxeohh [93/94]
+==> No binary for platoanalyze-develop-oqhfam2tlgc7edvmcwml7a4iiquxeohh found: installing from source
+==> No patches needed for platoanalyze
+==> platoanalyze: Executing phase: 'cmake'
+==> platoanalyze: Executing phase: 'build'
+==> platoanalyze: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/platoanalyze-develop-oqhfam2tlgc7edvmcwml7a4iiquxeohh/.spack/archived-files/errors.txt
+==> platoanalyze: Successfully installed platoanalyze-develop-oqhfam2tlgc7edvmcwml7a4iiquxeohh
+  Stage: 0.00s.  Cmake: 2.29s.  Build: 53m 7.16s.  Install: 3m 24.22s.  Post-install: 5.83s.  Total: 56m 39.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/platoanalyze-develop-oqhfam2tlgc7edvmcwml7a4iiquxeohh
+==> Installing morphormtests-main-t3hoawyfplmzwslsxz5hjincw5k667yz [94/94]
+==> No binary for morphormtests-main-t3hoawyfplmzwslsxz5hjincw5k667yz found: installing from source
+==> No patches needed for morphormtests
+==> morphormtests: Executing phase: 'cmake'
+==> morphormtests: Executing phase: 'build'
+==> morphormtests: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/morphormtests-main-t3hoawyfplmzwslsxz5hjincw5k667yz/.spack/archived-files/errors.txt
+==> morphormtests: Successfully installed morphormtests-main-t3hoawyfplmzwslsxz5hjincw5k667yz
+  Stage: 0.00s.  Cmake: 3.09s.  Build: 0.01s.  Install: 0.02s.  Post-install: 0.05s.  Total: 3.32s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/morphormtests-main-t3hoawyfplmzwslsxz5hjincw5k667yz
 ==> Updating view at /projects/NT_Morph/.spack-env/view
-+ return 1
-+ '[' 1 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"CUDA Build","message":"Failed","color":"red"}'
++ return 0
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"CUDA Build","message":"Passing","color":"green"}'
 + ENG_BUILD_DIR=/projects/NT_Morph/engine/build
 + echo ''
 
@@ -5945,62 +3461,25 @@ Test location is /projects/NT_Morph/engine/build
 Internal ctest changing into directory: /projects/NT_Morph/engine/build
 Test project /projects/NT_Morph/engine/build
     Start 1: PlatoTools_UnitTester
-1/5 Test #1: PlatoTools_UnitTester ............   Passed    0.34 sec
+1/5 Test #1: PlatoTools_UnitTester ............   Passed    0.37 sec
     Start 2: PlatoXMLGenerator_UnitTester
-2/5 Test #2: PlatoXMLGenerator_UnitTester .....   Passed    0.66 sec
+2/5 Test #2: PlatoXMLGenerator_UnitTester .....   Passed    0.63 sec
     Start 3: Plato_Operations_UnitTester
-3/5 Test #3: Plato_Operations_UnitTester ......   Passed    0.27 sec
+3/5 Test #3: Plato_Operations_UnitTester ......   Passed    0.28 sec
     Start 4: PlatoSu2ToExodus_UnitTester
 4/5 Test #4: PlatoSu2ToExodus_UnitTester ......   Passed    0.01 sec
     Start 5: PlatoMainUnitTester
-Could not find executable /projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-Looked in the following places:
-/projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-/projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Release/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Debug/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/MinSizeRel/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/RelWithDebInfo/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Deployment/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-projects/NT_Morph/engine/build/apps/services/unittest/Development/PlatoMainUnitTester
-Unable to find executable: /projects/NT_Morph/engine/build/apps/services/unittest/PlatoMainUnitTester
-5/5 Test #5: PlatoMainUnitTester ..............***Not Run   0.00 sec
+5/5 Test #5: PlatoMainUnitTester ..............   Passed   12.97 sec
 
-80% tests passed, 1 tests failed out of 5
+100% tests passed, 0 tests failed out of 5
 
 Label Time Summary:
-large    =   0.00 sec*proc (1 test)
-small    =   1.28 sec*proc (4 tests)
+large    =  12.97 sec*proc (1 test)
+small    =   1.29 sec*proc (4 tests)
 
-Total Test time (real) =   1.29 sec
-
-The following tests FAILED:
-	  5 - PlatoMainUnitTester (Not Run)
-Errors while running CTest
-Output from these tests are in: /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log
-Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
-+ '[' 8 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"CUDA E Tests","message":"Failed","color":"red"}'
+Total Test time (real) =  14.27 sec
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"CUDA E Tests","message":"Passing","color":"green"}'
 + ANA_BUILD_DIR=/projects/NT_Morph/morphormtests/build
 + echo ''
 
@@ -6010,10 +3489,207 @@ Test location is /projects/NT_Morph/morphormtests/build
 
 + ctest --test-dir /projects/NT_Morph/morphormtests/build
 Internal ctest changing into directory: /projects/NT_Morph/morphormtests/build
-Failed to change working directory to "/projects/NT_Morph/morphormtests/build" : No such file or directory
-+ '[' 1 -ne 0 ']'
+Test project /projects/NT_Morph/morphormtests/build
+      Start  1: runPlatoXMLGeneratorUnitTester
+ 1/91 Test  #1: runPlatoXMLGeneratorUnitTester ........................   Passed    0.64 sec
+      Start  2: runPlatoMainUnitTester
+ 2/91 Test  #2: runPlatoMainUnitTester ................................   Passed   12.96 sec
+      Start  3: runPlatoOperationsUnitTester
+ 3/91 Test  #3: runPlatoOperationsUnitTester ..........................   Passed    0.27 sec
+      Start  4: runPlatoSu2ToExodusUnitTester
+ 4/91 Test  #4: runPlatoSu2ToExodusUnitTester .........................   Passed    0.01 sec
+      Start  5: runPlatoToolsUnitTester
+ 5/91 Test  #5: runPlatoToolsUnitTester ...............................   Passed    0.22 sec
+      Start  6: Analyze_CompMin3D_Restart_OC
+ 6/91 Test  #6: Analyze_CompMin3D_Restart_OC ..........................   Passed    8.53 sec
+      Start  7: Analyze_MassProp3D_MMA
+ 7/91 Test  #7: Analyze_MassProp3D_MMA ................................   Passed   58.15 sec
+      Start  8: Analyze_CompMin2D_OC
+ 8/91 Test  #8: Analyze_CompMin2D_OC ..................................   Passed   22.08 sec
+      Start  9: Analyze_PruneRefine_2D
+ 9/91 Test  #9: Analyze_PruneRefine_2D ................................   Passed   10.04 sec
+      Start 10: Analyze_PruneRefine_3D
+10/91 Test #10: Analyze_PruneRefine_3D ................................   Passed   35.50 sec
+      Start 11: Analyze_LocalConstraint_3D
+11/91 Test #11: Analyze_LocalConstraint_3D ............................   Passed    9.76 sec
+      Start 12: Analyze_CompMin3D_2Load_OC
+12/91 Test #12: Analyze_CompMin3D_2Load_OC ............................   Passed   28.50 sec
+      Start 13: Analyze_CompMin3D_MultiBlock_OC
+13/91 Test #13: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    5.59 sec
+      Start 14: Analyze_CompMin3D_Orthotropic_OC
+14/91 Test #14: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   19.62 sec
+      Start 15: Analyze_CompMin3D_2_constraints_MMA
+15/91 Test #15: Analyze_CompMin3D_2_constraints_MMA ...................   Passed   67.40 sec
+      Start 16: Analyze_CompMin3D_2Loads_1Performer_OC
+16/91 Test #16: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    5.59 sec
+      Start 17: Analyze_DisplacementCriterion_MMA
+17/91 Test #17: Analyze_DisplacementCriterion_MMA .....................   Passed  351.85 sec
+      Start 18: Analyze_FixedBlocks_NoEnforceBounds_OC
+18/91 Test #18: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed   54.45 sec
+      Start 19: Analyze_FixedBlocks_DefaultEnforceBounds_OC
+19/91 Test #19: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed   54.37 sec
+      Start 20: Analyze_Helmholtz3D_Projection_OC
+20/91 Test #20: Analyze_Helmholtz3D_Projection_OC .....................   Passed    9.99 sec
+      Start 21: Analyze_Helmholtz3D_SurfaceLengthScale_OC
+21/91 Test #21: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............   Passed  130.07 sec
+      Start 22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+22/91 Test #22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...   Passed   50.71 sec
+      Start 23: Analyze_NLMech2D_MMA
+23/91 Test #23: Analyze_NLMech2D_MMA ..................................   Passed   81.52 sec
+      Start 24: Analyze_Thermal_Opt_MMA
+24/91 Test #24: Analyze_Thermal_Opt_MMA ...............................   Passed   23.88 sec
+      Start 25: Analyze_Tmech_Opt_MMA
+25/91 Test #25: Analyze_Tmech_Opt_MMA .................................   Passed   59.81 sec
+      Start 26: Analyze_VolAvgTensile_MMA
+26/91 Test #26: Analyze_VolAvgTensile_MMA .............................   Passed    5.91 sec
+      Start 27: Analyze_Thermomechanics_MMA_IPOPT
+27/91 Test #27: Analyze_Thermomechanics_MMA_IPOPT .....................   Passed   35.92 sec
+      Start 28: Analyze_MultiScenario
+28/91 Test #28: Analyze_MultiScenario .................................   Passed   64.99 sec
+      Start 29: Analyze_Mech2D_Inverse_MMA
+29/91 Test #29: Analyze_Mech2D_Inverse_MMA ............................   Passed    6.45 sec
+      Start 30: Analyze_NLThermoMech2D_MMA
+30/91 Test #30: Analyze_NLThermoMech2D_MMA ............................***Failed   89.39 sec
+      Start 31: Analyze_Thermal_Radiation_MMA
+31/91 Test #31: Analyze_Thermal_Radiation_MMA .........................   Passed   23.63 sec
+      Start 32: Analyze_ParallelESP_MMA
+32/91 Test #32: Analyze_ParallelESP_MMA ...............................***Failed    2.68 sec
+      Start 33: Elastic_Tet4_timing
+33/91 Test #33: Elastic_Tet4_timing ...................................   Passed    0.01 sec
+      Start 34: Elastic_Tet4_regression
+34/91 Test #34: Elastic_Tet4_regression ...............................   Passed   35.21 sec
+      Start 35: Elastic_Tet4_regression_parallel
+35/91 Test #35: Elastic_Tet4_regression_parallel ......................   Passed   33.72 sec
+      Start 36: Elastic_Tri3_timing
+36/91 Test #36: Elastic_Tri3_timing ...................................   Passed    0.00 sec
+      Start 37: Elastic_Tri3_regression
+37/91 Test #37: Elastic_Tri3_regression ...............................   Passed    2.88 sec
+      Start 38: Elastic_Tri3_regression_parallel
+38/91 Test #38: Elastic_Tri3_regression_parallel ......................   Passed    4.68 sec
+      Start 39: JouleHeating_Tet4_timing
+39/91 Test #39: JouleHeating_Tet4_timing ..............................   Passed    0.00 sec
+      Start 40: JouleHeating_Tet4_regression
+40/91 Test #40: JouleHeating_Tet4_regression ..........................   Passed    2.97 sec
+      Start 41: Electrostatics_Tet4_timing
+41/91 Test #41: Electrostatics_Tet4_timing ............................   Passed    0.01 sec
+      Start 42: Electrostatics_Tet4_regression
+42/91 Test #42: Electrostatics_Tet4_regression ........................   Passed    2.94 sec
+      Start 43: Electrostatics_Tet4_regression_parallel
+43/91 Test #43: Electrostatics_Tet4_regression_parallel ...............   Passed    5.99 sec
+      Start 44: ThermalConvection_Tri3_timing
+44/91 Test #44: ThermalConvection_Tri3_timing .........................   Passed    0.00 sec
+      Start 45: ThermalConvection_Tri3_regression
+45/91 Test #45: ThermalConvection_Tri3_regression .....................   Passed    3.06 sec
+      Start 46: ThermalConvection_Tri3_regression_parallel
+46/91 Test #46: ThermalConvection_Tri3_regression_parallel ............   Passed    5.80 sec
+      Start 47: Thermoelastic_Tet4_timing
+47/91 Test #47: Thermoelastic_Tet4_timing .............................   Passed    0.00 sec
+      Start 48: Thermoelastic_Tet4_regression
+48/91 Test #48: Thermoelastic_Tet4_regression .........................   Passed   60.89 sec
+      Start 49: Thermoelastic_Tet4_regression_parallel
+49/91 Test #49: Thermoelastic_Tet4_regression_parallel ................   Passed   48.83 sec
+      Start 50: Thermoelastic_Tet4_Expr_timing
+50/91 Test #50: Thermoelastic_Tet4_Expr_timing ........................   Passed    0.00 sec
+      Start 51: Thermoelastic_Tet4_Expr_regression
+51/91 Test #51: Thermoelastic_Tet4_Expr_regression ....................   Passed   61.05 sec
+      Start 52: Thermoelastic_Tet4_Expr_regression_parallel
+52/91 Test #52: Thermoelastic_Tet4_Expr_regression_parallel ...........   Passed   49.06 sec
+      Start 53: MechTotalLagrangian_Hex8_timing
+53/91 Test #53: MechTotalLagrangian_Hex8_timing .......................   Passed    0.00 sec
+      Start 54: MechTotalLagrangian_Hex8_regression
+54/91 Test #54: MechTotalLagrangian_Hex8_regression ...................   Passed    2.86 sec
+      Start 55: ThermoMechTotalLagrangian_Hex8_timing
+55/91 Test #55: ThermoMechTotalLagrangian_Hex8_timing .................   Passed    0.00 sec
+      Start 56: ThermoMechTotalLagrangian_Hex8_regression
+56/91 Test #56: ThermoMechTotalLagrangian_Hex8_regression .............   Passed    2.88 sec
+      Start 57: runRealArrayUnitTests
+57/91 Test #57: runRealArrayUnitTests .................................   Passed    0.24 sec
+      Start 58: runExpressionParserUnitTests
+58/91 Test #58: runExpressionParserUnitTests ..........................   Passed    0.25 sec
+      Start 59: runBLASUnitTests
+59/91 Test #59: runBLASUnitTests ......................................   Passed    2.85 sec
+      Start 60: runPlatoMathHelpersUnitTests
+60/91 Test #60: runPlatoMathHelpersUnitTests ..........................   Passed    2.21 sec
+      Start 61: runCrsMatrixUtilsUnitTests
+61/91 Test #61: runCrsMatrixUtilsUnitTests ............................   Passed    2.10 sec
+      Start 62: runElementUnitTests
+62/91 Test #62: runElementUnitTests ...................................   Passed    2.16 sec
+      Start 63: runLinearMaterialModelUnitTests
+63/91 Test #63: runLinearMaterialModelUnitTests .......................   Passed    2.12 sec
+      Start 64: runMaterialBasisUnitTests
+64/91 Test #64: runMaterialBasisUnitTests .............................   Passed    0.23 sec
+      Start 65: runMeshMapUnitTests
+65/91 Test #65: runMeshMapUnitTests ...................................   Passed    9.33 sec
+      Start 66: runPlatoMaterialModelUnitTests
+66/91 Test #66: runPlatoMaterialModelUnitTests ........................   Passed    2.11 sec
+      Start 67: runPlatoMathTypesUnitTests
+67/91 Test #67: runPlatoMathTypesUnitTests ............................   Passed    0.23 sec
+      Start 68: runPlatoSpatialModelUnitTests
+68/91 Test #68: runPlatoSpatialModelUnitTests .........................   Passed    2.15 sec
+      Start 69: runReadDataUnitTests
+69/91 Test #69: runReadDataUnitTests ..................................   Passed    2.11 sec
+      Start 70: runTensorNormUnitTests
+70/91 Test #70: runTensorNormUnitTests ................................   Passed    0.24 sec
+      Start 71: runReadWriteUtilitiesUnitTests
+71/91 Test #71: runReadWriteUtilitiesUnitTests ........................   Passed    2.83 sec
+      Start 72: runManufacturingCriteriaUnitTests
+72/91 Test #72: runManufacturingCriteriaUnitTests .....................   Passed    2.88 sec
+      Start 73: runAugmentedLagrangianCriterionUnitTests
+73/91 Test #73: runAugmentedLagrangianCriterionUnitTests ..............   Passed    3.45 sec
+      Start 74: runAugLagStressUnitTests
+74/91 Test #74: runAugLagStressUnitTests ..............................   Passed    3.07 sec
+      Start 75: runCriterionStateResponseUnitTests
+75/91 Test #75: runCriterionStateResponseUnitTests ....................   Passed    2.89 sec
+      Start 76: runEllipticNitscheUnitTests
+76/91 Test #76: runEllipticNitscheUnitTests ...........................   Passed    2.18 sec
+      Start 77: runElastic_Tet10UnitTests
+77/91 Test #77: runElastic_Tet10UnitTests .............................   Passed    2.91 sec
+      Start 78: runElastostaticTotalLagrangianUnitTests
+78/91 Test #78: runElastostaticTotalLagrangianUnitTests ...............   Passed    2.86 sec
+      Start 79: runElastostaticUnitTests
+79/91 Test #79: runElastostaticUnitTests ..............................   Passed    2.21 sec
+      Start 80: runElectroelasticUnitTests
+80/91 Test #80: runElectroelasticUnitTests ............................   Passed    2.14 sec
+      Start 81: runElectrostaticsUnitTests
+81/91 Test #81: runElectrostaticsUnitTests ............................   Passed    2.16 sec
+      Start 82: runElectroThermalUnitTests
+82/91 Test #82: runElectroThermalUnitTests ............................   Passed    2.16 sec
+      Start 83: runMultipointConstraintUnitTests
+83/91 Test #83: runMultipointConstraintUnitTests ......................   Passed    2.84 sec
+      Start 84: runSolutionFunctionUnitTests
+84/91 Test #84: runSolutionFunctionUnitTests ..........................   Passed    2.13 sec
+      Start 85: runSolverInterfaceUnitTests
+85/91 Test #85: runSolverInterfaceUnitTests ...........................   Passed    3.35 sec
+      Start 86: runThermoelasticUnitTests
+86/91 Test #86: runThermoelasticUnitTests .............................   Passed    2.87 sec
+      Start 87: runThermoelastostaticTotalLagrangianUnitTests
+87/91 Test #87: runThermoelastostaticTotalLagrangianUnitTests .........   Passed    2.18 sec
+      Start 88: runThermostaticUnitTests
+88/91 Test #88: runThermostaticUnitTests ..............................   Passed    2.17 sec
+      Start 89: runVolumeAverageCriterionUnitTests
+89/91 Test #89: runVolumeAverageCriterionUnitTests ....................   Passed    3.10 sec
+      Start 90: runTachoSolverUnitTests
+90/91 Test #90: runTachoSolverUnitTests ...............................   Passed    2.13 sec
+      Start 91: runHelmholtzFilterUnitTests
+91/91 Test #91: runHelmholtzFilterUnitTests ...........................   Passed    2.92 sec
+
+98% tests passed, 2 tests failed out of 91
+
+Label Time Summary:
+large     = 371.47 sec*proc (2 tests)
+medium    = 597.69 sec*proc (13 tests)
+small     =  17.09 sec*proc (3 tests)
+
+Total Test time (real) = 1737.18 sec
+
+The following tests FAILED:
+	 30 - Analyze_NLThermoMech2D_MMA (Failed)
+	 32 - Analyze_ParallelESP_MMA (Failed)
+Errors while running CTest
+Output from these tests are in: /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
++ '[' 8 -ne 0 ']'
 + echo '{"schemaVersion":1,"label":"CUDA M Tests","message":"Failed","color":"red"}'
 + cp /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/CUDAEngine_tests.md
 + cp /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/CUDAMorphorm_tests.md
-cp: cannot stat '/projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log': No such file or directory
 + cp /projects/NT_Morph/nightly_test.log /projects/NT_Morph/nightly/engine.wiki/Details/nightly_test.md
