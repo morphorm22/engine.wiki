@@ -10,6 +10,7 @@ Cleaning build directory!
 + rm -rf spack engine analyze moris morphormtests
 + rm -rf .spack-env
 + rm spack.yaml spack.lock
+rm: cannot remove 'spack.lock': No such file or directory
 + git clone git@github.com:spack/spack.git
 Cloning into 'spack'...
 + git clone git@github.com:Morphorm/engine.git
@@ -18,7 +19,7 @@ Cloning into 'engine'...
 Cloning into 'analyze'...
 + git clone git@github.com:Morphorm/morphormtests.git
 Cloning into 'morphormtests'...
-Updating files:  52% (131/250)Updating files:  53% (133/250)Updating files:  54% (135/250)Updating files:  55% (138/250)Updating files:  56% (140/250)Updating files:  57% (143/250)Updating files:  58% (145/250)Updating files:  59% (148/250)Updating files:  60% (150/250)Updating files:  61% (153/250)Updating files:  62% (155/250)Updating files:  63% (158/250)Updating files:  64% (160/250)Updating files:  65% (163/250)Updating files:  66% (165/250)Updating files:  67% (168/250)Updating files:  68% (170/250)Updating files:  69% (173/250)Updating files:  70% (175/250)Updating files:  71% (178/250)Updating files:  72% (180/250)Updating files:  73% (183/250)Updating files:  74% (185/250)Updating files:  75% (188/250)Updating files:  76% (190/250)Updating files:  77% (193/250)Updating files:  78% (195/250)Updating files:  79% (198/250)Updating files:  80% (200/250)Updating files:  80% (202/250)Updating files:  81% (203/250)Updating files:  82% (205/250)Updating files:  83% (208/250)Updating files:  84% (210/250)Updating files:  85% (213/250)Updating files:  86% (215/250)Updating files:  87% (218/250)Updating files:  88% (220/250)Updating files:  89% (223/250)Updating files:  90% (225/250)Updating files:  91% (228/250)Updating files:  92% (230/250)Updating files:  93% (233/250)Updating files:  94% (235/250)Updating files:  95% (238/250)Updating files:  96% (240/250)Updating files:  97% (243/250)Updating files:  98% (245/250)Updating files:  99% (248/250)Updating files: 100% (250/250)Updating files: 100% (250/250), done.
+Updating files:  53% (133/250)Updating files:  54% (135/250)Updating files:  55% (138/250)Updating files:  56% (140/250)Updating files:  57% (143/250)Updating files:  58% (145/250)Updating files:  59% (148/250)Updating files:  60% (150/250)Updating files:  61% (153/250)Updating files:  62% (155/250)Updating files:  63% (158/250)Updating files:  64% (160/250)Updating files:  65% (163/250)Updating files:  66% (165/250)Updating files:  67% (168/250)Updating files:  68% (170/250)Updating files:  69% (173/250)Updating files:  70% (175/250)Updating files:  71% (178/250)Updating files:  72% (180/250)Updating files:  73% (183/250)Updating files:  74% (185/250)Updating files:  75% (188/250)Updating files:  76% (190/250)Updating files:  77% (193/250)Updating files:  78% (195/250)Updating files:  79% (198/250)Updating files:  80% (200/250)Updating files:  80% (202/250)Updating files:  81% (203/250)Updating files:  82% (205/250)Updating files:  83% (208/250)Updating files:  84% (210/250)Updating files:  85% (213/250)Updating files:  86% (215/250)Updating files:  87% (218/250)Updating files:  88% (220/250)Updating files:  89% (223/250)Updating files:  90% (225/250)Updating files:  91% (228/250)Updating files:  92% (230/250)Updating files:  93% (233/250)Updating files:  94% (235/250)Updating files:  95% (238/250)Updating files:  96% (240/250)Updating files:  97% (243/250)Updating files:  98% (245/250)Updating files:  99% (248/250)Updating files: 100% (250/250)Updating files: 100% (250/250), done.
 + git clone git@github.com:kkmaute/moris
 Cloning into 'moris'...
 + cd engine/share/spack-repo
@@ -28,11 +29,11 @@ Cloning into 'moris'...
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/682847/exe ']'
-++++ readlink /proc/682847/exe
++++ '[' -f /proc/689513/exe ']'
+++++ readlink /proc/689513/exe
 +++ _sp_exe=/usr/bin/bash
-+++ basename /usr/bin/bash
 +++ tr -d 0123456789
++++ basename /usr/bin/bash
 ++ _sp_shell=bash
 ++ alias 'spacktivate=spack env activate'
 ++ '[' bash = bash ']'
@@ -733,7 +734,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Tue Feb 25 01:06:51 AM MST 2025","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Wed Feb 26 01:06:31 AM MST 2025","color":"blue"}'
 + echo 'Building MORIS-Free Plato!'
 Building MORIS-Free Plato!
 + spack concretize -f -U
@@ -770,6 +771,8 @@ Building MORIS-Free Plato!
           required because py-numpy depends on py-cython@0.29.34: when @1.26: 
           required because py-numpy depends on py-cython@3.0.6: when @2: 
      4. Cannot satisfy 'python@3.9:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.9: when @75.4: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -804,10 +807,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -816,13 +815,13 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.8: when @68.1: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
      5. Cannot satisfy 'python@3.8:' and 'python@3.11.7
-        required because esp depends on python@3.8: when @121Lin 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
+        required because esp depends on python@3.8: when @121Lin 
      6. Cannot satisfy 'python@3.8:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.8: when @68.1: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -857,10 +856,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -869,8 +864,6 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
      7. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
@@ -888,19 +881,21 @@ Building MORIS-Free Plato!
           required because platoanalyze depends on platoengine+expy when +verificationtests 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
      9. Cannot satisfy 'python@3.7:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because re2c depends on python@3.7: when @3.1 
           required because ninja depends on re2c@0.11.3: when +re2c 
             required because meson depends on ninja@1.8.2: when @0.62.0: 
               required because py-meson-python depends on meson@0.62: 
                 required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
               required because py-meson-python depends on meson@0.63.3: when @0.11: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     10. Cannot satisfy 'python@3.7:' and 'python@3.11.7
-        required because py-wheel depends on python@3.7: when @0.38: 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
+        required because py-wheel depends on python@3.7: when @0.38: 
     11. Cannot satisfy 'python@3.7:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.7: when @59.7: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -935,10 +930,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -947,13 +938,11 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
+    12. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    12. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because py-pip depends on python@3.7: when @22: 
           required because py-numpy depends on py-pip@23.1: when @1.26: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     13. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
@@ -972,6 +961,8 @@ Building MORIS-Free Plato!
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
     15. Cannot satisfy 'python@3.6:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.6: when @51: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1006,10 +997,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1018,59 +1005,24 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     16. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-        required because py-flit-core depends on python@3.6: when @3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-    17. Cannot satisfy 'python@3.6:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because meson depends on python@3.6: when @0.57.0: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    18. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+    17. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because meson depends on python@3.5: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
+    18. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    19. Cannot satisfy 'python@3.4:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-        required because py-flit-core depends on python@3.4: when @3: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-    20. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because py-numpy depends on python@3.10:3.13 when @2.1: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    21. Cannot satisfy 'python@2.7,3.4:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-        required because py-flit-core depends on python@2.7,3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
 + return 1
 + spack install
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
@@ -1106,6 +1058,8 @@ Building MORIS-Free Plato!
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
      4. Cannot satisfy 'python@3.9:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.9: when @75.4: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1140,10 +1094,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1152,8 +1102,6 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.8: when @68.1: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
      5. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because esp depends on python@3.8: when @121Lin 
         required because platoanalyze depends on python@3.11.7 when +python 
@@ -1193,10 +1141,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1233,9 +1177,9 @@ Building MORIS-Free Plato!
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     10. Cannot satisfy 'python@3.7:' and 'python@3.11.7
+        required because py-wheel depends on python@3.7: when @0.38: 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-        required because py-wheel depends on python@3.7: when @0.38: 
     11. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because py-setuptools depends on python@3.7: when @59.7: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
@@ -1271,10 +1215,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1308,8 +1248,6 @@ Building MORIS-Free Plato!
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     15. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because py-setuptools depends on python@3.6: when @51: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1344,10 +1282,6 @@ Building MORIS-Free Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1356,57 +1290,26 @@ Building MORIS-Free Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
     16. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because py-flit-core depends on python@3.6: when @3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    17. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
         required because meson depends on python@3.6: when @0.57.0: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    18. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
+    17. Cannot satisfy 'python@3.5:' and 'python@3.11.7
         required because meson depends on python@3.5: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    19. Cannot satisfy 'python@3.4:' and 'python@3.11.7
-        required because py-flit-core depends on python@3.4: when @3: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
+    18. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    20. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because py-numpy depends on python@3.10:3.13 when @2.1: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
-    21. Cannot satisfy 'python@2.7,3.4:' and 'python@3.11.7
-        required because py-flit-core depends on python@2.7,3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk requested explicitly 
 + return 1
 + '[' 1 -ne 0 ']'
 + echo '{"schemaVersion":1,"label":"MF Build","message":"Failed","color":"red"}'
@@ -1702,6 +1605,8 @@ Building CUDA Plato!
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
      4. Cannot satisfy 'python@3.9:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-setuptools depends on python@3.9: when @75.4: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1736,10 +1641,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1748,12 +1649,10 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.8: when @68.1: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
      5. Cannot satisfy 'python@3.8:' and 'python@3.11.7
-        required because esp depends on python@3.8: when @121Lin 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+        required because esp depends on python@3.8: when @121Lin 
      6. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
@@ -1791,10 +1690,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1804,11 +1699,13 @@ Building CUDA Plato!
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
      7. Cannot satisfy 'python@3.8:' and 'python@3.11.7
-        required because py-pip depends on python@3.8: when @24.1: 
-          required because py-numpy depends on py-pip@23.1: when @1.26: 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+        required because py-pip depends on python@3.8: when @24.1: 
+          required because py-numpy depends on py-pip@23.1: when @1.26: 
      8. Cannot satisfy 'python@3.8:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because platoengine depends on python@3.8: when +expy 
           required because platoanalyze depends on platoengine+esp when +esp 
             required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
@@ -1817,22 +1714,22 @@ Building CUDA Plato!
           required because platoanalyze depends on platoengine+expy when +python 
           required because platoanalyze depends on platoengine+expy when +verificationtests 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+     9. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-     9. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because re2c depends on python@3.7: when @3.1 
           required because ninja depends on re2c@0.11.3: when +re2c 
             required because meson depends on ninja@1.8.2: when @0.62.0: 
               required because py-meson-python depends on meson@0.62: 
                 required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
               required because py-meson-python depends on meson@0.63.3: when @0.11: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     10. Cannot satisfy 'python@3.7:' and 'python@3.11.7
-        required because py-wheel depends on python@3.7: when @0.38: 
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+        required because py-wheel depends on python@3.7: when @0.38: 
     11. Cannot satisfy 'python@3.7:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-setuptools depends on python@3.7: when @59.7: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1867,10 +1764,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1879,14 +1772,14 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     12. Cannot satisfy 'python@3.7:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-pip depends on python@3.7: when @22: 
           required because py-numpy depends on py-pip@23.1: when @1.26: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     13. Cannot satisfy 'python@3.7:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-packaging depends on python@3.7: when @22: 
           required because py-pyproject-metadata depends on py-packaging@19: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1894,16 +1787,16 @@ Building CUDA Plato!
             required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
             required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
           required because py-meson-python depends on py-packaging@19: when @0.16: 
+    14. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    14. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because meson depends on python@3.7: when @0.62.0: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
+    15. Cannot satisfy 'python@3.6:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    15. Cannot satisfy 'python@3.6:' and 'python@3.11.7
         required because py-setuptools depends on python@3.6: when @51: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -1938,10 +1831,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -1950,59 +1839,24 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     16. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because py-flit-core depends on python@3.6: when @3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    17. Cannot satisfy 'python@3.6:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because meson depends on python@3.6: when @0.57.0: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    18. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+    17. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because meson depends on python@3.5: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
+    18. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    19. Cannot satisfy 'python@3.4:' and 'python@3.11.7
-        required because py-flit-core depends on python@3.4: when @3: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    20. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because py-numpy depends on python@3.10:3.13 when @2.1: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-    21. Cannot satisfy 'python@2.7,3.4:' and 'python@3.11.7
-        required because py-flit-core depends on python@2.7,3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
 + return 1
 + spack install
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
@@ -2032,14 +1886,12 @@ Building CUDA Plato!
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
      3. Cannot satisfy 'python@:3.13' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-cython depends on python@:3.13 
           required because py-numpy depends on py-cython@0.29.34: when @1.26: 
           required because py-numpy depends on py-cython@3.0.6: when @2: 
-     4. Cannot satisfy 'python@3.9:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+     4. Cannot satisfy 'python@3.9:' and 'python@3.11.7
         required because py-setuptools depends on python@3.9: when @75.4: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -2074,10 +1926,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -2086,13 +1934,13 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.8: when @68.1: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
      5. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because esp depends on python@3.8: when @121Lin 
      6. Cannot satisfy 'python@3.8:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-setuptools depends on python@3.8: when @68.1: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -2127,10 +1975,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -2139,14 +1983,14 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
-     7. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+     7. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because py-pip depends on python@3.8: when @24.1: 
           required because py-numpy depends on py-pip@23.1: when @1.26: 
-     8. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+     8. Cannot satisfy 'python@3.8:' and 'python@3.11.7
         required because platoengine depends on python@3.8: when +expy 
           required because platoanalyze depends on platoengine+esp when +esp 
             required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
@@ -2155,19 +1999,21 @@ Building CUDA Plato!
           required because platoanalyze depends on platoengine+expy when +python 
           required because platoanalyze depends on platoengine+expy when +verificationtests 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-     9. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+     9. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because re2c depends on python@3.7: when @3.1 
           required because ninja depends on re2c@0.11.3: when +re2c 
             required because meson depends on ninja@1.8.2: when @0.62.0: 
               required because py-meson-python depends on meson@0.62: 
                 required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
               required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    10. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+    10. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because py-wheel depends on python@3.7: when @0.38: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     11. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
@@ -2205,10 +2051,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -2218,13 +2060,11 @@ Building CUDA Plato!
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
     12. Cannot satisfy 'python@3.7:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-pip depends on python@3.7: when @22: 
           required because py-numpy depends on py-pip@23.1: when @1.26: 
-    13. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+    13. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because py-packaging depends on python@3.7: when @22: 
           required because py-pyproject-metadata depends on py-packaging@19: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -2232,6 +2072,8 @@ Building CUDA Plato!
             required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
             required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
           required because py-meson-python depends on py-packaging@19: when @0.16: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     14. Cannot satisfy 'python@3.7:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
@@ -2240,8 +2082,6 @@ Building CUDA Plato!
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
     15. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because py-setuptools depends on python@3.6: when @51: 
           required because py-pyproject-metadata depends on py-setuptools@42: 
             required because py-meson-python depends on py-pyproject-metadata@0.5: 
@@ -2276,10 +2116,6 @@ Building CUDA Plato!
             required because py-cython depends on python@:3.13 
               required because py-numpy depends on py-cython@0.29.34: when @1.26: 
               required because py-numpy depends on py-cython@3.0.6: when @2: 
-            required because py-flit-core depends on python@2.7,3.4: 
-              required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-flit-core depends on python@3.4: when @3: 
-            required because py-flit-core depends on python@3.6: when @3.4: 
             required because py-pip depends on python@3.7: when @22: 
               required because py-numpy depends on py-pip@23.1: when @1.26: 
             required because py-pip depends on python@3.8: when @24.1: 
@@ -2288,57 +2124,26 @@ Building CUDA Plato!
             required because py-setuptools depends on python@3.9: when @75.4: 
             required because py-numpy depends on py-cython@0.29.34: when @1.26: 
             required because py-numpy depends on py-cython@3.0.6: when @2: 
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
     16. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-        required because py-flit-core depends on python@3.6: when @3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-    17. Cannot satisfy 'python@3.6:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because meson depends on python@3.6: when @0.57.0: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    18. Cannot satisfy 'python@3.5:' and 'python@3.11.7
+        required because platoanalyze depends on python@3.11.7 when +python 
+          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+    17. Cannot satisfy 'python@3.5:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
         required because meson depends on python@3.5: 
           required because py-meson-python depends on meson@0.62: 
             required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
           required because py-meson-python depends on meson@0.63.3: when @0.11: 
-    19. Cannot satisfy 'python@3.4:' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-        required because py-flit-core depends on python@3.4: when @3: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
-    20. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
-        required because platoanalyze depends on python@3.11.7 when +python 
-          required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
+    18. Cannot satisfy 'python@3.10:3.13' and 'python@3.11.7
         required because py-numpy depends on python@3.10:3.13 when @2.1: 
-    21. Cannot satisfy 'python@2.7,3.4:' and 'python@3.11.7
         required because platoanalyze depends on python@3.11.7 when +python 
           required because morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int requested explicitly 
-        required because py-flit-core depends on python@2.7,3.4: 
-          required because py-packaging depends on py-flit-core@3.3: when @22: 
-            required because py-pyproject-metadata depends on py-packaging@19: 
-              required because py-meson-python depends on py-pyproject-metadata@0.5: 
-                required because py-numpy depends on py-meson-python@0.15: when @1.26.4: 
-              required because py-meson-python depends on py-pyproject-metadata@0.6.1: when @0.12: 
-              required because py-meson-python depends on py-pyproject-metadata@0.7.1: when @0.13: 
-            required because py-meson-python depends on py-packaging@19: when @0.16: 
 + return 1
 + '[' 1 -ne 0 ']'
 + echo '{"schemaVersion":1,"label":"CUDA Build","message":"Failed","color":"red"}'
