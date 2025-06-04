@@ -1,10 +1,10 @@
-Start testing: Jun 02 02:17 MDT
+Start testing: Jun 04 02:15 MDT
 ----------------------------------------------------------
 1/88 Testing: runPlatoXMLGeneratorUnitTester
 1/88 Test: runPlatoXMLGeneratorUnitTester
 Command: "/projects/NT_Morph/morphormtests/build/enginetests/unittests/PlatoXMLGenerator_UnitTester"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-"runPlatoXMLGeneratorUnitTester" start time: Jun 02 02:17 MDT
+"runPlatoXMLGeneratorUnitTester" start time: Jun 04 02:15 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 635 tests from 2 test suites.
@@ -696,7 +696,7 @@ INFO: Using default value of "false" for parameter "enforce_bounds" because it w
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "oc" for parameter "optimization_algorithm" because it was not set. Context: Optimization Parameters
-[       OK ] PlatoTestXMLGenerator.parseProcedure (20 ms)
+[       OK ] PlatoTestXMLGenerator.parseProcedure (19 ms)
 [ RUN      ] PlatoTestXMLGenerator.parseProcedure_MeshMap
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -797,11 +797,11 @@ ERROR: Unrecognized keyword.
 [ RUN      ] PlatoTestXMLGenerator.parseCriteria
 [       OK ] PlatoTestXMLGenerator.parseCriteria (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile
-[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (2 ms)
+[       OK ] PlatoTestXMLGenerator.SROM_SolveSromProblem_ReadSampleProbPairsFromFile (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (23 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow (25 ms)
 [ RUN      ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic
-[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (125 ms)
+[       OK ] PlatoTestXMLGenerator.uncertainty_analyzeNewWorkflow_randomPlusDeterministic (121 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendMMAOptions_topology
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -944,7 +944,7 @@ INFO: Using default value of "1e-12" for parameter "amgx_solver_tolerance" becau
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 [       OK ] PlatoTestXMLGenerator.ShapeOptimization_num_shape_design_varibles_good_2 (10 ms)
 [ RUN      ] PlatoTestXMLGenerator.Clean_XML_Files
-[       OK ] PlatoTestXMLGenerator.Clean_XML_Files (0 ms)
+[       OK ] PlatoTestXMLGenerator.Clean_XML_Files (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers
 [       OK ] PlatoTestXMLGenerator.CheckRandomLoadIdentificationNumbers (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.CheckOutputMaterialSetType_Error
@@ -1016,9 +1016,9 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs
 [       OK ] PlatoTestXMLGenerator.PreprocessNondeterministicLoadInputs (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Error (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads
-[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (1 ms)
+[       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Loads (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials
 [       OK ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.PreprocessSromProblemInputs_Materials_1RandomAnd1Deterministic
@@ -1078,11 +1078,11 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded
 [       OK ] PlatoTestXMLGenerator.ComputeNumberOfNodesNeeded (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.generateBatchScript
-[       OK ] PlatoTestXMLGenerator.generateBatchScript (0 ms)
+[       OK ] PlatoTestXMLGenerator.generateBatchScript (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.generateJSRunScript
-[       OK ] PlatoTestXMLGenerator.generateJSRunScript (0 ms)
+[       OK ] PlatoTestXMLGenerator.generateJSRunScript (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.generateEngineBashScript
-[       OK ] PlatoTestXMLGenerator.generateEngineBashScript (0 ms)
+[       OK ] PlatoTestXMLGenerator.generateEngineBashScript (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.getNumOptProcs_numProcsNotSpecified
 [       OK ] PlatoTestXMLGenerator.getNumOptProcs_numProcsNotSpecified (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.getNumOptProcs_numProcsSpecified
@@ -1094,7 +1094,7 @@ INFO: Parameter "mass_density" was not set and there is no default value specifi
 [ RUN      ] PlatoTestXMLGenerator.determineMPILaunchStrings_dontUseLaunch
 [       OK ] PlatoTestXMLGenerator.determineMPILaunchStrings_dontUseLaunch (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLine
-[       OK ] PlatoTestXMLGenerator.appendDecompLine (0 ms)
+[       OK ] PlatoTestXMLGenerator.appendDecompLine (1 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer
 [       OK ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendDecompLinesForOptimizer_emptyMeshName
@@ -1402,7 +1402,7 @@ INFO: Parameter "csm_file" was not set and there is no default value specified. 
 [ RUN      ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_MDPS
 [       OK ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_MDPS (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_SBGO_MultiObjective
-[       OK ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_SBGO_MultiObjective (1 ms)
+[       OK ] PlatoTestXMLGenerator.AppendResponsesToDakotaDriverInputFile_SBGO_MultiObjective (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.generateAnalyzeBashScript
 [       OK ] PlatoTestXMLGenerator.generateAnalyzeBashScript (0 ms)
 [ RUN      ] PlatoTestXMLGenerator.appendAnalyzeMPIRunLines
@@ -2534,7 +2534,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.MultiScenario_InverseProblem_ConcentratedLoads (10 ms)
+[       OK ] PlatoTestXMLGenerator.MultiScenario_InverseProblem_ConcentratedLoads (9 ms)
 [ RUN      ] PlatoTestXMLGenerator.CriterionEvaluatorMultiScenarios
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2779,7 +2779,7 @@ INFO: Parameter "emissivity" was not set and there is no default value specified
 INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
 INFO: Parameter "stefan_boltzmann_constant" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: 1, Material Model: isotropic_linear_thermal
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Parser (5 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_StateMisfitCriterion_Parser (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateThermal
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -2988,7 +2988,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "density" for parameter "discretization" because it was not set. Context: Optimization Parameters
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silver, Material Model: isotropic_electrical
 INFO: Parameter "electrical_resistance" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: silicon, Material Model: isotropic_electrical
-[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria (6 ms)
+[       OK ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_Plus_PowerDensityCriteria (5 ms)
 [ RUN      ] PlatoTestXMLGenerator.GenerateAnalyzeInputDeck_SteadyStateElectrical_CurrentSources_2PhasePowerDensityCriteria
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3039,7 +3039,7 @@ INFO: Using default value of "kernel" for parameter "filter_type" because it was
 INFO: Using default value of "0" for parameter "restart_iteration" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "kernel" for parameter "filter_type" because it was not set. Context: Optimization Parameters
 INFO: Parameter "mass_density" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_elastic
-[       OK ] PlatoTestXMLGenerator.AnalyzeMechanicalResponseCriterion (5 ms)
+[       OK ] PlatoTestXMLGenerator.AnalyzeMechanicalResponseCriterion (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.AnalyzeThermalResponseCriterion
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3054,7 +3054,7 @@ INFO: Parameter "emissivity" was not set and there is no default value specified
 INFO: Parameter "thermal_expansivity" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_thermal
 INFO: Parameter "reference_temperature" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_thermal
 INFO: Parameter "stefan_boltzmann_constant" was not set and there is no default value specified. Downstream applications depending on this parameter will use whatever default they have for it. Context: Material ID: aluminum, Material Model: isotropic_linear_thermal
-[       OK ] PlatoTestXMLGenerator.AnalyzeThermalResponseCriterion (5 ms)
+[       OK ] PlatoTestXMLGenerator.AnalyzeThermalResponseCriterion (4 ms)
 [ RUN      ] PlatoTestXMLGenerator.AnalyzeElectricalResponseCriterion
 INFO: Using default value of "topology" for parameter "method" because it was not set. Context: Optimization Parameters
 INFO: Using default value of "true" for parameter "filter_in_engine" because it was not set. Context: Optimization Parameters
@@ -3184,10 +3184,10 @@ INFO: Using default value of "false" for parameter "use_continuation" because it
 INFO: Using default value of "500.0" for parameter "hyperbolic_projection_sharpness" because it was not set. Context: Material ID: aluminum, Material Model: isotropic_hyperelastic_neohookean
 INFO: Using default value of "0.0" for parameter "hyperbolic_projection_threshold" because it was not set. Context: Material ID: aluminum, Material Model: isotropic_hyperelastic_neohookean
 [       OK ] PlatoTestXMLGenerator.DefaultUpdateProblemOperationsAdded (6 ms)
-[----------] 612 tests from PlatoTestXMLGenerator (563 ms total)
+[----------] 612 tests from PlatoTestXMLGenerator (559 ms total)
 
 [----------] Global test environment tear-down
-[==========] 635 tests from 2 test suites ran. (563 ms total)
+[==========] 635 tests from 2 test suites ran. (559 ms total)
 [  PASSED  ] 634 tests.
 [  SKIPPED ] 1 test, listed below:
 [  SKIPPED ] PlatoTestXMLGenerator.TOLSUpdateProblem
@@ -3195,7 +3195,7 @@ INFO: Using default value of "0.0" for parameter "hyperbolic_projection_threshol
 Test time =   0.60 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoXMLGeneratorUnitTester" end time: Jun 02 02:17 MDT
+"runPlatoXMLGeneratorUnitTester" end time: Jun 04 02:15 MDT
 "runPlatoXMLGeneratorUnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -3203,7 +3203,7 @@ Test Passed.
 2/88 Test: runPlatoMainUnitTester
 Command: "/projects/NT_Morph/morphormtests/build/enginetests/unittests/PlatoMainUnitTester"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-"runPlatoMainUnitTester" start time: Jun 02 02:17 MDT
+"runPlatoMainUnitTester" start time: Jun 04 02:15 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 613 tests from 36 test suites.
@@ -3230,9 +3230,9 @@ Output:
 [ RUN      ] PlatoTest.output_restart_data_multivector
 [       OK ] PlatoTest.output_restart_data_multivector (8 ms)
 [ RUN      ] PlatoTest.output_restart_data_vector
-[       OK ] PlatoTest.output_restart_data_vector (1 ms)
+[       OK ] PlatoTest.output_restart_data_vector (0 ms)
 [ RUN      ] PlatoTest.output_restart_data_value
-[       OK ] PlatoTest.output_restart_data_value (1 ms)
+[       OK ] PlatoTest.output_restart_data_value (0 ms)
 [ RUN      ] PlatoTest.read_restart_data_vector
 [       OK ] PlatoTest.read_restart_data_vector (0 ms)
 [ RUN      ] PlatoTest.read_restart_data_vector_error
@@ -3391,7 +3391,7 @@ CONSTRAINT #0: BEST = -0.0204769, MEAN = -0.00581456, STDDEV = 0.00507206
 
 CONTROL[0]: BEST = 0.999182, MEAN = 0.998832, STDDEV = 0.00140759
 CONTROL[1]: BEST = 0.998284, MEAN = 0.998256, STDDEV = 0.00134735
-[       OK ] PlatoTest.PSO_SolveALPSO_RosenbrockObj_RadiusConstr (8 ms)
+[       OK ] PlatoTest.PSO_SolveALPSO_RosenbrockObj_RadiusConstr (7 ms)
 [ RUN      ] PlatoTest.PSO_SolveALPSO_HimmelblauObj_ShiftedEllipseConstr
 
 NUM ITERATIONS = 76
@@ -3436,7 +3436,7 @@ CONSTRAINT #0: BEST = 5.53497e-06, MEAN = 8.4881e-05, STDDEV = 0.000665299
 
 CONTROL[0]: BEST = 0.31337, MEAN = 0.313637, STDDEV = 0.00078129
 CONTROL[1]: BEST = 0.949634, MEAN = 0.949587, STDDEV = 0.000368554
-[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr (49 ms)
+[       OK ] PlatoTest.PSO_SolveALPSO_CircleObj_RadiusEqConstr (48 ms)
 [ RUN      ] PlatoTest.ProxyApp
 [       OK ] PlatoTest.ProxyApp (0 ms)
 [ RUN      ] PlatoTest.ProxyPerformer
@@ -3614,19 +3614,19 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.CheckForCCSAdiagnosticsErrors
 [       OK ] PlatoTest.CheckForCCSAdiagnosticsErrors (2 ms)
 [ RUN      ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments
-[       OK ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments (0 ms)
+[       OK ] PlatoTest.PrintCCSAdiagnosticsInvalidArguments (1 ms)
 [ RUN      ] PlatoTest.PrintCCSAdiagnosticsHeader
-[       OK ] PlatoTest.PrintCCSAdiagnosticsHeader (0 ms)
+[       OK ] PlatoTest.PrintCCSAdiagnosticsHeader (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA
-[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA (0 ms)
+[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsCCSA (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA
-[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA (0 ms)
+[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsCCSA (1 ms)
 [ RUN      ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments
-[       OK ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments (0 ms)
+[       OK ] PlatoTest.PrintOptimalityCriteriaDiagnosticsInvalidArguments (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsOneConstraintsOC
-[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsOC (0 ms)
+[       OK ] PlatoTest.PrintDiagnosticsOneConstraintsOC (1 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsTwoConstraintsOC
-[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsOC (0 ms)
+[       OK ] PlatoTest.PrintDiagnosticsTwoConstraintsOC (1 ms)
 [ RUN      ] PlatoTest.PrintKsbcDiagnosticsInvalidArguments
 [       OK ] PlatoTest.PrintKsbcDiagnosticsInvalidArguments (0 ms)
 [ RUN      ] PlatoTest.PrintDiagnosticsKSBC
@@ -3662,13 +3662,13 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ControlDataFactory
 [       OK ] PlatoTest.ControlDataFactory (0 ms)
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne
-[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (10 ms)
+[       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestOne (9 ms)
 [ RUN      ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo
 [       OK ] PlatoTest.ReducedSpaceTrustRegionStageMngTestTwo (8 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (581 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo (576 ms)
 [ RUN      ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS
-[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (736 ms)
+[       OK ] PlatoTest.PERF_KelleySachsBoundConstrainedTopo_LBFGS (733 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedRosenbrock
 [       OK ] PlatoTest.KelleySachsBoundConstrainedRosenbrock (0 ms)
 [ RUN      ] PlatoTest.KelleySachsBoundConstrainedCircle
@@ -3742,7 +3742,7 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.get_umma_stop_criterion_description
 [       OK ] PlatoTest.get_umma_stop_criterion_description (0 ms)
 [ RUN      ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes
-[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (1022 ms)
+[       OK ] PlatoTest.PERF_UnconstrainedMethodMovingAsymptotes (1017 ms)
 [ RUN      ] PlatoTest.DeviceProject
 [       OK ] PlatoTest.DeviceProject (0 ms)
 [ RUN      ] PlatoTest.DeviceComputeActiveAndInactiveSet
@@ -3760,9 +3760,9 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.StructuralTopologyOptimization_ElementStiffnessMatrix
 [       OK ] PlatoTest.StructuralTopologyOptimization_ElementStiffnessMatrix (0 ms)
 [ RUN      ] PlatoTest.StructuralTopologyOptimization_Solve
-[       OK ] PlatoTest.StructuralTopologyOptimization_Solve (8 ms)
+[       OK ] PlatoTest.StructuralTopologyOptimization_Solve (7 ms)
 [ RUN      ] PlatoTest.StructuralTopologyOptimization_ComplianceObjective_Gradient_Hessian
-[       OK ] PlatoTest.StructuralTopologyOptimization_ComplianceObjective_Gradient_Hessian (8 ms)
+[       OK ] PlatoTest.StructuralTopologyOptimization_ComplianceObjective_Gradient_Hessian (7 ms)
 [ RUN      ] PlatoTest.StructuralTopologyOptimization_ApplySensitivityFilter
 [       OK ] PlatoTest.StructuralTopologyOptimization_ApplySensitivityFilter (7 ms)
 [ RUN      ] PlatoTest.EpetraVectorSize
@@ -3786,17 +3786,17 @@ MESSAGE: NULL MPI COMMUNICATOR DETECTED.
 [ RUN      ] PlatoTest.ProxyVolume
 [       OK ] PlatoTest.ProxyVolume (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface
-[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (441 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoOptimalityCriteriaLightInterface (429 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2368 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_1 (2351 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (765 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_2 (760 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1227 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_3 (1217 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1296 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_4 (1262 ms)
 [ RUN      ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5
-[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2854 ms)
+[       OK ] PlatoTest.PERF_SolveStrucTopoWithTrustRegionAugmentedLagrangianLight_5 (2839 ms)
 [ DISABLED ] PlatoTest.DISABLED_PERF_CheckSimpleTopoProxyCriteria
 [ RUN      ] PlatoTest.ReadCorrelationMatrixFile
 [       OK ] PlatoTest.ReadCorrelationMatrixFile (2 ms)
@@ -3826,7 +3826,7 @@ LINE:149
 MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 11 AND VEC_2 DIM = 9.
 [       OK ] PlatoTest.ComputeUnnormalizedSamples (0 ms)
 [ RUN      ] PlatoTest.PrintCumulativeDistributionFunctionToFile
-[       OK ] PlatoTest.PrintCumulativeDistributionFunctionToFile (0 ms)
+[       OK ] PlatoTest.PrintCumulativeDistributionFunctionToFile (1 ms)
 [ RUN      ] PlatoTest.OutputCumulativeDistributionFunctionErrors
 
 FILE: /projects/NT_Morph/engine/base/src/optimize/Plato_ErrorChecks.hpp
@@ -3850,7 +3850,7 @@ LINE:149
 MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [       OK ] PlatoTest.OutputCumulativeDistributionFunctionErrors (0 ms)
 [ RUN      ] PlatoTest.OutputCumulativeDistributionFunction
-[       OK ] PlatoTest.OutputCumulativeDistributionFunction (0 ms)
+[       OK ] PlatoTest.OutputCumulativeDistributionFunction (1 ms)
 [ RUN      ] PlatoTest.Uniform
 [       OK ] PlatoTest.Uniform (0 ms)
 [ RUN      ] PlatoTest.Normal
@@ -3880,7 +3880,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.BetaCDF2
 [       OK ] PlatoTest.BetaCDF2 (2 ms)
 [ RUN      ] PlatoTest.PERF_PlotBetaCDF
-[       OK ] PlatoTest.PERF_PlotBetaCDF (141 ms)
+[       OK ] PlatoTest.PERF_PlotBetaCDF (140 ms)
 [ RUN      ] PlatoTest.BetaDistribution
 [       OK ] PlatoTest.BetaDistribution (0 ms)
 [ RUN      ] PlatoTest.SromObjectiveTestOne
@@ -3894,7 +3894,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 [ RUN      ] PlatoTest.NormalDistribution
 [       OK ] PlatoTest.NormalDistribution (0 ms)
 [ RUN      ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution
-[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (570 ms)
+[       OK ] PlatoTest.PERF_SolveSromProblem_CorrelatedVars_BetaDistribution (565 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_beta
 [       OK ] PlatoTest.solve_srom_problem_beta (32 ms)
 [ RUN      ] PlatoTest.solve_srom_problem_uniform
@@ -3919,7 +3919,7 @@ MESSAGE: DIMENSION MISMATCH! VEC_1 DIM = 5 AND VEC_2 DIM = 6.
 BestObjectiveValue = 4.78997e-08
 NumFunctionEvaluations = 4573
 Best1: 0.0757576, Best2: 0.0049697
-[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (112 ms)
+[       OK ] PlatoTest.PERF_GradFreeSimpleRocketOptimization (109 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface
 NumIterationsDone = 289
 NumFunctionEvaluations = 3558
@@ -3930,7 +3930,7 @@ StoppingCriterion =
 ****** Optimization stopping due to actual reduction tolerance being met. ******
 
 
-[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (87 ms)
+[       OK ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface (84 ms)
 [ RUN      ] PlatoTest.PERF_GradBasedSimpleRocketOptimizationWithLightInterface_LBFGS
 NumIterationsDone = 324
 NumFunctionEvaluations = 1686
@@ -4117,15 +4117,15 @@ MESSAGE: Check Input Mean: MEAN IS NOT DEFINED.
 [ RUN      ] PlatoTest.compute_uniform_random_variable_statistics
 [       OK ] PlatoTest.compute_uniform_random_variable_statistics (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error
-[       OK ] PlatoTest.compute_sample_probability_pairs_error (5 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_error (4 ms)
 [ RUN      ] PlatoTest.random_sample_initial_guess
 [       OK ] PlatoTest.random_sample_initial_guess (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs
-[       OK ] PlatoTest.compute_sample_probability_pairs (4 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs (3 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_OneRandVar
 [       OK ] PlatoTest.compute_sample_probability_pairs_OneRandVar (22 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_TwoRandVars
-[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (52 ms)
+[       OK ] PlatoTest.compute_sample_probability_pairs_TwoRandVars (53 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution
 [       OK ] PlatoTest.compute_sample_probability_pairs_error_undefined_distribution (0 ms)
 [ RUN      ] PlatoTest.compute_sample_probability_pairs_error_empty_random_var_set
@@ -4502,13 +4502,13 @@ LINE:935
 MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [       OK ] PlatoTest.generate_load_sroms_error (0 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (76 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_both_random_and_deterministic_loads (73 ms)
 [ RUN      ] PlatoTest.PERF_generate_load_sroms_only_random_loads
-[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (36 ms)
+[       OK ] PlatoTest.PERF_generate_load_sroms_only_random_loads (37 ms)
 [ RUN      ] PlatoTest.SROM_ToLower
 [       OK ] PlatoTest.SROM_ToLower (0 ms)
 [ RUN      ] PlatoTest.SROM_WriteAndReadData
-[       OK ] PlatoTest.SROM_WriteAndReadData (0 ms)
+[       OK ] PlatoTest.SROM_WriteAndReadData (1 ms)
 [ RUN      ] PlatoTest.SROM_SetRandomVariablesId
 [       OK ] PlatoTest.SROM_SetRandomVariablesId (0 ms)
 [ RUN      ] PlatoTest.SROM_PostProcessSampleProbabilityPairs_Error
@@ -4516,7 +4516,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_PostProcessSampleProbabilityPairs
 [       OK ] PlatoTest.SROM_PostProcessSampleProbabilityPairs (0 ms)
 [ RUN      ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile
-[       OK ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile (0 ms)
+[       OK ] PlatoTest.TestProcessToPostProcessSampleProbPairsFromInputFile (1 ms)
 [ RUN      ] PlatoTest.SROM_SolveSromProblem
 [       OK ] PlatoTest.SROM_SolveSromProblem (28 ms)
 [ RUN      ] PlatoTest.SROM_ReadSampleProbabilityPairs
@@ -4564,7 +4564,7 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms_Error
 [       OK ] PlatoTest.SROM_BuildMaterialSroms_Error (0 ms)
 [ RUN      ] PlatoTest.SROM_BuildMaterialSroms
-[       OK ] PlatoTest.SROM_BuildMaterialSroms (56 ms)
+[       OK ] PlatoTest.SROM_BuildMaterialSroms (55 ms)
 [ RUN      ] PlatoTest.SROM_ToString
 [       OK ] PlatoTest.SROM_ToString (0 ms)
 [ RUN      ] PlatoTest.SROM_CheckMaterialSet
@@ -4624,9 +4624,9 @@ MESSAGE: FAILED TO GENERATE THE SETS OF RANDOM AND DETERMINISTIC LOADS.
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_Parser
 [       OK ] PlatoTest.MethodMovingAsymptotes_Parser (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints
-[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints (0 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsOneConstraints (1 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints
-[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints (0 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_PrintDiagnosticsTwoConstraints (1 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion
 [       OK ] PlatoTest.MethodMovingAsymptotes_PrintStoppingCriterion (0 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotesOperations_initialize
@@ -4665,7 +4665,7 @@ X(0, 4) = 2.15266691
 ****** Optimization stopping due to exceeding maximum number of iterations. ******
 
 
-[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (559 ms)
+[       OK ] PlatoTest.PERF_MethodMovingAsymptotes_5Bars (548 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_RosenbrockRadius
 NUMBER OF ITERATIONS = 77
 BEST OBJECTIVE VALUE = 0.04567476646
@@ -4691,7 +4691,7 @@ X(0, 1) = -3.283185663
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (136 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_HimmelblauShiftedEllipse_IPOPT (134 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT
 NUMBER OF ITERATIONS = 74
 BEST OBJECTIVE VALUE = 30.00000018
@@ -4704,7 +4704,7 @@ X(0, 1) = -0.400013662
 ****** Optimization stopping due to control (i.e. design variable) stagnation. ******
 
 
-[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (114 ms)
+[       OK ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_IPOPT (111 ms)
 [ RUN      ] PlatoTest.MethodMovingAsymptotes_GoldsteinPriceShiftedEllipse_KSAL
 NUMBER OF ITERATIONS = 15
 BEST OBJECTIVE VALUE = 3
@@ -4735,7 +4735,7 @@ X(0, 1) = 0.9502228127
 [       OK ] PlatoTest.WriteParameterStudyData_Constructor (2 ms)
 [ RUN      ] PlatoTest.FreeFunctions_tokenize
 [       OK ] PlatoTest.FreeFunctions_tokenize (0 ms)
-[----------] 365 tests from PlatoTest (13733 ms total)
+[----------] 365 tests from PlatoTest (13598 ms total)
 
 [----------] 2 tests from Vector3DVariations
 [ RUN      ] Vector3DVariations.strToEnum
@@ -4758,10 +4758,10 @@ X(0, 1) = 0.9502228127
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applySmall
 [       OK ] PlatoSubproblemLibraryOverhangFilter.applySmall (0 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.applyLarge
-[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (13 ms)
+[       OK ] PlatoSubproblemLibraryOverhangFilter.applyLarge (8 ms)
 [ RUN      ] PlatoSubproblemLibraryOverhangFilter.gradientCheck
 [       OK ] PlatoSubproblemLibraryOverhangFilter.gradientCheck (6 ms)
-[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (20 ms total)
+[----------] 3 tests from PlatoSubproblemLibraryOverhangFilter (15 ms total)
 
 [----------] 2 tests from PlatoSubproblemLibraryKernelThenHeavisideFilter
 [ RUN      ] PlatoSubproblemLibraryKernelThenHeavisideFilter.applySmall
@@ -4818,7 +4818,7 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 [ RUN      ] PlatoSubproblemLibraryRandom.randPass
 [       OK ] PlatoSubproblemLibraryRandom.randPass (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randInt
-[       OK ] PlatoSubproblemLibraryRandom.randInt (4 ms)
+[       OK ] PlatoSubproblemLibraryRandom.randInt (3 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.rand
 [       OK ] PlatoSubproblemLibraryRandom.rand (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randRange
@@ -4853,7 +4853,7 @@ INFO: KernelThenProjectionFilter advanced continuation on parameters.
 [       OK ] PlatoSubproblemLibraryRandom.randomDivision (0 ms)
 [ RUN      ] PlatoSubproblemLibraryRandom.randomDivisions
 [       OK ] PlatoSubproblemLibraryRandom.randomDivisions (0 ms)
-[----------] 29 tests from PlatoSubproblemLibraryRandom (11 ms total)
+[----------] 29 tests from PlatoSubproblemLibraryRandom (10 ms total)
 
 [----------] 4 tests from PlatoSubproblemLibraryParameterData
 [ RUN      ] PlatoSubproblemLibraryParameterData.kernel_basic
@@ -4960,13 +4960,13 @@ test not run; must be run in parallel
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.medium
 [       OK ] PlatoSubproblemLibraryKernelFilter.medium (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck
-time-based random seed: 1748852248
+time-based random seed: 1749024966
 [       OK ] PlatoSubproblemLibraryKernelFilter.elementParallelVsSerialConsistencyCheck (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton
-k1:1.38283e-05,k2:1.50204e-05
+k1:1.28746e-05,k2:1.21593e-05
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsBruteForceToMorton (0 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid
-k1:0.0011692,k2:0.00144911
+k1:0.00110412,k2:0.00139904
 [       OK ] PlatoSubproblemLibraryKernelFilter.searchMethodsMortonToRadixGrid (2 ms)
 [ RUN      ] PlatoSubproblemLibraryKernelFilter.reproduceConstant
 [       OK ] PlatoSubproblemLibraryKernelFilter.reproduceConstant (0 ms)
@@ -5346,7 +5346,7 @@ mesh_services                                     |0              |0            
 file_input_output                                 |0              |0              |0              
 physics_compute                                   |0              |0              |0              
 aggregator                                        |0              |0              |0              
-uncategorized                                     |6.699999999e-08|100            |1              
+uncategorized                                     |7.300000004e-08|100            |1              
 [       OK ] PlatoTimersTree.expectSuccessAllPartitionEnumMapped (0 ms)
 [ RUN      ] PlatoTimersTree.expectedGracefulFailureAllPartitionEnumMapped
 Plato Timers:
@@ -5395,16 +5395,16 @@ get_string_from_partition_enum: could not match partition (7); displayed time sh
 [----------] 2 tests from PlatoSubproblemLibraryRegularHex8 (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 613 tests from 36 test suites ran. (13901 ms total)
+[==========] 613 tests from 36 test suites ran. (13759 ms total)
 [  PASSED  ] 613 tests.
 
   YOU HAVE 2 DISABLED TESTS
 
 <end of output>
-Test time =  13.95 sec
+Test time =  13.81 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMainUnitTester" end time: Jun 02 02:17 MDT
+"runPlatoMainUnitTester" end time: Jun 04 02:16 MDT
 "runPlatoMainUnitTester" time elapsed: 00:00:13
 ----------------------------------------------------------
 
@@ -5412,7 +5412,7 @@ Test Passed.
 3/88 Test: runPlatoOperationsUnitTester
 Command: "/projects/NT_Morph/morphormtests/build/enginetests/unittests/Plato_Operations_UnitTester"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-"runPlatoOperationsUnitTester" start time: Jun 02 02:17 MDT
+"runPlatoOperationsUnitTester" start time: Jun 04 02:16 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 14 tests from 2 test suites.
@@ -5432,17 +5432,17 @@ Output:
 [       OK ] LocalOperation.SystemCall_constructor (0 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete
 Current working directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-[       OK ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete (0 ms)
+[       OK ] LocalOperation.SystemCallOperation_CallSerialGemma_Delete (1 ms)
 [ RUN      ] LocalOperation.SystemCallOperation_Constructor
 [       OK ] LocalOperation.SystemCallOperation_Constructor (0 ms)
 [ RUN      ] LocalOperation.read_table_1
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.read_table_1 (0 ms)
+[       OK ] LocalOperation.read_table_1 (1 ms)
 [ RUN      ] LocalOperation.read_table_2
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.read_table_2 (0 ms)
+[       OK ] LocalOperation.read_table_2 (1 ms)
 [ RUN      ] LocalOperation.parse_tokens
 [       OK ] LocalOperation.parse_tokens (0 ms)
 [ RUN      ] LocalOperation.compute
@@ -5450,8 +5450,8 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [ RUN      ] LocalOperation.HarvestDataFromFile
 Token: '#f[Hz]' is not a number. String to double conversion will be skipped.
 Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
-[       OK ] LocalOperation.HarvestDataFromFile (0 ms)
-[----------] 13 tests from LocalOperation (3 ms total)
+[       OK ] LocalOperation.HarvestDataFromFile (1 ms)
+[----------] 13 tests from LocalOperation (5 ms total)
 
 [----------] 1 test from EnforceBounds
 [ RUN      ] EnforceBounds.applyBounds
@@ -5459,13 +5459,13 @@ Token: 'SE[dB]' is not a number. String to double conversion will be skipped.
 [----------] 1 test from EnforceBounds (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 14 tests from 2 test suites ran. (3 ms total)
+[==========] 14 tests from 2 test suites ran. (5 ms total)
 [  PASSED  ] 14 tests.
 <end of output>
-Test time =   0.05 sec
+Test time =   0.06 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoOperationsUnitTester" end time: Jun 02 02:17 MDT
+"runPlatoOperationsUnitTester" end time: Jun 04 02:16 MDT
 "runPlatoOperationsUnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -5473,7 +5473,7 @@ Test Passed.
 4/88 Test: runPlatoSu2ToExodusUnitTester
 Command: "/projects/NT_Morph/morphormtests/build/enginetests/unittests/PlatoSu2ToExodus_UnitTester"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-"runPlatoSu2ToExodusUnitTester" start time: Jun 02 02:17 MDT
+"runPlatoSu2ToExodusUnitTester" start time: Jun 04 02:16 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 9 tests from 1 test suite.
@@ -5506,7 +5506,7 @@ Output:
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSu2ToExodusUnitTester" end time: Jun 02 02:17 MDT
+"runPlatoSu2ToExodusUnitTester" end time: Jun 04 02:16 MDT
 "runPlatoSu2ToExodusUnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -5514,7 +5514,7 @@ Test Passed.
 5/88 Test: runPlatoToolsUnitTester
 Command: "/projects/NT_Morph/morphormtests/build/enginetests/unittests/PlatoTools_UnitTester"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/unittests
-"runPlatoToolsUnitTester" start time: Jun 02 02:17 MDT
+"runPlatoToolsUnitTester" start time: Jun 04 02:16 MDT
 Output:
 ----------------------------------------------------------
 [==========] Running 28 tests from 3 test suites.
@@ -5591,7 +5591,7 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoToolsUnitTester" end time: Jun 02 02:17 MDT
+"runPlatoToolsUnitTester" end time: Jun 04 02:16 MDT
 "runPlatoToolsUnitTester" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -5599,7 +5599,7 @@ Test Passed.
 6/88 Test: Analyze_CompMin3D_Restart_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_Restart_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Restart_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Restart_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_Restart_OC
-"Analyze_CompMin3D_Restart_OC" start time: Jun 02 02:17 MDT
+"Analyze_CompMin3D_Restart_OC" start time: Jun 04 02:16 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5659,10 +5659,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Restart_OC/Analyze_CompMin3D_Restart_OC.ref.exo
 <end of output>
-Test time =  16.95 sec
+Test time =  16.46 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Restart_OC" end time: Jun 02 02:17 MDT
+"Analyze_CompMin3D_Restart_OC" end time: Jun 04 02:16 MDT
 "Analyze_CompMin3D_Restart_OC" time elapsed: 00:00:16
 ----------------------------------------------------------
 
@@ -5670,7 +5670,7 @@ Test Passed.
 7/88 Test: Analyze_MassProp3D_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_MassProp3D_MMA/mpirun.source" "-DTEST_NAME=Analyze_MassProp3D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MassProp3D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_MassProp3D_MMA
-"Analyze_MassProp3D_MMA" start time: Jun 02 02:17 MDT
+"Analyze_MassProp3D_MMA" start time: Jun 04 02:16 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -5930,18 +5930,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MassProp3D_MMA/Analyze_MassProp3D_MMA.ref.exo
 <end of output>
-Test time = 153.22 sec
+Test time = 149.86 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MassProp3D_MMA" end time: Jun 02 02:20 MDT
-"Analyze_MassProp3D_MMA" time elapsed: 00:02:33
+"Analyze_MassProp3D_MMA" end time: Jun 04 02:18 MDT
+"Analyze_MassProp3D_MMA" time elapsed: 00:02:29
 ----------------------------------------------------------
 
 8/88 Testing: Analyze_CompMin2D_OC
 8/88 Test: Analyze_CompMin2D_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin2D_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin2D_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin2D_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin2D_OC
-"Analyze_CompMin2D_OC" start time: Jun 02 02:20 MDT
+"Analyze_CompMin2D_OC" start time: Jun 04 02:18 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6003,10 +6003,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin2D_OC/Analyze_CompMin2D_OC.ref.exo
 <end of output>
-Test time =   4.83 sec
+Test time =   4.82 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin2D_OC" end time: Jun 02 02:20 MDT
+"Analyze_CompMin2D_OC" end time: Jun 04 02:18 MDT
 "Analyze_CompMin2D_OC" time elapsed: 00:00:04
 ----------------------------------------------------------
 
@@ -6014,7 +6014,7 @@ Test Passed.
 9/88 Test: Analyze_PruneRefine_2D
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_PruneRefine_2D/mpirun.source" "-DTEST_NAME=Analyze_PruneRefine_2D" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_2D" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_PruneRefine_2D
-"Analyze_PruneRefine_2D" start time: Jun 02 02:20 MDT
+"Analyze_PruneRefine_2D" start time: Jun 04 02:18 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6059,10 +6059,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'lbracket.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 43,944 entries (356,400 bytes).
-	memory allocated...(0.00020435100000000192 seconds)
+	memory allocated...(0.0001998060000000003 seconds)
 	max of 7 elements per node
-Time to find surrounding elements: 0.0005136289999999981s
-The entire load balance took 0.039319675 seconds.
+Time to find surrounding elements: 0.0005084799999999987s
+The entire load balance took 0.035118867000000005 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -6083,9 +6083,9 @@ ExodusII mesh information
 	number of nodes: 7,525	number of elements: 14,648
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.00030187299999999764s
-Time to read mesh: 0.00044698199999999855s
-Time to generate graph: 0.0005154490000000012s
+Time to read mesh parameters: 0.0002768159999999992s
+Time to read mesh: 0.00042682700000000115s
+Time to generate graph: 0.0005103550000000005s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -6127,20 +6127,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 7324  max = 7324  avg = 7324
-Time to generate load balance: 0.0017963619999999993s
-Time for elemental categorization: 0.0024328929999999985s
-Nodal categorization: 7.762199999999941e-05s
-Find procs for border nodes: 1.2475000000004843e-05s
-Order elem cmaps: 3.8070000000015036e-06s
-Make cmaps consistent: 5.46299999999722e-06s
-Time to generate load-balance maps: 0.002536948000000004s
+Time to generate load balance: 0.0017644570000000005s
+Time for elemental categorization: 0.0024307730000000007s
+Nodal categorization: 7.766600000000054e-05s
+Find procs for border nodes: 1.2471999999999483e-05s
+Order elem cmaps: 3.854999999997055e-06s
+Make cmaps consistent: 5.441000000001861e-06s
+Time to generate load-balance maps: 0.002534050999999999s
 Outputting load balance to file lbracket.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	02:20:24
-Time to write Nemesis file: 0.004513641000000006s
+	2025/06/04
+	02:18:58
+Time to write Nemesis file: 0.004441350000000004s
 ...nem_slice successful execution
 
 Executing:
@@ -6165,11 +6165,11 @@ EXODUS II load-balance file: lbracket.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.0027543109999999997 (sec.)
+Load load balance information time: 0.0028139209999999996 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0002585809999999999 (sec.)
+Load restart parameters time: 0.0002542779999999993 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -6183,10 +6183,10 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0000
 01
-Load mesh time: 0.004778221 (sec.)
+Load mesh time: 0.004947951999999999 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.011510s
+The average run time was: 0.012291s
 ...nem_spread successful execution
 DECOMP Successful Execution
 
@@ -6197,10 +6197,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'initial_guess_prune.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 43,944 entries (356,400 bytes).
-	memory allocated...(0.00021503999999999968 seconds)
+	memory allocated...(0.00021177400000000485 seconds)
 	max of 7 elements per node
-Time to find surrounding elements: 0.0005239059999999976s
-The entire load balance took 0.047585418 seconds.
+Time to find surrounding elements: 0.0005213449999999994s
+The entire load balance took 0.048257916 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -6221,9 +6221,9 @@ ExodusII mesh information
 	number of nodes: 7,525	number of elements: 14,648
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.0031944300000000016s
-Time to read mesh: 0.002841648000000002s
-Time to generate graph: 0.0005259479999999983s
+Time to read mesh parameters: 0.0031199209999999977s
+Time to read mesh: 0.002834426000000001s
+Time to generate graph: 0.0005231939999999977s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -6265,20 +6265,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 7324  max = 7324  avg = 7324
-Time to generate load balance: 0.0018404110000000001s
-Time for elemental categorization: 0.0024511359999999996s
-Nodal categorization: 7.76869999999999e-05s
-Find procs for border nodes: 1.2664000000002507e-05s
-Order elem cmaps: 4.020999999999886e-06s
-Make cmaps consistent: 5.615000000000481e-06s
-Time to generate load-balance maps: 0.002555316000000002s
+Time to generate load balance: 0.0019713900000000034s
+Time for elemental categorization: 0.0024459099999999956s
+Nodal categorization: 7.723000000000452e-05s
+Find procs for border nodes: 1.4004999999997492e-05s
+Order elem cmaps: 3.89600000000323e-06s
+Make cmaps consistent: 5.711000000005462e-06s
+Time to generate load-balance maps: 0.0025508190000000028s
 Outputting load balance to file initial_guess_prune.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	02:20:24
-Time to write Nemesis file: 0.004495833999999997s
+	2025/06/04
+	02:18:58
+Time to write Nemesis file: 0.004433164000000003s
 ...nem_slice successful execution
 
 Executing:
@@ -6307,11 +6307,11 @@ EXODUS II load-balance file: initial_guess_prune.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.0029533860000000006 (sec.)
+Load load balance information time: 0.002856579999999999 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0025806100000000005 (sec.)
+Load restart parameters time: 0.0025883569999999995 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -6325,99 +6325,99 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0000
 01
-Load mesh time: 0.007252604000000003 (sec.)
+Load mesh time: 0.007224253 (sec.)
 
 Load exoII restart data info to each proc.
 
 All output files opened simultaneously.
 Reading 7 nodal variables...
-	Time to read  vars for timestep 1: 0.00010458300000000184 (sec.)
+	Time to read  vars for timestep 1: 0.00010097500000000315 (sec.)
 01
-	Time to write vars for timestep 1: 0.00018889100000000006 (sec.)
+	Time to write vars for timestep 1: 0.00019330199999999936 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 2: 9.513799999999809e-05 (sec.)
+	Time to read  vars for timestep 2: 9.384999999999949e-05 (sec.)
 01
-	Time to write vars for timestep 2: 0.00016854599999999859 (sec.)
+	Time to write vars for timestep 2: 0.00016667299999999913 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 3: 9.61439999999994e-05 (sec.)
+	Time to read  vars for timestep 3: 9.324900000000011e-05 (sec.)
 01
-	Time to write vars for timestep 3: 0.00016248599999999988 (sec.)
+	Time to write vars for timestep 3: 0.0001636859999999997 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 4: 9.383900000000181e-05 (sec.)
+	Time to read  vars for timestep 4: 9.396200000000299e-05 (sec.)
 01
-	Time to write vars for timestep 4: 0.0001624620000000021 (sec.)
+	Time to write vars for timestep 4: 0.00016682700000000134 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 5: 9.548199999999743e-05 (sec.)
+	Time to read  vars for timestep 5: 9.882099999999894e-05 (sec.)
 01
-	Time to write vars for timestep 5: 0.0001716879999999997 (sec.)
+	Time to write vars for timestep 5: 0.0001680420000000002 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 6: 9.664900000000073e-05 (sec.)
+	Time to read  vars for timestep 6: 9.502800000000047e-05 (sec.)
 01
-	Time to write vars for timestep 6: 0.00016297300000000028 (sec.)
+	Time to write vars for timestep 6: 0.00016698299999999902 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 7: 9.584400000000118e-05 (sec.)
+	Time to read  vars for timestep 7: 9.473499999999857e-05 (sec.)
 01
-	Time to write vars for timestep 7: 0.00016369399999999895 (sec.)
+	Time to write vars for timestep 7: 0.0001652670000000002 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 8: 9.761300000000334e-05 (sec.)
+	Time to read  vars for timestep 8: 9.62889999999994e-05 (sec.)
 01
-	Time to write vars for timestep 8: 0.0001647019999999992 (sec.)
+	Time to write vars for timestep 8: 0.00017179999999999973 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 9: 0.00010815200000000025 (sec.)
+	Time to read  vars for timestep 9: 0.00010001700000000086 (sec.)
 01
-	Time to write vars for timestep 9: 0.00016646600000000053 (sec.)
+	Time to write vars for timestep 9: 0.00016726900000000114 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 10: 0.00012660199999999996 (sec.)
+	Time to read  vars for timestep 10: 0.00011627499999999902 (sec.)
 01
-	Time to write vars for timestep 10: 0.0001611070000000006 (sec.)
+	Time to write vars for timestep 10: 0.0001633629999999997 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 11: 0.00012889099999999903 (sec.)
+	Time to read  vars for timestep 11: 0.00012032099999999962 (sec.)
 01
-	Time to write vars for timestep 11: 0.00016239300000000026 (sec.)
+	Time to write vars for timestep 11: 0.0001646540000000002 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 12: 0.00012708300000000006 (sec.)
+	Time to read  vars for timestep 12: 0.00011813499999999838 (sec.)
 01
-	Time to write vars for timestep 12: 0.00016861699999999938 (sec.)
+	Time to write vars for timestep 12: 0.00017176600000000375 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 13: 0.00012830599999999817 (sec.)
+	Time to read  vars for timestep 13: 0.00012172600000000255 (sec.)
 01
-	Time to write vars for timestep 13: 0.000164773 (sec.)
+	Time to write vars for timestep 13: 0.0001669219999999999 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 14: 0.00012767000000000334 (sec.)
+	Time to read  vars for timestep 14: 0.00011852200000000285 (sec.)
 01
-	Time to write vars for timestep 14: 0.0001627780000000023 (sec.)
+	Time to write vars for timestep 14: 0.0001661869999999982 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 15: 0.00012943199999999877 (sec.)
+	Time to read  vars for timestep 15: 0.00011761999999999884 (sec.)
 01
-	Time to write vars for timestep 15: 0.00016644899999999907 (sec.)
+	Time to write vars for timestep 15: 0.0001677510000000007 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 16: 0.00013387099999999374 (sec.)
+	Time to read  vars for timestep 16: 0.00012336599999999975 (sec.)
 01
-	Time to write vars for timestep 16: 0.000164789999999998 (sec.)
+	Time to write vars for timestep 16: 0.00016846699999999853 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 17: 0.0001478749999999987 (sec.)
+	Time to read  vars for timestep 17: 0.00013981999999999883 (sec.)
 01
-	Time to write vars for timestep 17: 0.000170854000000005 (sec.)
+	Time to write vars for timestep 17: 0.0001727629999999994 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 18: 0.00012935299999999872 (sec.)
+	Time to read  vars for timestep 18: 0.00012217200000000372 (sec.)
 01
-	Time to write vars for timestep 18: 0.000171501999999997 (sec.)
+	Time to write vars for timestep 18: 0.0001770050000000009 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 19: 0.00013092800000000238 (sec.)
+	Time to read  vars for timestep 19: 0.00012561400000000306 (sec.)
 01
-	Time to write vars for timestep 19: 0.00019106400000000467 (sec.)
+	Time to write vars for timestep 19: 0.0001860409999999979 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 20: 0.00013146999999999465 (sec.)
+	Time to read  vars for timestep 20: 0.00012217299999999626 (sec.)
 01
-	Time to write vars for timestep 20: 0.00018061500000000202 (sec.)
+	Time to write vars for timestep 20: 0.00021470400000000306 (sec.)
 Reading 7 nodal variables...
-	Time to read  vars for timestep 21: 0.00013182300000000313 (sec.)
+	Time to read  vars for timestep 21: 0.00012100000000000305 (sec.)
 01
-	Time to write vars for timestep 21: 0.0001866479999999976 (sec.)
-Load restart data time: 0.008812032000000004 (sec.)
+	Time to write vars for timestep 21: 0.00019970199999999605 (sec.)
+Load restart data time: 0.008794129000000001 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.033689s
+The average run time was: 0.034484s
 ...nem_spread successful execution
 DECOMP Successful Execution
 Mesh Name: initial_guess_prune.exo
@@ -6546,7 +6546,7 @@ Found 1 element variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.187ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.207ms, ETA=0s]    
 
 Total Execution Time = 0.00 seconds, Maximum memory = 15 MiBytes.
 ******* END *******
@@ -6573,10 +6573,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_2D/Analyze_PruneRefine_2D.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_2D/Analyze_PruneRefine_2D.ref.exo
 <end of output>
-Test time =   7.45 sec
+Test time =   7.47 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_PruneRefine_2D" end time: Jun 02 02:20 MDT
+"Analyze_PruneRefine_2D" end time: Jun 04 02:19 MDT
 "Analyze_PruneRefine_2D" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -6584,7 +6584,7 @@ Test Passed.
 10/88 Test: Analyze_PruneRefine_3D
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_PruneRefine_3D/mpirun.source" "-DTEST_NAME=Analyze_PruneRefine_3D" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_3D" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_PruneRefine_3D
-"Analyze_PruneRefine_3D" start time: Jun 02 02:20 MDT
+"Analyze_PruneRefine_3D" start time: Jun 04 02:19 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -6639,10 +6639,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'lbracket3D.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 40,760 entries (220,544 bytes).
-	memory allocated...(7.571799999999893e-05 seconds)
+	memory allocated...(6.115699999999918e-05 seconds)
 	max of 36 elements per node
-Time to find surrounding elements: 0.0002932999999999998s
-The entire load balance took 0.043702155 seconds.
+Time to find surrounding elements: 0.0002827629999999984s
+The entire load balance took 0.042746891 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -6662,9 +6662,9 @@ ExodusII mesh information
 	number of nodes: 2,395	number of elements: 10,190
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 2
-Time to read mesh parameters: 0.00021475599999999997s
-Time to read mesh: 0.0003516850000000009s
-Time to generate graph: 0.0002951019999999985s
+Time to read mesh parameters: 0.00021705400000000125s
+Time to read mesh: 0.00035910100000000056s
+Time to generate graph: 0.00028500899999999926s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -6706,20 +6706,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 5095  max = 5095  avg = 5095
-Time to generate load balance: 0.0013122380000000003s
-Time for elemental categorization: 0.008501329000000002s
-Nodal categorization: 8.121400000000306e-05s
-Find procs for border nodes: 1.638100000000281e-05s
-Order elem cmaps: 1.2201000000003348e-05s
-Make cmaps consistent: 1.225199999999732e-05s
-Time to generate load-balance maps: 0.008627564s
+Time to generate load balance: 0.0011937319999999994s
+Time for elemental categorization: 0.008462029000000003s
+Nodal categorization: 7.780599999999971e-05s
+Find procs for border nodes: 1.6052999999995043e-05s
+Order elem cmaps: 1.1447000000004703e-05s
+Make cmaps consistent: 1.2375000000001968e-05s
+Time to generate load-balance maps: 0.008583506999999997s
 Outputting load balance to file lbracket3D.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	02:20:31
-Time to write Nemesis file: 0.004583705s
+	2025/06/04
+	02:19:05
+Time to write Nemesis file: 0.004425032000000002s
 ...nem_slice successful execution
 
 Executing:
@@ -6744,28 +6744,28 @@ EXODUS II load-balance file: lbracket3D.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.0026150120000000003 (sec.)
+Load load balance information time: 0.002744555 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0002051150000000005 (sec.)
+Load restart parameters time: 0.00020341200000000004 (sec.)
 
 Load exoII mesh info to each proc.
 
 	Time to read element block IDs:            0.0000
 	Time to read node set IDs:                 0.0000
 	Time to read side set IDs:                 0.0000
-	Time to extract element block information: 0.0002
+	Time to extract element block information: 0.0003
 	Time to read nodal coordinates:            0.0000
 	Time to read element blocks:               0.0001
 	Time to read node sets:                    0.0000
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0000
 01
-Load mesh time: 0.004741357000000001 (sec.)
+Load mesh time: 0.005043032 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.011459s
+The average run time was: 0.012215s
 ...nem_spread successful execution
 DECOMP Successful Execution
 
@@ -6776,10 +6776,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'initial_guess_prune.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 40,760 entries (220,544 bytes).
-	memory allocated...(5.962799999999907e-05 seconds)
+	memory allocated...(5.9839999999998505e-05 seconds)
 	max of 36 elements per node
-Time to find surrounding elements: 0.00029441599999999873s
-The entire load balance took 0.051736753 seconds.
+Time to find surrounding elements: 0.0002921030000000019s
+The entire load balance took 0.051738569 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -6799,9 +6799,9 @@ ExodusII mesh information
 	number of nodes: 2,395	number of elements: 10,190
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 2
-Time to read mesh parameters: 0.0030562409999999977s
-Time to read mesh: 0.002772785s
-Time to generate graph: 0.00029633599999999427s
+Time to read mesh parameters: 0.003129561000000003s
+Time to read mesh: 0.002747373999999997s
+Time to generate graph: 0.0002940659999999956s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -6843,20 +6843,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 5095  max = 5095  avg = 5095
-Time to generate load balance: 0.0012858699999999945s
-Time for elemental categorization: 0.008349545s
-Nodal categorization: 7.70749999999959e-05s
-Find procs for border nodes: 1.5792000000000583e-05s
-Order elem cmaps: 1.1570000000002412e-05s
-Make cmaps consistent: 1.1924999999995967e-05s
-Time to generate load-balance maps: 0.008469869999999997s
+Time to generate load balance: 0.0012872219999999976s
+Time for elemental categorization: 0.008278545999999998s
+Nodal categorization: 7.782399999999717e-05s
+Find procs for border nodes: 1.585800000000054e-05s
+Order elem cmaps: 1.1708999999998637e-05s
+Make cmaps consistent: 1.2141999999999709e-05s
+Time to generate load-balance maps: 0.008399972999999998s
 Outputting load balance to file initial_guess_prune.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	02:20:31
-Time to write Nemesis file: 0.004401896999999995s
+	2025/06/04
+	02:19:06
+Time to write Nemesis file: 0.004438918s
 ...nem_slice successful execution
 
 Executing:
@@ -6885,11 +6885,11 @@ EXODUS II load-balance file: initial_guess_prune.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.0026727980000000005 (sec.)
+Load load balance information time: 0.002784278999999999 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0029026420000000004 (sec.)
+Load restart parameters time: 0.002806688 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -6903,145 +6903,145 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0000
 01
-Load mesh time: 0.006850892000000001 (sec.)
+Load mesh time: 0.006796457000000002 (sec.)
 
 Load exoII restart data info to each proc.
 
 All output files opened simultaneously.
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 1: 6.344999999999962e-05 (sec.)
+	Time to read  vars for timestep 1: 6.338100000000124e-05 (sec.)
 01
-	Time to write vars for timestep 1: 0.00011427099999999912 (sec.)
+	Time to write vars for timestep 1: 0.00011148600000000092 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 2: 5.3804000000001045e-05 (sec.)
+	Time to read  vars for timestep 2: 5.3499999999997994e-05 (sec.)
 01
-	Time to write vars for timestep 2: 9.357700000000094e-05 (sec.)
+	Time to write vars for timestep 2: 9.280299999999894e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 3: 5.335599999999746e-05 (sec.)
+	Time to read  vars for timestep 3: 5.2908000000000815e-05 (sec.)
 01
-	Time to write vars for timestep 3: 9.051900000000071e-05 (sec.)
+	Time to write vars for timestep 3: 8.914099999999744e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 4: 5.289999999999809e-05 (sec.)
+	Time to read  vars for timestep 4: 5.569500000000144e-05 (sec.)
 01
-	Time to write vars for timestep 4: 9.934699999999963e-05 (sec.)
+	Time to write vars for timestep 4: 9.729699999999966e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 5: 5.260300000000176e-05 (sec.)
+	Time to read  vars for timestep 5: 5.206699999999939e-05 (sec.)
 01
-	Time to write vars for timestep 5: 9.153899999999812e-05 (sec.)
+	Time to write vars for timestep 5: 9.02069999999984e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 6: 5.297699999999919e-05 (sec.)
+	Time to read  vars for timestep 6: 5.200200000000238e-05 (sec.)
 01
-	Time to write vars for timestep 6: 9.189499999999809e-05 (sec.)
+	Time to write vars for timestep 6: 9.263199999999874e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 7: 5.3696999999998385e-05 (sec.)
+	Time to read  vars for timestep 7: 5.192599999999728e-05 (sec.)
 01
-	Time to write vars for timestep 7: 9.323400000000107e-05 (sec.)
+	Time to write vars for timestep 7: 9.284500000000112e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 8: 5.235299999999804e-05 (sec.)
+	Time to read  vars for timestep 8: 5.1730999999999305e-05 (sec.)
 01
-	Time to write vars for timestep 8: 9.219300000000083e-05 (sec.)
+	Time to write vars for timestep 8: 9.10580000000015e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 9: 5.208900000000169e-05 (sec.)
+	Time to read  vars for timestep 9: 5.167299999999861e-05 (sec.)
 01
-	Time to write vars for timestep 9: 9.059100000000098e-05 (sec.)
+	Time to write vars for timestep 9: 9.26169999999997e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 10: 5.219600000000088e-05 (sec.)
+	Time to read  vars for timestep 10: 5.217299999999911e-05 (sec.)
 01
-	Time to write vars for timestep 10: 9.254300000000049e-05 (sec.)
+	Time to write vars for timestep 10: 8.948299999999784e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 11: 5.5840000000001444e-05 (sec.)
+	Time to read  vars for timestep 11: 5.5130000000000456e-05 (sec.)
 01
-	Time to write vars for timestep 11: 9.331599999999954e-05 (sec.)
+	Time to write vars for timestep 11: 9.473700000000099e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 12: 5.314500000000097e-05 (sec.)
+	Time to read  vars for timestep 12: 5.2469999999998906e-05 (sec.)
 01
-	Time to write vars for timestep 12: 9.320200000000056e-05 (sec.)
+	Time to write vars for timestep 12: 9.29269999999996e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 13: 5.2289999999999975e-05 (sec.)
+	Time to read  vars for timestep 13: 5.3483999999999476e-05 (sec.)
 01
-	Time to write vars for timestep 13: 9.038999999999922e-05 (sec.)
+	Time to write vars for timestep 13: 9.072400000000036e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 14: 5.1957999999997784e-05 (sec.)
+	Time to read  vars for timestep 14: 5.169400000000143e-05 (sec.)
 01
-	Time to write vars for timestep 14: 9.232799999999916e-05 (sec.)
+	Time to write vars for timestep 14: 9.27529999999975e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 15: 5.2652000000000254e-05 (sec.)
+	Time to read  vars for timestep 15: 5.233300000000163e-05 (sec.)
 01
-	Time to write vars for timestep 15: 0.00011035699999999843 (sec.)
+	Time to write vars for timestep 15: 0.00010815599999999814 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 16: 5.474599999999788e-05 (sec.)
+	Time to read  vars for timestep 16: 5.4186000000001205e-05 (sec.)
 01
-	Time to write vars for timestep 16: 9.445400000000076e-05 (sec.)
+	Time to write vars for timestep 16: 9.59509999999969e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 17: 5.4249999999998744e-05 (sec.)
+	Time to read  vars for timestep 17: 5.388700000000246e-05 (sec.)
 01
-	Time to write vars for timestep 17: 0.00010347700000000112 (sec.)
+	Time to write vars for timestep 17: 9.946499999999997e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 18: 5.5614999999998443e-05 (sec.)
+	Time to read  vars for timestep 18: 5.43020000000026e-05 (sec.)
 01
-	Time to write vars for timestep 18: 9.459100000000151e-05 (sec.)
+	Time to write vars for timestep 18: 9.651600000000135e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 19: 5.4652000000002254e-05 (sec.)
+	Time to read  vars for timestep 19: 5.3829000000001764e-05 (sec.)
 01
-	Time to write vars for timestep 19: 9.527299999999989e-05 (sec.)
+	Time to write vars for timestep 19: 9.609300000000195e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 20: 5.8382000000002654e-05 (sec.)
+	Time to read  vars for timestep 20: 5.75190000000024e-05 (sec.)
 01
-	Time to write vars for timestep 20: 9.625200000000153e-05 (sec.)
+	Time to write vars for timestep 20: 9.571099999999833e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 21: 6.623600000000077e-05 (sec.)
+	Time to read  vars for timestep 21: 6.73449999999999e-05 (sec.)
 01
-	Time to write vars for timestep 21: 9.287699999999816e-05 (sec.)
+	Time to write vars for timestep 21: 9.516899999999912e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 22: 6.452599999999878e-05 (sec.)
+	Time to read  vars for timestep 22: 6.593799999999803e-05 (sec.)
 01
-	Time to write vars for timestep 22: 9.546999999999681e-05 (sec.)
+	Time to write vars for timestep 22: 9.464999999999821e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 23: 6.50379999999999e-05 (sec.)
+	Time to read  vars for timestep 23: 6.456300000000012e-05 (sec.)
 01
-	Time to write vars for timestep 23: 9.311400000000178e-05 (sec.)
+	Time to write vars for timestep 23: 9.489700000000004e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 24: 8.242799999999897e-05 (sec.)
+	Time to read  vars for timestep 24: 7.118999999999875e-05 (sec.)
 01
-	Time to write vars for timestep 24: 9.617799999999885e-05 (sec.)
+	Time to write vars for timestep 24: 0.00010060100000000224 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 25: 6.237799999999835e-05 (sec.)
+	Time to read  vars for timestep 25: 7.412000000000044e-05 (sec.)
 01
-	Time to write vars for timestep 25: 8.970800000000084e-05 (sec.)
+	Time to write vars for timestep 25: 9.05359999999987e-05 (sec.)
 Reading 1 element variables...
 Reading 6 nodal variables...
-	Time to read  vars for timestep 26: 6.222200000000067e-05 (sec.)
+	Time to read  vars for timestep 26: 6.469500000000003e-05 (sec.)
 01
-	Time to write vars for timestep 26: 9.202099999999769e-05 (sec.)
-Load restart data time: 0.006764525 (sec.)
+	Time to write vars for timestep 26: 9.651700000000082e-05 (sec.)
+Load restart data time: 0.006715861 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.029821s
+The average run time was: 0.030358s
 ...nem_spread successful execution
 DECOMP Successful Execution
 Mesh Name: initial_guess_prune.exo
@@ -7170,7 +7170,7 @@ Found 1 element variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.423ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.406ms, ETA=0s]    
 
 Total Execution Time = 0.01 seconds, Maximum memory = 17 MiBytes.
 ******* END *******
@@ -7260,10 +7260,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_3D/Analyze_PruneRefine_3D.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_PruneRefine_3D/Analyze_PruneRefine_3D.ref.exo
 <end of output>
-Test time =  73.16 sec
+Test time =  73.25 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_PruneRefine_3D" end time: Jun 02 02:21 MDT
+"Analyze_PruneRefine_3D" end time: Jun 04 02:20 MDT
 "Analyze_PruneRefine_3D" time elapsed: 00:01:13
 ----------------------------------------------------------
 
@@ -7271,7 +7271,7 @@ Test Passed.
 11/88 Test: Analyze_LocalConstraint_3D
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_LocalConstraint_3D/mpirun.source" "-DTEST_NAME=Analyze_LocalConstraint_3D" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_LocalConstraint_3D" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_LocalConstraint_3D
-"Analyze_LocalConstraint_3D" start time: Jun 02 02:21 MDT
+"Analyze_LocalConstraint_3D" start time: Jun 04 02:20 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7419,10 +7419,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_LocalConstraint_3D/Analyze_LocalConstraint_3D.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_LocalConstraint_3D/Analyze_LocalConstraint_3D.ref.exo
 <end of output>
-Test time =  13.10 sec
+Test time =  13.04 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_LocalConstraint_3D" end time: Jun 02 02:21 MDT
+"Analyze_LocalConstraint_3D" end time: Jun 04 02:20 MDT
 "Analyze_LocalConstraint_3D" time elapsed: 00:00:13
 ----------------------------------------------------------
 
@@ -7430,7 +7430,7 @@ Test Passed.
 12/88 Test: Analyze_CompMin3D_2Load_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2Load_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Load_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Load_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2Load_OC
-"Analyze_CompMin3D_2Load_OC" start time: Jun 02 02:21 MDT
+"Analyze_CompMin3D_2Load_OC" start time: Jun 04 02:20 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7498,10 +7498,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Load_OC/Analyze_CompMin3D_2Load_OC.ref.exo
 <end of output>
-Test time =  39.77 sec
+Test time =  39.64 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Load_OC" end time: Jun 02 02:22 MDT
+"Analyze_CompMin3D_2Load_OC" end time: Jun 04 02:21 MDT
 "Analyze_CompMin3D_2Load_OC" time elapsed: 00:00:39
 ----------------------------------------------------------
 
@@ -7509,7 +7509,7 @@ Test Passed.
 13/88 Test: Analyze_CompMin3D_MultiBlock_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_MultiBlock_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_MultiBlock_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_MultiBlock_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_MultiBlock_OC
-"Analyze_CompMin3D_MultiBlock_OC" start time: Jun 02 02:22 MDT
+"Analyze_CompMin3D_MultiBlock_OC" start time: Jun 04 02:21 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7572,10 +7572,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_MultiBlock_OC/Analyze_CompMin3D_MultiBlock_OC.ref.exo
 <end of output>
-Test time =   6.76 sec
+Test time =   6.81 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_MultiBlock_OC" end time: Jun 02 02:22 MDT
+"Analyze_CompMin3D_MultiBlock_OC" end time: Jun 04 02:21 MDT
 "Analyze_CompMin3D_MultiBlock_OC" time elapsed: 00:00:06
 ----------------------------------------------------------
 
@@ -7583,7 +7583,7 @@ Test Passed.
 14/88 Test: Analyze_CompMin3D_Orthotropic_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_Orthotropic_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_Orthotropic_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Orthotropic_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_Orthotropic_OC
-"Analyze_CompMin3D_Orthotropic_OC" start time: Jun 02 02:22 MDT
+"Analyze_CompMin3D_Orthotropic_OC" start time: Jun 04 02:21 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7644,10 +7644,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_Orthotropic_OC/Analyze_CompMin3D_Orthotropic_OC.ref.exo
 <end of output>
-Test time =  49.97 sec
+Test time =  49.60 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_Orthotropic_OC" end time: Jun 02 02:23 MDT
+"Analyze_CompMin3D_Orthotropic_OC" end time: Jun 04 02:22 MDT
 "Analyze_CompMin3D_Orthotropic_OC" time elapsed: 00:00:49
 ----------------------------------------------------------
 
@@ -7655,7 +7655,7 @@ Test Passed.
 15/88 Test: Analyze_CompMin3D_2_constraints_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2_constraints_MMA/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2_constraints_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2_constraints_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2_constraints_MMA
-"Analyze_CompMin3D_2_constraints_MMA" start time: Jun 02 02:23 MDT
+"Analyze_CompMin3D_2_constraints_MMA" start time: Jun 04 02:22 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7768,18 +7768,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2_constraints_MMA/Analyze_CompMin3D_2_constraints_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2_constraints_MMA/Analyze_CompMin3D_2_constraints_MMA.ref.exo
 <end of output>
-Test time = 211.97 sec
+Test time = 215.84 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2_constraints_MMA" end time: Jun 02 02:27 MDT
-"Analyze_CompMin3D_2_constraints_MMA" time elapsed: 00:03:31
+"Analyze_CompMin3D_2_constraints_MMA" end time: Jun 04 02:25 MDT
+"Analyze_CompMin3D_2_constraints_MMA" time elapsed: 00:03:35
 ----------------------------------------------------------
 
 16/88 Testing: Analyze_CompMin3D_2Loads_1Performer_OC
 16/88 Test: Analyze_CompMin3D_2Loads_1Performer_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2Loads_1Performer_OC/mpirun.source" "-DTEST_NAME=Analyze_CompMin3D_2Loads_1Performer_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Loads_1Performer_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_CompMin3D_2Loads_1Performer_OC
-"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Jun 02 02:27 MDT
+"Analyze_CompMin3D_2Loads_1Performer_OC" start time: Jun 04 02:25 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -7842,10 +7842,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_CompMin3D_2Loads_1Performer_OC/Analyze_CompMin3D_2Loads_1Performer_OC.ref.exo
 <end of output>
-Test time =   7.21 sec
+Test time =   7.20 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Jun 02 02:27 MDT
+"Analyze_CompMin3D_2Loads_1Performer_OC" end time: Jun 04 02:25 MDT
 "Analyze_CompMin3D_2Loads_1Performer_OC" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -7853,7 +7853,7 @@ Test Passed.
 17/88 Test: Analyze_DisplacementCriterion_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_DisplacementCriterion_MMA/mpirun.source" "-DTEST_NAME=Analyze_DisplacementCriterion_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_DisplacementCriterion_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_DisplacementCriterion_MMA
-"Analyze_DisplacementCriterion_MMA" start time: Jun 02 02:27 MDT
+"Analyze_DisplacementCriterion_MMA" start time: Jun 04 02:25 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8006,18 +8006,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_DisplacementCriterion_MMA/Analyze_DisplacementCriterion_MMA.ref.exo
 <end of output>
-Test time = 548.92 sec
+Test time = 547.03 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_DisplacementCriterion_MMA" end time: Jun 02 02:36 MDT
-"Analyze_DisplacementCriterion_MMA" time elapsed: 00:09:08
+"Analyze_DisplacementCriterion_MMA" end time: Jun 04 02:34 MDT
+"Analyze_DisplacementCriterion_MMA" time elapsed: 00:09:07
 ----------------------------------------------------------
 
 18/88 Testing: Analyze_FixedBlocks_NoEnforceBounds_OC
 18/88 Test: Analyze_FixedBlocks_NoEnforceBounds_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_FixedBlocks_NoEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_NoEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_NoEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_FixedBlocks_NoEnforceBounds_OC
-"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Jun 02 02:36 MDT
+"Analyze_FixedBlocks_NoEnforceBounds_OC" start time: Jun 04 02:34 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8266,18 +8266,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_NoEnforceBounds_OC/Analyze_FixedBlocks_NoEnforceBounds_OC.ref.exo
 <end of output>
-Test time = 130.51 sec
+Test time = 127.64 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Jun 02 02:38 MDT
-"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:02:10
+"Analyze_FixedBlocks_NoEnforceBounds_OC" end time: Jun 04 02:37 MDT
+"Analyze_FixedBlocks_NoEnforceBounds_OC" time elapsed: 00:02:07
 ----------------------------------------------------------
 
 19/88 Testing: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 19/88 Test: Analyze_FixedBlocks_DefaultEnforceBounds_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_FixedBlocks_DefaultEnforceBounds_OC/mpirun.source" "-DTEST_NAME=Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator FixedBlocks.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_DefaultEnforceBounds_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_FixedBlocks_DefaultEnforceBounds_OC
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Jun 02 02:38 MDT
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" start time: Jun 04 02:37 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8537,18 +8537,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_FixedBlocks_DefaultEnforceBounds_OC/Analyze_FixedBlocks_DefaultEnforceBounds_OC.ref.exo
 <end of output>
-Test time = 130.09 sec
+Test time = 128.71 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Jun 02 02:40 MDT
-"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:02:10
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" end time: Jun 04 02:39 MDT
+"Analyze_FixedBlocks_DefaultEnforceBounds_OC" time elapsed: 00:02:08
 ----------------------------------------------------------
 
 20/88 Testing: Analyze_Helmholtz3D_Projection_OC
 20/88 Test: Analyze_Helmholtz3D_Projection_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_Projection_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_Projection_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_Projection_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_Projection_OC
-"Analyze_Helmholtz3D_Projection_OC" start time: Jun 02 02:40 MDT
+"Analyze_Helmholtz3D_Projection_OC" start time: Jun 04 02:39 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8600,10 +8600,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_Projection_OC/Analyze_Helmholtz3D_Projection_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_Projection_OC/Analyze_Helmholtz3D_Projection_OC.ref.exo
 <end of output>
-Test time =  17.88 sec
+Test time =  17.91 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Helmholtz3D_Projection_OC" end time: Jun 02 02:41 MDT
+"Analyze_Helmholtz3D_Projection_OC" end time: Jun 04 02:39 MDT
 "Analyze_Helmholtz3D_Projection_OC" time elapsed: 00:00:17
 ----------------------------------------------------------
 
@@ -8611,7 +8611,7 @@ Test Passed.
 21/88 Test: Analyze_Helmholtz3D_SurfaceLengthScale_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Jun 02 02:41 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" start time: Jun 04 02:39 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8678,18 +8678,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_OC/Analyze_Helmholtz3D_SurfaceLengthScale_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_OC/Analyze_Helmholtz3D_SurfaceLengthScale_OC.ref.exo
 <end of output>
-Test time = 346.59 sec
+Test time = 345.87 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Jun 02 02:46 MDT
-"Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:05:46
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" end time: Jun 04 02:45 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_OC" time elapsed: 00:05:45
 ----------------------------------------------------------
 
 22/88 Testing: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 22/88 Test: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/mpirun.source" "-DTEST_NAME=Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Jun 02 02:46 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" start time: Jun 04 02:45 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8756,18 +8756,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC/Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC.ref.exo
 <end of output>
-Test time = 160.40 sec
+Test time = 159.44 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Jun 02 02:49 MDT
-"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:02:40
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" end time: Jun 04 02:47 MDT
+"Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC" time elapsed: 00:02:39
 ----------------------------------------------------------
 
 23/88 Testing: Analyze_NLMech2D_MMA
 23/88 Test: Analyze_NLMech2D_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_NLMech2D_MMA/mpirun.source" "-DTEST_NAME=Analyze_NLMech2D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_NLMech2D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_NLMech2D_MMA
-"Analyze_NLMech2D_MMA" start time: Jun 02 02:49 MDT
+"Analyze_NLMech2D_MMA" start time: Jun 04 02:47 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -8907,10 +8907,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_NLMech2D_MMA/Analyze_NLMech2D_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_NLMech2D_MMA/Analyze_NLMech2D_MMA.ref.exo
 <end of output>
-Test time = 100.62 sec
+Test time = 100.75 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_NLMech2D_MMA" end time: Jun 02 02:51 MDT
+"Analyze_NLMech2D_MMA" end time: Jun 04 02:49 MDT
 "Analyze_NLMech2D_MMA" time elapsed: 00:01:40
 ----------------------------------------------------------
 
@@ -8918,7 +8918,7 @@ Test Passed.
 24/88 Test: Analyze_Thermal_Opt_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermal_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermal_Opt_MMA
-"Analyze_Thermal_Opt_MMA" start time: Jun 02 02:51 MDT
+"Analyze_Thermal_Opt_MMA" start time: Jun 04 02:49 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9086,10 +9086,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Opt_MMA/Analyze_Thermal_Opt_MMA.ref.exo
 <end of output>
-Test time =  37.79 sec
+Test time =  37.83 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Opt_MMA" end time: Jun 02 02:51 MDT
+"Analyze_Thermal_Opt_MMA" end time: Jun 04 02:50 MDT
 "Analyze_Thermal_Opt_MMA" time elapsed: 00:00:37
 ----------------------------------------------------------
 
@@ -9097,7 +9097,7 @@ Test Passed.
 25/88 Test: Analyze_Tmech_Opt_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Tmech_Opt_MMA/mpirun.source" "-DTEST_NAME=Analyze_Tmech_Opt_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Tmech_Opt_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Tmech_Opt_MMA
-"Analyze_Tmech_Opt_MMA" start time: Jun 02 02:51 MDT
+"Analyze_Tmech_Opt_MMA" start time: Jun 04 02:50 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9203,18 +9203,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Tmech_Opt_MMA/Analyze_Tmech_Opt_MMA.ref.exo
 <end of output>
-Test time = 147.81 sec
+Test time = 143.23 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Tmech_Opt_MMA" end time: Jun 02 02:54 MDT
-"Analyze_Tmech_Opt_MMA" time elapsed: 00:02:27
+"Analyze_Tmech_Opt_MMA" end time: Jun 04 02:52 MDT
+"Analyze_Tmech_Opt_MMA" time elapsed: 00:02:23
 ----------------------------------------------------------
 
 26/88 Testing: Analyze_VolAvgTensile_MMA
 26/88 Test: Analyze_VolAvgTensile_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_VolAvgTensile_MMA/mpirun.source" "-DTEST_NAME=Analyze_VolAvgTensile_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_VolAvgTensile_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_VolAvgTensile_MMA
-"Analyze_VolAvgTensile_MMA" start time: Jun 02 02:54 MDT
+"Analyze_VolAvgTensile_MMA" start time: Jun 04 02:52 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9333,10 +9333,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_VolAvgTensile_MMA/Analyze_VolAvgTensile_MMA.ref.exo
 <end of output>
-Test time =   7.29 sec
+Test time =   7.01 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_VolAvgTensile_MMA" end time: Jun 02 02:54 MDT
+"Analyze_VolAvgTensile_MMA" end time: Jun 04 02:52 MDT
 "Analyze_VolAvgTensile_MMA" time elapsed: 00:00:07
 ----------------------------------------------------------
 
@@ -9344,7 +9344,7 @@ Test Passed.
 27/88 Test: Analyze_Thermomechanics_MMA_IPOPT
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermomechanics_MMA_IPOPT/mpirun.source" "-DTEST_NAME=Analyze_Thermomechanics_MMA_IPOPT" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermomechanics_MMA_IPOPT" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermomechanics_MMA_IPOPT
-"Analyze_Thermomechanics_MMA_IPOPT" start time: Jun 02 02:54 MDT
+"Analyze_Thermomechanics_MMA_IPOPT" start time: Jun 04 02:52 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9496,10 +9496,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermomechanics_MMA_IPOPT/Analyze_Thermomechanics_MMA_IPOPT.ref.exo
 <end of output>
-Test time =  89.77 sec
+Test time =  89.33 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermomechanics_MMA_IPOPT" end time: Jun 02 02:55 MDT
+"Analyze_Thermomechanics_MMA_IPOPT" end time: Jun 04 02:54 MDT
 "Analyze_Thermomechanics_MMA_IPOPT" time elapsed: 00:01:29
 ----------------------------------------------------------
 
@@ -9507,7 +9507,7 @@ Test Passed.
 28/88 Test: Analyze_MultiScenario
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_MultiScenario/mpirun.source" "-DTEST_NAME=Analyze_MultiScenario" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MultiScenario" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_MultiScenario
-"Analyze_MultiScenario" start time: Jun 02 02:55 MDT
+"Analyze_MultiScenario" start time: Jun 04 02:54 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9574,18 +9574,18 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MultiScenario/Analyze_MultiScenario.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_MultiScenario/Analyze_MultiScenario.ref.exo
 <end of output>
-Test time = 166.58 sec
+Test time = 163.29 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_MultiScenario" end time: Jun 02 02:58 MDT
-"Analyze_MultiScenario" time elapsed: 00:02:46
+"Analyze_MultiScenario" end time: Jun 04 02:56 MDT
+"Analyze_MultiScenario" time elapsed: 00:02:43
 ----------------------------------------------------------
 
 29/88 Testing: Analyze_Mech2D_Inverse_MMA
 29/88 Test: Analyze_Mech2D_Inverse_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Mech2D_Inverse_MMA/mpirun.source" "-DTEST_NAME=Analyze_Mech2D_Inverse_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Mech2D_Inverse_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Mech2D_Inverse_MMA
-"Analyze_Mech2D_Inverse_MMA" start time: Jun 02 02:58 MDT
+"Analyze_Mech2D_Inverse_MMA" start time: Jun 04 02:56 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9728,10 +9728,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Mech2D_Inverse_MMA/Analyze_Mech2D_Inverse_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Mech2D_Inverse_MMA/Analyze_Mech2D_Inverse_MMA.ref.exo
 <end of output>
-Test time =   5.37 sec
+Test time =   5.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Mech2D_Inverse_MMA" end time: Jun 02 02:58 MDT
+"Analyze_Mech2D_Inverse_MMA" end time: Jun 04 02:57 MDT
 "Analyze_Mech2D_Inverse_MMA" time elapsed: 00:00:05
 ----------------------------------------------------------
 
@@ -9739,7 +9739,7 @@ Test Passed.
 30/88 Test: Analyze_NLThermoMech2D_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_NLThermoMech2D_MMA/mpirun.source" "-DTEST_NAME=Analyze_NLThermoMech2D_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input_deck.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_NLThermoMech2D_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_NLThermoMech2D_MMA
-"Analyze_NLThermoMech2D_MMA" start time: Jun 02 02:58 MDT
+"Analyze_NLThermoMech2D_MMA" start time: Jun 04 02:57 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -9886,10 +9886,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake:
 
 
 <end of output>
-Test time = 109.15 sec
+Test time = 109.17 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_NLThermoMech2D_MMA" end time: Jun 02 03:00 MDT
+"Analyze_NLThermoMech2D_MMA" end time: Jun 04 02:58 MDT
 "Analyze_NLThermoMech2D_MMA" time elapsed: 00:01:49
 ----------------------------------------------------------
 
@@ -9897,7 +9897,7 @@ Test Failed.
 31/88 Test: Analyze_Thermal_Radiation_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermal_Radiation_MMA/mpirun.source" "-DTEST_NAME=Analyze_Thermal_Radiation_MMA" "-DNUM_PROCS=1 1" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator input.i" "-DSKIP_EXODIFF=0" "-DSEACAS_EPU=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/epu" "-DSEACAS_EXODIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DSEACAS_DECOMP=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/decomp" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Radiation_MMA" "-DIO_COMM_INDEX=0" "-DOUTPUT_MESH=engine_output.exo" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgentest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_Thermal_Radiation_MMA
-"Analyze_Thermal_Radiation_MMA" start time: Jun 02 03:00 MDT
+"Analyze_Thermal_Radiation_MMA" start time: Jun 04 02:58 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -10124,10 +10124,10 @@ EPU was skipped becasue there is only one file part.
 Running the command:
 /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff;-i;-m;-f;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Radiation_MMA/Analyze_Thermal_Radiation_MMA.exodiff_commands;engine_output.exo;/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_Thermal_Radiation_MMA/Analyze_Thermal_Radiation_MMA.ref.exo
 <end of output>
-Test time =  39.91 sec
+Test time =  39.95 sec
 ----------------------------------------------------------
 Test Passed.
-"Analyze_Thermal_Radiation_MMA" end time: Jun 02 03:01 MDT
+"Analyze_Thermal_Radiation_MMA" end time: Jun 04 02:59 MDT
 "Analyze_Thermal_Radiation_MMA" time elapsed: 00:00:39
 ----------------------------------------------------------
 
@@ -10135,7 +10135,7 @@ Test Passed.
 32/88 Test: Analyze_ParallelESP_MMA
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DTEST_COMMAND=source /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_ParallelESP_MMA/mpirun.source" "-DXMLGEN_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/bin/XMLGenerator plato_input_deck.i" "-DDATA_DIR=/projects/NT_Morph/morphormtests/enginetests/regression/Analyze_ParallelESP_MMA" "-DOUT_FILE=rocker_opt.csm" "-DGOLD_FILE=solution.csm.gold" "-DNUMDIFF_COMMAND=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd/bin/numdiff" "-DNUMDIFF_ABSOLUTE=FALSE" "-DNUMDIFF_TOLERANCE=1e-2" "-P" "/projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/enginetests/regression/Analyze_ParallelESP_MMA
-"Analyze_ParallelESP_MMA" start time: Jun 02 03:01 MDT
+"Analyze_ParallelESP_MMA" start time: Jun 04 02:59 MDT
 Output:
 ----------------------------------------------------------
 Running the command:
@@ -10190,10 +10190,10 @@ CMake Error at /projects/NT_Morph/morphormtests/base/config/runxmlgennumdifftest
 
 
 <end of output>
-Test time =   0.28 sec
+Test time =   0.29 sec
 ----------------------------------------------------------
 Test Failed.
-"Analyze_ParallelESP_MMA" end time: Jun 02 03:01 MDT
+"Analyze_ParallelESP_MMA" end time: Jun 04 02:59 MDT
 "Analyze_ParallelESP_MMA" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -10201,14 +10201,14 @@ Test Failed.
 33/88 Test: Elastic_Tet4_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tet4
-"Elastic_Tet4_timing" start time: Jun 02 03:01 MDT
+"Elastic_Tet4_timing" start time: Jun 04 02:59 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tet4_timing" end time: Jun 02 03:01 MDT
+"Elastic_Tet4_timing" end time: Jun 04 02:59 MDT
 "Elastic_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -10216,7 +10216,7 @@ Test Passed.
 34/88 Test: Elastic_Tet4_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tet4
-"Elastic_Tet4_regression" start time: Jun 02 03:01 MDT
+"Elastic_Tet4_regression" start time: Jun 04 02:59 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -10436,7 +10436,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.2746 (1)                 
+MueLu setup time    0.2727 (1)                 
 ================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -10451,7 +10451,7 @@ REPORT: State data not provided by physics so no data will be output to file.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:01 MDT
+              Run on    2025/06/04   03:00:23 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -10499,10 +10499,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  49.13 sec
+Test time =  49.36 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tet4_regression" end time: Jun 02 03:02 MDT
+"Elastic_Tet4_regression" end time: Jun 04 03:00 MDT
 "Elastic_Tet4_regression" time elapsed: 00:00:49
 ----------------------------------------------------------
 
@@ -10510,7 +10510,7 @@ Test Passed.
 35/88 Test: Elastic_Tet4_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=soap.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tet4
-"Elastic_Tet4_regression_parallel" start time: Jun 02 03:02 MDT
+"Elastic_Tet4_regression_parallel" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 
@@ -10521,10 +10521,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'soap.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 810,240 entries (4,129,320 bytes).
-	memory allocated...(0.001134194000000005 seconds)
+	memory allocated...(0.0011338040000000021 seconds)
 	max of 40 elements per node
-Time to find surrounding elements: 0.007451309999999996s
-The entire load balance took 0.31375204700000003 seconds.
+Time to find surrounding elements: 0.007485031999999996s
+The entire load balance took 0.305933701 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -10545,9 +10545,9 @@ ExodusII mesh information
 	number of nodes: 37,014	number of elements: 202,560
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.003736765000000003s
-Time to read mesh: 0.005855655000000001s
-Time to generate graph: 0.007454145000000002s
+Time to read mesh parameters: 0.003172477s
+Time to read mesh: 0.005710253999999998s
+Time to generate graph: 0.007488208999999996s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -10589,20 +10589,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 50640  max = 50640  avg = 50640
-Time to generate load balance: 0.039729278s
-Time for elemental categorization: 0.204887973s
-Nodal categorization: 0.00171871400000001s
-Find procs for border nodes: 0.0006704479999999902s
-Order elem cmaps: 0.00037279200000001067s
-Make cmaps consistent: 0.000332721999999952s
-Time to generate load-balance maps: 0.20799375600000003s
+Time to generate load balance: 0.034369264000000004s
+Time for elemental categorization: 0.20437496600000002s
+Nodal categorization: 0.0017566989999999727s
+Find procs for border nodes: 0.0006739219999999935s
+Order elem cmaps: 0.00037397499999997086s
+Make cmaps consistent: 0.0003392429999999891s
+Time to generate load-balance maps: 0.20752965s
 Outputting load balance to file soap.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:02:01
-Time to write Nemesis file: 0.009505101999999988s
+	2025/06/04
+	03:00:23
+Time to write Nemesis file: 0.00955225300000001s
 ...nem_slice successful execution
 
 Executing:
@@ -10627,11 +10627,11 @@ EXODUS II load-balance file: soap.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.007870837999999998 (sec.)
+Load load balance information time: 0.007956560000000001 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0026858859999999984 (sec.)
+Load restart parameters time: 0.002797393000000002 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -10645,16 +10645,16 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0001
 	Time to read side sets:                    0.0003
 0..3
-Load mesh time: 0.069125336 (sec.)
+Load mesh time: 0.06951400399999999 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.091351s
+The average run time was: 0.092400s
 ...nem_spread successful execution
 DECOMP Successful Execution
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
  Reading input File: input.xml
 
 Running Analyze Version 0.0.0
@@ -10799,7 +10799,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0869 (1)                0.0869 (1)      0.0869 (1)       0.0869 (1)      0.0869 (1)            
+MueLu setup time    0.0870 (1)                0.0870 (1)      0.0870 (1)       0.0870 (1)      0.0870 (1)            
 =====================================================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 6.491044e-06	Relative Residual Norm: 1.000000e+00	Residual Norm: 6.349706e-02
 
@@ -10901,7 +10901,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0839 (1)                0.0838 (1)      0.0838 (1)       0.0839 (1)      0.0838 (1)            
+MueLu setup time    0.0840 (1)                0.0839 (1)      0.0839 (1)       0.0840 (1)      0.0839 (1)            
 =====================================================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -10987,7 +10987,7 @@ Found 3 nodal variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.654ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.655ms, ETA=0s]    
 
 Total Execution Time = 0.02 seconds, Maximum memory = 20 MiBytes.
 ******* END *******
@@ -10996,7 +10996,7 @@ Total Execution Time = 0.02 seconds, Maximum memory = 20 MiBytes.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:16 MDT
+              Run on    2025/06/04   03:00:37 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -11044,10 +11044,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  14.65 sec
+Test time =  14.66 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tet4_regression_parallel" end time: Jun 02 03:02 MDT
+"Elastic_Tet4_regression_parallel" end time: Jun 04 03:00 MDT
 "Elastic_Tet4_regression_parallel" time elapsed: 00:00:14
 ----------------------------------------------------------
 
@@ -11055,14 +11055,14 @@ Test Passed.
 36/88 Test: Elastic_Tri3_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tri3
-"Elastic_Tri3_timing" start time: Jun 02 03:02 MDT
+"Elastic_Tri3_timing" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tri3_timing" end time: Jun 02 03:02 MDT
+"Elastic_Tri3_timing" end time: Jun 04 03:00 MDT
 "Elastic_Tri3_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -11070,7 +11070,7 @@ Test Passed.
 37/88 Test: Elastic_Tri3_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tri3/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tri3/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tri3
-"Elastic_Tri3_regression" start time: Jun 02 03:02 MDT
+"Elastic_Tri3_regression" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -11127,7 +11127,7 @@ Smoother (level 0) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.005635 (1)               
+MueLu setup time    0.005699 (1)               
 ================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 1.292892e+01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.207940e-01
 
@@ -11168,7 +11168,7 @@ Smoother (level 0) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.004086 (1)               
+MueLu setup time    0.004198 (1)               
 ================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -11180,7 +11180,7 @@ MueLu setup time    0.004086 (1)
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:16 MDT
+              Run on    2025/06/04   03:00:38 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -11238,7 +11238,7 @@ exodiff: Files are the same
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tri3_regression" end time: Jun 02 03:02 MDT
+"Elastic_Tri3_regression" end time: Jun 04 03:00 MDT
 "Elastic_Tri3_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -11246,7 +11246,7 @@ Test Passed.
 38/88 Test: Elastic_Tri3_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tri3/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Elastic_Tri3/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=cube_tri3.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Elastic_Tri3
-"Elastic_Tri3_regression_parallel" start time: Jun 02 03:02 MDT
+"Elastic_Tri3_regression_parallel" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 
@@ -11257,10 +11257,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'cube_tri3.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 2,688 entries (22,512 bytes).
-	memory allocated...(1.3099000000002525e-05 seconds)
+	memory allocated...(1.2531999999995658e-05 seconds)
 	max of 7 elements per node
-Time to find surrounding elements: 3.938499999999942e-05s
-The entire load balance took 0.035896985 seconds.
+Time to find surrounding elements: 3.7426000000000126e-05s
+The entire load balance took 0.041494296 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -11281,9 +11281,9 @@ ExodusII mesh information
 	number of nodes: 489	number of elements: 896
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.00012086600000000072s
-Time to read mesh: 0.00020354899999999732s
-Time to generate graph: 4.102299999999767e-05s
+Time to read mesh parameters: 0.00011608900000000671s
+Time to read mesh: 0.0001911939999999987s
+Time to generate graph: 3.84270000000006e-05s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -11325,20 +11325,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 224  max = 224  avg = 224
-Time to generate load balance: 0.00032138400000000095s
-Time for elemental categorization: 0.00020666600000000118s
-Nodal categorization: 1.1965000000002668e-05s
-Find procs for border nodes: 1.3475999999998378e-05s
-Order elem cmaps: 5.761999999999434e-06s
-Make cmaps consistent: 4.8940000000018136e-06s
-Time to generate load-balance maps: 0.000246732999999999s
+Time to generate load balance: 0.0003434500000000021s
+Time for elemental categorization: 0.00020599300000000154s
+Nodal categorization: 1.2059000000001763e-05s
+Find procs for border nodes: 1.3517000000004553e-05s
+Order elem cmaps: 5.8879999999955634e-06s
+Make cmaps consistent: 6.8439999999989065e-06s
+Time to generate load-balance maps: 0.0002483740000000026s
 Outputting load balance to file cube_tri3.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:02:16
-Time to write Nemesis file: 0.004953601000000002s
+	2025/06/04
+	03:00:38
+Time to write Nemesis file: 0.004975278999999999s
 ...nem_slice successful execution
 
 Executing:
@@ -11363,11 +11363,11 @@ EXODUS II load-balance file: cube_tri3.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.003092944 (sec.)
+Load load balance information time: 0.002939709 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 7.883800000000035e-05 (sec.)
+Load restart parameters time: 7.98550000000002e-05 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -11381,16 +11381,16 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0000
 0..3
-Load mesh time: 0.002897966 (sec.)
+Load mesh time: 0.002774675 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.009503s
+The average run time was: 0.009234s
 ...nem_spread successful execution
 DECOMP Successful Execution
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
  Reading input File: input.xml
 
 Running Analyze Version 0.0.0
@@ -11474,7 +11474,7 @@ Smoother (level 0) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.006101 (1)              0.006086 (1)    0.006091 (1)     0.006101 (1)    0.006091 (1)          
+MueLu setup time    0.006116 (1)              0.006089 (1)    0.006096 (1)     0.006116 (1)    0.006096 (1)          
 =====================================================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 2.585784e+01	Relative Residual Norm: 1.000000e+00	Residual Norm: 4.415880e-01
 
@@ -11515,7 +11515,7 @@ Smoother (level 0) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.004534 (1)              0.004513 (1)    0.004519 (1)     0.004534 (1)    0.004519 (1)          
+MueLu setup time    0.004356 (1)              0.004343 (1)    0.004347 (1)     0.004356 (1)    0.004347 (1)          
 =====================================================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -11602,7 +11602,7 @@ Found 7 element variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.116ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.113ms, ETA=0s]    
 
 Total Execution Time = 0.00 seconds, Maximum memory = 14 MiBytes.
 ******* END *******
@@ -11611,7 +11611,7 @@ Total Execution Time = 0.00 seconds, Maximum memory = 14 MiBytes.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:16 MDT
+              Run on    2025/06/04   03:00:38 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -11669,7 +11669,7 @@ exodiff: Files are the same
 Test time =   0.31 sec
 ----------------------------------------------------------
 Test Passed.
-"Elastic_Tri3_regression_parallel" end time: Jun 02 03:02 MDT
+"Elastic_Tri3_regression_parallel" end time: Jun 04 03:00 MDT
 "Elastic_Tri3_regression_parallel" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -11677,14 +11677,14 @@ Test Passed.
 39/88 Test: JouleHeating_Tet4_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/JouleHeating_Tet4
-"JouleHeating_Tet4_timing" start time: Jun 02 03:02 MDT
+"JouleHeating_Tet4_timing" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"JouleHeating_Tet4_timing" end time: Jun 02 03:02 MDT
+"JouleHeating_Tet4_timing" end time: Jun 04 03:00 MDT
 "JouleHeating_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -11692,7 +11692,7 @@ Test Passed.
 40/88 Test: JouleHeating_Tet4_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/JouleHeating_Tet4/gold.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/JouleHeating_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/JouleHeating_Tet4
-"JouleHeating_Tet4_regression" start time: Jun 02 03:02 MDT
+"JouleHeating_Tet4_regression" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -11705,7 +11705,7 @@ Running Scenario with name: 'single_scenario_use_case' and ID: '1'
 Summary: GraphTools (Metis)
 ===========================
   Time
-             time for reordering:   0.008213 s
+             time for reordering:   0.008204 s
 
 TachoSolver: Analyze Linear System
 ==================================
@@ -11713,9 +11713,9 @@ Summary: SymbolicFactorize
 ==========================
   Time
              time for symbolic factorization:                   0.000240 s
-             time for allocation of supernode data structure:   0.001743 s
+             time for allocation of supernode data structure:   0.001742 s
              time for additional calculations:                  0.000032 s
-             total time spent:                                  0.002015 s
+             total time spent:                                  0.002013 s
 
   Linear system A
              number of equations:                                   2403
@@ -11743,8 +11743,8 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
              time for copying A into supernodes:                0.000502 s
-             time for numeric factorization:                    0.004236 s
-             total time spent:                                  0.004738 s
+             time for numeric factorization:                    0.004237 s
+             total time spent:                                  0.004739 s
 
   Memory
              memory used in factorization:                         1.136 MB
@@ -11752,7 +11752,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.008 GFLOP
-             gflop/s for numeric factorization:                    1.964 GFLOP/s
+             gflop/s for numeric factorization:                    1.963 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -11760,8 +11760,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000009 s
-             time for numeric solve:                            0.000497 s
-             total time spent:                                  0.000506 s
+             time for numeric solve:                            0.000495 s
+             total time spent:                                  0.000504 s
   Memory
              memory used in solve:                                 1.136 MB
 
@@ -11772,9 +11772,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000492 s
-             time for numeric factorization:                    0.004215 s
-             total time spent:                                  0.004707 s
+             time for copying A into supernodes:                0.000495 s
+             time for numeric factorization:                    0.004217 s
+             total time spent:                                  0.004711 s
 
   Memory
              memory used in factorization:                         1.136 MB
@@ -11782,16 +11782,16 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.008 GFLOP
-             gflop/s for numeric factorization:                    1.974 GFLOP/s
+             gflop/s for numeric factorization:                    1.973 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000491 s
-             total time spent:                                  0.000496 s
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000488 s
+             total time spent:                                  0.000494 s
   Memory
              memory used in solve:                                 1.136 MB
 
@@ -11803,7 +11803,7 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 Summary: GraphTools (Metis)
 ===========================
   Time
-             time for reordering:   0.008064 s
+             time for reordering:   0.008071 s
 
 TachoSolver: Analyze Linear System
 ==================================
@@ -11811,9 +11811,9 @@ Summary: SymbolicFactorize
 ==========================
   Time
              time for symbolic factorization:                   0.000231 s
-             time for allocation of supernode data structure:   0.001724 s
+             time for allocation of supernode data structure:   0.001731 s
              time for additional calculations:                  0.000031 s
-             total time spent:                                  0.001986 s
+             total time spent:                                  0.001993 s
 
   Linear system A
              number of equations:                                   2403
@@ -11841,8 +11841,8 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
              time for copying A into supernodes:                0.000494 s
-             time for numeric factorization:                    0.004142 s
-             total time spent:                                  0.004636 s
+             time for numeric factorization:                    0.004148 s
+             total time spent:                                  0.004642 s
 
   Memory
              memory used in factorization:                         1.136 MB
@@ -11850,16 +11850,16 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.008 GFLOP
-             gflop/s for numeric factorization:                    2.009 GFLOP/s
+             gflop/s for numeric factorization:                    2.005 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000483 s
-             total time spent:                                  0.000489 s
+             time for extra work e.g.,copy rhs:                 0.000006 s
+             time for numeric solve:                            0.000486 s
+             total time spent:                                  0.000492 s
   Memory
              memory used in solve:                                 1.136 MB
 
@@ -11871,8 +11871,8 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
              time for copying A into supernodes:                0.000491 s
-             time for numeric factorization:                    0.004208 s
-             total time spent:                                  0.004699 s
+             time for numeric factorization:                    0.004218 s
+             total time spent:                                  0.004709 s
 
   Memory
              memory used in factorization:                         1.136 MB
@@ -11880,7 +11880,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.008 GFLOP
-             gflop/s for numeric factorization:                    1.977 GFLOP/s
+             gflop/s for numeric factorization:                    1.972 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -11888,8 +11888,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000006 s
-             time for numeric solve:                            0.000482 s
-             total time spent:                                  0.000487 s
+             time for numeric solve:                            0.000491 s
+             total time spent:                                  0.000497 s
   Memory
              memory used in solve:                                 1.136 MB
 
@@ -11919,7 +11919,7 @@ Summary: NumericTools (Release)
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:16 MDT
+              Run on    2025/06/04   03:00:38 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -11980,10 +11980,10 @@ Element variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =   0.28 sec
+Test time =   0.27 sec
 ----------------------------------------------------------
 Test Passed.
-"JouleHeating_Tet4_regression" end time: Jun 02 03:02 MDT
+"JouleHeating_Tet4_regression" end time: Jun 04 03:00 MDT
 "JouleHeating_Tet4_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -11991,14 +11991,14 @@ Test Passed.
 41/88 Test: Electrostatics_Tet4_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Electrostatics_Tet4
-"Electrostatics_Tet4_timing" start time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_timing" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Electrostatics_Tet4_timing" end time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_timing" end time: Jun 04 03:00 MDT
 "Electrostatics_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -12006,7 +12006,7 @@ Test Passed.
 42/88 Test: Electrostatics_Tet4_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Electrostatics_Tet4/gold.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Electrostatics_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Electrostatics_Tet4
-"Electrostatics_Tet4_regression" start time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_regression" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -12228,7 +12228,7 @@ MueLu setup time    0.0080 (1)
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:17 MDT
+              Run on    2025/06/04   03:00:38 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -12285,7 +12285,7 @@ exodiff: Files are the same
 Test time =   0.23 sec
 ----------------------------------------------------------
 Test Passed.
-"Electrostatics_Tet4_regression" end time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_regression" end time: Jun 04 03:00 MDT
 "Electrostatics_Tet4_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -12293,7 +12293,7 @@ Test Passed.
 43/88 Test: Electrostatics_Tet4_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Electrostatics_Tet4/gold.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Electrostatics_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=wire.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Electrostatics_Tet4
-"Electrostatics_Tet4_regression_parallel" start time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_regression_parallel" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 
@@ -12304,10 +12304,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'wire.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 43,964 entries (233,552 bytes).
-	memory allocated...(6.148599999999949e-05 seconds)
+	memory allocated...(7.542500000000049e-05 seconds)
 	max of 38 elements per node
-Time to find surrounding elements: 0.00029466300000000056s
-The entire load balance took 0.0457054 seconds.
+Time to find surrounding elements: 0.0003038680000000023s
+The entire load balance took 0.046121533 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -12328,9 +12328,9 @@ ExodusII mesh information
 	number of nodes: 2,403	number of elements: 10,991
 	number of element blocks: 1
 	number of node sets: 0	number of side sets: 3
-Time to read mesh parameters: 0.000263720999999998s
-Time to read mesh: 0.0004059289999999993s
-Time to generate graph: 0.0002964760000000004s
+Time to read mesh parameters: 0.0002608729999999983s
+Time to read mesh: 0.00037980099999999906s
+Time to generate graph: 0.0003057389999999993s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -12372,20 +12372,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 2747  max = 2748  avg = 2747.75
-Time to generate load balance: 0.0016805059999999983s
-Time for elemental categorization: 0.009537773999999999s
-Nodal categorization: 9.37979999999991e-05s
-Find procs for border nodes: 4.419899999999477e-05s
-Order elem cmaps: 2.0211000000006085e-05s
-Make cmaps consistent: 1.8674000000003244e-05s
-Time to generate load-balance maps: 0.009719509999999997s
+Time to generate load balance: 0.001689114000000002s
+Time for elemental categorization: 0.009630428000000003s
+Nodal categorization: 9.468099999999924e-05s
+Find procs for border nodes: 4.413699999999965e-05s
+Order elem cmaps: 1.9996999999993825e-05s
+Make cmaps consistent: 1.864199999999927e-05s
+Time to generate load-balance maps: 0.009812595s
 Outputting load balance to file wire.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:02:17
-Time to write Nemesis file: 0.004930939999999995s
+	2025/06/04
+	03:00:38
+Time to write Nemesis file: 0.004924669s
 ...nem_slice successful execution
 
 Executing:
@@ -12410,11 +12410,11 @@ EXODUS II load-balance file: wire.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.0033677359999999996 (sec.)
+Load load balance information time: 0.0036930950000000004 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0002637739999999996 (sec.)
+Load restart parameters time: 0.0002594009999999994 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -12426,16 +12426,16 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0003
 0..3
-Load mesh time: 0.005554769 (sec.)
+Load mesh time: 0.005655670999999999 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.013083s
+The average run time was: 0.013777s
 ...nem_spread successful execution
 DECOMP Successful Execution
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
  Reading input File: input.xml
 
 Running Analyze Version 0.0.0
@@ -12540,7 +12540,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0104 (1)                0.0104 (1)      0.0104 (1)       0.0104 (1)      0.0104 (1)            
+MueLu setup time    0.0104 (1)                0.0103 (1)      0.0103 (1)       0.0104 (1)      0.0103 (1)            
 =====================================================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 1.210423e-02	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.613712e-03
 
@@ -12642,7 +12642,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0078 (1)                0.0078 (1)      0.0078 (1)       0.0078 (1)      0.0078 (1)            
+MueLu setup time    0.0076 (1)                0.0076 (1)      0.0076 (1)       0.0076 (1)      0.0076 (1)            
 =====================================================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -12729,7 +12729,7 @@ Found 6 element variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.441ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.444ms, ETA=0s]    
 
 Total Execution Time = 0.00 seconds, Maximum memory = 14 MiBytes.
 ******* END *******
@@ -12738,7 +12738,7 @@ Total Execution Time = 0.00 seconds, Maximum memory = 14 MiBytes.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:17 MDT
+              Run on    2025/06/04   03:00:39 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -12795,7 +12795,7 @@ exodiff: Files are the same
 Test time =   0.36 sec
 ----------------------------------------------------------
 Test Passed.
-"Electrostatics_Tet4_regression_parallel" end time: Jun 02 03:02 MDT
+"Electrostatics_Tet4_regression_parallel" end time: Jun 04 03:00 MDT
 "Electrostatics_Tet4_regression_parallel" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -12803,14 +12803,14 @@ Test Passed.
 44/88 Test: ThermalConvection_Tri3_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/ThermalConvection_Tri3
-"ThermalConvection_Tri3_timing" start time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_timing" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ThermalConvection_Tri3_timing" end time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_timing" end time: Jun 04 03:00 MDT
 "ThermalConvection_Tri3_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -12818,7 +12818,7 @@ Test Passed.
 45/88 Test: ThermalConvection_Tri3_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermalConvection_Tri3/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermalConvection_Tri3/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/ThermalConvection_Tri3
-"ThermalConvection_Tri3_regression" start time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_regression" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -12926,7 +12926,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.0158 (1)                 
+MueLu setup time    0.0159 (1)                 
 ================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 4.524657e+03	Relative Residual Norm: 1.000000e+00	Residual Norm: 9.000000e+02
 
@@ -13040,7 +13040,7 @@ MueLu setup time    0.0131 (1)
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:17 MDT
+              Run on    2025/06/04   03:00:39 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -13094,7 +13094,7 @@ exodiff: Files are the same
 Test time =   0.30 sec
 ----------------------------------------------------------
 Test Passed.
-"ThermalConvection_Tri3_regression" end time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_regression" end time: Jun 04 03:00 MDT
 "ThermalConvection_Tri3_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -13102,7 +13102,7 @@ Test Passed.
 46/88 Test: ThermalConvection_Tri3_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermalConvection_Tri3/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermalConvection_Tri3/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=2d_thermal_convection.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/ThermalConvection_Tri3
-"ThermalConvection_Tri3_regression_parallel" start time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_regression_parallel" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 
@@ -13113,10 +13113,10 @@ Beginning nem_slice execution.
 Input Mesh File = '2d_thermal_convection.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 64,320 entries (519,744 bytes).
-	memory allocated...(0.0002857180000000008 seconds)
+	memory allocated...(0.000281903 seconds)
 	max of 8 elements per node
-Time to find surrounding elements: 0.0006746859999999973s
-The entire load balance took 0.042506087 seconds.
+Time to find surrounding elements: 0.0006845259999999978s
+The entire load balance took 0.04225364 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -13137,9 +13137,9 @@ ExodusII mesh information
 	number of nodes: 10,935	number of elements: 21,440
 	number of element blocks: 1
 	number of node sets: 0	number of side sets: 3
-Time to read mesh parameters: 0.000498272000000001s
-Time to read mesh: 0.0005775780000000022s
-Time to generate graph: 0.0006768900000000029s
+Time to read mesh parameters: 0.0005005280000000001s
+Time to read mesh: 0.0005788879999999996s
+Time to generate graph: 0.0006870139999999997s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -13181,20 +13181,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 5360  max = 5360  avg = 5360
-Time to generate load balance: 0.0029088970000000006s
-Time for elemental categorization: 0.0024796129999999986s
-Nodal categorization: 0.00015777699999999784s
-Find procs for border nodes: 2.6423999999997116e-05s
-Order elem cmaps: 9.470000000004475e-06s
-Make cmaps consistent: 1.0274000000004557e-05s
-Time to generate load-balance maps: 0.002688685000000003s
+Time to generate load balance: 0.002760956999999998s
+Time for elemental categorization: 0.002504473s
+Nodal categorization: 0.0001645889999999997s
+Find procs for border nodes: 2.725099999999897e-05s
+Order elem cmaps: 9.848999999999275e-06s
+Make cmaps consistent: 1.1167999999998901e-05s
+Time to generate load-balance maps: 0.0027222730000000042s
 Outputting load balance to file 2d_thermal_convection.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:02:17
-Time to write Nemesis file: 0.004687205999999999s
+	2025/06/04
+	03:00:39
+Time to write Nemesis file: 0.004807334000000003s
 ...nem_slice successful execution
 
 Executing:
@@ -13219,11 +13219,11 @@ EXODUS II load-balance file: 2d_thermal_convection.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.003321670999999999 (sec.)
+Load load balance information time: 0.0034558819999999995 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0004609000000000002 (sec.)
+Load restart parameters time: 0.00047605000000000043 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -13235,16 +13235,16 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0000
 	Time to read side sets:                    0.0001
 0..3
-Load mesh time: 0.006552750999999999 (sec.)
+Load mesh time: 0.006658456 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.015024s
+The average run time was: 0.015371s
 ...nem_spread successful execution
 DECOMP Successful Execution
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
  Reading input File: input.xml
 
 Running Analyze Version 0.0.0
@@ -13349,7 +13349,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0121 (1)                0.0120 (1)      0.0120 (1)       0.0121 (1)      0.0120 (1)            
+MueLu setup time    0.0121 (1)                0.0121 (1)      0.0121 (1)       0.0121 (1)      0.0121 (1)            
 =====================================================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 9.049315e+03	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.800000e+03
 
@@ -13451,7 +13451,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.0095 (1)                0.0095 (1)      0.0095 (1)       0.0095 (1)      0.0095 (1)            
+MueLu setup time    0.0096 (1)                0.0096 (1)      0.0096 (1)       0.0096 (1)      0.0096 (1)            
 =====================================================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -13538,7 +13538,7 @@ Found 4 element variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.604ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.605ms, ETA=0s]    
 
 Total Execution Time = 0.00 seconds, Maximum memory = 15 MiBytes.
 ******* END *******
@@ -13547,7 +13547,7 @@ Total Execution Time = 0.00 seconds, Maximum memory = 15 MiBytes.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:02:18 MDT
+              Run on    2025/06/04   03:00:39 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -13601,7 +13601,7 @@ exodiff: Files are the same
 Test time =   0.38 sec
 ----------------------------------------------------------
 Test Passed.
-"ThermalConvection_Tri3_regression_parallel" end time: Jun 02 03:02 MDT
+"ThermalConvection_Tri3_regression_parallel" end time: Jun 04 03:00 MDT
 "ThermalConvection_Tri3_regression_parallel" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -13609,14 +13609,14 @@ Test Passed.
 47/88 Test: Thermoelastic_Tet4_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4
-"Thermoelastic_Tet4_timing" start time: Jun 02 03:02 MDT
+"Thermoelastic_Tet4_timing" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_timing" end time: Jun 02 03:02 MDT
+"Thermoelastic_Tet4_timing" end time: Jun 04 03:00 MDT
 "Thermoelastic_Tet4_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -13624,7 +13624,7 @@ Test Passed.
 48/88 Test: Thermoelastic_Tet4_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4
-"Thermoelastic_Tet4_regression" start time: Jun 02 03:02 MDT
+"Thermoelastic_Tet4_regression" start time: Jun 04 03:00 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -13732,7 +13732,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.4142 (1)                 
+MueLu setup time    0.4156 (1)                 
 ================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.165549e+02	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.702469e+06
 
@@ -13834,7 +13834,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.4127 (1)                 
+MueLu setup time    0.4169 (1)                 
 ================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -13849,7 +13849,7 @@ REPORT: State data not provided by physics so no data will be output to file.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:03:44 MDT
+              Run on    2025/06/04   03:02:05 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -13897,10 +13897,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  85.83 sec
+Test time =  85.93 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_regression" end time: Jun 02 03:03 MDT
+"Thermoelastic_Tet4_regression" end time: Jun 04 03:02 MDT
 "Thermoelastic_Tet4_regression" time elapsed: 00:01:25
 ----------------------------------------------------------
 
@@ -13908,7 +13908,7 @@ Test Passed.
 49/88 Test: Thermoelastic_Tet4_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=soap.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4
-"Thermoelastic_Tet4_regression_parallel" start time: Jun 02 03:03 MDT
+"Thermoelastic_Tet4_regression_parallel" start time: Jun 04 03:02 MDT
 Output:
 ----------------------------------------------------------
 
@@ -13919,10 +13919,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'soap.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 810,240 entries (4,129,320 bytes).
-	memory allocated...(0.0011420449999999943 seconds)
+	memory allocated...(0.0011402849999999978 seconds)
 	max of 40 elements per node
-Time to find surrounding elements: 0.007473346999999998s
-The entire load balance took 0.30817192299999996 seconds.
+Time to find surrounding elements: 0.007515603000000003s
+The entire load balance took 0.30732276000000003 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -13943,9 +13943,9 @@ ExodusII mesh information
 	number of nodes: 37,014	number of elements: 202,560
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.0031592910000000016s
-Time to read mesh: 0.005685651s
-Time to generate graph: 0.007476414000000001s
+Time to read mesh parameters: 0.003139196000000004s
+Time to read mesh: 0.005815741999999999s
+Time to generate graph: 0.007518861000000002s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -13987,20 +13987,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 50640  max = 50640  avg = 50640
-Time to generate load balance: 0.034242625s
-Time for elemental categorization: 0.20423979500000003s
-Nodal categorization: 0.0017144869999999868s
-Find procs for border nodes: 0.0006747160000000196s
-Order elem cmaps: 0.00037015899999998103s
-Make cmaps consistent: 0.000334885000000007s
-Time to generate load-balance maps: 0.20734424300000004s
+Time to generate load balance: 0.03416396s
+Time for elemental categorization: 0.20566007200000003s
+Nodal categorization: 0.0017414290000000165s
+Find procs for border nodes: 0.0006782399999999966s
+Order elem cmaps: 0.00037203299999999384s
+Make cmaps consistent: 0.00033539399999998887s
+Time to generate load-balance maps: 0.208800074s
 Outputting load balance to file soap.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:03:44
-Time to write Nemesis file: 0.009534273000000038s
+	2025/06/04
+	03:02:06
+Time to write Nemesis file: 0.009593132000000004s
 ...nem_slice successful execution
 
 Executing:
@@ -14025,33 +14025,33 @@ EXODUS II load-balance file: soap.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.007922680000000001 (sec.)
+Load load balance information time: 0.008307871999999999 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.002674649000000001 (sec.)
+Load restart parameters time: 0.0029001459999999993 (sec.)
 
 Load exoII mesh info to each proc.
 
 	Time to read element block IDs:            0.0000
 	Time to read node set IDs:                 0.0000
 	Time to read side set IDs:                 0.0000
-	Time to extract element block information: 0.0048
+	Time to extract element block information: 0.0049
 	Time to read nodal coordinates:            0.0003
 	Time to read element blocks:               0.0037
 	Time to read node sets:                    0.0001
 	Time to categorize element types:          0.0001
 	Time to read side sets:                    0.0003
 0..3
-Load mesh time: 0.069177866 (sec.)
+Load mesh time: 0.069956381 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.091002s
+The average run time was: 0.093370s
 ...nem_spread successful execution
 DECOMP Successful Execution
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
  Reading input File: input.xml
 
@@ -14345,16 +14345,16 @@ Found 4 nodal variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.862ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.865ms, ETA=0s]    
 
-Total Execution Time = 0.02 seconds, Maximum memory = 20 MiBytes.
+Total Execution Time = 0.02 seconds, Maximum memory = 19 MiBytes.
 ******* END *******
 
    *****************************************************************
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:04:08 MDT
+              Run on    2025/06/04   03:02:30 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -14402,10 +14402,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  24.90 sec
+Test time =  24.95 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_regression_parallel" end time: Jun 02 03:04 MDT
+"Thermoelastic_Tet4_regression_parallel" end time: Jun 04 03:02 MDT
 "Thermoelastic_Tet4_regression_parallel" time elapsed: 00:00:24
 ----------------------------------------------------------
 
@@ -14413,14 +14413,14 @@ Test Passed.
 50/88 Test: Thermoelastic_Tet4_Expr_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4_Expr
-"Thermoelastic_Tet4_Expr_timing" start time: Jun 02 03:04 MDT
+"Thermoelastic_Tet4_Expr_timing" start time: Jun 04 03:02 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_Expr_timing" end time: Jun 02 03:04 MDT
+"Thermoelastic_Tet4_Expr_timing" end time: Jun 04 03:02 MDT
 "Thermoelastic_Tet4_Expr_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -14428,7 +14428,7 @@ Test Passed.
 51/88 Test: Thermoelastic_Tet4_Expr_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4_Expr/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4_Expr/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4_Expr
-"Thermoelastic_Tet4_Expr_regression" start time: Jun 02 03:04 MDT
+"Thermoelastic_Tet4_Expr_regression" start time: Jun 04 03:02 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -14536,7 +14536,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.3954 (1)                 
+MueLu setup time    0.3994 (1)                 
 ================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.165548e+02	Relative Residual Norm: 1.000000e+00	Residual Norm: 3.174854e+04
 
@@ -14638,7 +14638,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.4009 (1)                 
+MueLu setup time    0.3991 (1)                 
 ================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -14653,7 +14653,7 @@ REPORT: State data not provided by physics so no data will be output to file.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:05:35 MDT
+              Run on    2025/06/04   03:03:56 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -14701,10 +14701,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  86.17 sec
+Test time =  86.06 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_Expr_regression" end time: Jun 02 03:05 MDT
+"Thermoelastic_Tet4_Expr_regression" end time: Jun 04 03:03 MDT
 "Thermoelastic_Tet4_Expr_regression" time elapsed: 00:01:26
 ----------------------------------------------------------
 
@@ -14712,7 +14712,7 @@ Test Passed.
 52/88 Test: Thermoelastic_Tet4_Expr_regression_parallel
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4_Expr/gold_data.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/Thermoelastic_Tet4_Expr/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-DNUMPROCS=4" "-DMESH_FILE=soap.exo" "-P" "/projects/NT_Morph/morphormtests/tools/parallel_compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/Thermoelastic_Tet4_Expr
-"Thermoelastic_Tet4_Expr_regression_parallel" start time: Jun 02 03:05 MDT
+"Thermoelastic_Tet4_Expr_regression_parallel" start time: Jun 04 03:03 MDT
 Output:
 ----------------------------------------------------------
 
@@ -14723,10 +14723,10 @@ Beginning nem_slice execution.
 Input Mesh File = 'soap.exo
 Using 32-bit integer mode for decomposition...
 	total size of reverse connectivity array: 810,240 entries (4,129,320 bytes).
-	memory allocated...(0.0011420819999999957 seconds)
+	memory allocated...(0.001139846 seconds)
 	max of 40 elements per node
-Time to find surrounding elements: 0.007552519000000001s
-The entire load balance took 0.31050677499999996 seconds.
+Time to find surrounding elements: 0.007551969999999998s
+The entire load balance took 0.305990659 seconds.
 nem_slice version 4.19
 Performing an elemental load balance with the following parameters...
 Machine Description
@@ -14747,9 +14747,9 @@ ExodusII mesh information
 	number of nodes: 37,014	number of elements: 202,560
 	number of element blocks: 1
 	number of node sets: 1	number of side sets: 1
-Time to read mesh parameters: 0.0038476149999999987s
-Time to read mesh: 0.005874660999999996s
-Time to generate graph: 0.007555622999999997s
+Time to read mesh parameters: 0.0030033050000000047s
+Time to read mesh: 0.0058365469999999975s
+Time to generate graph: 0.007555204999999995s
 ZOLTAN Load balancing method = 7 (RIB)
 Using Zoltan version 3.9000000953674316, method RIB
 
@@ -14791,20 +14791,20 @@ ZOLTAN Parameter KEEP_CUTS = 0
 ZOLTAN Parameter REDUCE_DIMENSIONS = 0
 ZOLTAN Parameter DEGENERATE_RATIO = 10.000000
 CNT STATS:  min = 50640  max = 50640  avg = 50640
-Time to generate load balance: 0.033660201s
-Time for elemental categorization: 0.20526915s
-Nodal categorization: 0.00174643200000002s
-Find procs for border nodes: 0.0006760319999999931s
-Order elem cmaps: 0.0003724220000000389s
-Make cmaps consistent: 0.0003363479999999863s
-Time to generate load-balance maps: 0.20841119700000002s
+Time to generate load balance: 0.033558859s
+Time for elemental categorization: 0.20522812900000004s
+Nodal categorization: 0.0017778030000000222s
+Find procs for border nodes: 0.0006787729999999659s
+Order elem cmaps: 0.0003729359999999904s
+Make cmaps consistent: 0.00033511099999999905s
+Time to generate load-balance maps: 0.208403729s
 Outputting load balance to file soap.exo.nem
 QA Record:
 	nem_slice
 	4.19
-	2025/06/02
-	03:05:35
-Time to write Nemesis file: 0.009542749000000017s
+	2025/06/04
+	03:03:57
+Time to write Nemesis file: 0.009542051999999968s
 ...nem_slice successful execution
 
 Executing:
@@ -14829,11 +14829,11 @@ EXODUS II load-balance file: soap.exo.nem
 
 Finished distributing load balance info
 
-Load load balance information time: 0.007945779 (sec.)
+Load load balance information time: 0.007918237000000002 (sec.)
 
 Load exoII restart param info to each proc.
 
-Load restart parameters time: 0.0027977190000000006 (sec.)
+Load restart parameters time: 0.002722024 (sec.)
 
 Load exoII mesh info to each proc.
 
@@ -14847,16 +14847,16 @@ Load exoII mesh info to each proc.
 	Time to categorize element types:          0.0001
 	Time to read side sets:                    0.0003
 0..3
-Load mesh time: 0.06995474199999999 (sec.)
+Load mesh time: 0.069681491 (sec.)
 
 Write of parallel exodus complete
-The average run time was: 0.092989s
+The average run time was: 0.091756s
 ...nem_spread successful execution
 DECOMP Successful Execution
-Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 3!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 2!
+Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 1!
  Reading input File: input.xml
 
 Running Analyze Version 0.0.0
@@ -14961,7 +14961,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.1223 (1)                0.1222 (1)      0.1222 (1)       0.1223 (1)      0.1222 (1)            
+MueLu setup time    0.1222 (1)                0.1222 (1)      0.1222 (1)       0.1222 (1)      0.1222 (1)            
 =====================================================================================================================
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 6.331097e+02	Relative Residual Norm: 1.000000e+00	Residual Norm: 6.349709e+04
 
@@ -15063,7 +15063,7 @@ Smoother (level 1) post : no smoother
 
 Timer Name          Local time (num calls)    MinOverProcs    MeanOverProcs    MaxOverProcs    MeanOverCallCounts    
 ---------------------------------------------------------------------------------------------------------------------
-MueLu setup time    0.1196 (1)                0.1196 (1)      0.1196 (1)       0.1196 (1)      0.1196 (1)            
+MueLu setup time    0.1195 (1)                0.1195 (1)      0.1195 (1)       0.1195 (1)      0.1195 (1)            
 =====================================================================================================================
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -15149,7 +15149,7 @@ Found 4 nodal variables.
 Number of time steps on input databases = 1
 
 	Transferring step 1 to step 1 by 1
-Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.877ms, ETA=0s]    
+Wrote step      1, time 0.0000e+00		[100.0%, Elapsed=0.851ms, ETA=0s]    
 
 Total Execution Time = 0.02 seconds, Maximum memory = 20 MiBytes.
 ******* END *******
@@ -15158,7 +15158,7 @@ Total Execution Time = 0.02 seconds, Maximum memory = 20 MiBytes.
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:06:00 MDT
+              Run on    2025/06/04   03:04:21 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -15206,10 +15206,10 @@ Nodal variables:
 exodiff: Files are the same
 
 <end of output>
-Test time =  25.09 sec
+Test time =  25.08 sec
 ----------------------------------------------------------
 Test Passed.
-"Thermoelastic_Tet4_Expr_regression_parallel" end time: Jun 02 03:06 MDT
+"Thermoelastic_Tet4_Expr_regression_parallel" end time: Jun 04 03:04 MDT
 "Thermoelastic_Tet4_Expr_regression_parallel" time elapsed: 00:00:25
 ----------------------------------------------------------
 
@@ -15217,14 +15217,14 @@ Test Passed.
 53/88 Test: MechTotalLagrangian_Hex8_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/MechTotalLagrangian_Hex8
-"MechTotalLagrangian_Hex8_timing" start time: Jun 02 03:06 MDT
+"MechTotalLagrangian_Hex8_timing" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"MechTotalLagrangian_Hex8_timing" end time: Jun 02 03:06 MDT
+"MechTotalLagrangian_Hex8_timing" end time: Jun 04 03:04 MDT
 "MechTotalLagrangian_Hex8_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -15232,7 +15232,7 @@ Test Passed.
 54/88 Test: MechTotalLagrangian_Hex8_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/MechTotalLagrangian_Hex8/gold.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/MechTotalLagrangian_Hex8/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/MechTotalLagrangian_Hex8
-"MechTotalLagrangian_Hex8_regression" start time: Jun 02 03:06 MDT
+"MechTotalLagrangian_Hex8_regression" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -15256,9 +15256,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000037 s
-             time for numeric factorization:                    0.000221 s
-             total time spent:                                  0.000258 s
+             time for copying A into supernodes:                0.000036 s
+             time for numeric factorization:                    0.000217 s
+             total time spent:                                  0.000253 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15266,8 +15266,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000052 s
-             total time spent:                                  0.000055 s
+             time for numeric solve:                            0.000054 s
+             total time spent:                                  0.000057 s
 
  Cycle: 5.000000e-01	Increment: 5.000000e-01	N-R Itr: 0	Increment Norm: 3.455009e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.034180e-02
 
@@ -15276,9 +15276,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000143 s
-             total time spent:                                  0.000155 s
+             time for copying A into supernodes:                0.000013 s
+             time for numeric factorization:                    0.000140 s
+             total time spent:                                  0.000154 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15286,8 +15286,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000015 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000016 s
 
  Cycle: 5.000000e-01	Increment: 5.000000e-01	N-R Itr: 1	Increment Norm: 2.944528e-03	Relative Residual Norm: 1.667802e-01	Residual Norm: 3.392609e-03
 
@@ -15297,8 +15297,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000014 s
-             time for numeric factorization:                    0.000170 s
-             total time spent:                                  0.000184 s
+             time for numeric factorization:                    0.000140 s
+             total time spent:                                  0.000154 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15317,8 +15317,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000146 s
-             total time spent:                                  0.000158 s
+             time for numeric factorization:                    0.000139 s
+             total time spent:                                  0.000151 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15340,8 +15340,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000014 s
-             time for numeric factorization:                    0.000155 s
-             total time spent:                                  0.000168 s
+             time for numeric factorization:                    0.000140 s
+             total time spent:                                  0.000153 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15360,8 +15360,28 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000150 s
-             total time spent:                                  0.000163 s
+             time for numeric factorization:                    0.000145 s
+             total time spent:                                  0.000158 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000015 s
+
+ Cycle: 1.000000e+00	Increment: 5.000000e-01	N-R Itr: 1	Increment Norm: 2.993606e-03	Relative Residual Norm: 1.702445e-01	Residual Norm: 3.463079e-03
+
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000015 s
+             time for numeric factorization:                    0.000141 s
+             total time spent:                                  0.000156 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15372,26 +15392,6 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000014 s
              total time spent:                                  0.000015 s
 
- Cycle: 1.000000e+00	Increment: 5.000000e-01	N-R Itr: 1	Increment Norm: 2.993606e-03	Relative Residual Norm: 1.702445e-01	Residual Norm: 3.463079e-03
-
-TachoSolver: Factorize SymLU
-============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000014 s
-             time for numeric factorization:                    0.000141 s
-             total time spent:                                  0.000154 s
-
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
-
  Cycle: 1.000000e+00	Increment: 5.000000e-01	N-R Itr: 2	Increment Norm: 7.187093e-07	Relative Residual Norm: 8.713204e-06	Residual Norm: 1.772422e-07
 
 TachoSolver: Factorize SymLU
@@ -15399,9 +15399,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000144 s
-             total time spent:                                  0.000156 s
+             time for copying A into supernodes:                0.000011 s
+             time for numeric factorization:                    0.000138 s
+             total time spent:                                  0.000150 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15410,7 +15410,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
+             total time spent:                                  0.000015 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -15424,7 +15424,7 @@ TachoSolver: Release
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:06:00 MDT
+              Run on    2025/06/04   03:04:22 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -15475,7 +15475,7 @@ exodiff: Files are the same
 Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"MechTotalLagrangian_Hex8_regression" end time: Jun 02 03:06 MDT
+"MechTotalLagrangian_Hex8_regression" end time: Jun 04 03:04 MDT
 "MechTotalLagrangian_Hex8_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -15483,14 +15483,14 @@ Test Passed.
 55/88 Test: ThermoMechTotalLagrangian_Hex8_timing
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DRUN_TIME=3.0" "-DNUM_RUNS=2" "-P" "/projects/NT_Morph/morphormtests/tools/timer.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/ThermoMechTotalLagrangian_Hex8
-"ThermoMechTotalLagrangian_Hex8_timing" start time: Jun 02 03:06 MDT
+"ThermoMechTotalLagrangian_Hex8_timing" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ThermoMechTotalLagrangian_Hex8_timing" end time: Jun 02 03:06 MDT
+"ThermoMechTotalLagrangian_Hex8_timing" end time: Jun 04 03:04 MDT
 "ThermoMechTotalLagrangian_Hex8_timing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -15498,7 +15498,7 @@ Test Passed.
 56/88 Test: ThermoMechTotalLagrangian_Hex8_regression
 Command: "/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr/bin/cmake" "-DANALYZE_EXECUTABLE=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/bin/analyze" "-DCONFIG_FILE=input.xml" "-DOUTPUT_DATA=output_data" "-DGOLD_DATA=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermoMechTotalLagrangian_Hex8/gold.exo" "-DDIFF_CONF=/projects/NT_Morph/morphormtests/analyzetests/regression/ThermoMechTotalLagrangian_Hex8/exo.diff" "-DDIFF=/projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq/bin/exodiff" "-P" "/projects/NT_Morph/morphormtests/tools/compare.cmake"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/regression/ThermoMechTotalLagrangian_Hex8
-"ThermoMechTotalLagrangian_Hex8_regression" start time: Jun 02 03:06 MDT
+"ThermoMechTotalLagrangian_Hex8_regression" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 Teuchos::GlobalMPISession::GlobalMPISession(): started processor with name strallc and rank 0!
@@ -15522,18 +15522,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000031 s
-             time for numeric factorization:                    0.000066 s
-             total time spent:                                  0.000098 s
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000068 s
+             total time spent:                                  0.000097 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000017 s
-             total time spent:                                  0.000021 s
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000018 s
+             total time spent:                                  0.000022 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.924283e+02	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.001225e+02
 
@@ -15542,18 +15542,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000004 s
+             time for copying A into supernodes:                0.000005 s
              time for numeric factorization:                    0.000011 s
-             total time spent:                                  0.000015 s
+             total time spent:                                  0.000016 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000004 s
+             total time spent:                                  0.000005 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -15575,8 +15575,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000014 s
-             time for numeric factorization:                    0.000192 s
-             total time spent:                                  0.000206 s
+             time for numeric factorization:                    0.000194 s
+             total time spent:                                  0.000208 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15584,8 +15584,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000044 s
-             total time spent:                                  0.000045 s
+             time for numeric solve:                            0.000046 s
+             total time spent:                                  0.000047 s
 
  Cycle: 1.250000e-01	Increment: 1.250000e-01	N-R Itr: 0	Increment Norm: 8.822600e-02	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.555324e-02
 
@@ -15594,9 +15594,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000011 s
-             time for numeric factorization:                    0.000141 s
-             total time spent:                                  0.000152 s
+             time for copying A into supernodes:                0.000012 s
+             time for numeric factorization:                    0.000147 s
+             total time spent:                                  0.000159 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15604,7 +15604,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000014 s
+             time for numeric solve:                            0.000015 s
              total time spent:                                  0.000015 s
 
  Cycle: 1.250000e-01	Increment: 1.250000e-01	N-R Itr: 1	Increment Norm: 2.476358e-04	Relative Residual Norm: 1.307605e-02	Residual Norm: 2.033748e-04
@@ -15614,9 +15614,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000014 s
-             time for numeric factorization:                    0.000151 s
-             total time spent:                                  0.000164 s
+             time for copying A into supernodes:                0.000013 s
+             time for numeric factorization:                    0.000149 s
+             total time spent:                                  0.000163 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15634,9 +15634,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000011 s
-             time for numeric factorization:                    0.000138 s
-             total time spent:                                  0.000149 s
+             time for copying A into supernodes:                0.000012 s
+             time for numeric factorization:                    0.000149 s
+             total time spent:                                  0.000160 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15644,8 +15644,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000017 s
-             total time spent:                                  0.000018 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000015 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -15658,48 +15658,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000140 s
-             total time spent:                                  0.000154 s
-
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
-
- Cycle: 3.125000e-01	Increment: 1.875000e-01	N-R Itr: 0	Increment Norm: 1.328235e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.334456e-02
-
-TachoSolver: Factorize SymLU
-============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000140 s
-             total time spent:                                  0.000152 s
-
-TachoSolver: Solve SymLU
-========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
-
- Cycle: 3.125000e-01	Increment: 1.875000e-01	N-R Itr: 1	Increment Norm: 5.594573e-04	Relative Residual Norm: 1.967315e-02	Residual Norm: 4.592611e-04
-
-TachoSolver: Factorize SymLU
-============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000140 s
-             total time spent:                                  0.000153 s
+             time for numeric factorization:                    0.000147 s
+             total time spent:                                  0.000160 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15710,6 +15670,46 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000014 s
              total time spent:                                  0.000015 s
 
+ Cycle: 3.125000e-01	Increment: 1.875000e-01	N-R Itr: 0	Increment Norm: 1.328235e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.334456e-02
+
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000012 s
+             time for numeric factorization:                    0.000146 s
+             total time spent:                                  0.000158 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000014 s
+             total time spent:                                  0.000015 s
+
+ Cycle: 3.125000e-01	Increment: 1.875000e-01	N-R Itr: 1	Increment Norm: 5.594573e-04	Relative Residual Norm: 1.967315e-02	Residual Norm: 4.592611e-04
+
+TachoSolver: Factorize SymLU
+============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000014 s
+             time for numeric factorization:                    0.000147 s
+             total time spent:                                  0.000160 s
+
+TachoSolver: Solve SymLU
+========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000015 s
+             total time spent:                                  0.000015 s
+
  Cycle: 3.125000e-01	Increment: 1.875000e-01	N-R Itr: 2	Increment Norm: 2.181290e-08	Relative Residual Norm: 3.393043e-07	Residual Norm: 7.920910e-09
 
 TachoSolver: Factorize SymLU
@@ -15718,8 +15718,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000147 s
-             total time spent:                                  0.000159 s
+             time for numeric factorization:                    0.000151 s
+             total time spent:                                  0.000163 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15741,8 +15741,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000141 s
-             total time spent:                                  0.000154 s
+             time for numeric factorization:                    0.000148 s
+             total time spent:                                  0.000161 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15751,7 +15751,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
+             total time spent:                                  0.000015 s
 
  Cycle: 5.937500e-01	Increment: 2.812500e-01	N-R Itr: 0	Increment Norm: 2.003300e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 3.505015e-02
 
@@ -15761,8 +15761,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000141 s
-             total time spent:                                  0.000152 s
+             time for numeric factorization:                    0.000147 s
+             total time spent:                                  0.000159 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15771,7 +15771,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
+             total time spent:                                  0.000015 s
 
  Cycle: 5.937500e-01	Increment: 2.812500e-01	N-R Itr: 1	Increment Norm: 1.266426e-03	Relative Residual Norm: 2.964284e-02	Residual Norm: 1.038986e-03
 
@@ -15780,9 +15780,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000141 s
-             total time spent:                                  0.000154 s
+             time for copying A into supernodes:                0.000014 s
+             time for numeric factorization:                    0.000147 s
+             total time spent:                                  0.000161 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15791,7 +15791,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
+             total time spent:                                  0.000015 s
 
  Cycle: 5.937500e-01	Increment: 2.812500e-01	N-R Itr: 2	Increment Norm: 1.111172e-07	Relative Residual Norm: 1.145336e-06	Residual Norm: 4.014421e-08
 
@@ -15801,8 +15801,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000146 s
-             total time spent:                                  0.000158 s
+             time for numeric factorization:                    0.000170 s
+             total time spent:                                  0.000182 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15834,7 +15834,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000015 s
+             total time spent:                                  0.000014 s
 
  Cycle: 1.000000e+00	Increment: 4.062500e-01	N-R Itr: 0	Increment Norm: 2.917813e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 5.069963e-02
 
@@ -15843,9 +15843,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000139 s
-             total time spent:                                  0.000151 s
+             time for copying A into supernodes:                0.000011 s
+             time for numeric factorization:                    0.000141 s
+             total time spent:                                  0.000152 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15854,7 +15854,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000015 s
+             total time spent:                                  0.000014 s
 
  Cycle: 1.000000e+00	Increment: 4.062500e-01	N-R Itr: 1	Increment Norm: 2.665875e-03	Relative Residual Norm: 4.311895e-02	Residual Norm: 2.186115e-03
 
@@ -15864,8 +15864,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000013 s
-             time for numeric factorization:                    0.000139 s
-             total time spent:                                  0.000153 s
+             time for numeric factorization:                    0.000141 s
+             total time spent:                                  0.000154 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15883,9 +15883,9 @@ TachoSolver: Factorize SymLU
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000012 s
-             time for numeric factorization:                    0.000140 s
-             total time spent:                                  0.000152 s
+             time for copying A into supernodes:                0.000011 s
+             time for numeric factorization:                    0.000145 s
+             total time spent:                                  0.000156 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -15894,7 +15894,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000014 s
-             total time spent:                                  0.000014 s
+             total time spent:                                  0.000015 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -15910,7 +15910,7 @@ TachoSolver: Release
               EXODIFF	(Version: 3.26) Modified: 2023-05-01
               Authors:  Richard Drake, rrdrake@sandia.gov           
                         Greg Sjaardema, gdsjaar@sandia.gov          
-              Run on    2025/06/02   03:06:00 MDT
+              Run on    2025/06/04   03:04:22 MDT
    *****************************************************************
 
 Reading first file ... 
@@ -15982,7 +15982,7 @@ exodiff: Files are the same
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"ThermoMechTotalLagrangian_Hex8_regression" end time: Jun 02 03:06 MDT
+"ThermoMechTotalLagrangian_Hex8_regression" end time: Jun 04 03:04 MDT
 "ThermoMechTotalLagrangian_Hex8_regression" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -15990,7 +15990,7 @@ Test Passed.
 57/88 Test: runRealArrayUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/RealArrayUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runRealArrayUnitTests" start time: Jun 02 03:06 MDT
+"runRealArrayUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -15999,47 +15999,47 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.14e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.05e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_sin_UnitTest ... [Passed] (2.75e-05 sec)
-1. PlatoAnalyzeUnitTests_cos_UnitTest ... [Passed] (7.3e-06 sec)
-2. PlatoAnalyzeUnitTests_tan_UnitTest ... [Passed] (9.11e-06 sec)
-3. PlatoAnalyzeUnitTests_asin_UnitTest ... [Passed] (8.46e-06 sec)
-4. PlatoAnalyzeUnitTests_acos_UnitTest ... [Passed] (6.65e-06 sec)
-5. PlatoAnalyzeUnitTests_atan_UnitTest ... [Passed] (6.52e-06 sec)
-6. PlatoAnalyzeUnitTests_sinh_UnitTest ... [Passed] (6.97e-06 sec)
-7. PlatoAnalyzeUnitTests_cosh_UnitTest ... [Passed] (5.84e-06 sec)
-8. PlatoAnalyzeUnitTests_tanh_UnitTest ... [Passed] (6.48e-06 sec)
-9. PlatoAnalyzeUnitTests_asinh_UnitTest ... [Passed] (6.29e-06 sec)
-10. PlatoAnalyzeUnitTests_acosh_UnitTest ... [Passed] (6.35e-06 sec)
-11. PlatoAnalyzeUnitTests_atanh_UnitTest ... [Passed] (6.16e-06 sec)
-12. PlatoAnalyzeUnitTests_naturalLog_UnitTest ... [Passed] (6.2e-06 sec)
-13. PlatoAnalyzeUnitTests_commonLog_UnitTest ... [Passed] (6.27e-06 sec)
-14. PlatoAnalyzeUnitTests_exp_UnitTest ... [Passed] (5.79e-06 sec)
-15. PlatoAnalyzeUnitTests_sqr_UnitTest ... [Passed] (5.89e-06 sec)
-16. PlatoAnalyzeUnitTests_sqrt_UnitTest ... [Passed] (6.04e-06 sec)
-17. PlatoAnalyzeUnitTests_RealArray_unary_negative_UnitTest ... [Passed] (7.35e-06 sec)
-18. PlatoAnalyzeUnitTests_RealArray_unary_positive_UnitTest ... [Passed] (4.49e-06 sec)
-19. PlatoAnalyzeUnitTests_RealArray_operator_plus_UnitTest ... [Passed] (5.68e-06 sec)
-20. PlatoAnalyzeUnitTests_RealArray_operator_minus_UnitTest ... [Passed] (5.22e-06 sec)
-21. PlatoAnalyzeUnitTests_RealArray_operator_times_UnitTest ... [Passed] (4.9e-06 sec)
-22. PlatoAnalyzeUnitTests_RealArray_operator_divide_UnitTest ... [Passed] (5.11e-06 sec)
-23. PlatoAnalyzeUnitTests_RealArray_function_pow_UnitTest ... [Passed] (5.48e-06 sec)
-24. PlatoAnalyzeUnitTests_RealArray_function_pow2_UnitTest ... [Passed] (4.36e-06 sec)
-25. PlatoAnalyzeUnitTests_RealArray_operator_equals_UnitTest ... [Passed] (5.82e-06 sec)
+0. PlatoAnalyzeUnitTests_sin_UnitTest ... [Passed] (2.47e-05 sec)
+1. PlatoAnalyzeUnitTests_cos_UnitTest ... [Passed] (7.36e-06 sec)
+2. PlatoAnalyzeUnitTests_tan_UnitTest ... [Passed] (8.99e-06 sec)
+3. PlatoAnalyzeUnitTests_asin_UnitTest ... [Passed] (8.81e-06 sec)
+4. PlatoAnalyzeUnitTests_acos_UnitTest ... [Passed] (6.5e-06 sec)
+5. PlatoAnalyzeUnitTests_atan_UnitTest ... [Passed] (6.76e-06 sec)
+6. PlatoAnalyzeUnitTests_sinh_UnitTest ... [Passed] (7.03e-06 sec)
+7. PlatoAnalyzeUnitTests_cosh_UnitTest ... [Passed] (6.13e-06 sec)
+8. PlatoAnalyzeUnitTests_tanh_UnitTest ... [Passed] (6.39e-06 sec)
+9. PlatoAnalyzeUnitTests_asinh_UnitTest ... [Passed] (6.65e-06 sec)
+10. PlatoAnalyzeUnitTests_acosh_UnitTest ... [Passed] (6.42e-06 sec)
+11. PlatoAnalyzeUnitTests_atanh_UnitTest ... [Passed] (6.49e-06 sec)
+12. PlatoAnalyzeUnitTests_naturalLog_UnitTest ... [Passed] (6.06e-06 sec)
+13. PlatoAnalyzeUnitTests_commonLog_UnitTest ... [Passed] (6.34e-06 sec)
+14. PlatoAnalyzeUnitTests_exp_UnitTest ... [Passed] (5.93e-06 sec)
+15. PlatoAnalyzeUnitTests_sqr_UnitTest ... [Passed] (5.97e-06 sec)
+16. PlatoAnalyzeUnitTests_sqrt_UnitTest ... [Passed] (6.2e-06 sec)
+17. PlatoAnalyzeUnitTests_RealArray_unary_negative_UnitTest ... [Passed] (7.73e-06 sec)
+18. PlatoAnalyzeUnitTests_RealArray_unary_positive_UnitTest ... [Passed] (4.61e-06 sec)
+19. PlatoAnalyzeUnitTests_RealArray_operator_plus_UnitTest ... [Passed] (5.65e-06 sec)
+20. PlatoAnalyzeUnitTests_RealArray_operator_minus_UnitTest ... [Passed] (5.17e-06 sec)
+21. PlatoAnalyzeUnitTests_RealArray_operator_times_UnitTest ... [Passed] (4.91e-06 sec)
+22. PlatoAnalyzeUnitTests_RealArray_operator_divide_UnitTest ... [Passed] (5.2e-06 sec)
+23. PlatoAnalyzeUnitTests_RealArray_function_pow_UnitTest ... [Passed] (5.49e-06 sec)
+24. PlatoAnalyzeUnitTests_RealArray_function_pow2_UnitTest ... [Passed] (4.43e-06 sec)
+25. PlatoAnalyzeUnitTests_RealArray_operator_equals_UnitTest ... [Passed] (5.88e-06 sec)
 
-Total Time: 0.000259 sec
+Total Time: 0.000251 sec
 
 Summary: total = 26, run = 26, passed = 26, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.04 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"runRealArrayUnitTests" end time: Jun 02 03:06 MDT
+"runRealArrayUnitTests" end time: Jun 04 03:04 MDT
 "runRealArrayUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16047,7 +16047,7 @@ Test Passed.
 58/88 Test: runExpressionParserUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ExpressionParserUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runExpressionParserUnitTests" start time: Jun 02 03:06 MDT
+"runExpressionParserUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16056,145 +16056,145 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 4.12e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.33e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_ExpressionParser_double_UnitTest ... [Passed] (4.18e-05 sec)
-1. PlatoAnalyzeUnitTests_ExpressionParser_2Vars_UnitTest ... [Passed] (1.02e-05 sec)
-2. PlatoAnalyzeUnitTests_ExpressionParser_Exception_VariableNotDefined_UnitTest ... [Passed] (6.55e-05 sec)
-3. PlatoAnalyzeUnitTests_ExpressionParser_Exception_Increment_UnitTest ... [Passed] (2.26e-05 sec)
-4. PlatoAnalyzeUnitTests_ExpressionParser_Exception_Decrement_UnitTest ... [Passed] (2.05e-05 sec)
-5. PlatoAnalyzeUnitTests_ExpressionParser_Exception_DoubleCaret_UnitTest ... [Passed] (2.03e-05 sec)
-6. PlatoAnalyzeUnitTests_ExpressionParser_Exception_DoubleStar_UnitTest ... [Passed] (1.99e-05 sec)
-7. PlatoAnalyzeUnitTests_ExpressionParser_Exception_PlusMinus_UnitTest ... [Passed] (2.14e-05 sec)
-8. PlatoAnalyzeUnitTests_ExpressionParser_Exception_ExpressionIsEmpty_UnitTest ... [Passed] (1.23e-05 sec)
-9. PlatoAnalyzeUnitTests_ExpressionParser_Exception_BadParentheses_UnitTest ... [Passed] (2.15e-05 sec)
-10. PlatoAnalyzeUnitTests_ExpressionParser_Exception_NotAFunction_UnitTest ... [Passed] (2.11e-05 sec)
-11. PlatoAnalyzeUnitTests_ExpressionParser_Exception_SyntaxError_BadAssignment_UnitTest ... [Passed] (1.46e-05 sec)
-12. PlatoAnalyzeUnitTests_ExpressionParser_Exception_SyntaxError_ExtraSpace_UnitTest ... [Passed] (1.44e-05 sec)
-13. PlatoAnalyzeUnitTests_ExpressionParser_Exception_MissingOperator_UnitTest ... [Passed] (2.24e-05 sec)
-14. PlatoAnalyzeUnitTests_ExpressionParser_ExtraParen_UnitTest ... [Passed] (7.65e-06 sec)
-15. PlatoAnalyzeUnitTests_ExpressionParser_double_multi_UnitTest ... [Passed] (1.23e-05 sec)
-16. PlatoAnalyzeUnitTests_ExpressionParser_double_literals_UnitTest ... [Passed] (1.27e-05 sec)
-17. PlatoAnalyzeUnitTests_ExpressionParser_float_UnitTest ... [Passed] (2.22e-05 sec)
-18. PlatoAnalyzeUnitTests_ExpressionParser_sfad_1_UnitTest ... [Passed] (1.99e-05 sec)
-19. PlatoAnalyzeUnitTests_ExpressionParser_sfad_4_literals_UnitTest ... [Passed] (2.52e-05 sec)
+0. PlatoAnalyzeUnitTests_ExpressionParser_double_UnitTest ... [Passed] (4.65e-05 sec)
+1. PlatoAnalyzeUnitTests_ExpressionParser_2Vars_UnitTest ... [Passed] (1.04e-05 sec)
+2. PlatoAnalyzeUnitTests_ExpressionParser_Exception_VariableNotDefined_UnitTest ... [Passed] (6.69e-05 sec)
+3. PlatoAnalyzeUnitTests_ExpressionParser_Exception_Increment_UnitTest ... [Passed] (2.31e-05 sec)
+4. PlatoAnalyzeUnitTests_ExpressionParser_Exception_Decrement_UnitTest ... [Passed] (2.13e-05 sec)
+5. PlatoAnalyzeUnitTests_ExpressionParser_Exception_DoubleCaret_UnitTest ... [Passed] (2.09e-05 sec)
+6. PlatoAnalyzeUnitTests_ExpressionParser_Exception_DoubleStar_UnitTest ... [Passed] (2.05e-05 sec)
+7. PlatoAnalyzeUnitTests_ExpressionParser_Exception_PlusMinus_UnitTest ... [Passed] (2.01e-05 sec)
+8. PlatoAnalyzeUnitTests_ExpressionParser_Exception_ExpressionIsEmpty_UnitTest ... [Passed] (1.24e-05 sec)
+9. PlatoAnalyzeUnitTests_ExpressionParser_Exception_BadParentheses_UnitTest ... [Passed] (2.22e-05 sec)
+10. PlatoAnalyzeUnitTests_ExpressionParser_Exception_NotAFunction_UnitTest ... [Passed] (2.2e-05 sec)
+11. PlatoAnalyzeUnitTests_ExpressionParser_Exception_SyntaxError_BadAssignment_UnitTest ... [Passed] (1.54e-05 sec)
+12. PlatoAnalyzeUnitTests_ExpressionParser_Exception_SyntaxError_ExtraSpace_UnitTest ... [Passed] (1.52e-05 sec)
+13. PlatoAnalyzeUnitTests_ExpressionParser_Exception_MissingOperator_UnitTest ... [Passed] (2.31e-05 sec)
+14. PlatoAnalyzeUnitTests_ExpressionParser_ExtraParen_UnitTest ... [Passed] (7.98e-06 sec)
+15. PlatoAnalyzeUnitTests_ExpressionParser_double_multi_UnitTest ... [Passed] (1.29e-05 sec)
+16. PlatoAnalyzeUnitTests_ExpressionParser_double_literals_UnitTest ... [Passed] (1.34e-05 sec)
+17. PlatoAnalyzeUnitTests_ExpressionParser_float_UnitTest ... [Passed] (1.99e-05 sec)
+18. PlatoAnalyzeUnitTests_ExpressionParser_sfad_1_UnitTest ... [Passed] (2.31e-05 sec)
+19. PlatoAnalyzeUnitTests_ExpressionParser_sfad_4_literals_UnitTest ... [Passed] (2.73e-05 sec)
 20. PlatoAnalyzeUnitTests_Expr1_UnitTest ... 
 exp=-0.07073720166770290640467778 eq=-0.07073720166770290640467778  diff=0
-[Passed] (2.03e-05 sec)
+[Passed] (2.09e-05 sec)
 21. PlatoAnalyzeUnitTests_LongCeLambda_UnitTest ... 
 exp=-0.1650669986821219348271939 eq=-0.1650669986821219348271939  diff=0
-[Passed] (3.74e-05 sec)
+[Passed] (3.87e-05 sec)
 22. PlatoAnalyzeUnitTests_ShortCeLambda_UnitTest ... 
 exp=-186189390.9549331665039062 eq=-186189390.9549331665039062  diff=0
 
 exp=-186189390.9549331665039062 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=-186189390.9549331665039062  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
 
 computed=3734665416.847713470458984 gold=3734665416.847712516784668  diff=9.5367431640625e-07
-[Passed] (0.000124 sec)
+[Passed] (0.000128 sec)
 23. PlatoAnalyzeUnitTests_ShortCeMu_UnitTest ... 
 exp=507071119.7770240306854248 eq=507071119.7770240306854248  diff=0
 
 exp=507071119.7770240306854248 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=507071119.7770240306854248  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
 
 computed=-3577643137.836994171142578 gold=-3577643137.836994171142578  diff=0
-[Passed] (0.000109 sec)
+[Passed] (0.000112 sec)
 24. PlatoAnalyzeUnitTests_ShortCeAlpha_UnitTest ... 
 exp=31623675.0000000037252903 eq=31623675.0000000037252903  diff=0
 
 exp=31623675.0000000037252903 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=31623675.0000000037252903  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (5.25e-05 sec)
+[Passed] (5.44e-05 sec)
 25. PlatoAnalyzeUnitTests_ShortCmLambda_UnitTest ... 
 exp=71748196.2644832581281662 eq=71748196.2644832581281662  diff=0
 
 exp=71748196.2644832581281662 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=71748196.2644832581281662  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (7.44e-05 sec)
+[Passed] (7.74e-05 sec)
 26. PlatoAnalyzeUnitTests_ShortCmMu_UnitTest ... 
 exp=111207140.8784999996423721 eq=111207140.8784999996423721  diff=0
 
 exp=111207140.8784999996423721 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=111207140.8784999996423721  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (5.37e-05 sec)
+[Passed] (5.61e-05 sec)
 27. PlatoAnalyzeUnitTests_ShortCmAlpha_UnitTest ... 
 exp=139575635.1221219003200531 eq=139575635.1221219003200531  diff=0
 
 exp=139575635.1221219003200531 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=139575635.1221219003200531  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (5.09e-05 sec)
+[Passed] (5.32e-05 sec)
 28. PlatoAnalyzeUnitTests_ShortTeLambda_UnitTest ... 
 exp=0.01364728220261999906692818 eq=0.01364728220261999906692818  diff=0
 
 exp=0.01364728220261999906692818 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=0.01364728220261999906692818  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (4.88e-05 sec)
+[Passed] (5.11e-05 sec)
 29. PlatoAnalyzeUnitTests_ShortTeMu_UnitTest ... 
 exp=0.1335251306504167956301643 eq=0.1335251306504167956301643  diff=0
 
 exp=0.1335251306504167956301643 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=0.1335251306504167956301643  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
 
 computed=1.496385305172226232173216 gold=1.496385305172226232173216  diff=0
-[Passed] (0.000111 sec)
+[Passed] (0.000115 sec)
 30. PlatoAnalyzeUnitTests_ShortTeAlpha_UnitTest ... 
 exp=0.05777245418653365049976856 eq=0.05777245418653365049976856  diff=0
 
 exp=0.05777245418653365049976856 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=0.05777245418653365049976856  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (6.34e-05 sec)
+[Passed] (6.62e-05 sec)
 31. PlatoAnalyzeUnitTests_ShortJmLambda_UnitTest ... 
 exp=-12668408.10666458681225777 eq=-12668408.10666458681225777  diff=0
 
 exp=-12668408.10666458681225777 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=-12668408.10666458681225777  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (6.03e-05 sec)
+[Passed] (6.25e-05 sec)
 32. PlatoAnalyzeUnitTests_ShortJmMu_UnitTest ... 
 exp=46224500.00000002980232239 eq=46224500.00000002980232239  diff=0
 
 exp=46224500.00000002980232239 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=46224500.00000002980232239  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (5.28e-05 sec)
+[Passed] (5.43e-05 sec)
 33. PlatoAnalyzeUnitTests_ShortJmAlpha_UnitTest ... 
 exp=11639518.15099999867379665 eq=11639518.15099999867379665  diff=0
 
 exp=11639518.15099999867379665 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=11639518.15099999867379665  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (5.32e-05 sec)
+[Passed] (5.57e-05 sec)
 34. PlatoAnalyzeUnitTests_ShortCcMu_UnitTest ... 
 exp=-1036787.866015333216637373 eq=-1036787.866015333216637373  diff=0
 
 exp=-1036787.866015333216637373 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=-1036787.866015333216637373  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (7e-05 sec)
+[Passed] (7.28e-05 sec)
 35. PlatoAnalyzeUnitTests_ShortJcMu_UnitTest ... 
 exp=-0.0008639271004781123863836001 eq=-0.0008639271004781123863836001  diff=0
 
 exp=-0.0008639271004781123863836001 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=-0.0008639271004781123863836001  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (7.1e-05 sec)
+[Passed] (7.26e-05 sec)
 36. PlatoAnalyzeUnitTests_ShortTcMu_UnitTest ... 
 exp=0.01232804572869123684031312 eq=0.01232804572869123684031312  diff=0
 
 exp=0.01232804572869123684031312 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=0.01232804572869123684031312  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (6.53e-05 sec)
+[Passed] (6.55e-05 sec)
 37. PlatoAnalyzeUnitTests_Log10_UnitTest ... 
 exp=1 eq=1  diff=0
 
 exp=1 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=1  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (3.91e-05 sec)
+[Passed] (3.97e-05 sec)
 38. PlatoAnalyzeUnitTests_Log_UnitTest ... 
 exp=10 eq=10  diff=0
 
 exp=10 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=10  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
-[Passed] (4.12e-05 sec)
+[Passed] (4.23e-05 sec)
 39. PlatoAnalyzeUnitTests_C11_vs_Temperature_UnitTest ... 
 exp=11498603448.14209365844727 eq=11498603448.14209365844727  diff=0
 
 exp=11498603448.14209365844727 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ] eq=11498603448.14209365844727  diff=0 [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ]
 
 computed=-2793104.250891923438757658 gold=-2793104.250891923904418945  diff=4.656612873077392578125e-10
-[Passed] (7.69e-05 sec)
+[Passed] (7.92e-05 sec)
 
-Total Time: 0.00181 sec
+Total Time: 0.00188 sec
 
 Summary: total = 40, run = 40, passed = 40, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.04 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"runExpressionParserUnitTests" end time: Jun 02 03:06 MDT
+"runExpressionParserUnitTests" end time: Jun 04 03:04 MDT
 "runExpressionParserUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16202,7 +16202,7 @@ Test Passed.
 59/88 Test: runBLASUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/BLASUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runBLASUnitTests" start time: Jun 02 03:06 MDT
+"runBLASUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16211,29 +16211,29 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.11e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.85e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (4.95e-05 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (1.77e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (6.07e-06 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (3.74e-06 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00252 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_abs_UnitTest ... [Passed] (4.81e-05 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_dot_UnitTest ... [Passed] (1.72e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_norm_UnitTest ... [Passed] (6.15e-06 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_sum_UnitTest ... [Passed] (3.69e-06 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_fill_UnitTest ... [Passed] (0.00253 sec)
 5. PlatoAnalyzeUnitTests_PlatoMathHelpers_copy_UnitTest ... [Passed] (0.00101 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00864 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00106 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_scale_UnitTest ... [Passed] (0.00843 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_update_UnitTest ... [Passed] (0.00105 sec)
 
-Total Time: 0.0134 sec
+Total Time: 0.0132 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.15 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runBLASUnitTests" end time: Jun 02 03:06 MDT
+"runBLASUnitTests" end time: Jun 04 03:04 MDT
 "runBLASUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16241,7 +16241,7 @@ Test Passed.
 60/88 Test: runPlatoMathHelpersUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoMathHelpersUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runPlatoMathHelpersUnitTests" start time: Jun 02 03:06 MDT
+"runPlatoMathHelpersUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16250,43 +16250,43 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.27e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.39e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.00477 sec)
-1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (2.6e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (4.13e-05 sec)
-3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (1.92e-05 sec)
-4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.000149 sec)
-5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (6.63e-05 sec)
-6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00894 sec)
-7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00283 sec)
-8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... [Passed] (0.000146 sec)
-9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00265 sec)
-10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (1.71e-05 sec)
-11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (6.87e-06 sec)
-12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (6.8e-06 sec)
-13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (6.38e-06 sec)
-14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (2.08e-05 sec)
-15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (9.27e-06 sec)
-16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.000148 sec)
-17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (2.55e-05 sec)
-18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (2.32e-05 sec)
-19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (2.21e-05 sec)
-20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (3.8e-05 sec)
-21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (3.35e-05 sec)
-22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (5.91e-06 sec)
-23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00324 sec)
-24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.000126 sec)
-25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.00015 sec)
-26. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (5.11e-05 sec)
-27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (1.86e-05 sec)
-28. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (1.84e-05 sec)
+0. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_UnitTest ... [Passed] (0.0047 sec)
+1. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect_UnitTest ... [Passed] (2.5e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMathHelpers_FromToBlockMatrix_Rect2_UnitTest ... [Passed] (4.14e-05 sec)
+3. PlatoAnalyzeUnitTests_PlatoMathHelpers_is_same_UnitTest ... [Passed] (1.84e-05 sec)
+4. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect_UnitTest ... [Passed] (0.000145 sec)
+5. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_1_UnitTest ... [Passed] (6.43e-05 sec)
+6. PlatoAnalyzeUnitTests_PlatoMathHelpers_SortColumnEntries_UnitTest ... [Passed] (0.00913 sec)
+7. PlatoAnalyzeUnitTests_PlatoMathHelpers_ToFromFull_UnitTest ... [Passed] (0.00287 sec)
+8. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_2_UnitTest ... [Passed] (0.000139 sec)
+9. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusEqualsMatrix_UnitTest ... [Passed] (0.00262 sec)
+10. PlatoAnalyzeUnitTests_PlatoMathHelpers_GetDataAsNonBlock_UnitTest ... [Passed] (1.66e-05 sec)
+11. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSum_UnitTest ... [Passed] (7.22e-06 sec)
+12. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_1_UnitTest ... [Passed] (7.01e-06 sec)
+13. PlatoAnalyzeUnitTests_PlatoMathHelpers_InverseMultiply_2_UnitTest ... [Passed] (6.08e-06 sec)
+14. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbRowSummedInverseMultiply_UnitTest ... [Passed] (2.04e-05 sec)
+15. PlatoAnalyzeUnitTests_PlatoMathHelpers_RowSummedInverseMultiply_UnitTest ... [Passed] (9.35e-06 sec)
+16. PlatoAnalyzeUnitTests_PlatoMathHelpers_CondenseMatrix_1_UnitTest ... [Passed] (0.000159 sec)
+17. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_1_UnitTest ... [Passed] (2.9e-05 sec)
+18. PlatoAnalyzeUnitTests_PlatoMathHelpers_SlowDumbMatrixMinusMatrix_2_UnitTest ... [Passed] (2.23e-05 sec)
+19. PlatoAnalyzeUnitTests_PlatoMathHelpers_VectorTimesMatrixPlusVector_UnitTest ... [Passed] (1.18e-05 sec)
+20. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMinusMatrix_1_UnitTest ... [Passed] (3.83e-05 sec)
+21. PlatoAnalyzeUnitTests_PlatoMathHelpers_InvertLocalMatrices_UnitTest ... [Passed] (3.32e-05 sec)
+22. PlatoAnalyzeUnitTests_PlatoMathHelpers_ConditionalExpression_UnitTest ... [Passed] (5.96e-06 sec)
+23. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixTimesVectorPlusVector_UnitTest ... [Passed] (0.00317 sec)
+24. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_3_UnitTest ... [Passed] (0.000122 sec)
+25. PlatoAnalyzeUnitTests_PlatoMathHelpers_MatrixMatrixMultiply_Rect2_UnitTest ... [Passed] (0.000149 sec)
+26. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeBlockMatrix_UnitTest ... [Passed] (4.98e-05 sec)
+27. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeNonBlockMatrix_UnitTest ... [Passed] (1.79e-05 sec)
+28. PlatoAnalyzeUnitTests_PlatoMathHelpers_diagonalAveAbs_UnitTest ... [Passed] (1.88e-05 sec)
 29. PlatoAnalyzeUnitTests_PlatoMathHelpers_shiftDiagonal_UnitTest ... [Passed] (0.0141 sec)
 30. PlatoAnalyzeUnitTests_PlatoMathHelpers_TransposeSymmetricMatrix_UnitTest ... [Passed] (0.00274 sec)
 
-Total Time: 0.0406 sec
+Total Time: 0.0407 sec
 
 Summary: total = 31, run = 31, passed = 31, failed = 0
 
@@ -16295,7 +16295,7 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathHelpersUnitTests" end time: Jun 02 03:06 MDT
+"runPlatoMathHelpersUnitTests" end time: Jun 04 03:04 MDT
 "runPlatoMathHelpersUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16303,7 +16303,7 @@ Test Passed.
 61/88 Test: runCrsMatrixUtilsUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/CrsMatrixUtilsUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runCrsMatrixUtilsUnitTests" start time: Jun 02 03:06 MDT
+"runCrsMatrixUtilsUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16312,17 +16312,17 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.61e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.04e-06)
 
 Running unit tests ...
 
-0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (4.67e-06 sec)
-1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.64e-06 sec)
-2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.04e-06 sec)
-3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (1.32e-06 sec)
-4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (5.99e-06 sec)
+0. CrsMatrixUtils_SparsityPatternSymmetric_UnitTest ... [Passed] (5.95e-06 sec)
+1. CrsMatrixUtils_SparsityPatternSymmetricFull_UnitTest ... [Passed] (1.65e-06 sec)
+2. CrsMatrixUtils_SparsityPatternNonsymmetricUpperTri_UnitTest ... [Passed] (1.03e-06 sec)
+3. CrsMatrixUtils_SparsityPatternNonsymmetricLowerTri_UnitTest ... [Passed] (9.31e-07 sec)
+4. CrsMatrixUtils_SparsityPatternHash_UnitTest ... [Passed] (6.01e-06 sec)
 
-Total Time: 7.44e-05 sec
+Total Time: 7.8e-05 sec
 
 Summary: total = 5, run = 5, passed = 5, failed = 0
 
@@ -16331,7 +16331,7 @@ End Result: TEST PASSED
 Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"runCrsMatrixUtilsUnitTests" end time: Jun 02 03:06 MDT
+"runCrsMatrixUtilsUnitTests" end time: Jun 04 03:04 MDT
 "runCrsMatrixUtilsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16339,7 +16339,7 @@ Test Passed.
 62/88 Test: runElementUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElementUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElementUnitTests" start time: Jun 02 03:06 MDT
+"runElementUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16348,72 +16348,72 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 9.92e-06)
+Sorting tests by group name then by the order they were added ... (time = 1e-05)
 
 Running unit tests ...
 
-0. Bar2_Bar2_Constants_UnitTest ... [Passed] (3.99e-06 sec)
-1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.6e-06 sec)
-2. Bar2_BasisFunctions_UnitTest ... [Passed] (2.2e-05 sec)
-3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (9.87e-06 sec)
-4. Bar3_Bar3_Constants_UnitTest ... [Passed] (1.92e-06 sec)
-5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.45e-06 sec)
-6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (6.21e-06 sec)
-7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (6.92e-06 sec)
-8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.87e-06 sec)
-9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.15e-06 sec)
-10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (2.55e-06 sec)
-11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (4.1e-05 sec)
-12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (4.34e-06 sec)
-13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000164 sec)
-14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000134 sec)
-15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.31e-06 sec)
-16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (3.01e-06 sec)
-17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (1.86e-05 sec)
-18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.22e-06 sec)
-19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.15e-06 sec)
-20. Hex8_BasisFunctions_UnitTest ... [Passed] (0.000102 sec)
+0. Bar2_Bar2_Constants_UnitTest ... [Passed] (3.35e-06 sec)
+1. Bar2_MechanicsBar2_Constants_UnitTest ... [Passed] (2.48e-06 sec)
+2. Bar2_BasisFunctions_UnitTest ... [Passed] (1.99e-05 sec)
+3. Bar2_BasisFunctionGradients_UnitTest ... [Passed] (7.56e-06 sec)
+4. Bar3_Bar3_Constants_UnitTest ... [Passed] (1.77e-06 sec)
+5. Bar3_MechanicsBar3_Constants_UnitTest ... [Passed] (2.09e-06 sec)
+6. Bar3_Bar3_BasisFunctions_UnitTest ... [Passed] (3.63e-06 sec)
+7. Bar3_Bar3_BasisFunctionGradients_UnitTest ... [Passed] (6.79e-06 sec)
+8. Hex27_Hex27_Constants_UnitTest ... [Passed] (2.69e-06 sec)
+9. Hex27_MechanicsHex27_Constants_UnitTest ... [Passed] (2.14e-06 sec)
+10. Hex27_MechanicsHex27_CubWeightsSum_UnitTest ... [Passed] (2.69e-06 sec)
+11. Hex27_MechanicsHex27_FaceCubPoints_UnitTest ... [Passed] (4.13e-05 sec)
+12. Hex27_Hex27_FaceCubWeights_UnitTest ... [Passed] (4.08e-06 sec)
+13. Hex27_BasisFunctions_UnitTest ... [Passed] (0.000165 sec)
+14. Hex27_BasisFunctionGradients_UnitTest ... [Passed] (0.000137 sec)
+15. Hex8_Hex8_Constants_UnitTest ... [Passed] (1.3e-06 sec)
+16. Hex8_MechanicsHex8_Constants_UnitTest ... [Passed] (2.98e-06 sec)
+17. Hex8_MechanicsHex8_FaceCubPoints_UnitTest ... [Passed] (2.11e-05 sec)
+18. Hex8_Hex8_FaceCubWeights_UnitTest ... [Passed] (3.4e-06 sec)
+19. Hex8_MechanicsHex8_CubWeightsSum_UnitTest ... [Passed] (2.22e-06 sec)
+20. Hex8_BasisFunctions_UnitTest ... [Passed] (9.87e-05 sec)
 21. Hex8_BasisFunctionGradients_UnitTest ... [Passed] (4.06e-05 sec)
-22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (1.77e-05 sec)
-23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.44e-06 sec)
-24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.33e-06 sec)
-25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (6.02e-06 sec)
-26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (2.7e-06 sec)
-27. Quad4_BasisFunctions_UnitTest ... [Passed] (5.47e-06 sec)
+22. Hex8_JacobianParentCoords_UnitTest ... [Passed] (1.82e-05 sec)
+23. Quad4_Quad4_Constants_UnitTest ... [Passed] (2.54e-06 sec)
+24. Quad4_MechanicsQuad4_Constants_UnitTest ... [Passed] (2.32e-06 sec)
+25. Quad4_MechanicsQuad4_FaceCubPoints_UnitTest ... [Passed] (5.79e-06 sec)
+26. Quad4_Quad4_FaceCubWeights_UnitTest ... [Passed] (2.51e-06 sec)
+27. Quad4_BasisFunctions_UnitTest ... [Passed] (5.44e-06 sec)
 28. Quad4_BasisFunctionGradients_UnitTest ... [Passed] (1.54e-05 sec)
-29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.81e-06 sec)
-30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (8.14e-06 sec)
-31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (2.76e-06 sec)
-32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.28e-06 sec)
-33. Quad9_BasisFunctions_UnitTest ... [Passed] (1.88e-05 sec)
-34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (3.24e-05 sec)
+29. Quad9_Quad9_Constants_UnitTest ... [Passed] (1.92e-06 sec)
+30. Quad9_Quad9_FaceCubPoints_UnitTest ... [Passed] (8.64e-06 sec)
+31. Quad9_Quad9_FaceCubWeights_UnitTest ... [Passed] (2.89e-06 sec)
+32. Quad9_MechanicsQuad9_Constants_UnitTest ... [Passed] (2.32e-06 sec)
+33. Quad9_BasisFunctions_UnitTest ... [Passed] (1.87e-05 sec)
+34. Quad9_BasisFunctionGradients_UnitTest ... [Passed] (3.25e-05 sec)
 35. Tet10_Tet10_Constants_UnitTest ... [Passed] (2.32e-06 sec)
-36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (1.04e-05 sec)
-37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (2.71e-06 sec)
-38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.29e-06 sec)
-39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.21e-06 sec)
-40. Tet10_BasisFunctions_UnitTest ... [Passed] (2.27e-05 sec)
-41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (5.36e-05 sec)
+36. Tet10_Tet10_FaceCubPoints_UnitTest ... [Passed] (1.08e-05 sec)
+37. Tet10_Tet10_FaceCubWeights_UnitTest ... [Passed] (2.77e-06 sec)
+38. Tet10_MechanicsTet10_Constants_UnitTest ... [Passed] (2.31e-06 sec)
+39. Tet10_MechanicsTet10_CubWeightsSum_UnitTest ... [Passed] (2.15e-06 sec)
+40. Tet10_BasisFunctions_UnitTest ... [Passed] (3.3e-05 sec)
+41. Tet10_BasisFunctionGradients_UnitTest ... [Passed] (4.39e-05 sec)
 42. Tet10_IntegrateExpression_UnitTest ... [Passed] (0.00384 sec)
-43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (1.86e-05 sec)
-44. Tet10_SurfaceArea_UnitTest ... [Passed] (9.03e-06 sec)
-45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.68e-06 sec)
-46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.96e-06 sec)
-47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (2.26e-06 sec)
-48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.09e-06 sec)
-49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.12e-06 sec)
-50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (4.5e-06 sec)
-51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (2.17e-06 sec)
-52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (2.22e-06 sec)
-53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.36e-06 sec)
-54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (1.01e-05 sec)
-55. Tri6_Tri6_Constants_UnitTest ... [Passed] (1.99e-06 sec)
-56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (6.02e-06 sec)
-57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (2.51e-06 sec)
-58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (2.04e-06 sec)
-59. Tri6_BasisFunctions_UnitTest ... [Passed] (5.88e-05 sec)
-60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (1.94e-05 sec)
-61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (8.04e-06 sec)
+43. Tet10_JacobianParentCoords_UnitTest ... [Passed] (1.92e-05 sec)
+44. Tet10_SurfaceArea_UnitTest ... [Passed] (9.13e-06 sec)
+45. Tet4_Tet4_Constants_UnitTest ... [Passed] (2.78e-06 sec)
+46. Tet4_Tet4_FaceCubPoints_UnitTest ... [Passed] (4.74e-06 sec)
+47. Tet4_Tet4_FaceCubWeights_UnitTest ... [Passed] (2.16e-06 sec)
+48. Tet4_MechanicsTet4_CubWeightsSum_UnitTest ... [Passed] (2.16e-06 sec)
+49. Tri3_Tri3_Constants_UnitTest ... [Passed] (2.2e-06 sec)
+50. Tri3_Tri3_FaceCubPoints_UnitTest ... [Passed] (4.06e-06 sec)
+51. Tri3_Tri3_FaceCubWeights_UnitTest ... [Passed] (2.15e-06 sec)
+52. Tri3_MechanicsTri3_Constants_UnitTest ... [Passed] (1.97e-06 sec)
+53. Tri3_BasisFunctions_UnitTest ... [Passed] (3.51e-06 sec)
+54. Tri3_BasisFunctionGradients_UnitTest ... [Passed] (1.03e-05 sec)
+55. Tri6_Tri6_Constants_UnitTest ... [Passed] (2.07e-06 sec)
+56. Tri6_Tri6_FaceCubPoints_UnitTest ... [Passed] (6.08e-06 sec)
+57. Tri6_Tri6_FaceCubWeights_UnitTest ... [Passed] (2.41e-06 sec)
+58. Tri6_MechanicsTri6_Constants_UnitTest ... [Passed] (1.94e-06 sec)
+59. Tri6_BasisFunctions_UnitTest ... [Passed] (5.94e-05 sec)
+60. Tri6_BasisFunctionGradients_UnitTest ... [Passed] (1.91e-05 sec)
+61. Tri6_JacobianParentCoords_UnitTest ... [Passed] (8.48e-06 sec)
 
 Total Time: 0.00496 sec
 
@@ -16424,7 +16424,7 @@ End Result: TEST PASSED
 Test time =   0.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runElementUnitTests" end time: Jun 02 03:06 MDT
+"runElementUnitTests" end time: Jun 04 03:04 MDT
 "runElementUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16432,7 +16432,7 @@ Test Passed.
 63/88 Test: runLinearMaterialModelUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/LinearMaterialModelUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runLinearMaterialModelUnitTests" start time: Jun 02 03:06 MDT
+"runLinearMaterialModelUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16441,42 +16441,42 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.55e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.77e-06)
 
 Running unit tests ...
 
-0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000142 sec)
-1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000105 sec)
-2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.1e-05 sec)
-3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.83e-05 sec)
-4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.7e-05 sec)
-5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.41e-05 sec)
-6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.4e-05 sec)
-7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.4e-05 sec)
-8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.93e-05 sec)
-9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.44e-05 sec)
-10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (2.98e-05 sec)
-11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (9.6e-05 sec)
-12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.42e-05 sec)
-13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (4.09e-05 sec)
-14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.99e-05 sec)
-15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.85e-05 sec)
-16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.8e-05 sec)
+0. LinearElasticMaterialTest_Orthotropic1D_UnitTest ... [Passed] (0.000141 sec)
+1. LinearElasticMaterialTest_Orthotropic1D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (0.000108 sec)
+2. LinearElasticMaterialTest_Orthotropic1D_YoungModulusKeyword_Error_UnitTest ... [Passed] (2.14e-05 sec)
+3. LinearElasticMaterialTest_Orthotropic2D_UnitTest ... [Passed] (4.94e-05 sec)
+4. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioKeyword_Error_UnitTest ... [Passed] (2.8e-05 sec)
+5. LinearElasticMaterialTest_Orthotropic2D_ShearModulusKeyword_Error_UnitTest ... [Passed] (2.44e-05 sec)
+6. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (2.44e-05 sec)
+7. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (2.51e-05 sec)
+8. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (2.77e-05 sec)
+9. LinearElasticMaterialTest_Orthotropic2D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (2.81e-05 sec)
+10. LinearElasticMaterialTest_Orthotropic2D_PoissonRatioXYCondition_Error_UnitTest ... [Passed] (3.1e-05 sec)
+11. LinearElasticMaterialTest_Orthotropic3D_UnitTest ... [Passed] (9.77e-05 sec)
+12. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXKeyword_Error_UnitTest ... [Passed] (4.51e-05 sec)
+13. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYKeyword_Error_UnitTest ... [Passed] (5.16e-05 sec)
+14. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZKeyword_Error_UnitTest ... [Passed] (3.93e-05 sec)
+15. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZKeyword_Error_UnitTest ... [Passed] (3.79e-05 sec)
+16. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZKeyword_Error_UnitTest ... [Passed] (3.78e-05 sec)
 17. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYKeyword_Error_UnitTest ... [Passed] (3.77e-05 sec)
-18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.67e-05 sec)
-19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.65e-05 sec)
-20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.57e-05 sec)
-21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.5e-05 sec)
-22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.52e-05 sec)
-23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.49e-05 sec)
-24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.75e-05 sec)
-25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.66e-05 sec)
+18. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXYKeyword_Error_UnitTest ... [Passed] (3.68e-05 sec)
+19. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioXZKeyword_Error_UnitTest ... [Passed] (3.61e-05 sec)
+20. LinearElasticMaterialTest_Orthotropic3D_PoissonsRatioYZKeyword_Error_UnitTest ... [Passed] (3.59e-05 sec)
+21. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusXCondition_Error_UnitTest ... [Passed] (3.51e-05 sec)
+22. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusYCondition_Error_UnitTest ... [Passed] (3.49e-05 sec)
+23. LinearElasticMaterialTest_Orthotropic3D_YoungsModulusZCondition_Error_UnitTest ... [Passed] (3.47e-05 sec)
+24. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXYCondition_Error_UnitTest ... [Passed] (3.46e-05 sec)
+25. LinearElasticMaterialTest_Orthotropic3D_ShearModulusXZCondition_Error_UnitTest ... [Passed] (3.68e-05 sec)
 26. LinearElasticMaterialTest_Orthotropic3D_ShearModulusYZCondition_Error_UnitTest ... [Passed] (3.54e-05 sec)
-27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.51e-05 sec)
-28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.48e-05 sec)
-29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.46e-05 sec)
+27. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXYCondition_Error_UnitTest ... [Passed] (3.48e-05 sec)
+28. LinearElasticMaterialTest_Orthotropic3D_PoissonRationXZCondition_Error_UnitTest ... [Passed] (3.47e-05 sec)
+29. LinearElasticMaterialTest_Orthotropic3D_PoissonRationYZCondition_Error_UnitTest ... [Passed] (3.44e-05 sec)
 
-Total Time: 0.00138 sec
+Total Time: 0.0014 sec
 
 Summary: total = 30, run = 30, passed = 30, failed = 0
 
@@ -16485,7 +16485,7 @@ End Result: TEST PASSED
 Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"runLinearMaterialModelUnitTests" end time: Jun 02 03:06 MDT
+"runLinearMaterialModelUnitTests" end time: Jun 04 03:04 MDT
 "runLinearMaterialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16493,7 +16493,7 @@ Test Passed.
 64/88 Test: runMaterialBasisUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/MaterialBasisUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runMaterialBasisUnitTests" start time: Jun 02 03:06 MDT
+"runMaterialBasisUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16502,7 +16502,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.33e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.12e-06)
 
 Running unit tests ...
 
@@ -16516,90 +16516,17 @@ Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00, 0.00000000
 REPORT: Reading basis
 Normalizing vector{2.00000000000000000e+00, 0.00000000000000000e+00, 0.00000000000000000e+00}
 
-[Passed] (0.000166 sec)
+[Passed] (0.000163 sec)
 1. PlatoAnalyzeUnitTests_MaterialBasis_Parse_2D_UnitTest ... 
 
 REPORT: Reading basis
 Normalizing vector{0.00000000000000000e+00, -2.00000000000000000e+00}
 
-[Passed] (4.78e-05 sec)
-2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (5.34e-05 sec)
-3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (5.64e-05 sec)
+[Passed] (4.71e-05 sec)
+2. PlatoAnalyzeUnitTests_MaterialBasis_TransformVector_3D_UnitTest ... [Passed] (4.91e-05 sec)
+3. PlatoAnalyzeUnitTests_MaterialBasis_TransformTensorFromBasis_3D_UnitTest ... [Passed] (5.94e-05 sec)
 
-Total Time: 0.000362 sec
-
-Summary: total = 4, run = 4, passed = 4, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.03 sec
-----------------------------------------------------------
-Test Passed.
-"runMaterialBasisUnitTests" end time: Jun 02 03:06 MDT
-"runMaterialBasisUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-65/88 Testing: runPlatoMaterialModelUnitTests
-65/88 Test: runPlatoMaterialModelUnitTests
-Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoMaterialModelUnitTests"
-Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runPlatoMaterialModelUnitTests" start time: Jun 02 03:06 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 1.49e-06)
-
-Running unit tests ...
-
-0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000159 sec)
-1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (1.05e-05 sec)
-2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000106 sec)
-3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000708 sec)
-4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (7.54e-05 sec)
-5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000711 sec)
-6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (6.84e-05 sec)
-
-Total Time: 0.00191 sec
-
-Summary: total = 7, run = 7, passed = 7, failed = 0
-
-End Result: TEST PASSED
-<end of output>
-Test time =   0.12 sec
-----------------------------------------------------------
-Test Passed.
-"runPlatoMaterialModelUnitTests" end time: Jun 02 03:06 MDT
-"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
-----------------------------------------------------------
-
-66/88 Testing: runPlatoMathTypesUnitTests
-66/88 Test: runPlatoMathTypesUnitTests
-Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoMathTypesUnitTests"
-Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runPlatoMathTypesUnitTests" start time: Jun 02 03:06 MDT
-Output:
-----------------------------------------------------------
-
-***
-*** Unit test suite ...
-***
-
-
-Sorting tests by group name then by the order they were added ... (time = 1.73e-06)
-
-Running unit tests ...
-
-0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000186 sec)
-1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.8e-05 sec)
-2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.87e-05 sec)
-3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (4.63e-06 sec)
-
-Total Time: 0.000292 sec
+Total Time: 0.000359 sec
 
 Summary: total = 4, run = 4, passed = 4, failed = 0
 
@@ -16608,7 +16535,80 @@ End Result: TEST PASSED
 Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoMathTypesUnitTests" end time: Jun 02 03:06 MDT
+"runMaterialBasisUnitTests" end time: Jun 04 03:04 MDT
+"runMaterialBasisUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/88 Testing: runPlatoMaterialModelUnitTests
+65/88 Test: runPlatoMaterialModelUnitTests
+Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoMaterialModelUnitTests"
+Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
+"runPlatoMaterialModelUnitTests" start time: Jun 04 03:04 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.79e-06)
+
+Running unit tests ...
+
+0. PlatoAnalyzeUnitTests_PlatoMaterialModel_ScalarFunctor_UnitTest ... [Passed] (0.000158 sec)
+1. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorConstant_UnitTest ... [Passed] (1.05e-05 sec)
+2. PlatoAnalyzeUnitTests_PlatoMaterialModel_TensorFunctor_UnitTest ... [Passed] (0.000101 sec)
+3. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtFunctor_UnitTest ... [Passed] (0.000725 sec)
+4. PlatoAnalyzeUnitTests_PlatoMaterialModel_Rank4VoigtConstant_UnitTest ... [Passed] (7.69e-05 sec)
+5. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessFunctor_UnitTest ... [Passed] (0.000722 sec)
+6. PlatoAnalyzeUnitTests_PlatoMaterialModel_IsotropicStiffnessConstant_UnitTest ... [Passed] (6.76e-05 sec)
+
+Total Time: 0.00193 sec
+
+Summary: total = 7, run = 7, passed = 7, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoMaterialModelUnitTests" end time: Jun 04 03:04 MDT
+"runPlatoMaterialModelUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/88 Testing: runPlatoMathTypesUnitTests
+66/88 Test: runPlatoMathTypesUnitTests
+Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoMathTypesUnitTests"
+Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
+"runPlatoMathTypesUnitTests" start time: Jun 04 03:04 MDT
+Output:
+----------------------------------------------------------
+
+***
+*** Unit test suite ...
+***
+
+
+Sorting tests by group name then by the order they were added ... (time = 1.47e-06)
+
+Running unit tests ...
+
+0. PlatoMathTypesTests_Matrix_UnitTest ... [Passed] (0.000189 sec)
+1. PlatoMathTypesTests_Math_UnitTest ... [Passed] (4.81e-05 sec)
+2. PlatoMathTypesTests_Eigen_UnitTest ... [Passed] (1.89e-05 sec)
+3. PlatoMathTypesTests_trace_UnitTest ... [Passed] (5.1e-06 sec)
+
+Total Time: 0.0003 sec
+
+Summary: total = 4, run = 4, passed = 4, failed = 0
+
+End Result: TEST PASSED
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"runPlatoMathTypesUnitTests" end time: Jun 04 03:04 MDT
 "runPlatoMathTypesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16616,7 +16616,7 @@ Test Passed.
 67/88 Test: runPlatoSpatialModelUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/PlatoSpatialModelUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runPlatoSpatialModelUnitTests" start time: Jun 02 03:06 MDT
+"runPlatoSpatialModelUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16625,27 +16625,27 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.66e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.15e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00857 sec)
-1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00924 sec)
-2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00225 sec)
-3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.00225 sec)
-4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00248 sec)
-5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.0025 sec)
+0. PlatoAnalyzeUnitTests_PlatoMask_UnitTest ... [Passed] (0.00381 sec)
+1. PlatoAnalyzeUnitTests_PlatoModel_UnitTest ... [Passed] (0.00978 sec)
+2. PlatoAnalyzeUnitTests_DefaultBlockNotMarkedAsFixed_UnitTest ... [Passed] (0.00234 sec)
+3. PlatoAnalyzeUnitTests_FixedBlockIsMarked_UnitTest ... [Passed] (0.0023 sec)
+4. PlatoAnalyzeUnitTests_DefaultBlockWorksetControlUnchanged_UnitTest ... [Passed] (0.00254 sec)
+5. PlatoAnalyzeUnitTests_FixedBlockWorksetControlGivesOnes_UnitTest ... [Passed] (0.00253 sec)
 
-Total Time: 0.0274 sec
+Total Time: 0.0234 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.16 sec
+Test time =   0.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runPlatoSpatialModelUnitTests" end time: Jun 02 03:06 MDT
+"runPlatoSpatialModelUnitTests" end time: Jun 04 03:04 MDT
 "runPlatoSpatialModelUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16653,7 +16653,7 @@ Test Passed.
 68/88 Test: runReadDataUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ReadDataUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runReadDataUnitTests" start time: Jun 02 03:06 MDT
+"runReadDataUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16662,24 +16662,24 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.61e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.56e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (3.83e-06 sec)
-1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.25e-06 sec)
-2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (8.28e-06 sec)
+0. PlatoAnalyzeUnitTests_getFileExtensionV_UnitTest ... [Passed] (3.86e-06 sec)
+1. PlatoAnalyzeUnitTests_trim_UnitTest ... [Passed] (3.44e-06 sec)
+2. PlatoAnalyzeUnitTests_split_UnitTest ... [Passed] (8.91e-06 sec)
 
-Total Time: 7.28e-05 sec
+Total Time: 7.67e-05 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.13 sec
+Test time =   0.12 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadDataUnitTests" end time: Jun 02 03:06 MDT
+"runReadDataUnitTests" end time: Jun 04 03:04 MDT
 "runReadDataUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16687,7 +16687,7 @@ Test Passed.
 69/88 Test: runTensorNormUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/TensorNormUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runTensorNormUnitTests" start time: Jun 02 03:06 MDT
+"runTensorNormUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16696,15 +16696,15 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.27e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.26e-06)
 
 Running unit tests ...
 
-0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000132 sec)
-1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (4.41e-05 sec)
-2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (3.35e-05 sec)
+0. TensorNormTests_VonMisesPNormDefaultVolumeScaling_UnitTest ... [Passed] (0.000129 sec)
+1. TensorNormTests_VonMisesPNormSpecifiedVolumeScaling_UnitTest ... [Passed] (4.24e-05 sec)
+2. TensorNormTests_VonMisesPNormNoVolumeScaling_UnitTest ... [Passed] (3.26e-05 sec)
 
-Total Time: 0.000244 sec
+Total Time: 0.000236 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -16713,7 +16713,7 @@ End Result: TEST PASSED
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"runTensorNormUnitTests" end time: Jun 02 03:06 MDT
+"runTensorNormUnitTests" end time: Jun 04 03:04 MDT
 "runTensorNormUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16721,7 +16721,7 @@ Test Passed.
 70/88 Test: runReadWriteUtilitiesUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ReadWriteUtilitiesUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runReadWriteUtilitiesUnitTests" start time: Jun 02 03:06 MDT
+"runReadWriteUtilitiesUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16730,7 +16730,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 7.54e-07)
+Sorting tests by group name then by the order they were added ... (time = 1.21e-06)
 
 Running unit tests ...
 
@@ -16779,17 +16779,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000029 s
-             time for numeric factorization:                    0.000040 s
-             total time spent:                                  0.000069 s
+             time for numeric factorization:                    0.000041 s
+             total time spent:                                  0.000070 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000038 s
-             total time spent:                                  0.000042 s
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000027 s
+             total time spent:                                  0.000030 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 2.102049e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 5.270463e-01
 
@@ -16798,7 +16798,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000004 s
+             time for copying A into supernodes:                0.000003 s
              time for numeric factorization:                    0.000005 s
              total time spent:                                  0.000008 s
 
@@ -16818,9 +16818,9 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00641 sec)
+[Passed] (0.00637 sec)
 
-Total Time: 0.00645 sec
+Total Time: 0.00641 sec
 
 Summary: total = 1, run = 1, passed = 1, failed = 0
 
@@ -16829,7 +16829,7 @@ End Result: TEST PASSED
 Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"runReadWriteUtilitiesUnitTests" end time: Jun 02 03:06 MDT
+"runReadWriteUtilitiesUnitTests" end time: Jun 04 03:04 MDT
 "runReadWriteUtilitiesUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -16837,7 +16837,7 @@ Test Passed.
 71/88 Test: runAugmentedLagrangianCriterionUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/AugmentedLagrangianCriterionUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runAugmentedLagrangianCriterionUnitTests" start time: Jun 02 03:06 MDT
+"runAugmentedLagrangianCriterionUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -16846,23 +16846,23 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.15e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.32e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000139 sec)
-1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (7.01e-05 sec)
-2. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_PerDomain_UnitTest ... [Passed] (4.28e-05 sec)
-3. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (0.000123 sec)
-4. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (2.78e-05 sec)
-5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (1.74e-05 sec)
-6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (1.52e-05 sec)
-7. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (1.44e-05 sec)
-8. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00264 sec)
+0. PlatoAnalyzeUnitTests_AugLagDataMng_ParseDefaults_UnitTest ... [Passed] (0.000135 sec)
+1. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_UnitTest ... [Passed] (7.03e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLagDataMng_ParseInputs_PerDomain_UnitTest ... [Passed] (4.32e-05 sec)
+3. PlatoAnalyzeUnitTests_AugLagDataMng_AllocateContainers_UnitTest ... [Passed] (0.000128 sec)
+4. PlatoAnalyzeUnitTests_AugLagDataMng_Initialize_UnitTest ... [Passed] (2.8e-05 sec)
+5. PlatoAnalyzeUnitTests_AugLagDataMng_UpdateLagrangeMultipliers_UnitTest ... [Passed] (1.85e-05 sec)
+6. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_1_UnitTest ... [Passed] (1.56e-05 sec)
+7. PlatoAnalyzeUnitTests_AugLagDataMng_UpdatePenaltyValues_2_UnitTest ... [Passed] (1.56e-05 sec)
+8. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises2D_UnitTest ... [Passed] (0.00259 sec)
 9. PlatoAnalyzeUnitTests_MassCriterion_Normalized_Evaluate_UnitTest ... Function: F-0 Value: 0.500000
-[Passed] (0.00822 sec)
+[Passed] (0.00879 sec)
 10. PlatoAnalyzeUnitTests_MassCriterion_NotNormalized_Evaluate_UnitTest ... Function: F-0 Value: 1.000000
-[Passed] (0.00113 sec)
+[Passed] (0.00114 sec)
 11. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_Evaluate_VonMises3D_UnitTest ... [Passed] (0.00239 sec)
 12. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
@@ -16916,7 +16916,7 @@ Function: F-0 Value: 239135.854136
 Function: F-0 Value: 239135.854171
 Function: F-0 Value: 239135.854124
 1.00000000e-10     1.16832163e+05     1.16832283e+05     1.19670319e-01
-[Passed] (0.00326 sec)
+[Passed] (0.00325 sec)
 13. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 287055.186012
@@ -17022,7 +17022,7 @@ Function: F-0 Value: 239135.854146
 Function: F-0 Value: 239135.854150
 Function: F-0 Value: 239135.854145
 1.00000000e-10     1.22435591e+04     1.22433994e+04     1.59732442e-01
-[Passed] (0.00329 sec)
+[Passed] (0.0033 sec)
 15. PlatoAnalyzeUnitTests_StrengthConstraintCriterion_VonMises_GradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 32209.081561
@@ -17075,11 +17075,11 @@ Function: F-0 Value: 32041.838060
 Function: F-0 Value: 32041.838060
 Function: F-0 Value: 32041.838059
 1.00000000e-10     1.66917085e+03     1.66893794e+03     2.32910006e-01
-[Passed] (0.0184 sec)
+[Passed] (0.0194 sec)
 16. PlatoAnalyzeUnitTests_LocalConstraintPlusMass_GradientZ_3D_UnitTest ... Summary: GraphTools (Metis)
 ===========================
   Time
-             time for reordering:   0.000871 s
+             time for reordering:   0.000903 s
 
 TachoSolver: Analyze Linear System
 ==================================
@@ -17087,9 +17087,9 @@ Summary: SymbolicFactorize
 ==========================
   Time
              time for symbolic factorization:                   0.000125 s
-             time for allocation of supernode data structure:   0.000967 s
+             time for allocation of supernode data structure:   0.000966 s
              time for additional calculations:                  0.000008 s
-             total time spent:                                  0.001100 s
+             total time spent:                                  0.001099 s
 
   Linear system A
              number of equations:                                   1029
@@ -17116,9 +17116,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000441 s
-             time for numeric factorization:                    0.002112 s
-             total time spent:                                  0.002553 s
+             time for copying A into supernodes:                0.000436 s
+             time for numeric factorization:                    0.002113 s
+             total time spent:                                  0.002549 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17126,16 +17126,16 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    5.703 GFLOP/s
+             gflop/s for numeric factorization:                    5.699 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000006 s
-             time for numeric solve:                            0.000147 s
-             total time spent:                                  0.000153 s
+             time for extra work e.g.,copy rhs:                 0.000007 s
+             time for numeric solve:                            0.000150 s
+             total time spent:                                  0.000156 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17146,9 +17146,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000455 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002420 s
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001970 s
+             total time spent:                                  0.002424 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17156,7 +17156,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.128 GFLOP/s
+             gflop/s for numeric factorization:                    6.112 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17164,8 +17164,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000136 s
-             total time spent:                                  0.000139 s
+             time for numeric solve:                            0.000137 s
+             total time spent:                                  0.000140 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17179,9 +17179,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001969 s
-             total time spent:                                  0.002422 s
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002419 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17189,7 +17189,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.115 GFLOP/s
+             gflop/s for numeric factorization:                    6.126 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17197,8 +17197,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000138 s
-             total time spent:                                  0.000141 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17207,9 +17207,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000454 s
-             time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002417 s
+             time for copying A into supernodes:                0.000448 s
+             time for numeric factorization:                    0.001962 s
+             total time spent:                                  0.002410 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17217,7 +17217,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.136 GFLOP/s
+             gflop/s for numeric factorization:                    6.138 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17225,8 +17225,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000156 s
-             total time spent:                                  0.000159 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17237,9 +17237,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000435 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002397 s
+             time for copying A into supernodes:                0.000433 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002402 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17247,7 +17247,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.138 GFLOP/s
+             gflop/s for numeric factorization:                    6.119 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17272,9 +17272,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002416 s
+             time for copying A into supernodes:                0.000455 s
+             time for numeric factorization:                    0.001962 s
+             total time spent:                                  0.002417 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17282,7 +17282,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.134 GFLOP/s
+             gflop/s for numeric factorization:                    6.138 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17290,8 +17290,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000137 s
-             total time spent:                                  0.000140 s
+             time for numeric solve:                            0.000135 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17302,9 +17302,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000449 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002414 s
+             time for copying A into supernodes:                0.000456 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002419 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17312,7 +17312,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.129 GFLOP/s
+             gflop/s for numeric factorization:                    6.136 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17337,9 +17337,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000455 s
+             time for copying A into supernodes:                0.000451 s
              time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002418 s
+             total time spent:                                  0.002414 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17355,7 +17355,7 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
+             time for numeric solve:                            0.000136 s
              total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
@@ -17367,9 +17367,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000455 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002417 s
+             time for copying A into supernodes:                0.000451 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002416 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17377,7 +17377,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.137 GFLOP/s
+             gflop/s for numeric factorization:                    6.129 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17385,8 +17385,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000134 s
+             total time spent:                                  0.000137 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17402,9 +17402,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000431 s
-             time for numeric factorization:                    0.001967 s
-             total time spent:                                  0.002398 s
+             time for copying A into supernodes:                0.000433 s
+             time for numeric factorization:                    0.001964 s
+             total time spent:                                  0.002397 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17412,7 +17412,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.123 GFLOP/s
+             gflop/s for numeric factorization:                    6.130 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17420,8 +17420,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17433,8 +17433,8 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
              time for copying A into supernodes:                0.000450 s
-             time for numeric factorization:                    0.001960 s
-             total time spent:                                  0.002411 s
+             time for numeric factorization:                    0.001970 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17442,7 +17442,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.143 GFLOP/s
+             gflop/s for numeric factorization:                    6.112 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17450,8 +17450,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000138 s
+             total time spent:                                  0.000141 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17467,9 +17467,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000450 s
-             time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002413 s
+             time for copying A into supernodes:                0.000453 s
+             time for numeric factorization:                    0.001964 s
+             total time spent:                                  0.002417 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17477,7 +17477,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.136 GFLOP/s
+             gflop/s for numeric factorization:                    6.131 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17485,8 +17485,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17497,9 +17497,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002415 s
+             time for copying A into supernodes:                0.000448 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002416 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17507,7 +17507,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.138 GFLOP/s
+             gflop/s for numeric factorization:                    6.119 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17516,7 +17516,7 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
              time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000137 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17532,9 +17532,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000452 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002416 s
+             time for copying A into supernodes:                0.000448 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002411 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17542,7 +17542,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.132 GFLOP/s
+             gflop/s for numeric factorization:                    6.136 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17550,8 +17550,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17562,9 +17562,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000428 s
-             time for numeric factorization:                    0.001958 s
-             total time spent:                                  0.002386 s
+             time for copying A into supernodes:                0.000434 s
+             time for numeric factorization:                    0.001964 s
+             total time spent:                                  0.002397 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17572,7 +17572,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.150 GFLOP/s
+             gflop/s for numeric factorization:                    6.133 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17580,8 +17580,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000137 s
+             total time spent:                                  0.000140 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17598,8 +17598,8 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
              time for copying A into supernodes:                0.000452 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002414 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17607,7 +17607,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.138 GFLOP/s
+             gflop/s for numeric factorization:                    6.118 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17615,8 +17615,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000138 s
-             total time spent:                                  0.000141 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17627,9 +17627,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000448 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002410 s
+             time for copying A into supernodes:                0.000449 s
+             time for numeric factorization:                    0.001971 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17637,7 +17637,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.137 GFLOP/s
+             gflop/s for numeric factorization:                    6.111 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17662,9 +17662,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000456 s
-             time for numeric factorization:                    0.001961 s
-             total time spent:                                  0.002417 s
+             time for copying A into supernodes:                0.000452 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002415 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17672,7 +17672,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.140 GFLOP/s
+             gflop/s for numeric factorization:                    6.134 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17680,8 +17680,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17692,9 +17692,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000455 s
-             time for numeric factorization:                    0.001966 s
-             total time spent:                                  0.002421 s
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002417 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17702,7 +17702,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.125 GFLOP/s
+             gflop/s for numeric factorization:                    6.133 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17711,7 +17711,7 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
              time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000137 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17727,9 +17727,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001966 s
-             total time spent:                                  0.002418 s
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17737,7 +17737,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.126 GFLOP/s
+             gflop/s for numeric factorization:                    6.128 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17745,8 +17745,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17757,9 +17757,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000451 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002416 s
+             time for copying A into supernodes:                0.000450 s
+             time for numeric factorization:                    0.001970 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17767,7 +17767,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.130 GFLOP/s
+             gflop/s for numeric factorization:                    6.113 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17792,9 +17792,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000449 s
+             time for copying A into supernodes:                0.000450 s
              time for numeric factorization:                    0.001966 s
-             total time spent:                                  0.002415 s
+             total time spent:                                  0.002416 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17802,7 +17802,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.125 GFLOP/s
+             gflop/s for numeric factorization:                    6.127 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17810,8 +17810,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17822,9 +17822,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000433 s
-             time for numeric factorization:                    0.001960 s
-             total time spent:                                  0.002393 s
+             time for copying A into supernodes:                0.000432 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002397 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17832,7 +17832,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.144 GFLOP/s
+             gflop/s for numeric factorization:                    6.128 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17840,8 +17840,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17857,74 +17857,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002417 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.132 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000134 s
-             total time spent:                                  0.000137 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147836e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166621e+06
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000451 s
-             time for numeric factorization:                    0.001961 s
-             total time spent:                                  0.002412 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.142 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000136 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- 
-*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147836e-01	Relative Residual Norm: 5.736907e-15	Residual Norm: 6.692798e-09
-
-Function: My Mass Value: 0.500075
-Function: My Stress Value: 230654263.053241
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000430 s
+             time for copying A into supernodes:                0.000455 s
              time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002393 s
+             total time spent:                                  0.002418 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17940,8 +17875,73 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000134 s
-             total time spent:                                  0.000137 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147836e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166621e+06
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000452 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002418 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.125 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000138 s
+             total time spent:                                  0.000141 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ 
+*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147836e-01	Relative Residual Norm: 5.736907e-15	Residual Norm: 6.692798e-09
+
+Function: My Mass Value: 0.500075
+Function: My Stress Value: 230654263.053241
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000433 s
+             time for numeric factorization:                    0.001964 s
+             total time spent:                                  0.002397 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.133 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000138 s
+             total time spent:                                  0.000141 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -17952,9 +17952,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000430 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002392 s
+             time for copying A into supernodes:                0.000429 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002393 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17962,7 +17962,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.139 GFLOP/s
+             gflop/s for numeric factorization:                    6.130 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -17987,9 +17987,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000456 s
-             time for numeric factorization:                    0.001967 s
-             total time spent:                                  0.002423 s
+             time for copying A into supernodes:                0.000450 s
+             time for numeric factorization:                    0.001969 s
+             total time spent:                                  0.002419 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -17997,7 +17997,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.123 GFLOP/s
+             gflop/s for numeric factorization:                    6.116 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18005,8 +18005,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000134 s
-             total time spent:                                  0.000137 s
+             time for numeric solve:                            0.000135 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18017,9 +18017,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000449 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002411 s
+             time for copying A into supernodes:                0.000450 s
+             time for numeric factorization:                    0.001970 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18027,7 +18027,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.139 GFLOP/s
+             gflop/s for numeric factorization:                    6.113 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18052,9 +18052,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000431 s
-             time for numeric factorization:                    0.001967 s
-             total time spent:                                  0.002398 s
+             time for copying A into supernodes:                0.000455 s
+             time for numeric factorization:                    0.002002 s
+             total time spent:                                  0.002457 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18062,7 +18062,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.122 GFLOP/s
+             gflop/s for numeric factorization:                    6.015 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18082,9 +18082,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000433 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002395 s
+             time for copying A into supernodes:                0.000437 s
+             time for numeric factorization:                    0.001967 s
+             total time spent:                                  0.002404 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18092,267 +18092,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.138 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- 
-*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.688668e-15	Residual Norm: 6.633430e-09
-
-Function: My Mass Value: 0.499996
-Function: My Stress Value: 230508983.545092
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000457 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002422 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.127 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166155e+06
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002418 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.130 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000137 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- 
-*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.558891e-15	Residual Norm: 6.482532e-09
-
-Function: My Mass Value: 0.500008
-Function: My Stress Value: 230529733.539367
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001963 s
-             total time spent:                                  0.002417 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.134 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166052e+06
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000449 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002414 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.128 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- 
-*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.741107e-15	Residual Norm: 6.694430e-09
-
-Function: My Mass Value: 0.499992
-Function: My Stress Value: 230502067.192979
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000451 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002414 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.133 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000138 s
-             total time spent:                                  0.000141 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166106e+06
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000446 s
-             time for numeric factorization:                    0.001966 s
-             total time spent:                                  0.002412 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.126 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000279 s
-             total time spent:                                  0.000283 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- 
-*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.450595e-15	Residual Norm: 6.355973e-09
-
-Function: My Mass Value: 0.500000
-Function: My Stress Value: 230516591.712968
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000452 s
-             time for numeric factorization:                    0.001966 s
-             total time spent:                                  0.002418 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.127 GFLOP/s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools, Cholesky (SerialSolve:   1)
-==================================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
-  Memory
-             memory used in solve:                                 0.912 MB
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166101e+06
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools, Cholesky (SerialFactorization)
-=====================================================
-  Time
-             time for copying A into supernodes:                0.000450 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002414 s
-
-  Memory
-             memory used in factorization:                         0.912 MB
-             peak memory used in factorization:                    1.250 MB
-
-  FLOPs
-             gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.133 GFLOP/s
+             gflop/s for numeric factorization:                    6.123 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18368,6 +18108,266 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
 
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.688668e-15	Residual Norm: 6.633430e-09
+
+Function: My Mass Value: 0.499996
+Function: My Stress Value: 230508983.545092
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000451 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002417 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.125 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166155e+06
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000452 s
+             time for numeric factorization:                    0.001973 s
+             total time spent:                                  0.002426 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.102 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000135 s
+             total time spent:                                  0.000138 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ 
+*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.558891e-15	Residual Norm: 6.482532e-09
+
+Function: My Mass Value: 0.500008
+Function: My Stress Value: 230529733.539367
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002419 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.128 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166052e+06
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000449 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002414 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.126 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000139 s
+             total time spent:                                  0.000142 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ 
+*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.741107e-15	Residual Norm: 6.694430e-09
+
+Function: My Mass Value: 0.499992
+Function: My Stress Value: 230502067.192979
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000453 s
+             time for numeric factorization:                    0.001962 s
+             total time spent:                                  0.002415 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.138 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166106e+06
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000455 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002423 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.120 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ 
+*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.450595e-15	Residual Norm: 6.355973e-09
+
+Function: My Mass Value: 0.500000
+Function: My Stress Value: 230516591.712968
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000449 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002415 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.124 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000138 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.147839e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 1.166101e+06
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools, Cholesky (SerialFactorization)
+=====================================================
+  Time
+             time for copying A into supernodes:                0.000450 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002418 s
+
+  Memory
+             memory used in factorization:                         0.912 MB
+             peak memory used in factorization:                    1.250 MB
+
+  FLOPs
+             gflop   for numeric factorization:                    0.012 GFLOP
+             gflop/s for numeric factorization:                    6.120 GFLOP/s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools, Cholesky (SerialSolve:   1)
+==================================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000135 s
+             total time spent:                                  0.000138 s
+  Memory
+             memory used in solve:                                 0.912 MB
+
+ 
+*** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
+
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.147839e-01	Relative Residual Norm: 5.335266e-15	Residual Norm: 6.221460e-09
 
 Function: My Mass Value: 0.500000
@@ -18377,9 +18377,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000450 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002414 s
+             time for copying A into supernodes:                0.000453 s
+             time for numeric factorization:                    0.001971 s
+             total time spent:                                  0.002424 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18387,7 +18387,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.131 GFLOP/s
+             gflop/s for numeric factorization:                    6.109 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18395,8 +18395,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000137 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18407,9 +18407,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000433 s
-             time for numeric factorization:                    0.001959 s
-             total time spent:                                  0.002392 s
+             time for copying A into supernodes:                0.000435 s
+             time for numeric factorization:                    0.001969 s
+             total time spent:                                  0.002404 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18417,7 +18417,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.148 GFLOP/s
+             gflop/s for numeric factorization:                    6.115 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18442,9 +18442,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000433 s
-             time for numeric factorization:                    0.001959 s
-             total time spent:                                  0.002392 s
+             time for copying A into supernodes:                0.000428 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002394 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18452,7 +18452,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.147 GFLOP/s
+             gflop/s for numeric factorization:                    6.127 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18460,8 +18460,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18472,9 +18472,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002415 s
+             time for copying A into supernodes:                0.000449 s
+             time for numeric factorization:                    0.001968 s
+             total time spent:                                  0.002417 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18482,7 +18482,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.137 GFLOP/s
+             gflop/s for numeric factorization:                    6.121 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18490,8 +18490,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18507,9 +18507,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000451 s
-             time for numeric factorization:                    0.001965 s
-             total time spent:                                  0.002416 s
+             time for copying A into supernodes:                0.000447 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002410 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18517,7 +18517,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.129 GFLOP/s
+             gflop/s for numeric factorization:                    6.135 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18525,8 +18525,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000139 s
+             total time spent:                                  0.000142 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18537,9 +18537,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000451 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002413 s
+             time for copying A into supernodes:                0.000454 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002419 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18547,7 +18547,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.138 GFLOP/s
+             gflop/s for numeric factorization:                    6.127 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18572,9 +18572,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000454 s
-             time for numeric factorization:                    0.001967 s
-             total time spent:                                  0.002421 s
+             time for copying A into supernodes:                0.000451 s
+             time for numeric factorization:                    0.001963 s
+             total time spent:                                  0.002414 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18582,7 +18582,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.123 GFLOP/s
+             gflop/s for numeric factorization:                    6.135 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18590,8 +18590,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000134 s
-             total time spent:                                  0.000137 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18602,9 +18602,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000454 s
-             time for numeric factorization:                    0.001959 s
-             total time spent:                                  0.002413 s
+             time for copying A into supernodes:                0.000452 s
+             time for numeric factorization:                    0.001966 s
+             total time spent:                                  0.002418 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18612,7 +18612,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.147 GFLOP/s
+             gflop/s for numeric factorization:                    6.125 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18620,8 +18620,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000134 s
-             total time spent:                                  0.000137 s
+             time for numeric solve:                            0.000135 s
+             total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18637,9 +18637,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000452 s
-             time for numeric factorization:                    0.001962 s
-             total time spent:                                  0.002414 s
+             time for copying A into supernodes:                0.000455 s
+             time for numeric factorization:                    0.001965 s
+             total time spent:                                  0.002420 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18647,7 +18647,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.137 GFLOP/s
+             gflop/s for numeric factorization:                    6.128 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18655,8 +18655,8 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
-             total time spent:                                  0.000138 s
+             time for numeric solve:                            0.000136 s
+             total time spent:                                  0.000139 s
   Memory
              memory used in solve:                                 0.912 MB
 
@@ -18667,9 +18667,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001956 s
-             total time spent:                                  0.002409 s
+             time for copying A into supernodes:                0.000450 s
+             time for numeric factorization:                    0.001971 s
+             total time spent:                                  0.002421 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18677,7 +18677,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.157 GFLOP/s
+             gflop/s for numeric factorization:                    6.111 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18702,9 +18702,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000457 s
-             time for numeric factorization:                    0.001964 s
-             total time spent:                                  0.002420 s
+             time for copying A into supernodes:                0.000455 s
+             time for numeric factorization:                    0.001969 s
+             total time spent:                                  0.002424 s
 
   Memory
              memory used in factorization:                         0.912 MB
@@ -18712,7 +18712,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.133 GFLOP/s
+             gflop/s for numeric factorization:                    6.117 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18720,7 +18720,7 @@ Summary: NumericTools, Cholesky (SerialSolve:   1)
 ==================================================
   Time
              time for extra work e.g.,copy rhs:                 0.000003 s
-             time for numeric solve:                            0.000135 s
+             time for numeric solve:                            0.000136 s
              total time spent:                                  0.000138 s
   Memory
              memory used in solve:                                 0.912 MB
@@ -18732,8 +18732,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools, Cholesky (SerialFactorization)
 =====================================================
   Time
-             time for copying A into supernodes:                0.000453 s
-             time for numeric factorization:                    0.001962 s
+             time for copying A into supernodes:                0.000448 s
+             time for numeric factorization:                    0.001966 s
              total time spent:                                  0.002414 s
 
   Memory
@@ -18742,7 +18742,7 @@ Summary: NumericTools, Cholesky (SerialFactorization)
 
   FLOPs
              gflop   for numeric factorization:                    0.012 GFLOP
-             gflop/s for numeric factorization:                    6.139 GFLOP/s
+             gflop/s for numeric factorization:                    6.126 GFLOP/s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -18780,7 +18780,7 @@ Summary: NumericTools (Release)
 
 [Passed] (0.482 sec)
 
-Total Time: 0.587 sec
+Total Time: 0.588 sec
 
 Summary: total = 17, run = 17, passed = 17, failed = 0
 
@@ -18789,7 +18789,7 @@ End Result: TEST PASSED
 Test time =   0.72 sec
 ----------------------------------------------------------
 Test Passed.
-"runAugmentedLagrangianCriterionUnitTests" end time: Jun 02 03:06 MDT
+"runAugmentedLagrangianCriterionUnitTests" end time: Jun 04 03:04 MDT
 "runAugmentedLagrangianCriterionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -18797,7 +18797,7 @@ Test Passed.
 72/88 Test: runAugLagStressUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/AugLagStressUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runAugLagStressUnitTests" start time: Jun 02 03:06 MDT
+"runAugLagStressUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -18806,18 +18806,18 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.42e-06)
+Sorting tests by group name then by the order they were added ... (time = 3.1e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (2.89e-05 sec)
-1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (1.57e-05 sec)
-2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (2.11e-05 sec)
-3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.00404 sec)
-4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.00782 sec)
+0. PlatoAnalyzeUnitTests_AugLag_Eigenvalue1D_UnitTest ... [Passed] (3.14e-05 sec)
+1. PlatoAnalyzeUnitTests_AugLag_Eigenvalue2D_UnitTest ... [Passed] (1.58e-05 sec)
+2. PlatoAnalyzeUnitTests_AugLag_Eigenvalue3D_UnitTest ... [Passed] (2.09e-05 sec)
+3. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateVonMises_UnitTest ... [Passed] (0.00398 sec)
+4. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity2D_UnitTest ... [Passed] (0.00806 sec)
 5. PlatoAnalyzeUnitTests_AugLagQuadratic_EvalTensileEnergyScalarFuncBase2D_UnitTest ... Function: F-0 Value: 387.538646
-[Passed] (0.00133 sec)
-6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00262 sec)
+[Passed] (0.00137 sec)
+6. PlatoAnalyzeUnitTests_AugLagQuadratic_CheckThermalVonMises3D_UnitTest ... [Passed] (0.00253 sec)
 7. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 3.551397
@@ -18870,7 +18870,7 @@ Function: F-0 Value: 3.295567
 Function: F-0 Value: 3.295567
 Function: F-0 Value: 3.295567
 1.00000000e-10     2.47918082e+00     2.47919796e+00     1.71370006e-05
-[Passed] (0.00332 sec)
+[Passed] (0.00325 sec)
 8. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.120403
@@ -18923,7 +18923,7 @@ Function: F-0 Value: 0.118851
 Function: F-0 Value: 0.118851
 Function: F-0 Value: 0.118851
 1.00000000e-10     1.54295607e-02     1.54317531e-02     2.19242893e-06
-[Passed] (0.00188 sec)
+[Passed] (0.00187 sec)
 9. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyScalarFuncBaseGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 3.331774
@@ -18976,8 +18976,8 @@ Function: F-0 Value: 3.295567
 Function: F-0 Value: 3.295567
 Function: F-0 Value: 3.295567
 1.00000000e-10     3.60358234e-01     3.60343977e-01     1.42566803e-05
-[Passed] (0.00342 sec)
-10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.00233 sec)
+[Passed] (0.00333 sec)
+10. PlatoAnalyzeUnitTests_AugLagQuadratic_EvaluateTensileEnergyDensity3D_UnitTest ... [Passed] (0.00232 sec)
 11. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
@@ -18990,7 +18990,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00151 sec)
+[Passed] (0.0015 sec)
 12. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     0.00000000e+00     0.00000000e+00     0.00000000e+00
@@ -19003,7 +19003,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-09     0.00000000e+00     0.00000000e+00     0.00000000e+00
 1.00000000e-10     0.00000000e+00     0.00000000e+00     0.00000000e+00
-[Passed] (0.00288 sec)
+[Passed] (0.0029 sec)
 13. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     1.54295607e-02     1.54295606e-02     6.90422615e-11
@@ -19016,7 +19016,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     1.54295607e-02     1.54295642e-02     3.55484690e-09
 1.00000000e-09     1.54295607e-02     1.54293014e-02     2.59313584e-07
 1.00000000e-10     1.54295607e-02     1.54317531e-02     2.19242893e-06
-[Passed] (0.00145 sec)
+[Passed] (0.00144 sec)
 14. PlatoAnalyzeUnitTests_AugLagQuadratic_FiniteDiff_TensileEnergyCriterionGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     3.60358234e-01     3.60358234e-01     3.13066240e-11
@@ -19029,12 +19029,12 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     3.60358234e-01     3.60358743e-01     5.09285930e-07
 1.00000000e-09     3.60358234e-01     3.60349602e-01     8.63155031e-06
 1.00000000e-10     3.60358234e-01     3.60343977e-01     1.42566803e-05
-[Passed] (0.00354 sec)
-15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00231 sec)
-16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.00225 sec)
-17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (9.73e-06 sec)
-18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (8.07e-06 sec)
-19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (7.42e-06 sec)
+[Passed] (0.00337 sec)
+15. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers1_UnitTest ... [Passed] (0.00232 sec)
+16. PlatoAnalyzeUnitTests_AugLagQuadratic_UpdateMultipliers2_UnitTest ... [Passed] (0.00235 sec)
+17. PlatoAnalyzeUnitTests_AugLag_VonMises3D_UnitTest ... [Passed] (1.19e-05 sec)
+18. PlatoAnalyzeUnitTests_AugLag_VonMises2D_UnitTest ... [Passed] (9.09e-06 sec)
+19. PlatoAnalyzeUnitTests_AugLag_VonMises1D_UnitTest ... [Passed] (8.51e-06 sec)
 20. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     8.71228138e-02     8.71228138e-02     8.74300632e-16
@@ -19047,7 +19047,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     8.71228138e-02     8.71228182e-02     4.45369737e-09
 1.00000000e-09     8.71228138e-02     8.71227350e-02     7.88130295e-08
 1.00000000e-10     8.71228138e-02     8.71241967e-02     1.38298062e-06
-[Passed] (0.00138 sec)
+[Passed] (0.00145 sec)
 21. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     7.67211177e-01     7.67211177e-01     1.67197478e-10
@@ -19060,7 +19060,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     7.67211177e-01     7.67212286e-01     1.10945187e-06
 1.00000000e-09     7.67211177e-01     7.67198897e-01     1.22798378e-05
 1.00000000e-10     7.67211177e-01     7.67265510e-01     5.43335437e-05
-[Passed] (0.00142 sec)
+[Passed] (0.00141 sec)
 22. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     8.43566483e-02     8.43566483e-02     1.94289029e-16
@@ -19073,7 +19073,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     8.43566483e-02     8.43566411e-02     7.22857720e-09
 1.00000000e-09     8.43566483e-02     8.43566420e-02     6.30339134e-09
 1.00000000e-10     8.43566483e-02     8.43565958e-02     5.25626840e-08
-[Passed] (0.00283 sec)
+[Passed] (0.00282 sec)
 23. PlatoAnalyzeUnitTests_AugLagGeneral_FiniteDiff_CriterionGradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     1.10155417e+01     1.10155417e+01     1.75914749e-09
@@ -19086,12 +19086,12 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     1.10155417e+01     1.10155587e+01     1.69960907e-05
 1.00000000e-09     1.10155417e+01     1.10155192e+01     2.25574549e-05
 1.00000000e-10     1.10155417e+01     1.10158875e+01     3.45740530e-04
-[Passed] (0.00286 sec)
+[Passed] (0.00284 sec)
 24. PlatoAnalyzeUnitTests_AugLagGeneral_computeStructuralMass_UnitTest ... [Passed] (0.0023 sec)
-25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (9.55e-06 sec)
+25. PlatoAnalyzeUnitTests_AugLag_CellDensity_UnitTest ... [Passed] (9.9e-06 sec)
 26. PlatoAnalyzeUnitTests_MassPlusTensileEnergy2D_UnitTest ... Function: F-0 Value: 0.500000
 Function: F-1 Value: 387.538646
-[Passed] (0.00115 sec)
+[Passed] (0.00109 sec)
 27. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.071227
@@ -19184,7 +19184,7 @@ Function: F-1 Value: 0.342807
 Function: F-0 Value: 0.066218
 Function: F-1 Value: 0.342807
 1.00000000e-10     8.12152126e-02     8.12157748e-02     5.62235592e-07
-[Passed] (0.0024 sec)
+[Passed] (0.00236 sec)
 28. PlatoAnalyzeUnitTests_MassPlusVonMises_GradZ_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.080499
@@ -19277,7 +19277,7 @@ Function: F-1 Value: 0.335892
 Function: F-0 Value: 0.074826
 Function: F-1 Value: 0.335892
 1.00000000e-10     8.66307805e-02     8.66307026e-02     7.78850095e-08
-[Passed] (0.00379 sec)
+[Passed] (0.00381 sec)
 29. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_2D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.066668
@@ -19370,7 +19370,7 @@ Function: F-1 Value: 0.342807
 Function: F-0 Value: 0.066218
 Function: F-1 Value: 0.342807
 1.00000000e-10     4.48482693e-03     4.48474591e-03     8.10190297e-08
-[Passed] (0.00232 sec)
+[Passed] (0.0025 sec)
 30. PlatoAnalyzeUnitTests_MassPlusVonMises_GradU_3D_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: F-0 Value: 0.075298
@@ -19463,7 +19463,7 @@ Function: F-1 Value: 0.335892
 Function: F-0 Value: 0.074826
 Function: F-1 Value: 0.335892
 1.00000000e-10     4.71322419e-03     4.71303552e-03     1.88671839e-07
-[Passed] (0.0039 sec)
+[Passed] (0.00383 sec)
 
 Total Time: 0.0653 sec
 
@@ -19471,10 +19471,10 @@ Summary: total = 31, run = 31, passed = 31, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.19 sec
+Test time =   0.20 sec
 ----------------------------------------------------------
 Test Passed.
-"runAugLagStressUnitTests" end time: Jun 02 03:06 MDT
+"runAugLagStressUnitTests" end time: Jun 04 03:04 MDT
 "runAugLagStressUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19482,7 +19482,7 @@ Test Passed.
 73/88 Test: runCriterionStateResponseUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/CriterionStateResponseUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runCriterionStateResponseUnitTests" start time: Jun 02 03:06 MDT
+"runCriterionStateResponseUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19491,19 +19491,19 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.94e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.26e-06)
 
 Running unit tests ...
 
-0. CriterionStateResponse_print_criteria_evaluator_diagnostics_UnitTest ... [Passed] (0.00232 sec)
-1. CriterionStateResponse_TestFileCSV_1_UnitTest ... [Passed] (0.00201 sec)
-2. CriterionStateResponse_TestFileCSV_2_UnitTest ... [Passed] (5.64e-05 sec)
-3. CriterionStateResponse_TestFileCSV_3_UnitTest ... [Passed] (7.7e-05 sec)
-4. CriterionStateResponse_TestFileCSV_4_UnitTest ... [Passed] (0.008 sec)
-5. CriterionStateResponse_TestFileCSV_5_UnitTest ... [Passed] (6.14e-05 sec)
-6. CriterionStateResponse_TestFileCSV_6_UnitTest ... [Passed] (7.52e-05 sec)
-7. CriterionStateResponse_StateMisfit_AllDofsActive_UnitTest ... [Passed] (0.00563 sec)
-8. CriterionStateResponse_StateMisfit_ActiveDofDispY_UnitTest ... [Passed] (0.00353 sec)
+0. CriterionStateResponse_print_criteria_evaluator_diagnostics_UnitTest ... [Passed] (0.00174 sec)
+1. CriterionStateResponse_TestFileCSV_1_UnitTest ... [Passed] (0.00173 sec)
+2. CriterionStateResponse_TestFileCSV_2_UnitTest ... [Passed] (0.000192 sec)
+3. CriterionStateResponse_TestFileCSV_3_UnitTest ... [Passed] (0.000213 sec)
+4. CriterionStateResponse_TestFileCSV_4_UnitTest ... [Passed] (0.00781 sec)
+5. CriterionStateResponse_TestFileCSV_5_UnitTest ... [Passed] (0.000129 sec)
+6. CriterionStateResponse_TestFileCSV_6_UnitTest ... [Passed] (0.000154 sec)
+7. CriterionStateResponse_StateMisfit_AllDofsActive_UnitTest ... [Passed] (0.00923 sec)
+8. CriterionStateResponse_StateMisfit_ActiveDofDispY_UnitTest ... [Passed] (0.00341 sec)
 9. CriterionStateResponse_StateMisfit_AllDofsActive_Diagnostics_GradState_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     3.66499832e-01     3.66499832e-01     1.83186799e-15
@@ -19516,7 +19516,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     3.66499832e-01     3.66499882e-01     5.00892131e-08
 1.00000000e-09     3.66499832e-01     3.66501052e-01     1.21952413e-06
 1.00000000e-10     3.66499832e-01     3.66496463e-01     3.36939770e-06
-[Passed] (0.00267 sec)
+[Passed] (0.00263 sec)
 10. CriterionStateResponse_StateMisfit_AllDofsActive_Diagnostics_GradState_ExpTransform_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-01     3.75131477e+02     3.75131434e+02     4.30552589e-05
@@ -19529,11 +19529,11 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-08     3.75131477e+02     3.75131517e+02     4.00037620e-05
 1.00000000e-09     3.75131477e+02     3.75132544e+02     1.06697486e-03
 1.00000000e-10     3.75131477e+02     3.75128479e+02     2.99732959e-03
-[Passed] (0.00279 sec)
-11. CriterionStateResponse_Value_UnitTest ... [Passed] (0.00251 sec)
-12. CriterionStateResponse_Value_TwoSideSets_UnitTest ... [Passed] (0.00232 sec)
-13. CriterionStateResponse_Value_OneSideSet_TwoDofs_UnitTest ... [Passed] (0.00231 sec)
-14. CriterionStateResponse_Value_TwoSideSet_TwoDofs_UnitTest ... [Passed] (0.00232 sec)
+[Passed] (0.00273 sec)
+11. CriterionStateResponse_Value_UnitTest ... [Passed] (0.00246 sec)
+12. CriterionStateResponse_Value_TwoSideSets_UnitTest ... [Passed] (0.00227 sec)
+13. CriterionStateResponse_Value_OneSideSet_TwoDofs_UnitTest ... [Passed] (0.00226 sec)
+14. CriterionStateResponse_Value_TwoSideSet_TwoDofs_UnitTest ... [Passed] (0.00226 sec)
 15. CriterionStateResponse_CriterionStateResponse_Diagnostics_GradState_UnitTest ...         
 Step Size          Grad'*Step         FD Approx          abs(Error)
 Function: Output_Disp Value: 2.912525
@@ -19626,9 +19626,9 @@ Function: Input_Disp Value: 4.700127
 Function: Output_Disp Value: 2.904565
 Function: Input_Disp Value: 4.700127
 1.00000000e-10     1.91392925e-01     1.91387646e-01     5.27822861e-06
-[Passed] (0.00342 sec)
+[Passed] (0.00331 sec)
 
-Total Time: 0.0402 sec
+Total Time: 0.0427 sec
 
 Summary: total = 16, run = 16, passed = 16, failed = 0
 
@@ -19637,7 +19637,7 @@ End Result: TEST PASSED
 Test time =   0.17 sec
 ----------------------------------------------------------
 Test Passed.
-"runCriterionStateResponseUnitTests" end time: Jun 02 03:06 MDT
+"runCriterionStateResponseUnitTests" end time: Jun 04 03:04 MDT
 "runCriterionStateResponseUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19645,7 +19645,7 @@ Test Passed.
 74/88 Test: runEllipticNitscheUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/EllipticNitscheUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runEllipticNitscheUnitTests" start time: Jun 02 03:06 MDT
+"runEllipticNitscheUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19654,32 +19654,32 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.42e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.04e-06)
 
 Running unit tests ...
 
-0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000262 sec)
-1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.00242 sec)
-2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00818 sec)
-3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00106 sec)
+0. EllipticNitscheTests_MaterialIsotropicElastic_UnitTest ... [Passed] (0.000278 sec)
+1. EllipticNitscheTests_StrainTensor_UnitTest ... [Passed] (0.0024 sec)
+2. EllipticNitscheTests_StressTensor_UnitTest ... [Passed] (0.00833 sec)
+3. EllipticNitscheTests_ComputeSideCellVolumes_UnitTest ... [Passed] (0.00105 sec)
 4. EllipticNitscheTests_ComputeSideCellFaceAreas_UnitTest ... [Passed] (0.00102 sec)
-5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00104 sec)
-6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00128 sec)
+5. EllipticNitscheTests_ComputeCharacteristicLength_UnitTest ... [Passed] (0.00102 sec)
+6. EllipticNitscheTests_NitscheTrialElasticStressEvaluator_UnitTest ... [Passed] (0.00126 sec)
 7. EllipticNitscheTests_NitscheTestElasticStressEvaluator_UnitTest ... [Passed] (0.00117 sec)
 8. EllipticNitscheTests_NitscheDispMisfitEvaluator_UnitTest ... [Passed] (0.00113 sec)
-9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00126 sec)
-10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00115 sec)
+9. EllipticNitscheTests_LinearMechanicalNitscheBC_UnitTest ... [Passed] (0.00122 sec)
+10. EllipticNitscheTests_NitscheTrialHeatFluxEvaluator_UnitTest ... [Passed] (0.00117 sec)
 11. EllipticNitscheTests_NitscheTestHeatFluxEvaluator_UnitTest ... [Passed] (0.00109 sec)
-12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.0011 sec)
+12. EllipticNitscheTests_NitscheDispMisfitEvaluator2_UnitTest ... [Passed] (0.00109 sec)
 13. EllipticNitscheTests_NitscheTempMisfitEvaluator_UnitTest ... [Passed] (0.00111 sec)
-14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00113 sec)
-15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00124 sec)
-16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00122 sec)
-17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00125 sec)
+14. EllipticNitscheTests_LinearThermalNitscheBC_UnitTest ... [Passed] (0.00114 sec)
+15. EllipticNitscheTests_NitscheTrialHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00121 sec)
+16. EllipticNitscheTests_NitscheTestHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00118 sec)
+17. EllipticNitscheTests_NitscheTrialThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00127 sec)
 18. EllipticNitscheTests_NitscheTestThermalHyperElasticStressEvaluator_UnitTest ... [Passed] (0.00121 sec)
-19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00123 sec)
-20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00135 sec)
-21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.00129 sec)
+19. EllipticNitscheTests_NitscheNonLinearMechanics_UnitTest ... [Passed] (0.00124 sec)
+20. EllipticNitscheTests_NitscheNonlinearThermoMechanics_UnitTest ... [Passed] (0.00132 sec)
+21. EllipticNitscheTests_FactoryNitscheEvaluator_NonlinearThermoMechanics_UnitTest ... [Passed] (0.0013 sec)
 
 Total Time: 0.0334 sec
 
@@ -19690,7 +19690,7 @@ End Result: TEST PASSED
 Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runEllipticNitscheUnitTests" end time: Jun 02 03:06 MDT
+"runEllipticNitscheUnitTests" end time: Jun 04 03:04 MDT
 "runEllipticNitscheUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19698,7 +19698,7 @@ Test Passed.
 75/88 Test: runElastic_Tet10UnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/Elastic_Tet10UnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElastic_Tet10UnitTests" start time: Jun 02 03:06 MDT
+"runElastic_Tet10UnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19707,17 +19707,17 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.11e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.86e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00687 sec)
-1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00676 sec)
-2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00244 sec)
-3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.00224 sec)
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00672 sec)
+1. Tet10_ConfigWorkset_UnitTest ... [Passed] (0.00719 sec)
+2. Tet10_StateWorkset_UnitTest ... [Passed] (0.00245 sec)
+3. Tet10_ComputeGradientMatrix_UnitTest ... [Passed] (0.00223 sec)
 4. Tet10_ComputeStresses_UnitTest ... [Passed] (0.00251 sec)
-5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.00314 sec)
-6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00298 sec)
+5. Tet10_ElastostaticResidual3D_UnitTest ... [Passed] (0.00315 sec)
+6. Tet10_ElastostaticResidual3D_NaturalBC_UnitTest ... [Passed] (0.00297 sec)
 7. Tet10_ElastostaticResidual3D_TractionBC_Solution_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -19732,18 +19732,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000247 s
-             time for numeric factorization:                    0.000952 s
-             total time spent:                                  0.001198 s
+             time for copying A into supernodes:                0.000251 s
+             time for numeric factorization:                    0.000960 s
+             total time spent:                                  0.001211 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000005 s
-             time for numeric solve:                            0.000238 s
-             total time spent:                                  0.000242 s
+             time for extra work e.g.,copy rhs:                 0.000004 s
+             time for numeric solve:                            0.000241 s
+             total time spent:                                  0.000245 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 6.698248e-06	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.635231e-01
 
@@ -19752,8 +19752,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000194 s
-             time for numeric factorization:                    0.000793 s
+             time for copying A into supernodes:                0.000199 s
+             time for numeric factorization:                    0.000788 s
              total time spent:                                  0.000987 s
 
 TachoSolver: Solve Cholesky
@@ -19762,8 +19762,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000108 s
-             total time spent:                                  0.000109 s
+             time for numeric solve:                            0.000110 s
+             total time spent:                                  0.000111 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -19772,7 +19772,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.012 sec)
+[Passed] (0.0121 sec)
 8. Tet10_ElastostaticResidual3D_PressureBC_Solution_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -19787,29 +19787,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000090 s
-             time for numeric factorization:                    0.000795 s
-             total time spent:                                  0.000884 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000108 s
-             total time spent:                                  0.000109 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 6.698248e-06	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.635231e-01
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000065 s
-             time for numeric factorization:                    0.000788 s
-             total time spent:                                  0.000853 s
+             time for copying A into supernodes:                0.000092 s
+             time for numeric factorization:                    0.000786 s
+             total time spent:                                  0.000878 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -19820,6 +19800,26 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000107 s
              total time spent:                                  0.000108 s
 
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 6.698248e-06	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.635231e-01
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000066 s
+             time for numeric factorization:                    0.000782 s
+             total time spent:                                  0.000847 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000106 s
+             total time spent:                                  0.000107 s
+
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
 
@@ -19827,9 +19827,9 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.011 sec)
+[Passed] (0.0109 sec)
 
-Total Time: 0.05 sec
+Total Time: 0.0504 sec
 
 Summary: total = 9, run = 9, passed = 9, failed = 0
 
@@ -19838,7 +19838,7 @@ End Result: TEST PASSED
 Test time =   0.18 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastic_Tet10UnitTests" end time: Jun 02 03:06 MDT
+"runElastic_Tet10UnitTests" end time: Jun 04 03:04 MDT
 "runElastic_Tet10UnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19846,7 +19846,7 @@ Test Passed.
 76/88 Test: runElastostaticTotalLagrangianUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElastostaticTotalLagrangianUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElastostaticTotalLagrangianUnitTests" start time: Jun 02 03:06 MDT
+"runElastostaticTotalLagrangianUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19855,27 +19855,27 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.45e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.86e-06)
 
 Running unit tests ...
 
-0. ElastostaticTotalLagrangianTests_ComputeDeviatoricStressTensor_UnitTest ... [Passed] (4.58e-05 sec)
+0. ElastostaticTotalLagrangianTests_ComputeDeviatoricStressTensor_UnitTest ... [Passed] (4.23e-05 sec)
 1. ElastostaticTotalLagrangianTests_ApplyCauchyStressTransformation_UnitTest ... [Passed] (1.38e-05 sec)
 2. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureVonMises_PureShear_UnitTest ... [Passed] (0.00267 sec)
-3. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.00831 sec)
-4. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00112 sec)
-5. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00108 sec)
-6. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.00107 sec)
-7. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00108 sec)
+3. ElastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.0084 sec)
+4. ElastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00109 sec)
+5. ElastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00107 sec)
+6. ElastostaticTotalLagrangianTests_Example_SimpleShear_UnitTest ... [Passed] (0.0011 sec)
+7. ElastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00109 sec)
 8. ElastostaticTotalLagrangianTests_StressEvaluatorKirchhoffTensor_Uniaxial_UnitTest ... [Passed] (0.00104 sec)
-9. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.00113 sec)
-10. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Residual_UnitTest ... [Passed] (0.00251 sec)
-11. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Residual_Loaded_UnitTest ... [Passed] (0.00233 sec)
-12. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Jacobian_UnitTest ... [Passed] (0.00322 sec)
-13. ElastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00126 sec)
+9. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookeanTensor_Uniaxial_UnitTest ... [Passed] (0.00112 sec)
+10. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Residual_UnitTest ... [Passed] (0.00257 sec)
+11. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Residual_Loaded_UnitTest ... [Passed] (0.00237 sec)
+12. ElastostaticTotalLagrangianTests_StressEvaluatorNeoHookean_Hex8_Jacobian_UnitTest ... [Passed] (0.00324 sec)
+13. ElastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00125 sec)
 14. ElastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00117 sec)
 
-Total Time: 0.0282 sec
+Total Time: 0.0284 sec
 
 Summary: total = 15, run = 15, passed = 15, failed = 0
 
@@ -19884,7 +19884,7 @@ End Result: TEST PASSED
 Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastostaticTotalLagrangianUnitTests" end time: Jun 02 03:06 MDT
+"runElastostaticTotalLagrangianUnitTests" end time: Jun 04 03:04 MDT
 "runElastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19892,7 +19892,7 @@ Test Passed.
 77/88 Test: runElastostaticUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElastostaticUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElastostaticUnitTests" start time: Jun 02 03:06 MDT
+"runElastostaticUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19901,28 +19901,28 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 3.11e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.79e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00474 sec)
-1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.00915 sec)
-2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.00308 sec)
-3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.00303 sec)
-4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.00243 sec)
-5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00263 sec)
-6. ElastostaticTests_ConcentratedLoad_WRK_ANA_UnitTest ... [Passed] (0.00238 sec)
-7. ElastostaticTests_ConcentratedLoad_WRK_OPT_UnitTest ... [Passed] (0.0024 sec)
-8. ElastostaticTests_3D_UnitTest ... [Passed] (0.00256 sec)
-9. ElastostaticTests_StressEvaluatorErsatzHookesLaw_2D_UnitTest ... [Passed] (0.0012 sec)
-10. ElastostaticTests_StressEvaluatorErsatzHookesLaw_3D_UnitTest ... [Passed] (0.0024 sec)
-11. ElastostaticTests_StressEvaluatorHookesLaw_2D_UnitTest ... [Passed] (0.00105 sec)
+0. DerivativeTests_InternalElasticEnergy3D_UnitTest ... [Passed] (0.00476 sec)
+1. DerivativeTests_StressPNorm3D_UnitTest ... [Passed] (0.00909 sec)
+2. DerivativeTests_EffectiveEnergy3D_ShearCellProblem_UnitTest ... [Passed] (0.0031 sec)
+3. DerivativeTests_EffectiveEnergy3D_NormalCellProblem_UnitTest ... [Passed] (0.00304 sec)
+4. DerivativeTests_referenceStrain3D_UnitTest ... [Passed] (0.00242 sec)
+5. DerivativeTests_Volume3D_UnitTest ... [Passed] (0.00266 sec)
+6. ElastostaticTests_ConcentratedLoad_WRK_ANA_UnitTest ... [Passed] (0.00247 sec)
+7. ElastostaticTests_ConcentratedLoad_WRK_OPT_UnitTest ... [Passed] (0.00239 sec)
+8. ElastostaticTests_3D_UnitTest ... [Passed] (0.00259 sec)
+9. ElastostaticTests_StressEvaluatorErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00122 sec)
+10. ElastostaticTests_StressEvaluatorErsatzHookesLaw_3D_UnitTest ... [Passed] (0.00242 sec)
+11. ElastostaticTests_StressEvaluatorHookesLaw_2D_UnitTest ... [Passed] (0.00104 sec)
 12. ElastostaticTests_StressEvaluatorHookesLaw_3D_UnitTest ... [Passed] (0.00235 sec)
-13. ElastostaticTests_CriterionElasticEnergyPotential_GeneralHookesLaw_2D_UnitTest ... [Passed] (0.00124 sec)
-14. ElastostaticTests_CriterionElasticEnergyPotential_ErsatzHookesLaw_2D_UnitTest ... [Passed] (0.00123 sec)
-15. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00352 sec)
+13. ElastostaticTests_CriterionElasticEnergyPotential_GeneralHookesLaw_2D_UnitTest ... [Passed] (0.00125 sec)
+14. ElastostaticTests_CriterionElasticEnergyPotential_ErsatzHookesLaw_2D_UnitTest ... [Passed] (0.0012 sec)
+15. ElastostaticTests_Residual3D_UnitTest ... [Passed] (0.00348 sec)
 
-Total Time: 0.0455 sec
+Total Time: 0.0457 sec
 
 Summary: total = 16, run = 16, passed = 16, failed = 0
 
@@ -19931,7 +19931,7 @@ End Result: TEST PASSED
 Test time =   0.18 sec
 ----------------------------------------------------------
 Test Passed.
-"runElastostaticUnitTests" end time: Jun 02 03:06 MDT
+"runElastostaticUnitTests" end time: Jun 04 03:04 MDT
 "runElastostaticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19939,7 +19939,7 @@ Test Passed.
 78/88 Test: runElectroelasticUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElectroelasticUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElectroelasticUnitTests" start time: Jun 02 03:06 MDT
+"runElectroelasticUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19948,13 +19948,13 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 7.25e-07)
+Sorting tests by group name then by the order they were added ... (time = 8.68e-07)
 
 Running unit tests ...
 
-0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.0063 sec)
+0. ElectroelasticTests_InternalElectroelasticEnergy3D_UnitTest ... [Passed] (0.00681 sec)
 
-Total Time: 0.00635 sec
+Total Time: 0.00686 sec
 
 Summary: total = 1, run = 1, passed = 1, failed = 0
 
@@ -19963,7 +19963,7 @@ End Result: TEST PASSED
 Test time =   0.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectroelasticUnitTests" end time: Jun 02 03:06 MDT
+"runElectroelasticUnitTests" end time: Jun 04 03:04 MDT
 "runElectroelasticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19971,7 +19971,7 @@ Test Passed.
 79/88 Test: runElectrostaticsUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElectrostaticsUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElectrostaticsUnitTests" start time: Jun 02 03:06 MDT
+"runElectrostaticsUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -19980,35 +19980,35 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.27e-06)
+Sorting tests by group name then by the order they were added ... (time = 4.6e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00273 sec)
-1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.00792 sec)
-2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000181 sec)
-3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000118 sec)
-4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (7.49e-05 sec)
-5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (7.7e-05 sec)
+0. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_TwoPhaseAlloy_UnitTest ... [Passed] (0.00771 sec)
+1. PlatoAnalyzeUnitTests_CurrentDensityEvaluator_Constant_UnitTest ... [Passed] (0.00623 sec)
+2. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_Error_UnitTest ... [Passed] (0.000194 sec)
+3. PlatoAnalyzeUnitTests_MaterialElectricalConductivity_UnitTest ... [Passed] (0.000116 sec)
+4. PlatoAnalyzeUnitTests_MaterialDielectric_UnitTest ... [Passed] (7.54e-05 sec)
+5. PlatoAnalyzeUnitTests_MaterialElectricalConductivityTwoPhaseAlloy_UnitTest ... [Passed] (7.59e-05 sec)
 6. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseLight_UnitTest ... [Passed] (0.00112 sec)
-7. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseDark_UnitTest ... [Passed] (0.0011 sec)
-8. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.00114 sec)
-9. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Dark_UnitTest ... [Passed] (0.00112 sec)
-10. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Light_UnitTest ... [Passed] (0.00107 sec)
-11. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.00104 sec)
-12. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00124 sec)
+7. PlatoAnalyzeUnitTests_CurrentSourceTwoPhaseDark_UnitTest ... [Passed] (0.00106 sec)
+8. PlatoAnalyzeUnitTests_SingleDiode_UnitTest ... [Passed] (0.0011 sec)
+9. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Dark_UnitTest ... [Passed] (0.00114 sec)
+10. PlatoAnalyzeUnitTests_CriterionPowerSurfaceDensityTwoPhase_Light_UnitTest ... [Passed] (0.00105 sec)
+11. PlatoAnalyzeUnitTests_CriterionVolumeTwoPhase_UnitTest ... [Passed] (0.000997 sec)
+12. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_ConstantPotential_UnitTest ... [Passed] (0.00117 sec)
 13. PlatoAnalyzeUnitTests_ResidualSteadyStateCurrent_NonConstantPotential_UnitTest ... [Passed] (0.00129 sec)
 
-Total Time: 0.0203 sec
+Total Time: 0.0235 sec
 
 Summary: total = 14, run = 14, passed = 14, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.15 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectrostaticsUnitTests" end time: Jun 02 03:06 MDT
+"runElectrostaticsUnitTests" end time: Jun 04 03:04 MDT
 "runElectrostaticsUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20016,7 +20016,7 @@ Test Passed.
 80/88 Test: runElectroThermalUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ElectroThermalUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runElectroThermalUnitTests" start time: Jun 02 03:06 MDT
+"runElectroThermalUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20025,19 +20025,19 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.4e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.48e-06)
 
 Running unit tests ...
 
-0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00257 sec)
-1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00825 sec)
+0. PlatoAnalyzeUnitTests_FactoryVolumetricForceEvaluator_UnitTest ... [Passed] (0.00263 sec)
+1. PlatoAnalyzeUnitTests_VolumetricForceJouleHeating_UnitTest ... [Passed] (0.00912 sec)
 2. PlatoAnalyzeUnitTests_ProblemEvaluatorElectricalThermal_UnitTest ... TachoSolver: Release
 ====================
 TachoSolver: Release
 ====================
-[Passed] (0.00664 sec)
+[Passed] (0.00663 sec)
 
-Total Time: 0.0175 sec
+Total Time: 0.0184 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
@@ -20046,7 +20046,7 @@ End Result: TEST PASSED
 Test time =   0.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runElectroThermalUnitTests" end time: Jun 02 03:06 MDT
+"runElectroThermalUnitTests" end time: Jun 04 03:04 MDT
 "runElectroThermalUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20054,7 +20054,7 @@ Test Passed.
 81/88 Test: runSolutionFunctionUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/SolutionFunctionUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runSolutionFunctionUnitTests" start time: Jun 02 03:06 MDT
+"runSolutionFunctionUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20063,7 +20063,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.59e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.46e-06)
 
 Running unit tests ...
 
@@ -20076,7 +20076,7 @@ Normal Vector: 1 1
 
 REPORT: Solution in given direction: 0.5
 
-[Passed] (0.00287 sec)
+[Passed] (0.00293 sec)
 1. DerivativeTests_Solution2D_Mag_UnitTest ... 
 
 REPORT: Solution Type: Measure the solution in the specified direction.
@@ -20086,9 +20086,9 @@ Normal Vector: 1 1
 
 REPORT: Solution in given direction: 0.5
 
-[Passed] (0.00858 sec)
+[Passed] (0.00838 sec)
 
-Total Time: 0.0115 sec
+Total Time: 0.0114 sec
 
 Summary: total = 2, run = 2, passed = 2, failed = 0
 
@@ -20097,7 +20097,7 @@ End Result: TEST PASSED
 Test time =   0.14 sec
 ----------------------------------------------------------
 Test Passed.
-"runSolutionFunctionUnitTests" end time: Jun 02 03:06 MDT
+"runSolutionFunctionUnitTests" end time: Jun 04 03:04 MDT
 "runSolutionFunctionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20105,7 +20105,7 @@ Test Passed.
 82/88 Test: runSolverInterfaceUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/SolverInterfaceUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runSolverInterfaceUnitTests" start time: Jun 02 03:06 MDT
+"runSolverInterfaceUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20114,16 +20114,16 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.74e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.82e-06)
 
 Running unit tests ...
 
-0. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00435 sec)
+0. SolverInterfaceTests_MatrixConversionTpetra_UnitTest ... [Passed] (0.00448 sec)
 1. SolverInterfaceTests_MatrixConversionTpetra_wrongSize_UnitTest ... [Passed] (0.00861 sec)
-2. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.00133 sec)
-3. SolverInterfaceTests_VectorConversionToTpetraVector_invalidInput_UnitTest ... [Passed] (0.00124 sec)
-4. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.0013 sec)
-5. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.0198 sec)
+2. SolverInterfaceTests_VectorConversionToTpetraVector_UnitTest ... [Passed] (0.0014 sec)
+3. SolverInterfaceTests_VectorConversionToTpetraVector_invalidInput_UnitTest ... [Passed] (0.00128 sec)
+4. SolverInterfaceTests_VectorConversionFromTpetraVector_UnitTest ... [Passed] (0.00129 sec)
+5. SolverInterfaceTests_TpetraElastic2D_UnitTest ... [Passed] (0.0196 sec)
 6. SolverInterfaceTests_TpetraSolver_accept_parameterlist_input_UnitTest ... Using default factory (AmalgamationFactory[170]) for building 'UnAmalgamationInfo'.
 coarse: max size = 2000   [default]
 max levels = 10   [default]
@@ -20161,11 +20161,11 @@ Smoother (level 0) post : no smoother
 
 Timer Name          Global time (num calls)    
 --------------------------------------------------------------------------------
-MueLu setup time    0.004123 (1)               
+MueLu setup time    0.004087 (1)               
 ================================================================================
-[Passed] (0.00878 sec)
-7. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00112 sec)
-8. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.00106 sec)
+[Passed] (0.00871 sec)
+7. SolverInterfaceTests_TpetraSolver_valid_input_UnitTest ... [Passed] (0.00113 sec)
+8. SolverInterfaceTests_TpetraSolver_invalid_solver_stack_UnitTest ... [Passed] (0.00108 sec)
 9. SolverInterfaceTests_TachoElastic2D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -20181,8 +20181,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000028 s
-             time for numeric factorization:                    0.000205 s
-             total time spent:                                  0.000233 s
+             time for numeric factorization:                    0.000201 s
+             total time spent:                                  0.000229 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20195,7 +20195,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00244 sec)
+[Passed] (0.00243 sec)
 
 Total Time: 0.0501 sec
 
@@ -20206,7 +20206,7 @@ End Result: TEST PASSED
 Test time =   0.18 sec
 ----------------------------------------------------------
 Test Passed.
-"runSolverInterfaceUnitTests" end time: Jun 02 03:06 MDT
+"runSolverInterfaceUnitTests" end time: Jun 04 03:04 MDT
 "runSolverInterfaceUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20214,7 +20214,7 @@ Test Passed.
 83/88 Test: runThermoelasticUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ThermoelasticUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runThermoelasticUnitTests" start time: Jun 02 03:06 MDT
+"runThermoelasticUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20223,7 +20223,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.52e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.54e-06)
 
 Running unit tests ...
 
@@ -20241,18 +20241,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000030 s
-             time for numeric factorization:                    0.000038 s
-             total time spent:                                  0.000069 s
+             time for copying A into supernodes:                0.000029 s
+             time for numeric factorization:                    0.000042 s
+             total time spent:                                  0.000071 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000028 s
-             total time spent:                                  0.000032 s
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000026 s
+             total time spent:                                  0.000029 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 2.172556e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.159347e+00
 
@@ -20261,7 +20261,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000005 s
+             time for copying A into supernodes:                0.000004 s
              time for numeric factorization:                    0.000003 s
              total time spent:                                  0.000008 s
 
@@ -20281,7 +20281,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00572 sec)
+[Passed] (0.00584 sec)
 1. PlatoAnalyzeUnitTests_VolAvgStressPNormShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -20296,9 +20296,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
+             time for copying A into supernodes:                0.000005 s
              time for numeric factorization:                    0.000004 s
-             total time spent:                                  0.000010 s
+             total time spent:                                  0.000009 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20307,7 +20307,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000004 s
-             total time spent:                                  0.000005 s
+             total time spent:                                  0.000004 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 2.828427e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.828427e-01
 
@@ -20316,9 +20316,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000004 s
+             time for copying A into supernodes:                0.000003 s
              time for numeric factorization:                    0.000003 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20336,19 +20336,19 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00899 sec)
-2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.00467 sec)
+[Passed] (0.00852 sec)
+2. ThermoelasticTests_InternalThermoelasticEnergy3D_UnitTest ... [Passed] (0.00471 sec)
 
-Total Time: 0.0194 sec
+Total Time: 0.0191 sec
 
 Summary: total = 3, run = 3, passed = 3, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.14 sec
+Test time =   0.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermoelasticUnitTests" end time: Jun 02 03:06 MDT
+"runThermoelasticUnitTests" end time: Jun 04 03:04 MDT
 "runThermoelasticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20356,7 +20356,7 @@ Test Passed.
 84/88 Test: runThermoelastostaticTotalLagrangianUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ThermoelastostaticTotalLagrangianUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runThermoelastostaticTotalLagrangianUnitTests" start time: Jun 02 03:06 MDT
+"runThermoelastostaticTotalLagrangianUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20365,34 +20365,34 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 2.41e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.1e-06)
 
 Running unit tests ...
 
 0. ElastostaticTotalLagrangianTests_Nonlinear_LocalMeasureThermoMechVonMises_PureShear_UnitTest ... [Passed] (0.00272 sec)
-1. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.00843 sec)
-2. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.00111 sec)
-3. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.0011 sec)
-4. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.00111 sec)
-5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.000984 sec)
-6. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.000972 sec)
-7. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.000973 sec)
-8. ThermoelastostaticTotalLagrangianTests_getCellTensor_UnitTest ... [Passed] (2.12e-05 sec)
-9. ThermoelastostaticTotalLagrangianTests_Residual_And_Jacobian_Hex8_UnitTest ... [Passed] (0.00506 sec)
+1. ThermoelastostaticTotalLagrangianTests_tComputeThermalDefGrad_UnitTest ... [Passed] (0.00824 sec)
+2. ThermoelastostaticTotalLagrangianTests_Example_Uniaxial_UnitTest ... [Passed] (0.0011 sec)
+3. ThermoelastostaticTotalLagrangianTests_Example_Biaxial_UnitTest ... [Passed] (0.00109 sec)
+4. ThermoelastostaticTotalLagrangianTests_Example_PureShear_UnitTest ... [Passed] (0.0011 sec)
+5. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_1_UnitTest ... [Passed] (0.000978 sec)
+6. ThermoelastostaticTotalLagrangianTests_KineticPullBackOperation_2_UnitTest ... [Passed] (0.00097 sec)
+7. ThermoelastostaticTotalLagrangianTests_NominalStressTensor_UnitTest ... [Passed] (0.000968 sec)
+8. ThermoelastostaticTotalLagrangianTests_getCellTensor_UnitTest ... [Passed] (2.13e-05 sec)
+9. ThermoelastostaticTotalLagrangianTests_Residual_And_Jacobian_Hex8_UnitTest ... [Passed] (0.00504 sec)
 10. ThermoelastostaticTotalLagrangianTests_Residual_UnitTest ... [Passed] (0.0047 sec)
-11. ThermoelastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00121 sec)
-12. ThermoelastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.00121 sec)
+11. ThermoelastostaticTotalLagrangianTests_ErsatzNominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.0012 sec)
+12. ThermoelastostaticTotalLagrangianTests_NominalStressEvaluatorNeoHookeanMaterial_Uniaxial_UnitTest ... [Passed] (0.0012 sec)
 
-Total Time: 0.0297 sec
+Total Time: 0.0294 sec
 
 Summary: total = 13, run = 13, passed = 13, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.17 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermoelastostaticTotalLagrangianUnitTests" end time: Jun 02 03:06 MDT
+"runThermoelastostaticTotalLagrangianUnitTests" end time: Jun 04 03:04 MDT
 "runThermoelastostaticTotalLagrangianUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20400,7 +20400,7 @@ Test Passed.
 85/88 Test: runThermostaticUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/ThermostaticUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runThermostaticUnitTests" start time: Jun 02 03:06 MDT
+"runThermostaticUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20409,20 +20409,20 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.92e-06)
+Sorting tests by group name then by the order they were added ... (time = 2.88e-06)
 
 Running unit tests ...
 
-0. DerivativeTests_MaterialThermalConductionTwoPhaseAlloy_UnitTest ... [Passed] (0.000112 sec)
-1. DerivativeTests_InternalThermalFlux_UnitTest ... [Passed] (0.00256 sec)
-2. DerivativeTests_InternalThermalFluxTwoPhaseAlloy_UnitTest ... [Passed] (0.00862 sec)
-3. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00107 sec)
-4. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.00349 sec)
-5. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00306 sec)
-6. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.00306 sec)
-7. ThermostaticTests_LocalMeasureThermalFlux_UnitTest ... [Passed] (0.00113 sec)
+0. DerivativeTests_MaterialThermalConductionTwoPhaseAlloy_UnitTest ... [Passed] (0.000114 sec)
+1. DerivativeTests_InternalThermalFlux_UnitTest ... [Passed] (0.00252 sec)
+2. DerivativeTests_InternalThermalFluxTwoPhaseAlloy_UnitTest ... [Passed] (0.00811 sec)
+3. DerivativeTests_NeumannConvectiveFlux_UnitTest ... [Passed] (0.00105 sec)
+4. DerivativeTests_ThermostaticResidual3D_UnitTest ... [Passed] (0.00352 sec)
+5. DerivativeTests_InternalThermalEnergy3D_UnitTest ... [Passed] (0.00302 sec)
+6. DerivativeTests_FluxPNorm3D_UnitTest ... [Passed] (0.003 sec)
+7. ThermostaticTests_LocalMeasureThermalFlux_UnitTest ... [Passed] (0.00117 sec)
 
-Total Time: 0.0232 sec
+Total Time: 0.0226 sec
 
 Summary: total = 8, run = 8, passed = 8, failed = 0
 
@@ -20431,7 +20431,7 @@ End Result: TEST PASSED
 Test time =   0.15 sec
 ----------------------------------------------------------
 Test Passed.
-"runThermostaticUnitTests" end time: Jun 02 03:06 MDT
+"runThermostaticUnitTests" end time: Jun 04 03:04 MDT
 "runThermostaticUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20439,7 +20439,7 @@ Test Passed.
 86/88 Test: runVolumeAverageCriterionUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/VolumeAverageCriterionUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runVolumeAverageCriterionUnitTests" start time: Jun 02 03:06 MDT
+"runVolumeAverageCriterionUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -20448,7 +20448,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.58e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.67e-06)
 
 Running unit tests ...
 
@@ -20466,16 +20466,16 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000031 s
-             time for numeric factorization:                    0.000037 s
-             total time spent:                                  0.000068 s
+             time for copying A into supernodes:                0.000032 s
+             time for numeric factorization:                    0.000039 s
+             total time spent:                                  0.000071 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
+             time for extra work e.g.,copy rhs:                 0.000003 s
              time for numeric solve:                            0.000025 s
              total time spent:                                  0.000029 s
 
@@ -20495,8 +20495,8 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000003 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000002 s
              total time spent:                                  0.000003 s
 
  
@@ -20519,12 +20519,12 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000019 s
-             total time spent:                                  0.000020 s
+             time for numeric solve:                            0.000004 s
+             total time spent:                                  0.000005 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.0137 sec)
+[Passed] (0.0141 sec)
 1. VolumeAverageCriterionTests_VolumeAverageVonMisesStressShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -20569,8 +20569,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000002 s
-             total time spent:                                  0.000003 s
+             time for numeric solve:                            0.000013 s
+             total time spent:                                  0.000013 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -20591,13 +20591,13 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000003 s
              total time spent:                                  0.000003 s
 
 TachoSolver: Release
 ====================
-[Passed] (0.00371 sec)
+[Passed] (0.00362 sec)
 2. VolumeAverageCriterionTests_VolumeAverageVonMisesStressGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -20612,9 +20612,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000017 s
              time for numeric factorization:                    0.000042 s
-             total time spent:                                  0.000049 s
+             total time spent:                                  0.000059 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20623,7 +20623,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000026 s
-             total time spent:                                  0.000026 s
+             total time spent:                                  0.000027 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852723e+02
 
@@ -20633,7 +20633,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -20641,32 +20641,14 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 1	Increment Norm: 3.001935e-01	Relative Residual Norm: 6.107860e-16	Residual Norm: 1.742403e-13
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000025 s
-             total time spent:                                  0.000033 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000007 s
-             total time spent:                                  0.000007 s
 
 TachoSolver: Factorize Cholesky
 ===============================
@@ -20686,6 +20668,24 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000007 s
 
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000030 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000006 s
+             total time spent:                                  0.000007 s
+
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001470e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.918039e+02
 
 TachoSolver: Factorize Cholesky
@@ -20694,17 +20694,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -20718,7 +20718,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20759,9 +20759,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20770,7 +20770,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001013e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.984357e+02
 
@@ -20780,15 +20780,15 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -20802,9 +20802,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000031 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20813,7 +20813,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.002887e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.725061e+02
 
@@ -20846,17 +20846,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for numeric factorization:                    0.000025 s
+             total time spent:                                  0.000032 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000007 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001888e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.859209e+02
 
@@ -20866,17 +20866,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -20890,7 +20890,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20932,8 +20932,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -20974,8 +20974,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -20985,7 +20985,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.002029e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.839779e+02
 
@@ -20995,8 +20995,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21019,16 +21019,16 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001930e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.853371e+02
 
@@ -21061,6 +21061,26 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000029 s
+
+TachoSolver: Solve Cholesky
+===========================
+Summary: NumericTools (SmallDenseSolve)
+=======================================
+  Time
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000006 s
+             total time spent:                                  0.000007 s
+
+ Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001940e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852074e+02
+
+TachoSolver: Factorize Cholesky
+===============================
+Summary: NumericTools (SmallDenseFactorization)
+===============================================
+  Time
+             time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000030 s
 
@@ -21070,26 +21090,6 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
-
- Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001940e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852074e+02
-
-TachoSolver: Factorize Cholesky
-===============================
-Summary: NumericTools (SmallDenseFactorization)
-===============================================
-  Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
-
-TachoSolver: Solve Cholesky
-===========================
-Summary: NumericTools (SmallDenseSolve)
-=======================================
-  Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21123,16 +21123,16 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
+             time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21146,9 +21146,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21166,9 +21166,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000017 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000038 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21189,8 +21189,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000022 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -21232,9 +21232,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000025 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21254,14 +21254,14 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             total time spent:                                  0.000027 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21275,7 +21275,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
@@ -21318,7 +21318,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
@@ -21329,7 +21329,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001936e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852593e+02
 
@@ -21338,7 +21338,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000030 s
 
@@ -21361,18 +21361,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852729e+02
 
@@ -21382,8 +21382,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             time for numeric factorization:                    0.000026 s
+             total time spent:                                  0.000032 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21413,7 +21413,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21434,7 +21434,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
  
@@ -21447,8 +21447,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -21477,7 +21477,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
  
@@ -21490,18 +21490,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852710e+02
 
@@ -21519,7 +21519,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21534,7 +21534,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
+             time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -21544,7 +21544,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852723e+02
 
@@ -21555,14 +21555,14 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             total time spent:                                  0.000027 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21576,9 +21576,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21597,17 +21597,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000026 s
-             total time spent:                                  0.000032 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -21619,16 +21619,16 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000007 s
 
@@ -21648,7 +21648,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -21662,8 +21662,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000022 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -21671,9 +21671,9 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e-01	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852721e+02
 
@@ -21692,7 +21692,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
  
@@ -21710,7 +21710,7 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     8.76490047e+00     8.76490047e+00     4.58738469e-09
 TachoSolver: Release
 ====================
-[Passed] (0.0224 sec)
+[Passed] (0.0208 sec)
 3. VolumeAverageCriterionTests_VolumeAverageTensileEnergyAxial_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -21745,7 +21745,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000004 s
+             time for copying A into supernodes:                0.000003 s
              time for numeric factorization:                    0.000003 s
              total time spent:                                  0.000006 s
 
@@ -21783,7 +21783,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00354 sec)
+[Passed] (0.00353 sec)
 4. VolumeAverageCriterionTests_VolumeAverageTensileEnergyShear_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -21856,7 +21856,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00348 sec)
+[Passed] (0.00346 sec)
 5. VolumeAverageCriterionTests_VolumeAverageTensileEnergyGradientZ_3D_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -21871,9 +21871,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000018 s
              time for numeric factorization:                    0.000025 s
-             total time spent:                                  0.000033 s
+             total time spent:                                  0.000043 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21892,7 +21892,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
+             time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -21914,9 +21914,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000045 s
-             total time spent:                                  0.000052 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000052 s
+             total time spent:                                  0.000058 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21943,7 +21943,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001470e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.918039e+03
 
@@ -21954,7 +21954,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000029 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -21996,8 +21996,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000025 s
-             total time spent:                                  0.000031 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22018,9 +22018,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
+             time for copying A into supernodes:                0.000007 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22047,7 +22047,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -22061,9 +22061,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22071,7 +22071,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000007 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.002887e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.725061e+03
@@ -22082,8 +22082,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000028 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22105,8 +22105,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000028 s
-             total time spent:                                  0.000034 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000031 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22147,9 +22147,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000031 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22157,8 +22157,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             time for numeric solve:                            0.000009 s
+             total time spent:                                  0.000010 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001982e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.846246e+03
 
@@ -22191,7 +22191,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -22219,9 +22219,9 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000004 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000009 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -22235,14 +22235,14 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -22277,8 +22277,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000027 s
-             total time spent:                                  0.000034 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22286,8 +22286,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
-             time for numeric solve:                            0.000022 s
-             total time spent:                                  0.000023 s
+             time for numeric solve:                            0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001930e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.853371e+03
 
@@ -22298,15 +22298,15 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             total time spent:                                  0.000027 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
  
@@ -22319,9 +22319,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000030 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22330,7 +22330,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001940e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852074e+03
 
@@ -22339,7 +22339,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000030 s
 
@@ -22362,9 +22362,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000025 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22373,7 +22373,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001926e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.854019e+03
 
@@ -22391,7 +22391,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -22405,7 +22405,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
@@ -22434,8 +22434,8 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
  
@@ -22448,8 +22448,8 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000023 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -22477,7 +22477,7 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -22492,7 +22492,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -22512,15 +22512,15 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
              total time spent:                                  0.000006 s
 
@@ -22535,7 +22535,7 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
+             time for numeric factorization:                    0.000022 s
              total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
@@ -22578,8 +22578,8 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             time for numeric factorization:                    0.000026 s
+             total time spent:                                  0.000032 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22588,7 +22588,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001936e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852593e+03
 
@@ -22620,7 +22620,7 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
              total time spent:                                  0.000029 s
 
@@ -22649,9 +22649,9 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000005 s
-             total time spent:                                  0.000006 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
+             time for numeric solve:                            0.000010 s
+             total time spent:                                  0.000011 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -22674,7 +22674,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852716e+03
 
@@ -22706,9 +22706,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
+             time for copying A into supernodes:                0.000006 s
              time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000030 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22717,7 +22717,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852736e+03
 
@@ -22736,7 +22736,7 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
-             time for numeric solve:                            0.000006 s
+             time for numeric solve:                            0.000005 s
              total time spent:                                  0.000006 s
 
  
@@ -22749,9 +22749,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000022 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22760,7 +22760,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852710e+03
 
@@ -22792,9 +22792,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000024 s
-             total time spent:                                  0.000031 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000029 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22803,7 +22803,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000007 s
+             total time spent:                                  0.000006 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852723e+03
 
@@ -22835,18 +22835,18 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000007 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000006 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852722e+03
 
@@ -22887,9 +22887,9 @@ TachoSolver: Solve Cholesky
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852724e+03
 
@@ -22899,17 +22899,17 @@ Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000022 s
-             total time spent:                                  0.000028 s
+             time for numeric factorization:                    0.000023 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000000 s
+             time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -22921,9 +22921,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000006 s
-             time for numeric factorization:                    0.000023 s
-             total time spent:                                  0.000029 s
+             time for copying A into supernodes:                0.000007 s
+             time for numeric factorization:                    0.000024 s
+             total time spent:                                  0.000030 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -22932,7 +22932,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000001 s
              time for numeric solve:                            0.000006 s
-             total time spent:                                  0.000006 s
+             total time spent:                                  0.000007 s
 
  Cycle: 1.000000e+00	Increment: 1.000000e+00	N-R Itr: 0	Increment Norm: 3.001935e+00	Relative Residual Norm: 1.000000e+00	Residual Norm: 2.852721e+03
 
@@ -22969,18 +22969,18 @@ Step Size          Grad'*Step         FD Approx          abs(Error)
 1.00000000e-06     2.24863477e+00     2.24863478e+00     2.74510592e-09
 TachoSolver: Release
 ====================
-[Passed] (0.0225 sec)
+[Passed] (0.0211 sec)
 
-Total Time: 0.0694 sec
+Total Time: 0.0668 sec
 
 Summary: total = 6, run = 6, passed = 6, failed = 0
 
 End Result: TEST PASSED
 <end of output>
-Test time =   0.20 sec
+Test time =   0.19 sec
 ----------------------------------------------------------
 Test Passed.
-"runVolumeAverageCriterionUnitTests" end time: Jun 02 03:06 MDT
+"runVolumeAverageCriterionUnitTests" end time: Jun 04 03:04 MDT
 "runVolumeAverageCriterionUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -22988,7 +22988,7 @@ Test Passed.
 87/88 Test: runTachoSolverUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/TachoSolverUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runTachoSolverUnitTests" start time: Jun 02 03:06 MDT
+"runTachoSolverUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -22997,7 +22997,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 8.38e-07)
+Sorting tests by group name then by the order they were added ... (time = 6.73e-07)
 
 Running unit tests ...
 
@@ -23010,28 +23010,28 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 2.7725e-05
+ExternalInterface:: analyze time 2.6353e-05
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 1.344e-06
+ExternalInterface:: initialize time 1.269e-06
 TachoSolver: Factorize Cholesky
 ===============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000017 s
-             time for numeric factorization:                    0.000032 s
-             total time spent:                                  0.000049 s
+             time for copying A into supernodes:                0.000015 s
+             time for numeric factorization:                    0.000033 s
+             total time spent:                                  0.000048 s
 
-ExternalInterface:: factorize time 5.3875e-05
+ExternalInterface:: factorize time 5.28e-05
 TachoSolver: Solve Cholesky
 ===========================
 Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
-             time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000024 s
-             total time spent:                                  0.000028 s
+             time for extra work e.g.,copy rhs:                 0.000003 s
+             time for numeric solve:                            0.000023 s
+             total time spent:                                  0.000027 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -23114,7 +23114,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 6.3752e-05
+tacho:: solve time (10) = 6.3658e-05
 tacho:: relative error = 7.6391e-16
 tacho PASS 
 TachoSolver: Factorize Cholesky
@@ -23124,7 +23124,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000001 s
              time for numeric factorization:                    0.000000 s
-             total time spent:                                  0.000002 s
+             total time spent:                                  0.000001 s
 
 results after refactoring (numeric only) matrix
 TachoSolver: Solve Cholesky
@@ -23217,7 +23217,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000000 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 1.5121e-05
+tacho:: solve time (10) = 1.5997e-05
 tacho:: relative error = 4.76369e-16
 tacho PASS 
 TachoSolver: Release
@@ -23230,20 +23230,20 @@ TachoSolver: Analyze
 
   A is a small problem ( < 1024 ) and LAPACK is used
 
-ExternalInterface:: analyze time 1.421e-06
+ExternalInterface:: analyze time 1.329e-06
 TachoSolver: Initialize
 =======================
-ExternalInterface:: initialize time 1.83e-07
+ExternalInterface:: initialize time 1.49e-07
 TachoSolver: Factorize SymLU
 ============================
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
              time for copying A into supernodes:                0.000001 s
-             time for numeric factorization:                    0.000036 s
-             total time spent:                                  0.000036 s
+             time for numeric factorization:                    0.000032 s
+             total time spent:                                  0.000032 s
 
-ExternalInterface:: factorize time 3.7578e-05
+ExternalInterface:: factorize time 3.349e-05
 TachoSolver: Solve SymLU
 ========================
 Summary: NumericTools (SmallDenseSolve)
@@ -23251,7 +23251,7 @@ Summary: NumericTools (SmallDenseSolve)
   Time
              time for extra work e.g.,copy rhs:                 0.000000 s
              time for numeric solve:                            0.000002 s
-             total time spent:                                  0.000003 s
+             total time spent:                                  0.000002 s
 
 TachoSolver: Solve SymLU
 ========================
@@ -23334,7 +23334,7 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000001 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 1.9494e-05
+tacho:: solve time (10) = 2.0005e-05
 tacho:: relative error = 3.03478e-16
 tacho PASS 
 TachoSolver: Factorize SymLU
@@ -23344,7 +23344,7 @@ Summary: NumericTools (SmallDenseFactorization)
   Time
              time for copying A into supernodes:                0.000001 s
              time for numeric factorization:                    0.000003 s
-             total time spent:                                  0.000003 s
+             total time spent:                                  0.000004 s
 
 results after refactoring (numeric only) matrix
 TachoSolver: Solve SymLU
@@ -23437,14 +23437,14 @@ Summary: NumericTools (SmallDenseSolve)
              time for numeric solve:                            0.000001 s
              total time spent:                                  0.000001 s
 
-tacho:: solve time (10) = 1.658e-05
+tacho:: solve time (10) = 1.7539e-05
 tacho:: relative error = 2.17102e-16
 tacho PASS 
 TachoSolver: Release
 ====================
-[Passed] (0.000345 sec)
+[Passed] (0.00035 sec)
 
-Total Time: 0.000398 sec
+Total Time: 0.000404 sec
 
 Summary: total = 1, run = 1, passed = 1, failed = 0
 
@@ -23453,7 +23453,7 @@ End Result: TEST PASSED
 Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"runTachoSolverUnitTests" end time: Jun 02 03:06 MDT
+"runTachoSolverUnitTests" end time: Jun 04 03:04 MDT
 "runTachoSolverUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -23461,7 +23461,7 @@ Test Passed.
 88/88 Test: runHelmholtzFilterUnitTests
 Command: "/projects/NT_Morph/morphormtests/build/analyzetests/unittests/HelmholtzFilterUnitTests"
 Directory: /projects/NT_Morph/morphormtests/build/analyzetests/unittests
-"runHelmholtzFilterUnitTests" start time: Jun 02 03:06 MDT
+"runHelmholtzFilterUnitTests" start time: Jun 04 03:04 MDT
 Output:
 ----------------------------------------------------------
 
@@ -23470,7 +23470,7 @@ Output:
 ***
 
 
-Sorting tests by group name then by the order they were added ... (time = 1.73e-06)
+Sorting tests by group name then by the order they were added ... (time = 1.76e-06)
 
 Running unit tests ...
 
@@ -23488,9 +23488,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000481 s
-             time for numeric factorization:                    0.001467 s
-             total time spent:                                  0.001948 s
+             time for copying A into supernodes:                0.000485 s
+             time for numeric factorization:                    0.001426 s
+             total time spent:                                  0.001911 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -23498,8 +23498,8 @@ Summary: NumericTools (SmallDenseSolve)
 =======================================
   Time
              time for extra work e.g.,copy rhs:                 0.000004 s
-             time for numeric solve:                            0.000277 s
-             total time spent:                                  0.000281 s
+             time for numeric solve:                            0.000267 s
+             total time spent:                                  0.000271 s
 
  
 *** Newton-Raphson Solver Report: Relative residual norm tolerance satisfied ***
@@ -23508,7 +23508,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00683 sec)
+[Passed] (0.0068 sec)
 1. HelmholtzFilterTests_HelmholtzProblemError_UnitTest ... TachoSolver: Analyze
 ====================
   Linear system A
@@ -23523,9 +23523,9 @@ TachoSolver: Factorize Cholesky
 Summary: NumericTools (SmallDenseFactorization)
 ===============================================
   Time
-             time for copying A into supernodes:                0.000010 s
-             time for numeric factorization:                    0.000082 s
-             total time spent:                                  0.000091 s
+             time for copying A into supernodes:                0.000009 s
+             time for numeric factorization:                    0.000079 s
+             total time spent:                                  0.000088 s
 
 TachoSolver: Solve Cholesky
 ===========================
@@ -23561,7 +23561,7 @@ Summary: NumericTools (SmallDenseSolve)
 
 TachoSolver: Release
 ====================
-[Passed] (0.00711 sec)
+[Passed] (0.00747 sec)
 2. HelmholtzFilterTests_Helmholtz2DUniformFieldTest_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -23592,10 +23592,10 @@ TachoSolver: Release
                 iter:    5           residual = 2.310323e-15
 
 
-		Solution time: 0.000235 (sec.)
+		Solution time: 0.000228 (sec.)
 		total iterations: 5
 Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.4e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0023 sec)
+[Passed] (0.00226 sec)
 3. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet4_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -23630,10 +23630,10 @@ Epetra Lin. Solve   0.0 second(s),    5 iteration(s), 2.4e-15 achieved relative 
                 iter:    9           residual = 4.223442e-16
 
 
-		Solution time: 0.000352 (sec.)
+		Solution time: 0.000321 (sec.)
 		total iterations: 9
 Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.3e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00394 sec)
+[Passed] (0.00386 sec)
 4. HelmholtzFilterTests_HelmholtzUniformFieldTest_Hex8_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -23666,10 +23666,10 @@ Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 6.3e-16 achieved relative 
                 iter:    7           residual = 5.742698e-16
 
 
-		Solution time: 0.000494 (sec.)
+		Solution time: 0.000451 (sec.)
 		total iterations: 7
 Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 7.2e-16 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.00433 sec)
+[Passed] (0.00426 sec)
 5. HelmholtzFilterTests_HelmholtzUniformFieldTest_Tet10_UnitTest ... 
 		*******************************************************
 		***** Problem: Epetra::VbrRowMatrix
@@ -23710,7 +23710,7 @@ Epetra Lin. Solve   0.0 second(s),    7 iteration(s), 7.2e-16 achieved relative 
                 iter:   15           residual = 4.078862e-15
 
 
-		Solution time: 0.005970 (sec.)
+		Solution time: 0.005911 (sec.)
 		total iterations: 15
 Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative tolerance (1.0e-14 requested)
 [Passed] (0.0177 sec)
@@ -23748,12 +23748,12 @@ Epetra Lin. Solve   0.0 second(s),   15 iteration(s), 4.1e-15 achieved relative 
                 iter:    9           residual = 5.221524e-15
 
 
-		Solution time: 0.009605 (sec.)
+		Solution time: 0.009663 (sec.)
 		total iterations: 9
 Epetra Lin. Solve   0.0 second(s),    9 iteration(s), 5.2e-15 achieved relative tolerance (1.0e-14 requested)
-[Passed] (0.0347 sec)
+[Passed] (0.0349 sec)
 
-Total Time: 0.077 sec
+Total Time: 0.0773 sec
 
 Summary: total = 7, run = 7, passed = 7, failed = 0
 
@@ -23762,15 +23762,15 @@ End Result: TEST PASSED
 Test time =   0.20 sec
 ----------------------------------------------------------
 Test Passed.
-"runHelmholtzFilterUnitTests" end time: Jun 02 03:06 MDT
+"runHelmholtzFilterUnitTests" end time: Jun 04 03:04 MDT
 "runHelmholtzFilterUnitTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Jun 02 03:06 MDT
+End testing: Jun 04 03:04 MDT
 
-large = 598.88 sec*proc
+large = 596.62 sec*proc
 
-medium = 1181.75 sec*proc
+medium = 1173.00 sec*proc
 
-small =  21.27 sec*proc
+small =  21.03 sec*proc
 
