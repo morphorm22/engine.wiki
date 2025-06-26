@@ -47,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/3806807/exe ']'
-++++ readlink /proc/3806807/exe
++++ '[' -f /proc/714406/exe ']'
+++++ readlink /proc/714406/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -104,13 +104,13 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ '[' -z '' ']'
 ++ need_module=no
 ++ _spack_fn_exists use
+++ grep -q function
 ++ LANG=
 ++ type use
-++ grep -q function
 ++ _spack_fn_exists module
+++ grep -q function
 ++ LANG=
 ++ type module
-++ grep -q function
 ++ need_module=yes
 ++ '[' yes = yes ']'
 +++ spack --print-shell-vars sh,modules
@@ -752,7 +752,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Wed Jun 25 01:04:54 AM MDT 2025","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Thu Jun 26 01:07:43 AM MDT 2025","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
@@ -901,7 +901,7 @@ Installing Morphorm!
 ==> No patches needed for gcc-runtime
 ==> gcc-runtime: Executing phase: 'install'
 ==> gcc-runtime: Successfully installed gcc-runtime-13.3.0-3e46bwhi3khakrrkwnykoek3pmjzwkss
-  Stage: 0.00s.  Install: 0.04s.  Post-install: 0.05s.  Total: 0.09s
+  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.05s.  Total: 0.09s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gcc-runtime-13.3.0-3e46bwhi3khakrrkwnykoek3pmjzwkss
 ==> Installing boost-1.86.0-ysxs3hu7qfpdxxft33bqppe5xsrglhie [3/91]
 ==> No binary for boost-1.86.0-ysxs3hu7qfpdxxft33bqppe5xsrglhie found: installing from source
@@ -910,25 +910,120 @@ Installing Morphorm!
 ==> Ran patch() for boost
 ==> boost: Executing phase: 'install'
 ==> boost: Successfully installed boost-1.86.0-ysxs3hu7qfpdxxft33bqppe5xsrglhie
-  Stage: 31.52s.  Install: 1m 1.29s.  Post-install: 2.38s.  Total: 1m 35.23s
+  Stage: 31.38s.  Install: 1m 1.75s.  Post-install: 2.26s.  Total: 1m 35.42s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/boost-1.86.0-ysxs3hu7qfpdxxft33bqppe5xsrglhie
-==> Installing ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2 [4/91]
-==> No binary for ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
-==> No patches needed for ca-certificates-mozilla
-==> ca-certificates-mozilla: Executing phase: 'install'
-==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2
-  Stage: 0.72s.  Install: 0.00s.  Post-install: 0.01s.  Total: 0.74s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2
-==> Installing gmake-4.4.1-m7gpsf5spvmqxczr5lkasbnwtcbr7mrr [5/91]
+==> Installing gmake-4.4.1-m7gpsf5spvmqxczr5lkasbnwtcbr7mrr [4/91]
 ==> No binary for gmake-4.4.1-m7gpsf5spvmqxczr5lkasbnwtcbr7mrr found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
 ==> No patches needed for gmake
 ==> gmake: Executing phase: 'install'
 ==> gmake: Successfully installed gmake-4.4.1-m7gpsf5spvmqxczr5lkasbnwtcbr7mrr
-  Stage: 0.71s.  Install: 9.14s.  Post-install: 0.01s.  Total: 9.87s
+  Stage: 1.06s.  Install: 9.13s.  Post-install: 0.01s.  Total: 10.21s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gmake-4.4.1-m7gpsf5spvmqxczr5lkasbnwtcbr7mrr
-==> Installing berkeley-db-18.1.40-v22xfn2ptpq3j3byxyaddksnwwlahg5r [6/91]
+==> Installing ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2 [5/91]
+==> No binary for ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
+==> No patches needed for ca-certificates-mozilla
+==> ca-certificates-mozilla: Executing phase: 'install'
+==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2
+  Stage: 0.45s.  Install: 0.00s.  Post-install: 0.01s.  Total: 0.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ca-certificates-mozilla-2023-05-30-44mqmnck7szo3sekh7o5ucgsx72v47y2
+==> Installing lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev [6/91]
+==> No binary for lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
+==> Ran patch() for lz4
+==> lz4: Executing phase: 'edit'
+==> lz4: Executing phase: 'build'
+==> lz4: Executing phase: 'install'
+==> lz4: Successfully installed lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev
+  Stage: 0.46s.  Edit: 0.00s.  Build: 7.43s.  Install: 0.07s.  Post-install: 0.01s.  Total: 7.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev
+==> Installing pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j [7/91]
+==> No binary for pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b06ff63a83536aa8c2f6422fa80ad45e4833f590266feb14eaddfe1d4c853c69.tar.xz
+==> No patches needed for pkgconf
+==> pkgconf: Executing phase: 'autoreconf'
+==> pkgconf: Executing phase: 'configure'
+==> pkgconf: Executing phase: 'build'
+==> pkgconf: Executing phase: 'install'
+==> pkgconf: Successfully installed pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j
+  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 2.05s.  Build: 0.86s.  Install: 0.14s.  Post-install: 0.02s.  Total: 3.60s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j
+==> Installing zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld [8/91]
+==> No binary for zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
+==> No patches needed for zstd
+==> zstd: Executing phase: 'edit'
+==> zstd: Executing phase: 'build'
+==> zstd: Executing phase: 'install'
+==> zstd: Successfully installed zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld
+  Stage: 0.72s.  Edit: 0.00s.  Build: 0.00s.  Install: 15.52s.  Post-install: 0.01s.  Total: 16.27s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld
+==> Installing libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb [9/91]
+==> No binary for libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
+==> No patches needed for libiconv
+==> libiconv: Executing phase: 'autoreconf'
+==> libiconv: Executing phase: 'configure'
+==> libiconv: Executing phase: 'build'
+==> libiconv: Executing phase: 'install'
+==> libiconv: Successfully installed libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb
+  Stage: 1.38s.  Autoreconf: 0.00s.  Configure: 8.21s.  Build: 7.60s.  Install: 0.39s.  Post-install: 0.03s.  Total: 17.63s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb
+==> Installing libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf [10/91]
+==> No binary for libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
+==> No patches needed for libffi
+==> libffi: Executing phase: 'autoreconf'
+==> libffi: Executing phase: 'configure'
+==> libffi: Executing phase: 'build'
+==> libffi: Executing phase: 'install'
+==> libffi: Successfully installed libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf
+  Stage: 10.71s.  Autoreconf: 0.00s.  Configure: 2.68s.  Build: 1.03s.  Install: 0.16s.  Post-install: 0.01s.  Total: 14.62s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf
+==> Installing openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk [11/91]
+==> No binary for openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
+==> openblas: Executing phase: 'edit'
+==> openblas: Executing phase: 'build'
+==> openblas: Executing phase: 'install'
+==> openblas: Successfully installed openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk
+  Stage: 4.22s.  Edit: 0.00s.  Build: 3m 17.80s.  Install: 1.56s.  Post-install: 0.10s.  Total: 3m 23.71s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk
+==> Installing findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4 [12/91]
+==> No binary for findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/a2/a2bfb8c09d436770edc59f50fa483e785b161a3b7b9d547573cb08065fd462fe.tar.xz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
+==> findutils: Executing phase: 'autoreconf'
+==> findutils: Executing phase: 'configure'
+==> findutils: Executing phase: 'build'
+==> findutils: Executing phase: 'install'
+==> findutils: Successfully installed findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4
+  Stage: 1.09s.  Autoreconf: 0.00s.  Configure: 25.59s.  Build: 2.55s.  Install: 0.69s.  Post-install: 0.03s.  Total: 29.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4
+==> Installing libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron [13/91]
+==> No binary for libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
+==> No patches needed for libsigsegv
+==> libsigsegv: Executing phase: 'autoreconf'
+==> libsigsegv: Executing phase: 'configure'
+==> libsigsegv: Executing phase: 'build'
+==> libsigsegv: Executing phase: 'install'
+==> libsigsegv: Successfully installed libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron
+  Stage: 0.52s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 0.48s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.78s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron
+==> Installing zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6 [14/91]
+==> No binary for zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
+==> No patches needed for zlib
+==> zlib: Executing phase: 'edit'
+==> zlib: Executing phase: 'build'
+==> zlib: Executing phase: 'install'
+==> zlib: Successfully installed zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6
+  Stage: 0.69s.  Edit: 0.26s.  Build: 0.50s.  Install: 0.10s.  Post-install: 0.01s.  Total: 1.57s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6
+==> Installing berkeley-db-18.1.40-v22xfn2ptpq3j3byxyaddksnwwlahg5r [15/91]
 ==> No binary for berkeley-db-18.1.40-v22xfn2ptpq3j3byxyaddksnwwlahg5r found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
@@ -939,148 +1034,9 @@ Installing Morphorm!
 ==> berkeley-db: Executing phase: 'build'
 ==> berkeley-db: Executing phase: 'install'
 ==> berkeley-db: Successfully installed berkeley-db-18.1.40-v22xfn2ptpq3j3byxyaddksnwwlahg5r
-  Stage: 4.77s.  Autoreconf: 0.00s.  Configure: 7.95s.  Build: 5.74s.  Install: 0.23s.  Post-install: 0.02s.  Total: 18.75s
+  Stage: 4.81s.  Autoreconf: 0.00s.  Configure: 8.00s.  Build: 5.75s.  Install: 0.24s.  Post-install: 0.02s.  Total: 18.85s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/berkeley-db-18.1.40-v22xfn2ptpq3j3byxyaddksnwwlahg5r
-==> Installing zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld [7/91]
-==> No binary for zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
-==> No patches needed for zstd
-==> zstd: Executing phase: 'edit'
-==> zstd: Executing phase: 'build'
-==> zstd: Executing phase: 'install'
-==> zstd: Successfully installed zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld
-  Stage: 0.94s.  Edit: 0.00s.  Build: 0.00s.  Install: 15.17s.  Post-install: 0.01s.  Total: 16.14s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zstd-1.5.6-e76hzqijrw5i4b4oqqlxjxwwydp7guld
-==> Installing pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz [8/91]
-==> No binary for pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
-==> No patches needed for pcre2
-==> pcre2: Executing phase: 'autoreconf'
-==> pcre2: Executing phase: 'configure'
-==> pcre2: Executing phase: 'build'
-==> pcre2: Executing phase: 'install'
-==> pcre2: Successfully installed pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz
-  Stage: 0.97s.  Autoreconf: 0.00s.  Configure: 2.31s.  Build: 9.18s.  Install: 0.38s.  Post-install: 0.04s.  Total: 12.91s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz
-==> Installing zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6 [9/91]
-==> No binary for zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
-==> No patches needed for zlib
-==> zlib: Executing phase: 'edit'
-==> zlib: Executing phase: 'build'
-==> zlib: Executing phase: 'install'
-==> zlib: Successfully installed zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6
-  Stage: 0.75s.  Edit: 0.26s.  Build: 0.50s.  Install: 0.09s.  Post-install: 0.01s.  Total: 1.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-1.3.1-mvg45imqchzlndr5i5zmpowlp45467c6
-==> Installing pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j [10/91]
-==> No binary for pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b06ff63a83536aa8c2f6422fa80ad45e4833f590266feb14eaddfe1d4c853c69.tar.xz
-==> No patches needed for pkgconf
-==> pkgconf: Executing phase: 'autoreconf'
-==> pkgconf: Executing phase: 'configure'
-==> pkgconf: Executing phase: 'build'
-==> pkgconf: Executing phase: 'install'
-==> pkgconf: Successfully installed pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j
-  Stage: 0.44s.  Autoreconf: 0.00s.  Configure: 2.08s.  Build: 0.86s.  Install: 0.15s.  Post-install: 0.01s.  Total: 3.58s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pkgconf-2.2.0-g5ljgyqghwgcwkd7ontsijn4binyni3j
-==> Installing openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk [11/91]
-==> No binary for openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
-==> openblas: Executing phase: 'edit'
-==> openblas: Executing phase: 'build'
-==> openblas: Executing phase: 'install'
-==> openblas: Successfully installed openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk
-  Stage: 4.22s.  Edit: 0.00s.  Build: 3m 11.87s.  Install: 1.54s.  Post-install: 0.09s.  Total: 3m 17.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openblas-0.3.28-czoohlxv4pbsnjc4qaaxniek25x7egyk
-==> Installing libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron [12/91]
-==> No binary for libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
-==> No patches needed for libsigsegv
-==> libsigsegv: Executing phase: 'autoreconf'
-==> libsigsegv: Executing phase: 'configure'
-==> libsigsegv: Executing phase: 'build'
-==> libsigsegv: Executing phase: 'install'
-==> libsigsegv: Successfully installed libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron
-  Stage: 0.73s.  Autoreconf: 0.00s.  Configure: 2.63s.  Build: 0.49s.  Install: 0.10s.  Post-install: 0.01s.  Total: 3.98s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libsigsegv-2.14-focjqhxx63jyzdjfochmauc65n5wfron
-==> Installing xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb [13/91]
-==> No binary for xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
-==> No patches needed for xz
-==> xz: Executing phase: 'autoreconf'
-==> xz: Executing phase: 'configure'
-==> xz: Executing phase: 'build'
-==> xz: Executing phase: 'install'
-==> xz: Successfully installed xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb
-  Stage: 1.09s.  Autoreconf: 0.00s.  Configure: 4.81s.  Build: 2.77s.  Install: 0.77s.  Post-install: 0.05s.  Total: 9.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb
-==> Installing libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb [14/91]
-==> No binary for libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
-==> No patches needed for libiconv
-==> libiconv: Executing phase: 'autoreconf'
-==> libiconv: Executing phase: 'configure'
-==> libiconv: Executing phase: 'build'
-==> libiconv: Executing phase: 'install'
-==> libiconv: Successfully installed libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb
-  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 8.19s.  Build: 7.60s.  Install: 0.39s.  Post-install: 0.03s.  Total: 17.51s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libiconv-1.17-n4gy65w7kulxyjewts7sx2zjkpqhlakb
-==> Installing zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo [15/91]
-==> No binary for zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ec/ec6a76169d4214e2e8b737e0850ba4acb806c69eeace6240ed4481b9f5c57cdf.tar.gz
-==> No patches needed for zlib-ng
-==> zlib-ng: Executing phase: 'autoreconf'
-==> zlib-ng: Executing phase: 'configure'
-==> zlib-ng: Executing phase: 'build'
-==> zlib-ng: Executing phase: 'install'
-==> zlib-ng: Successfully installed zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo
-  Stage: 1.24s.  Autoreconf: 0.00s.  Configure: 2.40s.  Build: 1.09s.  Install: 0.07s.  Post-install: 0.01s.  Total: 4.84s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo
-==> Installing numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd [16/91]
-==> No binary for numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
-==> No patches needed for numdiff
-==> numdiff: Executing phase: 'autoreconf'
-==> numdiff: Executing phase: 'configure'
-==> numdiff: Executing phase: 'build'
-==> numdiff: Executing phase: 'install'
-==> numdiff: Successfully installed numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 2.58s.  Build: 0.13s.  Install: 0.27s.  Post-install: 0.01s.  Total: 3.69s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd
-==> Installing libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf [17/91]
-==> No binary for libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
-==> No patches needed for libffi
-==> libffi: Executing phase: 'autoreconf'
-==> libffi: Executing phase: 'configure'
-==> libffi: Executing phase: 'build'
-==> libffi: Executing phase: 'install'
-==> libffi: Successfully installed libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf
-  Stage: 15.71s.  Autoreconf: 0.00s.  Configure: 2.70s.  Build: 1.03s.  Install: 0.16s.  Post-install: 0.01s.  Total: 19.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libffi-3.4.6-tw3hlxtfmfwzrasc72we4k3tkwdx7tuf
-==> Installing libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu [18/91]
-==> No binary for libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
-==> No patches needed for libmd
-==> libmd: Executing phase: 'autoreconf'
-==> libmd: Executing phase: 'configure'
-==> libmd: Executing phase: 'build'
-==> libmd: Executing phase: 'install'
-==> libmd: Successfully installed libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu
-  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 2.16s.  Build: 0.53s.  Install: 0.13s.  Post-install: 0.01s.  Total: 3.26s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu
-==> Installing lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev [19/91]
-==> No binary for lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
-==> Ran patch() for lz4
-==> lz4: Executing phase: 'edit'
-==> lz4: Executing phase: 'build'
-==> lz4: Executing phase: 'install'
-==> lz4: Successfully installed lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev
-  Stage: 0.64s.  Edit: 0.00s.  Build: 7.45s.  Install: 0.07s.  Post-install: 0.01s.  Total: 8.19s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/lz4-1.10.0-aqwcqzphts34bgup6ie5ngziwewplpev
-==> Installing util-macros-1.20.1-x2xfuvw5e5zmptibnenn225dtxrvvyw6 [20/91]
+==> Installing util-macros-1.20.1-x2xfuvw5e5zmptibnenn225dtxrvvyw6 [16/91]
 ==> No binary for util-macros-1.20.1-x2xfuvw5e5zmptibnenn225dtxrvvyw6 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
 ==> No patches needed for util-macros
@@ -1089,31 +1045,64 @@ Installing Morphorm!
 ==> util-macros: Executing phase: 'build'
 ==> util-macros: Executing phase: 'install'
 ==> util-macros: Successfully installed util-macros-1.20.1-x2xfuvw5e5zmptibnenn225dtxrvvyw6
-  Stage: 0.40s.  Autoreconf: 0.00s.  Configure: 1.18s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.63s
+  Stage: 0.47s.  Autoreconf: 0.00s.  Configure: 1.15s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.65s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-macros-1.20.1-x2xfuvw5e5zmptibnenn225dtxrvvyw6
-==> Installing findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4 [21/91]
-==> No binary for findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/a2/a2bfb8c09d436770edc59f50fa483e785b161a3b7b9d547573cb08065fd462fe.tar.xz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
-==> findutils: Executing phase: 'autoreconf'
-==> findutils: Executing phase: 'configure'
-==> findutils: Executing phase: 'build'
-==> findutils: Executing phase: 'install'
-==> findutils: Successfully installed findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4
-  Stage: 0.79s.  Autoreconf: 0.00s.  Configure: 25.36s.  Build: 2.55s.  Install: 0.70s.  Post-install: 0.03s.  Total: 29.46s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/findutils-4.9.0-bptorijjkqzqao6ltsuwivfis63qirq4
-==> Installing ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr [22/91]
-==> No binary for ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
-==> ncurses: Executing phase: 'autoreconf'
-==> ncurses: Executing phase: 'configure'
-==> ncurses: Executing phase: 'build'
-==> ncurses: Executing phase: 'install'
-==> ncurses: Successfully installed ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr
-  Stage: 16.05s.  Autoreconf: 0.00s.  Configure: 20.22s.  Build: 14.32s.  Install: 3.81s.  Post-install: 0.40s.  Total: 54.83s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr
-==> Installing util-linux-uuid-2.40.2-lhcppvc7wj5jd6g2yscqiz72aol6erzg [23/91]
+==> Installing numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd [17/91]
+==> No binary for numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
+==> No patches needed for numdiff
+==> numdiff: Executing phase: 'autoreconf'
+==> numdiff: Executing phase: 'configure'
+==> numdiff: Executing phase: 'build'
+==> numdiff: Executing phase: 'install'
+==> numdiff: Successfully installed numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd
+  Stage: 0.64s.  Autoreconf: 0.00s.  Configure: 2.63s.  Build: 0.13s.  Install: 0.27s.  Post-install: 0.01s.  Total: 3.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numdiff-5.9.0-thzz6fb6fgwyfokxlkd37n3xqdpdwbdd
+==> Installing pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz [18/91]
+==> No binary for pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
+==> No patches needed for pcre2
+==> pcre2: Executing phase: 'autoreconf'
+==> pcre2: Executing phase: 'configure'
+==> pcre2: Executing phase: 'build'
+==> pcre2: Executing phase: 'install'
+==> pcre2: Successfully installed pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz
+  Stage: 1.06s.  Autoreconf: 0.00s.  Configure: 2.38s.  Build: 9.27s.  Install: 0.39s.  Post-install: 0.04s.  Total: 13.17s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pcre2-10.44-f4ccr33c2vrpdrzjwvtnzanjnb5v7nyz
+==> Installing libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu [19/91]
+==> No binary for libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
+==> No patches needed for libmd
+==> libmd: Executing phase: 'autoreconf'
+==> libmd: Executing phase: 'configure'
+==> libmd: Executing phase: 'build'
+==> libmd: Executing phase: 'install'
+==> libmd: Successfully installed libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu
+  Stage: 0.49s.  Autoreconf: 0.00s.  Configure: 2.16s.  Build: 0.53s.  Install: 0.13s.  Post-install: 0.01s.  Total: 3.35s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libmd-1.0.4-f6yqnvwd5l7vev77nw4hlbtlg4kyrfyu
+==> Installing zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo [20/91]
+==> No binary for zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ec/ec6a76169d4214e2e8b737e0850ba4acb806c69eeace6240ed4481b9f5c57cdf.tar.gz
+==> No patches needed for zlib-ng
+==> zlib-ng: Executing phase: 'autoreconf'
+==> zlib-ng: Executing phase: 'configure'
+==> zlib-ng: Executing phase: 'build'
+==> zlib-ng: Executing phase: 'install'
+==> zlib-ng: Successfully installed zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo
+  Stage: 0.88s.  Autoreconf: 0.00s.  Configure: 2.42s.  Build: 1.08s.  Install: 0.08s.  Post-install: 0.01s.  Total: 4.50s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/zlib-ng-2.2.1-bznoskldwkwhsm5gui7jxx4txwgj3swo
+==> Installing xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb [21/91]
+==> No binary for xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
+==> No patches needed for xz
+==> xz: Executing phase: 'autoreconf'
+==> xz: Executing phase: 'configure'
+==> xz: Executing phase: 'build'
+==> xz: Executing phase: 'install'
+==> xz: Successfully installed xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb
+  Stage: 1.03s.  Autoreconf: 0.00s.  Configure: 4.90s.  Build: 2.78s.  Install: 0.77s.  Post-install: 0.05s.  Total: 9.57s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/xz-5.4.6-y3grcdzduk4n7ut2utlkyubrjkgmeafb
+==> Installing util-linux-uuid-2.40.2-lhcppvc7wj5jd6g2yscqiz72aol6erzg [22/91]
 ==> No binary for util-linux-uuid-2.40.2-lhcppvc7wj5jd6g2yscqiz72aol6erzg found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
 ==> No patches needed for util-linux-uuid
@@ -1122,8 +1111,19 @@ Installing Morphorm!
 ==> util-linux-uuid: Executing phase: 'build'
 ==> util-linux-uuid: Executing phase: 'install'
 ==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-lhcppvc7wj5jd6g2yscqiz72aol6erzg
-  Stage: 3.47s.  Autoreconf: 0.00s.  Configure: 10.08s.  Build: 0.58s.  Install: 0.28s.  Post-install: 0.04s.  Total: 14.48s
+  Stage: 3.22s.  Autoreconf: 0.00s.  Configure: 10.24s.  Build: 0.57s.  Install: 0.27s.  Post-install: 0.03s.  Total: 14.37s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/util-linux-uuid-2.40.2-lhcppvc7wj5jd6g2yscqiz72aol6erzg
+==> Installing ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr [23/91]
+==> No binary for ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
+==> ncurses: Executing phase: 'autoreconf'
+==> ncurses: Executing phase: 'configure'
+==> ncurses: Executing phase: 'build'
+==> ncurses: Executing phase: 'install'
+==> ncurses: Successfully installed ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr
+  Stage: 1.11s.  Autoreconf: 0.00s.  Configure: 20.18s.  Build: 14.32s.  Install: 3.84s.  Post-install: 0.38s.  Total: 39.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ncurses-6.5-f56wklmj4ycsols5tkkbhvm4rocg2oyr
 ==> Installing diffutils-3.10-luph2kaffsow3kc6t7jr6b32rk2hyrdk [24/91]
 ==> No binary for diffutils-3.10-luph2kaffsow3kc6t7jr6b32rk2hyrdk found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/90/90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e.tar.xz
@@ -1133,9 +1133,31 @@ Installing Morphorm!
 ==> diffutils: Executing phase: 'build'
 ==> diffutils: Executing phase: 'install'
 ==> diffutils: Successfully installed diffutils-3.10-luph2kaffsow3kc6t7jr6b32rk2hyrdk
-  Stage: 0.84s.  Autoreconf: 0.00s.  Configure: 18.17s.  Build: 1.45s.  Install: 0.33s.  Post-install: 0.03s.  Total: 20.86s
+  Stage: 0.80s.  Autoreconf: 0.00s.  Configure: 18.23s.  Build: 1.47s.  Install: 0.35s.  Post-install: 0.02s.  Total: 20.91s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/diffutils-3.10-luph2kaffsow3kc6t7jr6b32rk2hyrdk
-==> Installing swig-4.1.1-gofzwtz2vozp4l6u3uudhuh7u7cpgq2r [25/91]
+==> Installing libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz [25/91]
+==> No binary for libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
+==> No patches needed for libpciaccess
+==> libpciaccess: Executing phase: 'autoreconf'
+==> libpciaccess: Executing phase: 'configure'
+==> libpciaccess: Executing phase: 'build'
+==> libpciaccess: Executing phase: 'install'
+==> libpciaccess: Successfully installed libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz
+  Stage: 0.60s.  Autoreconf: 0.00s.  Configure: 2.59s.  Build: 0.71s.  Install: 0.12s.  Post-install: 0.01s.  Total: 4.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz
+==> Installing libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc [26/91]
+==> No binary for libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
+==> No patches needed for libbsd
+==> libbsd: Executing phase: 'autoreconf'
+==> libbsd: Executing phase: 'configure'
+==> libbsd: Executing phase: 'build'
+==> libbsd: Executing phase: 'install'
+==> libbsd: Successfully installed libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc
+  Stage: 0.53s.  Autoreconf: 0.00s.  Configure: 3.90s.  Build: 1.08s.  Install: 0.20s.  Post-install: 0.04s.  Total: 5.78s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc
+==> Installing swig-4.1.1-gofzwtz2vozp4l6u3uudhuh7u7cpgq2r [27/91]
 ==> No binary for swig-4.1.1-gofzwtz2vozp4l6u3uudhuh7u7cpgq2r found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
 ==> No patches needed for swig
@@ -1144,9 +1166,19 @@ Installing Morphorm!
 ==> swig: Executing phase: 'build'
 ==> swig: Executing phase: 'install'
 ==> swig: Successfully installed swig-4.1.1-gofzwtz2vozp4l6u3uudhuh7u7cpgq2r
-  Stage: 1.62s.  Autoreconf: 0.00s.  Configure: 3.83s.  Build: 3.66s.  Install: 1.86s.  Post-install: 0.12s.  Total: 11.12s
+  Stage: 1.71s.  Autoreconf: 0.00s.  Configure: 3.81s.  Build: 3.65s.  Install: 1.86s.  Post-install: 0.11s.  Total: 11.18s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/swig-4.1.1-gofzwtz2vozp4l6u3uudhuh7u7cpgq2r
-==> Installing libxml2-2.13.4-kg6lcsleeg5twcct445zxqj2sugniiw2 [26/91]
+==> Installing pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34 [28/91]
+==> No binary for pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
+==> No patches needed for pigz
+==> pigz: Executing phase: 'edit'
+==> pigz: Executing phase: 'build'
+==> pigz: Executing phase: 'install'
+==> pigz: Successfully installed pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34
+  Stage: 0.34s.  Edit: 0.00s.  Build: 1.29s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34
+==> Installing libxml2-2.13.4-kg6lcsleeg5twcct445zxqj2sugniiw2 [29/91]
 ==> No binary for libxml2-2.13.4-kg6lcsleeg5twcct445zxqj2sugniiw2 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/65/65d042e1c8010243e617efb02afda20b85c2160acdbfbcb5b26b80cec6515650.tar.xz
 ==> Fetching https://mirror.spack.io/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
@@ -1159,40 +1191,8 @@ Installing Morphorm!
 ==> libxml2: Executing phase: 'build'
 ==> libxml2: Executing phase: 'install'
 ==> libxml2: Successfully installed libxml2-2.13.4-kg6lcsleeg5twcct445zxqj2sugniiw2
-  Stage: 1.68s.  Autoreconf: 0.00s.  Configure: 2.33s.  Build: 5.47s.  Install: 0.15s.  Post-install: 0.03s.  Total: 9.71s
+  Stage: 1.76s.  Autoreconf: 0.00s.  Configure: 2.35s.  Build: 5.45s.  Install: 0.15s.  Post-install: 0.03s.  Total: 9.78s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxml2-2.13.4-kg6lcsleeg5twcct445zxqj2sugniiw2
-==> Installing pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34 [27/91]
-==> No binary for pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
-==> No patches needed for pigz
-==> pigz: Executing phase: 'edit'
-==> pigz: Executing phase: 'build'
-==> pigz: Executing phase: 'install'
-==> pigz: Successfully installed pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34
-  Stage: 0.46s.  Edit: 0.00s.  Build: 1.29s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.79s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pigz-2.8-6cysj6ti3w65a7a6tjgltytt7fxqfp34
-==> Installing libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc [28/91]
-==> No binary for libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
-==> No patches needed for libbsd
-==> libbsd: Executing phase: 'autoreconf'
-==> libbsd: Executing phase: 'configure'
-==> libbsd: Executing phase: 'build'
-==> libbsd: Executing phase: 'install'
-==> libbsd: Successfully installed libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc
-  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 3.89s.  Build: 1.08s.  Install: 0.19s.  Post-install: 0.04s.  Total: 5.86s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libbsd-0.12.2-tskg6y2bxzriol2igave2wp7vmxekjuc
-==> Installing libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz [29/91]
-==> No binary for libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
-==> No patches needed for libpciaccess
-==> libpciaccess: Executing phase: 'autoreconf'
-==> libpciaccess: Executing phase: 'configure'
-==> libpciaccess: Executing phase: 'build'
-==> libpciaccess: Executing phase: 'install'
-==> libpciaccess: Successfully installed libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz
-  Stage: 10.69s.  Autoreconf: 0.00s.  Configure: 2.61s.  Build: 0.71s.  Install: 0.12s.  Post-install: 0.01s.  Total: 14.18s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libpciaccess-0.17-wwb36palbrncf63qzwqrc7mlqvq2mouz
 ==> Installing readline-8.2-u3ivooicefpknnecfawepoylr2kga3l6 [30/91]
 ==> No binary for readline-8.2-u3ivooicefpknnecfawepoylr2kga3l6 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
@@ -1203,7 +1203,7 @@ Installing Morphorm!
 ==> readline: Executing phase: 'build'
 ==> readline: Executing phase: 'install'
 ==> readline: Successfully installed readline-8.2-u3ivooicefpknnecfawepoylr2kga3l6
-  Stage: 1.40s.  Autoreconf: 0.00s.  Configure: 3.47s.  Build: 1.21s.  Install: 0.10s.  Post-install: 0.02s.  Total: 6.24s
+  Stage: 1.31s.  Autoreconf: 0.00s.  Configure: 3.46s.  Build: 1.22s.  Install: 0.09s.  Post-install: 0.02s.  Total: 6.13s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/readline-8.2-u3ivooicefpknnecfawepoylr2kga3l6
 ==> Installing libedit-3.1-20240808-io6yb2ybrrxg7h3qums27ffj5mbi66vb [31/91]
 ==> No binary for libedit-3.1-20240808-io6yb2ybrrxg7h3qums27ffj5mbi66vb found: installing from source
@@ -1214,9 +1214,17 @@ Installing Morphorm!
 ==> libedit: Executing phase: 'build'
 ==> libedit: Executing phase: 'install'
 ==> libedit: Successfully installed libedit-3.1-20240808-io6yb2ybrrxg7h3qums27ffj5mbi66vb
-  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 3.28s.  Build: 1.72s.  Install: 0.15s.  Post-install: 0.06s.  Total: 5.88s
+  Stage: 0.50s.  Autoreconf: 0.00s.  Configure: 3.23s.  Build: 1.71s.  Install: 0.14s.  Post-install: 0.01s.  Total: 5.64s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libedit-3.1-20240808-io6yb2ybrrxg7h3qums27ffj5mbi66vb
-==> Installing nghttp2-1.63.0-i5vltrhdhb523k7wvcqtddsw2ksun6kh [32/91]
+==> Installing bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v [32/91]
+==> No binary for bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
+==> Ran patch() for bzip2
+==> bzip2: Executing phase: 'install'
+==> bzip2: Successfully installed bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v
+  Stage: 0.50s.  Install: 1.78s.  Post-install: 0.01s.  Total: 2.30s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v
+==> Installing nghttp2-1.63.0-i5vltrhdhb523k7wvcqtddsw2ksun6kh [33/91]
 ==> No binary for nghttp2-1.63.0-i5vltrhdhb523k7wvcqtddsw2ksun6kh found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/93/9318a2cc00238f5dd6546212109fb833f977661321a2087f03034e25444d3dbb.tar.gz
 ==> No patches needed for nghttp2
@@ -1225,16 +1233,8 @@ Installing Morphorm!
 ==> nghttp2: Executing phase: 'build'
 ==> nghttp2: Executing phase: 'install'
 ==> nghttp2: Successfully installed nghttp2-1.63.0-i5vltrhdhb523k7wvcqtddsw2ksun6kh
-  Stage: 0.75s.  Autoreconf: 0.00s.  Configure: 6.06s.  Build: 2.52s.  Install: 0.16s.  Post-install: 0.01s.  Total: 9.59s
+  Stage: 0.85s.  Autoreconf: 0.00s.  Configure: 6.08s.  Build: 2.54s.  Install: 0.16s.  Post-install: 0.01s.  Total: 9.72s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nghttp2-1.63.0-i5vltrhdhb523k7wvcqtddsw2ksun6kh
-==> Installing bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v [33/91]
-==> No binary for bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
-==> Ran patch() for bzip2
-==> bzip2: Executing phase: 'install'
-==> bzip2: Successfully installed bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v
-  Stage: 5.60s.  Install: 1.77s.  Post-install: 0.01s.  Total: 7.44s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bzip2-1.0.8-xeguc4g2z6phtx27yvs5kwtdqreb2c7v
 ==> Installing m4-1.4.19-nld5acakeyk27j34bavmp2na6hfxm3u5 [34/91]
 ==> No binary for m4-1.4.19-nld5acakeyk27j34bavmp2na6hfxm3u5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
@@ -1246,7 +1246,7 @@ Installing Morphorm!
 ==> m4: Executing phase: 'build'
 ==> m4: Executing phase: 'install'
 ==> m4: Successfully installed m4-1.4.19-nld5acakeyk27j34bavmp2na6hfxm3u5
-  Stage: 0.89s.  Autoreconf: 0.00s.  Configure: 21.82s.  Build: 3.26s.  Install: 0.39s.  Post-install: 0.02s.  Total: 26.43s
+  Stage: 0.92s.  Autoreconf: 0.00s.  Configure: 21.95s.  Build: 3.31s.  Install: 0.38s.  Post-install: 0.02s.  Total: 26.68s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/m4-1.4.19-nld5acakeyk27j34bavmp2na6hfxm3u5
 ==> Installing expat-2.6.4-bunr43cb3t7ihl7upanp3bnktaobw6dt [35/91]
 ==> No binary for expat-2.6.4-bunr43cb3t7ihl7upanp3bnktaobw6dt found: installing from source
@@ -1257,7 +1257,7 @@ Installing Morphorm!
 ==> expat: Executing phase: 'build'
 ==> expat: Executing phase: 'install'
 ==> expat: Successfully installed expat-2.6.4-bunr43cb3t7ihl7upanp3bnktaobw6dt
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 2.93s.  Build: 3.64s.  Install: 0.17s.  Post-install: 0.02s.  Total: 7.44s
+  Stage: 0.68s.  Autoreconf: 0.00s.  Configure: 2.91s.  Build: 3.63s.  Install: 0.18s.  Post-install: 0.01s.  Total: 7.44s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/expat-2.6.4-bunr43cb3t7ihl7upanp3bnktaobw6dt
 ==> Installing hwloc-2.11.1-tfk5hyjgm2el2olb6dysqcoew7nku2ia [36/91]
 ==> No binary for hwloc-2.11.1-tfk5hyjgm2el2olb6dysqcoew7nku2ia found: installing from source
@@ -1268,7 +1268,7 @@ Installing Morphorm!
 ==> hwloc: Executing phase: 'build'
 ==> hwloc: Executing phase: 'install'
 ==> hwloc: Successfully installed hwloc-2.11.1-tfk5hyjgm2el2olb6dysqcoew7nku2ia
-  Stage: 1.40s.  Autoreconf: 0.00s.  Configure: 7.44s.  Build: 5.88s.  Install: 0.45s.  Post-install: 0.10s.  Total: 15.32s
+  Stage: 1.27s.  Autoreconf: 0.00s.  Configure: 7.48s.  Build: 5.86s.  Install: 0.45s.  Post-install: 0.09s.  Total: 15.20s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hwloc-2.11.1-tfk5hyjgm2el2olb6dysqcoew7nku2ia
 ==> Installing gdbm-1.23-56gxudpz3uwkpememclzgssmp4afnnbe [37/91]
 ==> No binary for gdbm-1.23-56gxudpz3uwkpememclzgssmp4afnnbe found: installing from source
@@ -1279,7 +1279,7 @@ Installing Morphorm!
 ==> gdbm: Executing phase: 'build'
 ==> gdbm: Executing phase: 'install'
 ==> gdbm: Successfully installed gdbm-1.23-56gxudpz3uwkpememclzgssmp4afnnbe
-  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 2.82s.  Build: 1.67s.  Install: 0.39s.  Post-install: 0.02s.  Total: 5.50s
+  Stage: 0.80s.  Autoreconf: 0.00s.  Configure: 2.79s.  Build: 1.66s.  Install: 0.38s.  Post-install: 0.02s.  Total: 5.68s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gdbm-1.23-56gxudpz3uwkpememclzgssmp4afnnbe
 ==> Installing sqlite-3.46.0-qtun2r4pf4rt46l45gjsvpxaxaxkq5nl [38/91]
 ==> No binary for sqlite-3.46.0-qtun2r4pf4rt46l45gjsvpxaxaxkq5nl found: installing from source
@@ -1290,7 +1290,7 @@ Installing Morphorm!
 ==> sqlite: Executing phase: 'build'
 ==> sqlite: Executing phase: 'install'
 ==> sqlite: Successfully installed sqlite-3.46.0-qtun2r4pf4rt46l45gjsvpxaxaxkq5nl
-  Stage: 1.11s.  Autoreconf: 0.00s.  Configure: 2.13s.  Build: 1m 6.16s.  Install: 0.13s.  Post-install: 0.04s.  Total: 1m 9.61s
+  Stage: 1.01s.  Autoreconf: 0.00s.  Configure: 2.57s.  Build: 1m 6.40s.  Install: 0.15s.  Post-install: 0.04s.  Total: 1m 10.20s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/sqlite-3.46.0-qtun2r4pf4rt46l45gjsvpxaxaxkq5nl
 ==> Installing tar-1.34-pwoi2dztya47ygigifv4h4fand3xdemm [39/91]
 ==> No binary for tar-1.34-pwoi2dztya47ygigifv4h4fand3xdemm found: installing from source
@@ -1301,7 +1301,7 @@ Installing Morphorm!
 ==> tar: Executing phase: 'build'
 ==> tar: Executing phase: 'install'
 ==> tar: Successfully installed tar-1.34-pwoi2dztya47ygigifv4h4fand3xdemm
-  Stage: 1.17s.  Autoreconf: 0.00s.  Configure: 20.70s.  Build: 3.72s.  Install: 0.37s.  Post-install: 0.03s.  Total: 26.02s
+  Stage: 1.40s.  Autoreconf: 0.00s.  Configure: 20.89s.  Build: 3.76s.  Install: 0.37s.  Post-install: 0.03s.  Total: 26.49s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/tar-1.34-pwoi2dztya47ygigifv4h4fand3xdemm
 ==> Installing bison-3.8.2-7ghfc4cnn5ptze77iwenkx64r6cfljjo [40/91]
 ==> No binary for bison-3.8.2-7ghfc4cnn5ptze77iwenkx64r6cfljjo found: installing from source
@@ -1312,7 +1312,7 @@ Installing Morphorm!
 ==> bison: Executing phase: 'build'
 ==> bison: Executing phase: 'install'
 ==> bison: Successfully installed bison-3.8.2-7ghfc4cnn5ptze77iwenkx64r6cfljjo
-  Stage: 1.38s.  Autoreconf: 0.00s.  Configure: 17.25s.  Build: 1.66s.  Install: 0.62s.  Post-install: 0.06s.  Total: 21.01s
+  Stage: 1.25s.  Autoreconf: 0.00s.  Configure: 17.48s.  Build: 1.68s.  Install: 0.62s.  Post-install: 0.06s.  Total: 21.13s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/bison-3.8.2-7ghfc4cnn5ptze77iwenkx64r6cfljjo
 ==> Installing libtool-2.4.7-ssqo3crafraypxs6cbxaaprdsy4lau6q [41/91]
 ==> No binary for libtool-2.4.7-ssqo3crafraypxs6cbxaaprdsy4lau6q found: installing from source
@@ -1323,7 +1323,7 @@ Installing Morphorm!
 ==> libtool: Executing phase: 'build'
 ==> libtool: Executing phase: 'install'
 ==> libtool: Successfully installed libtool-2.4.7-ssqo3crafraypxs6cbxaaprdsy4lau6q
-  Stage: 0.84s.  Autoreconf: 0.00s.  Configure: 3.64s.  Build: 0.99s.  Install: 0.22s.  Post-install: 0.02s.  Total: 5.75s
+  Stage: 0.86s.  Autoreconf: 0.00s.  Configure: 3.65s.  Build: 1.00s.  Install: 0.22s.  Post-install: 0.02s.  Total: 5.80s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libtool-2.4.7-ssqo3crafraypxs6cbxaaprdsy4lau6q
 ==> Installing perl-5.40.0-htznax2fgu3xy7uow6acgaecnfjcwrfo [42/91]
 ==> No binary for perl-5.40.0-htznax2fgu3xy7uow6acgaecnfjcwrfo found: installing from source
@@ -1337,1031 +1337,73 @@ Installing Morphorm!
 ==> perl: Executing phase: 'build'
 ==> perl: Executing phase: 'install'
 ==> perl: Successfully installed perl-5.40.0-htznax2fgu3xy7uow6acgaecnfjcwrfo
-  Stage: 4.00s.  Configure: 34.21s.  Build: 25.82s.  Install: 15.36s.  Post-install: 0.48s.  Total: 1m 19.92s
+  Stage: 3.95s.  Configure: 34.62s.  Build: 26.02s.  Install: 15.46s.  Post-install: 0.45s.  Total: 1m 20.55s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/perl-5.40.0-htznax2fgu3xy7uow6acgaecnfjcwrfo
 ==> Installing gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj [43/91]
 ==> No binary for gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj found: installing from source
-==> Error: FetchError: All fetchers failed for spack-stage-gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj
-        https://mirror.spack.io/_source-cache/archive/fe/fe10c37353213d78a5b83d48af231e005c4da84db5ce88037d88355938259640.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/gettext/gettext-0.22.5.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/gettext/gettext-0.22.5.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/gettext/gettext-0.22.5.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-==> Warning: Skipping build of python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry since gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj failed
-==> Warning: Skipping build of esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u since esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r failed
-==> Warning: Skipping build of morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5 since platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u failed
-==> Warning: Skipping build of platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x since esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r failed
-==> Warning: Skipping build of py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl since py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw failed
-==> Warning: Skipping build of nlopt-2.8.0-fmjbalsot7ztm3suzjbnxrz7pqy4vsdk since py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl failed
-==> Warning: Skipping build of py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv since py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv failed
-==> Warning: Skipping build of py-meson-python-0.16.0-kyqgis4kwfuqudodrgigqnyut7g3mqke since py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv failed
-==> Warning: Skipping build of meson-1.5.1-qelii2uhlqui7sc5gvkmpafzegxksjhr since py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv failed
-==> Warning: Skipping build of py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of py-packaging-24.1-i4nejzkg7zfrlbrevrnwa5td3aifv7ic since py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr failed
-==> Warning: Skipping build of python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4 since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of py-wheel-0.41.2-22yidclmycngre3iklorrqlgz42dzzvo since python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4 failed
-==> Warning: Skipping build of py-pip-23.1.2-vta7ussv3eok67an5guqchewcavqqk2r since python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4 failed
-==> Warning: Skipping build of ninja-1.12.1-ips4gst7cddt2gffukhhjj5frn2ttdcx since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of re2c-3.1-e3tkqsnfla4uwrmievdghps4v5l7mkt5 since python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry failed
-==> Warning: Skipping build of krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx since gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj failed
-==> Warning: Skipping build of openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv since krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx failed
-==> Warning: Skipping build of openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi since openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv failed
-==> Warning: Skipping build of trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq since openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi failed
-==> Warning: Skipping build of cgns-4.4.0-nwyqumpsyvembl46yyezi7mjhnopy7fn since openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi failed
-==> Warning: Skipping build of hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz since openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi failed
-==> Warning: Skipping build of netcdf-c-4.9.2-jlvrhnrzycdlusa4d6l3lfqc2d5r73ab since hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz failed
-==> Warning: Skipping build of matio-1.5.26-qeh6vv6qldjhbdb6a2jcj6qvrwgw4qsx since hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz failed
-==> Warning: Skipping build of parallel-netcdf-1.12.3-mlihs7viweectn7j4i32qjt6ruimaiw5 since openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi failed
-==> Warning: Skipping build of parmetis-4.0.3-k7hzwvkr5rfhpbb5d7mujtpcdxgfmuui since openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi failed
-==> Installing libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d [44/91]
-==> No binary for libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d found: installing from source
-==> Error: FetchError: All fetchers failed for spack-stage-libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d
-        https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://github.com/besser82/libxcrypt/releases/download/v4.4.35/libxcrypt-4.4.35.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://github.com/besser82/libxcrypt/releases/download/v4.4.35/libxcrypt-4.4.35.tar.xz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-==> Installing autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc [45/91]
-==> No binary for autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc found: installing from source
-==> Error: FetchError: All fetchers failed for spack-stage-autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc
-        https://mirror.spack.io/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/autoconf/autoconf-2.72.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/autoconf/autoconf-2.72.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://ftpmirror.gnu.org/autoconf/autoconf-2.72.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-==> Warning: Skipping build of automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x since autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc failed
-==> Warning: Skipping build of numactl-2.0.18-6kpfoidedvvluknp2ybxsor5cy6imwon since automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x failed
-==> Installing openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt [46/91]
-==> No binary for openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt found: installing from source
-==> Cannot find version 3.4.0 in url_list
-==> Error: FetchError: All fetchers failed for spack-stage-openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt
-        https://mirror.spack.io/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-    https://www.openssl.org/source/openssl-3.4.0.tar.gz: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>
-==> Warning: Skipping build of curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z since openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt failed
-==> Warning: Skipping build of cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr since curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z failed
-==> Warning: Skipping build of jsoncpp-1.9.5-67vp4nmr4bqyh57lehnc2f4mhr2sq2el since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi since netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb failed
-==> Warning: Skipping build of ipopt-3.14.5-x63e57kzclmwvwon5d74lhuq4d373u7y since Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi failed
-==> Warning: Skipping build of snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5 since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of c-blosc-1.21.5-qy356qcteddiiclivfkvq7vmmmljqbto since snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5 failed
-==> Warning: Skipping build of libaec-1.0.6-rwqpi3iv23ta7xmqbj3qmvl3inxfesfm since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of googletest-1.12.1-emx7bkn3ojdajbf64dm4eym36zeyt3qq since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of metis-5.1.0-ozxtyhgntoju53wvcyt5e25a6hgl6rs5 since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of arborx-v1.1-5abk3myddzz3i5d6irilt3jxves5rkdy since cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr failed
-==> Warning: Skipping build of libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op since openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt failed
-==> Warning: Skipping build of pmix-5.0.3-5jp3ln2b5weicgmttojanc4ib6fbe7n6 since libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op failed
-==> Error: morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5: Package was not installed
-==> Error: Installation request failed.  Refer to reported errors for failing package(s).
-==> Updating view at /projects/NT_Morph/.spack-env/view
-+ return 1
-+ '[' 1 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MF Build","message":"Failed","color":"red"}'
-+ ENG_BUILD_DIR=/projects/NT_Morph/engine/build
-+ echo ''
-
-+ echo 'Test location is /projects/NT_Morph/engine/build'
-Test location is /projects/NT_Morph/engine/build
-+ echo ''
-
-+ ctest --test-dir /projects/NT_Morph/engine/build
-Internal ctest changing into directory: /projects/NT_Morph/engine/build
-Failed to change working directory to "/projects/NT_Morph/engine/build" : No such file or directory
-+ '[' 1 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MFEng Tests","message":"Failed","color":"red"}'
-+ MFMORPH_BUILD_DIR=/projects/NT_Morph/morphormtests/build
-+ echo ''
-
-+ echo 'Test location is /projects/NT_Morph/morphormtests/build'
-Test location is /projects/NT_Morph/morphormtests/build
-+ echo ''
-
-+ ctest --test-dir /projects/NT_Morph/morphormtests/build
-Internal ctest changing into directory: /projects/NT_Morph/morphormtests/build
-Failed to change working directory to "/projects/NT_Morph/morphormtests/build" : No such file or directory
-+ '[' 1 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MFMorp Tests","message":"Failed","color":"red"}'
-+ cp /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFEngine_tests.md
-cp: cannot stat '/projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log': No such file or directory
-+ cp /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFMorphorm_tests.md
-cp: cannot stat '/projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log': No such file or directory
-+ echo 'Building CUDA Morphorm!'
-Building CUDA Morphorm!
-+ cd /projects/NT_Morph
-+ spack clean -m
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper clean -m
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' clean '!=' clean ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=clean
-+ shift
-+ case $_sp_subcommand in
-+ command spack clean -m
-==> Removing cached information on repositories
-+ return 0
-+ spack rm -a
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper rm -a
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' rm '!=' rm ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=rm
-+ shift
-+ case $_sp_subcommand in
-+ command spack rm -a
-+ return 0
-+ cd moris
-+ rm -rf 'build*'
-+ cd morphormtests
-+ rm -rf 'build*'
-+ cd engine
-+ rm -rf 'build*'
-+ cd analyze
-+ rm -rf 'build*'
-+ spack rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' rm '!=' rm ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=rm
-+ shift
-+ case $_sp_subcommand in
-+ command spack rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
-==> Error: Cannot remove 'morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk' from 'specs' definition in /projects/NT_Morph/spack.yaml, no spec matches
-+ return 1
-+ spack add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' add '!=' add ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=add
-+ shift
-+ case $_sp_subcommand in
-+ command spack add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
-==> Adding morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int to environment /projects/NT_Morph
-+ return 0
-+ spack config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' config '!=' config ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=config
-+ shift
-+ case $_sp_subcommand in
-+ command spack config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
-+ return 0
-+ spack compiler find
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper compiler find
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' compiler '!=' compiler ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=compiler
-+ shift
-+ case $_sp_subcommand in
-+ command spack compiler find
-==> Added 3 new compilers to /projects/NT_Morph/spack.yaml
-    gcc@12.3.0
-    gcc@11.4.0
-    clang@15.0.7
-==> Compilers are defined in the following files:
-    /projects/NT_Morph/spack.yaml
-+ return 0
-+ spack compiler rm gcc@12.3.0
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper compiler rm gcc@12.3.0
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' compiler '!=' compiler ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=compiler
-+ shift
-+ case $_sp_subcommand in
-+ command spack compiler rm gcc@12.3.0
-==> gcc@12.3.0 has been removed
-+ return 0
-+ spack compiler rm gcc@13.2.0
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper compiler rm gcc@13.2.0
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' compiler '!=' compiler ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=compiler
-+ shift
-+ case $_sp_subcommand in
-+ command spack compiler rm gcc@13.2.0
-==> Error: No compilers match spec gcc@13.2.0
-+ return 1
-+ spack compiler rm clang@15.0.7
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper compiler rm clang@15.0.7
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' compiler '!=' compiler ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=compiler
-+ shift
-+ case $_sp_subcommand in
-+ command spack compiler rm clang@15.0.7
-==> clang@15.0.7 has been removed
-+ return 0
-+ spack concretize -f -U
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper concretize -f -U
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' concretize '!=' concretize ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=concretize
-+ shift
-+ case $_sp_subcommand in
-+ command spack concretize -f -U
-==> Concretized 1 spec:
- -   6lfud32  morphormtests@main%gcc@11.4.0+analyze_tests+cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
- -   jcqzhhh      ^cmake@3.30.5%gcc@11.4.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo patches=dbc3892 arch=linux-ubuntu24.04-cascadelake
- -   dzovc5y          ^curl@8.10.1%gcc@11.4.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
- -   podiwjg              ^nghttp2@1.63.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   4bx667d                  ^diffutils@3.10%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   7mfmo6s              ^openssl@3.4.0%gcc@11.4.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
- -   xr44kgr                  ^ca-certificates-mozilla@2023-05-30%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   rnsnj36          ^ncurses@6.5%gcc@11.4.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
- -   l45fdjj          ^zlib-ng@2.2.1%gcc@11.4.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ea3bsvu      ^cuda@11.6.2%gcc@11.4.0~allow-unsupported-compilers~dev build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   ro7qn4p          ^libxml2@2.13.4%gcc@11.4.0+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   fwpaoja              ^libiconv@1.17%gcc@11.4.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   i3l4jwr              ^xz@5.4.6%gcc@11.4.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   3jdfqk6      ^esp@126%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   jphsvc5          ^python@3.11.9%gcc@11.4.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~nis~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
- -   zvryyuc              ^bzip2@1.0.8%gcc@11.4.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   vkrxfif              ^expat@2.6.4%gcc@11.4.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   dp77gmc                  ^libbsd@0.12.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   7v3wrgm                      ^libmd@1.0.4%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   35kbrcg              ^gdbm@1.23%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   kxby5r5              ^gettext@0.22.5%gcc@11.4.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   bs4fadp                  ^tar@1.34%gcc@11.4.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
- -   uxtz2u2                      ^pigz@2.8%gcc@11.4.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   jrgwv46              ^libffi@3.4.6%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   g7rydic              ^libxcrypt@4.4.35%gcc@11.4.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
- -   edkvojm              ^readline@8.2%gcc@11.4.0 build_system=autotools patches=bbf97f1 arch=linux-ubuntu24.04-cascadelake
- -   xx3rc6v              ^sqlite@3.46.0%gcc@11.4.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   yjbpz27              ^util-linux-uuid@2.40.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ksfwqxz      ^gcc-runtime@11.4.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
-[e]  tjzktbr      ^glibc@2.39%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   siidu4m      ^gmake@4.4.1%gcc@11.4.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   gwaplqm      ^hdf5@1.12.2%gcc@11.4.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
- -   k6ljl4b          ^openmpi@5.0.5%gcc@11.4.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
- -   sm2jcft              ^autoconf@2.72%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   wb3akgv                  ^m4@1.4.19%gcc@11.4.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
- -   yavqsep                      ^libsigsegv@2.14%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   cqdgm7s              ^automake@1.16.5%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   fxxlnbr              ^hwloc@2.11.1%gcc@11.4.0~cairo+cuda~gl~libudev+libxml2~nvml~oneapi-level-zero~opencl+pci~rocm build_system=autotools cuda_arch=86 libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   7zqhkoq                  ^libpciaccess@0.17%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ghhwczh                      ^util-macros@1.20.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   tral4a3              ^libevent@2.1.12%gcc@11.4.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   2gjn6i2              ^libtool@2.4.7%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   3eyz2n3                  ^findutils@4.9.0%gcc@11.4.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
- -   i5r4q6y              ^numactl@2.0.18%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   crypqk7              ^openssh@9.9p1%gcc@11.4.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   bcjovf2                  ^krb5@1.21.3%gcc@11.4.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ggexb5p                      ^bison@3.8.2%gcc@11.4.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   zwny2sf                  ^libedit@3.1-20240808%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   edffdek              ^perl@5.40.0%gcc@11.4.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   5qnjxhw                  ^berkeley-db@18.1.40%gcc@11.4.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
- -   d76g5zs              ^pmix@5.0.3%gcc@11.4.0~munge~python~restful build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   lw2bixz          ^pkgconf@2.2.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   uld5mf2      ^numdiff@5.9.0%gcc@11.4.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   gvt2w43      ^platoanalyze@develop%gcc@11.4.0+amgx+cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
- -   fghulai          ^amgx@2.3.0%gcc@11.4.0+cuda~ipo~magma~mkl+mpi build_system=cmake build_type=RelWithDebInfo cuda_arch=86 generator=make arch=linux-ubuntu24.04-cascadelake
- -   tfefrxx          ^arborx@v1.1%gcc@11.4.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
- -   rbttttk          ^netlib-lapack@3.11.0%gcc@11.4.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   eoh44ve          ^trilinos@15.0.0%gcc@11.4.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex+cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~uvm+wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cuda_arch=86 cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
- -   wsg7qfn              ^cgns@4.4.0%gcc@11.4.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   femgq7r              ^kokkos-nvcc-wrapper@4.4.01%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   pm2iqin              ^matio@1.5.26%gcc@11.4.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   5uhgvui              ^metis@5.1.0%gcc@11.4.0~gdb~int64~ipo~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
- -   432xmuw              ^netcdf-c@4.9.2%gcc@11.4.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
- -   kqjxncn                  ^c-blosc@1.21.5%gcc@11.4.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   iuaqilp                      ^lz4@1.10.0%gcc@11.4.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   ssfczfx                      ^snappy@1.2.1%gcc@11.4.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   d67qtzv                  ^libaec@1.0.6%gcc@11.4.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   kx2vebj                  ^zstd@1.5.6%gcc@11.4.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
- -   345nmtj              ^openblas@0.3.28%gcc@11.4.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
- -   dbnmfyx              ^parallel-netcdf@1.12.3%gcc@11.4.0~burstbuffer+cxx+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   jtphjwk              ^parmetis@4.0.3%gcc@11.4.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
- -   ilsahtv              ^zlib@1.3.1%gcc@11.4.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
- -   vjqbrnb      ^platoengine@develop%gcc@11.4.0~albany_tests+analyze_tests+cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
- -   zuvoi7d          ^boost@1.86.0%gcc@11.4.0~atomic~charconv~chrono~clanglibcpp~cobalt~container~context~contract~coroutine~date_time~debug+exception~fiber+filesystem+graph~graph_parallel~icu~iostreams~json~locale~log+math~mpi+multithreaded~nowide~numpy~pic+program_options~python~random+regex+serialization+shared~signals~singlethreaded+stacktrace+system~taggedlayout~test~thread~timer~type_erasure~url~versionedlayout~wave build_system=generic cxxstd=11 patches=a440f96 visibility=hidden arch=linux-ubuntu24.04-cascadelake
- -   kqdx4i5          ^googletest@1.12.1%gcc@11.4.0+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=11 generator=make arch=linux-ubuntu24.04-cascadelake
- -   e736iv7          ^ipopt@3.14.5%gcc@11.4.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   vwuapqz              ^Tpmumps@3.0.4%gcc@11.4.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   wnfqmbq          ^jsoncpp@1.9.5%gcc@11.4.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   ypplkqe          ^nlopt@2.8.0%gcc@11.4.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
- -   dsmm47x              ^python-venv@1.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   ef4rrup              ^swig@4.1.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   ikxkrtq                  ^pcre2@10.44%gcc@11.4.0~jit+multibyte build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   qqfnazm          ^py-numpy@2.1.2%gcc@11.4.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
- -   tfucalr              ^py-cython@3.0.11%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   dfjbzb7                  ^py-setuptools@69.2.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   7bhmmpp              ^py-meson-python@0.16.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   6hupfjy                  ^meson@1.5.1%gcc@11.4.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
- -   u5e5tup                      ^ninja@1.12.1%gcc@11.4.0+re2c build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   enfmbhg                          ^re2c@3.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
- -   w374vhv                  ^py-packaging@24.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   zynvtkc                      ^py-flit-core@3.9.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   hpv2kwk                  ^py-pyproject-metadata@0.7.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
- -   2h4srox              ^py-pip@23.1.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
- -   mgbgayh              ^py-wheel@0.41.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
-
-+ return 0
-+ spack install
-+ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-+ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-+ _spack_shell_wrapper install
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
-+ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
-++ '[' -n '' ']'
-+ '[' -n '' ']'
-+ _sp_flags=
-+ '[' '!' -z x ']'
-+ '[' install '!=' install ']'
-+ '[' -n '' ']'
-+ '[' '' '!=' '' ']'
-+ _sp_subcommand=
-+ '[' '!' -z x ']'
-+ _sp_subcommand=install
-+ shift
-+ case $_sp_subcommand in
-+ command spack install
-[+] /usr (external glibc-2.39-tjzktbrv7ifygiroajpzl2scvhjzg3iz)
-==> Installing gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn [2/94]
-==> No binary for gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn found: installing from source
-==> No patches needed for gcc-runtime
-==> gcc-runtime: Executing phase: 'install'
-==> gcc-runtime: Successfully installed gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.03s.  Total: 0.07s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn
-==> Installing ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2 [3/94]
-==> No binary for ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
-==> No patches needed for ca-certificates-mozilla
-==> ca-certificates-mozilla: Executing phase: 'install'
-==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2
-  Stage: 0.00s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.02s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2
-==> Installing boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf [4/94]
-==> No binary for boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/1b/1bed88e40401b2cb7a1f76d4bab499e352fa4d0c5f31c0dbae64e24d34d7513b.tar.bz2
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/boost/bootstrap-compiler.patch
-==> Ran patch() for boost
-==> boost: Executing phase: 'install'
-==> boost: Successfully installed boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf
-  Stage: 14.69s.  Install: 59.51s.  Post-install: 2.27s.  Total: 1m 16.50s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf
-==> Installing gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp [5/94]
-==> No binary for gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
-==> No patches needed for gmake
-==> gmake: Executing phase: 'install'
-==> gmake: Successfully installed gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp
-  Stage: 0.05s.  Install: 8.55s.  Post-install: 0.01s.  Total: 8.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp
-==> Installing zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb [6/94]
-==> No binary for zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
-==> No patches needed for zlib
-==> zlib: Executing phase: 'edit'
-==> zlib: Executing phase: 'build'
-==> zlib: Executing phase: 'install'
-==> zlib: Successfully installed zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb
-  Stage: 0.03s.  Edit: 0.25s.  Build: 0.43s.  Install: 0.10s.  Post-install: 0.01s.  Total: 0.83s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb
-==> Installing lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v [7/94]
-==> No binary for lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
-==> Ran patch() for lz4
-==> lz4: Executing phase: 'edit'
-==> lz4: Executing phase: 'build'
-==> lz4: Executing phase: 'install'
-==> lz4: Successfully installed lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v
-  Stage: 0.01s.  Edit: 0.00s.  Build: 5.84s.  Install: 0.06s.  Post-install: 0.01s.  Total: 5.95s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v
-==> Installing zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul [8/94]
-==> No binary for zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ec/ec6a76169d4214e2e8b737e0850ba4acb806c69eeace6240ed4481b9f5c57cdf.tar.gz
-==> No patches needed for zlib-ng
-==> zlib-ng: Executing phase: 'autoreconf'
-==> zlib-ng: Executing phase: 'configure'
-==> zlib-ng: Executing phase: 'build'
-==> zlib-ng: Executing phase: 'install'
-==> zlib-ng: Successfully installed zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul
-  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 1.99s.  Build: 0.86s.  Install: 0.07s.  Post-install: 0.06s.  Total: 3.06s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul
-==> Installing libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6 [9/94]
-==> No binary for libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
-==> No patches needed for libffi
-==> libffi: Executing phase: 'autoreconf'
-==> libffi: Executing phase: 'configure'
-==> libffi: Executing phase: 'build'
-==> libffi: Executing phase: 'install'
-==> libffi: Successfully installed libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.60s.  Build: 0.90s.  Install: 0.16s.  Post-install: 0.01s.  Total: 3.73s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6
-==> Installing xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj [10/94]
-==> No binary for xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
-==> No patches needed for xz
-==> xz: Executing phase: 'autoreconf'
-==> xz: Executing phase: 'configure'
-==> xz: Executing phase: 'build'
-==> xz: Executing phase: 'install'
-==> xz: Successfully installed xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj
-  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 4.97s.  Build: 8.12s.  Install: 0.78s.  Post-install: 0.05s.  Total: 14.19s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj
-==> Installing libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4 [11/94]
-==> No binary for libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
-==> No patches needed for libiconv
-==> libiconv: Executing phase: 'autoreconf'
-==> libiconv: Executing phase: 'configure'
-==> libiconv: Executing phase: 'build'
-==> libiconv: Executing phase: 'install'
-==> libiconv: Successfully installed libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4
-  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 8.03s.  Build: 6.67s.  Install: 0.38s.  Post-install: 0.03s.  Total: 15.25s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4
-==> Installing zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da [12/94]
-==> No binary for zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
-==> No patches needed for zstd
-==> zstd: Executing phase: 'edit'
-==> zstd: Executing phase: 'build'
-==> zstd: Executing phase: 'install'
-==> zstd: Successfully installed zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da
-  Stage: 0.05s.  Edit: 0.00s.  Build: 0.00s.  Install: 12.42s.  Post-install: 0.01s.  Total: 12.51s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da
-==> Installing findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i [13/94]
-==> No binary for findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a2/a2bfb8c09d436770edc59f50fa483e785b161a3b7b9d547573cb08065fd462fe.tar.xz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
-==> findutils: Executing phase: 'autoreconf'
-==> findutils: Executing phase: 'configure'
-==> findutils: Executing phase: 'build'
-==> findutils: Executing phase: 'install'
-==> findutils: Successfully installed findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i
-  Stage: 0.12s.  Autoreconf: 0.00s.  Configure: 24.48s.  Build: 2.38s.  Install: 0.71s.  Post-install: 0.03s.  Total: 27.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i
-==> Installing libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx [14/94]
-==> No binary for libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
-==> No patches needed for libsigsegv
-==> libsigsegv: Executing phase: 'autoreconf'
-==> libsigsegv: Executing phase: 'configure'
-==> libsigsegv: Executing phase: 'build'
-==> libsigsegv: Executing phase: 'install'
-==> libsigsegv: Successfully installed libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.54s.  Build: 0.44s.  Install: 0.09s.  Post-install: 0.01s.  Total: 3.11s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx
-==> Installing numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe [15/94]
-==> No binary for numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
-==> No patches needed for numdiff
-==> numdiff: Executing phase: 'autoreconf'
-==> numdiff: Executing phase: 'configure'
-==> numdiff: Executing phase: 'build'
-==> numdiff: Executing phase: 'install'
-==> numdiff: Successfully installed numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.47s.  Build: 0.13s.  Install: 0.27s.  Post-install: 0.01s.  Total: 2.93s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe
-==> Installing pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t [16/94]
-==> No binary for pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b0/b06ff63a83536aa8c2f6422fa80ad45e4833f590266feb14eaddfe1d4c853c69.tar.xz
-==> No patches needed for pkgconf
-==> pkgconf: Executing phase: 'autoreconf'
-==> pkgconf: Executing phase: 'configure'
-==> pkgconf: Executing phase: 'build'
-==> pkgconf: Executing phase: 'install'
-==> pkgconf: Successfully installed pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.03s.  Build: 0.80s.  Install: 0.15s.  Post-install: 0.01s.  Total: 3.04s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t
-==> Installing util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y [17/94]
-==> No binary for util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
-==> No patches needed for util-macros
-==> util-macros: Executing phase: 'autoreconf'
-==> util-macros: Executing phase: 'configure'
-==> util-macros: Executing phase: 'build'
-==> util-macros: Executing phase: 'install'
-==> util-macros: Successfully installed util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.22s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y
-==> Installing pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c [18/94]
-==> No binary for pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
-==> No patches needed for pcre2
-==> pcre2: Executing phase: 'autoreconf'
-==> pcre2: Executing phase: 'configure'
-==> pcre2: Executing phase: 'build'
-==> pcre2: Executing phase: 'install'
-==> pcre2: Successfully installed pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c
-  Stage: 0.25s.  Autoreconf: 0.00s.  Configure: 2.30s.  Build: 11.21s.  Install: 0.37s.  Post-install: 0.04s.  Total: 14.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c
-==> Installing libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s [19/94]
-==> No binary for libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
-==> No patches needed for libmd
-==> libmd: Executing phase: 'autoreconf'
-==> libmd: Executing phase: 'configure'
-==> libmd: Executing phase: 'build'
-==> libmd: Executing phase: 'install'
-==> libmd: Successfully installed libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.09s.  Build: 0.50s.  Install: 0.13s.  Post-install: 0.01s.  Total: 2.77s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s
-==> Installing berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt [20/94]
-==> No binary for berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/tls.patch
-==> Ran patch() for berkeley-db
-==> berkeley-db: Executing phase: 'autoreconf'
-==> berkeley-db: Executing phase: 'configure'
-==> berkeley-db: Executing phase: 'build'
-==> berkeley-db: Executing phase: 'install'
-==> berkeley-db: Successfully installed berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt
-  Stage: 0.58s.  Autoreconf: 0.00s.  Configure: 7.57s.  Build: 5.16s.  Install: 0.24s.  Post-install: 0.02s.  Total: 13.59s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt
-==> Installing openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff [21/94]
-==> No binary for openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
-==> openblas: Executing phase: 'edit'
-==> openblas: Executing phase: 'build'
-==> openblas: Executing phase: 'install'
-==> openblas: Successfully installed openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff
-  Stage: 0.71s.  Edit: 0.00s.  Build: 2m 59.18s.  Install: 1.32s.  Post-install: 0.10s.  Total: 3m 1.33s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff
-==> Installing pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5 [22/94]
-==> No binary for pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
-==> No patches needed for pigz
-==> pigz: Executing phase: 'edit'
-==> pigz: Executing phase: 'build'
-==> pigz: Executing phase: 'install'
-==> pigz: Successfully installed pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5
-  Stage: 0.01s.  Edit: 0.00s.  Build: 1.12s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.16s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5
-==> Installing diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo [23/94]
-==> No binary for diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/90/90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e.tar.xz
-==> No patches needed for diffutils
-==> diffutils: Executing phase: 'autoreconf'
-==> diffutils: Executing phase: 'configure'
-==> diffutils: Executing phase: 'build'
-==> diffutils: Executing phase: 'install'
-==> diffutils: Successfully installed diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo
-  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 17.69s.  Build: 1.35s.  Install: 0.34s.  Post-install: 0.03s.  Total: 19.53s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo
-==> Installing ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w [24/94]
-==> No binary for ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
-==> ncurses: Executing phase: 'autoreconf'
-==> ncurses: Executing phase: 'configure'
-==> ncurses: Executing phase: 'build'
-==> ncurses: Executing phase: 'install'
-==> ncurses: Successfully installed ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 19.50s.  Build: 13.09s.  Install: 3.72s.  Post-install: 0.38s.  Total: 36.82s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w
-==> Installing util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt [25/94]
-==> No binary for util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
-==> No patches needed for util-linux-uuid
-==> util-linux-uuid: Executing phase: 'autoreconf'
-==> util-linux-uuid: Executing phase: 'configure'
-==> util-linux-uuid: Executing phase: 'build'
-==> util-linux-uuid: Executing phase: 'install'
-==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt
-  Stage: 0.43s.  Autoreconf: 0.00s.  Configure: 9.70s.  Build: 0.54s.  Install: 0.27s.  Post-install: 0.03s.  Total: 11.02s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt
-==> Installing libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo [26/94]
-==> No binary for libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/65/65d042e1c8010243e617efb02afda20b85c2160acdbfbcb5b26b80cec6515650.tar.xz
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
-==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-xmlts-ro7qn4phgwoy2slz7t37c4gkid5zreuo/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo/spack-src/xmlconf
-==> Ran patch() for libxml2
-==> libxml2: Executing phase: 'autoreconf'
-==> libxml2: Executing phase: 'configure'
-==> libxml2: Executing phase: 'build'
-==> libxml2: Executing phase: 'install'
-==> libxml2: Successfully installed libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo
-  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 2.28s.  Build: 4.60s.  Install: 0.16s.  Post-install: 0.03s.  Total: 7.57s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo
-==> Installing libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix [27/94]
-==> No binary for libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
-==> No patches needed for libpciaccess
-==> libpciaccess: Executing phase: 'autoreconf'
-==> libpciaccess: Executing phase: 'configure'
-==> libpciaccess: Executing phase: 'build'
-==> libpciaccess: Executing phase: 'install'
-==> libpciaccess: Successfully installed libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix
-  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.54s.  Build: 0.67s.  Install: 0.12s.  Post-install: 0.01s.  Total: 3.38s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix
-==> Installing swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274 [28/94]
-==> No binary for swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274 found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
-==> No patches needed for swig
-==> swig: Executing phase: 'autoreconf'
-==> swig: Executing phase: 'configure'
-==> swig: Executing phase: 'build'
-==> swig: Executing phase: 'install'
-==> swig: Successfully installed swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274
-  Stage: 0.18s.  Autoreconf: 0.00s.  Configure: 3.71s.  Build: 3.98s.  Install: 1.85s.  Post-install: 0.11s.  Total: 9.86s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274
-==> Installing libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj [29/94]
-==> No binary for libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
-==> No patches needed for libbsd
-==> libbsd: Executing phase: 'autoreconf'
-==> libbsd: Executing phase: 'configure'
-==> libbsd: Executing phase: 'build'
-==> libbsd: Executing phase: 'install'
-==> libbsd: Successfully installed libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 3.79s.  Build: 1.01s.  Install: 0.19s.  Post-install: 0.04s.  Total: 5.09s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj
-==> Installing nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv [30/94]
-==> No binary for nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/93/9318a2cc00238f5dd6546212109fb833f977661321a2087f03034e25444d3dbb.tar.gz
-==> No patches needed for nghttp2
-==> nghttp2: Executing phase: 'autoreconf'
-==> nghttp2: Executing phase: 'configure'
-==> nghttp2: Executing phase: 'build'
-==> nghttp2: Executing phase: 'install'
-==> nghttp2: Successfully installed nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 5.92s.  Build: 2.35s.  Install: 0.16s.  Post-install: 0.02s.  Total: 8.55s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv
-==> Installing m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe [31/94]
-==> No binary for m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.2.patch
-==> Ran patch() for m4
-==> m4: Executing phase: 'autoreconf'
-==> m4: Executing phase: 'configure'
-==> m4: Executing phase: 'build'
-==> m4: Executing phase: 'install'
-==> m4: Successfully installed m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 21.12s.  Build: 2.91s.  Install: 0.39s.  Post-install: 0.02s.  Total: 24.58s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe
-==> Installing bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj [32/94]
-==> No binary for bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
-==> Ran patch() for bzip2
-==> bzip2: Executing phase: 'install'
-==> bzip2: Successfully installed bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj
-  Stage: 0.03s.  Install: 1.57s.  Post-install: 0.01s.  Total: 1.63s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj
-==> Installing readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg [33/94]
-==> No binary for readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
-==> Applied patch https://ftpmirror.gnu.org/readline/readline-8.2-patches/readline82-001
-==> readline: Executing phase: 'autoreconf'
-==> readline: Executing phase: 'configure'
-==> readline: Executing phase: 'build'
-==> readline: Executing phase: 'install'
-==> readline: Successfully installed readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg
-  Stage: 0.06s.  Autoreconf: 0.00s.  Configure: 3.30s.  Build: 1.04s.  Install: 0.09s.  Post-install: 0.02s.  Total: 4.54s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg
-==> Installing libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw [34/94]
-==> No binary for libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5f0573349d77c4a48967191cdd6634dd7aa5f6398c6a57fe037cc02696d6099f.tar.gz
-==> No patches needed for libedit
-==> libedit: Executing phase: 'autoreconf'
-==> libedit: Executing phase: 'configure'
-==> libedit: Executing phase: 'build'
-==> libedit: Executing phase: 'install'
-==> libedit: Successfully installed libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw
-  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 3.13s.  Build: 1.57s.  Install: 0.14s.  Post-install: 0.01s.  Total: 4.91s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw
-==> Installing cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn [35/94]
-==> No binary for cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/99/99b7a73dcc52a52cef4c1fceb4a60c3015ac9b6404082c1677d9efdaba1d4593
-==> No patches needed for cuda
-==> cuda: Executing phase: 'install'
-==> cuda: Successfully installed cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn
-  Stage: 7m 35.11s.  Install: 1m 10.40s.  Post-install: 5.70s.  Total: 8m 51.24s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn
-==> Installing expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os [36/94]
-==> No binary for expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
-==> No patches needed for expat
-==> expat: Executing phase: 'autoreconf'
-==> expat: Executing phase: 'configure'
-==> expat: Executing phase: 'build'
-==> expat: Executing phase: 'install'
-==> expat: Successfully installed expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os
-  Stage: 0.08s.  Autoreconf: 0.00s.  Configure: 2.82s.  Build: 3.62s.  Install: 0.17s.  Post-install: 0.01s.  Total: 6.73s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os
-==> Installing bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi [37/94]
-==> No binary for bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
-==> No patches needed for bison
-==> bison: Executing phase: 'autoreconf'
-==> bison: Executing phase: 'configure'
-==> bison: Executing phase: 'build'
-==> bison: Executing phase: 'install'
-==> bison: Successfully installed bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi
-  Stage: 0.19s.  Autoreconf: 0.00s.  Configure: 17.18s.  Build: 1.54s.  Install: 0.64s.  Post-install: 0.06s.  Total: 19.64s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi
-==> Installing libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu [38/94]
-==> No binary for libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
-==> Ran patch() for libtool
-==> libtool: Executing phase: 'autoreconf'
-==> libtool: Executing phase: 'configure'
-==> libtool: Executing phase: 'build'
-==> libtool: Executing phase: 'install'
-==> libtool: Successfully installed libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu
-  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 3.51s.  Build: 0.93s.  Install: 0.22s.  Post-install: 0.02s.  Total: 4.78s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu
-==> Installing tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx [39/94]
-==> No binary for tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
-==> No patches needed for tar
-==> tar: Executing phase: 'autoreconf'
-==> tar: Executing phase: 'configure'
-==> tar: Executing phase: 'build'
-==> tar: Executing phase: 'install'
-==> tar: Successfully installed tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx
-  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 20.28s.  Build: 3.38s.  Install: 0.38s.  Post-install: 0.03s.  Total: 24.22s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx
-==> Installing sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q [40/94]
-==> No binary for sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/6f/6f8e6a7b335273748816f9b3b62bbdc372a889de8782d7f048c653a447417a7d.tar.gz
-==> No patches needed for sqlite
-==> sqlite: Executing phase: 'autoreconf'
-==> sqlite: Executing phase: 'configure'
-==> sqlite: Executing phase: 'build'
-==> sqlite: Executing phase: 'install'
-==> sqlite: Successfully installed sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q
-  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 2.03s.  Build: 1m 2.62s.  Install: 0.14s.  Post-install: 0.04s.  Total: 1m 4.94s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q
-==> Installing gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk [41/94]
-==> No binary for gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
-==> No patches needed for gdbm
-==> gdbm: Executing phase: 'autoreconf'
-==> gdbm: Executing phase: 'configure'
-==> gdbm: Executing phase: 'build'
-==> gdbm: Executing phase: 'install'
-==> gdbm: Successfully installed gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk
-  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.68s.  Build: 1.58s.  Install: 0.38s.  Post-install: 0.02s.  Total: 4.72s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk
-==> Installing hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c [42/94]
-==> No binary for hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9f/9f320925cfd0daeaf3a3d724c93e127ecac63750c623654dca0298504aac4c2c.tar.gz
-==> No patches needed for hwloc
-==> hwloc: Executing phase: 'autoreconf'
-==> hwloc: Executing phase: 'configure'
-==> hwloc: Executing phase: 'build'
-==> hwloc: Executing phase: 'install'
-==> hwloc: Successfully installed hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c
-  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.62s.  Build: 5.53s.  Install: 0.47s.  Post-install: 0.09s.  Total: 13.86s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c
-==> Installing kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo [43/94]
-==> No binary for kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3f7096d17eaaa4004c7497ac082bf1ae3ff47b5104149e54af021a89414c3682.tar.gz
-==> No patches needed for kokkos-nvcc-wrapper
-==> kokkos-nvcc-wrapper: Executing phase: 'install'
-==> kokkos-nvcc-wrapper: Successfully installed kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo
-  Stage: 1.05s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.08s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo
-==> Installing gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3 [44/94]
-==> No binary for gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/fe/fe10c37353213d78a5b83d48af231e005c4da84db5ce88037d88355938259640.tar.xz
 ==> Ran patch() for gettext
 ==> gettext: Executing phase: 'autoreconf'
 ==> gettext: Executing phase: 'configure'
 ==> gettext: Executing phase: 'build'
 ==> gettext: Executing phase: 'install'
-==> gettext: Successfully installed gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3
-  Stage: 2.35s.  Autoreconf: 0.00s.  Configure: 1m 5.20s.  Build: 1m 7.81s.  Install: 7.59s.  Post-install: 0.32s.  Total: 2m 23.34s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3
-==> Installing perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka [45/94]
-==> No binary for perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka found: installing from source
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c7/c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f.tar.gz
-==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
-==> Moving resource stage
-	source: /tmp/hansen/spack-stage/resource-cpanm-edffdek3tnjv7o7vh46phvjxjlz2dlka/spack-src/
-	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka/spack-src/cpanm/cpanm
-==> Ran patch() for perl
-==> perl: Executing phase: 'configure'
-==> perl: Executing phase: 'build'
-==> perl: Executing phase: 'install'
-==> perl: Successfully installed perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka
-  Stage: 0.51s.  Configure: 33.39s.  Build: 24.99s.  Install: 15.37s.  Post-install: 0.45s.  Total: 1m 14.76s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka
-==> Installing openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj [46/94]
-==> No binary for openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
-==> Ran patch() for openssl
-==> openssl: Executing phase: 'install'
-==> openssl: Successfully installed openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj
-  Stage: 3.17s.  Install: 32.64s.  Post-install: 0.06s.  Total: 35.90s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj
-==> Installing autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj [47/94]
-==> No binary for autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
-==> Ran patch() for autoconf
-==> autoconf: Executing phase: 'autoreconf'
-==> autoconf: Executing phase: 'configure'
-==> autoconf: Executing phase: 'build'
-==> autoconf: Executing phase: 'install'
-==> autoconf: Successfully installed autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj
-  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.13s.  Install: 0.07s.  Post-install: 0.03s.  Total: 2.31s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj
-==> Installing libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y [48/94]
-==> No binary for libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y found: installing from source
+==> gettext: Successfully installed gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj
+  Stage: 2.52s.  Autoreconf: 0.00s.  Configure: 1m 7.41s.  Build: 1m 12.67s.  Install: 7.56s.  Post-install: 0.32s.  Total: 2m 30.56s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/gettext-0.22.5-hnqwgd4qfrcfsnjpss32inf737nukkfj
+==> Installing libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d [44/91]
+==> No binary for libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
 ==> libxcrypt: Executing phase: 'autoreconf'
 ==> libxcrypt: Executing phase: 'configure'
 ==> libxcrypt: Executing phase: 'build'
 ==> libxcrypt: Executing phase: 'install'
-==> libxcrypt: Successfully installed libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y
-  Stage: 0.64s.  Autoreconf: 0.00s.  Configure: 2.99s.  Build: 1.51s.  Install: 0.15s.  Post-install: 0.02s.  Total: 5.35s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y
-==> Installing krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w [49/94]
-==> No binary for krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w found: installing from source
+==> libxcrypt: Successfully installed libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d
+  Stage: 0.80s.  Autoreconf: 0.00s.  Configure: 3.10s.  Build: 1.63s.  Install: 0.14s.  Post-install: 0.02s.  Total: 5.73s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libxcrypt-4.4.35-2bxph36pxzcozph2l4ejsnza5bywdu5d
+==> Installing openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt [45/91]
+==> No binary for openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
+==> Ran patch() for openssl
+==> openssl: Executing phase: 'install'
+==> openssl: Successfully installed openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt
+  Stage: 3.18s.  Install: 34.10s.  Post-install: 0.06s.  Total: 37.39s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssl-3.4.0-ue3qmaxi3eqbjafnnbqllxfohxavi2tt
+==> Installing autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc [46/91]
+==> No binary for autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
+==> Ran patch() for autoconf
+==> autoconf: Executing phase: 'autoreconf'
+==> autoconf: Executing phase: 'configure'
+==> autoconf: Executing phase: 'build'
+==> autoconf: Executing phase: 'install'
+==> autoconf: Successfully installed autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc
+  Stage: 0.85s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.13s.  Install: 0.07s.  Post-install: 0.03s.  Total: 2.29s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/autoconf-2.72-kfxvnpgty43rhupqkyste7l6lrkhlphc
+==> Installing krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx [47/91]
+==> No binary for krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/b7/b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35.tar.gz
 ==> Ran patch() for krb5
 ==> krb5: Executing phase: 'autoreconf'
 ==> krb5: Executing phase: 'configure'
 ==> krb5: Executing phase: 'build'
 ==> krb5: Executing phase: 'install'
-==> krb5: Successfully installed krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w
-  Stage: 16.79s.  Autoreconf: 0.00s.  Configure: 7.98s.  Build: 10.31s.  Install: 0.61s.  Post-install: 0.05s.  Total: 35.81s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w
-==> Installing libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn [50/94]
-==> No binary for libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn found: installing from source
+==> krb5: Successfully installed krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx
+  Stage: 1.89s.  Autoreconf: 0.00s.  Configure: 8.20s.  Build: 10.82s.  Install: 0.60s.  Post-install: 0.05s.  Total: 21.64s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/krb5-1.21.3-d5mh524jsrkxgfkusiunicjwtfjywspx
+==> Installing libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op [48/91]
+==> No binary for libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
 ==> Ran patch() for libevent
 ==> libevent: Executing phase: 'autoreconf'
 ==> libevent: Executing phase: 'configure'
 ==> libevent: Executing phase: 'build'
 ==> libevent: Executing phase: 'install'
-==> libevent: Successfully installed libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn
-  Stage: 0.66s.  Autoreconf: 0.00s.  Configure: 6.17s.  Build: 3.03s.  Install: 0.32s.  Post-install: 0.03s.  Total: 10.27s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn
-==> Installing curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg [51/94]
-==> No binary for curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/37/3763cd97aae41dcf41950d23e87ae23b2edb2ce3a5b0cf678af058c391b6ae31.tar.bz2
-==> No patches needed for curl
-==> curl: Executing phase: 'autoreconf'
-==> curl: Executing phase: 'configure'
-==> curl: Executing phase: 'build'
-==> curl: Executing phase: 'install'
-==> curl: Successfully installed curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg
-  Stage: 21.34s.  Autoreconf: 0.00s.  Configure: 11.09s.  Build: 5.40s.  Install: 0.56s.  Post-install: 0.08s.  Total: 38.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg
-==> Installing automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu [52/94]
-==> No binary for automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
-==> Ran patch() for automake
-==> automake: Executing phase: 'autoreconf'
-==> automake: Executing phase: 'configure'
-==> automake: Executing phase: 'build'
-==> automake: Executing phase: 'install'
-==> automake: Successfully installed automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu
-  Stage: 0.91s.  Autoreconf: 0.00s.  Configure: 1.22s.  Build: 0.22s.  Install: 0.10s.  Post-install: 0.03s.  Total: 2.54s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu
-==> Installing python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na [53/94]
-==> No binary for python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na found: installing from source
+==> libevent: Successfully installed libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op
+  Stage: 0.75s.  Autoreconf: 0.00s.  Configure: 6.50s.  Build: 3.27s.  Install: 0.33s.  Post-install: 0.03s.  Total: 10.93s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libevent-2.1.12-njycwsbomkuuy3ho2tsrqix4lxsqf5op
+==> Installing python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry [49/91]
+==> No binary for python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/e7/e7de3240a8bc2b1e1ba5c81bf943f06861ff494b69fda990ce2722a504c6153d.tgz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
@@ -2371,22 +1413,44 @@ Building CUDA Morphorm!
 ==> python: Executing phase: 'configure'
 ==> python: Executing phase: 'build'
 ==> python: Executing phase: 'install'
-==> python: Successfully installed python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na
-  Stage: 4.21s.  Configure: 21.60s.  Build: 18.89s.  Install: 4.63s.  Post-install: 1.29s.  Total: 50.69s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na
-==> Installing openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw [54/94]
-==> No binary for openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw found: installing from source
+==> python: Successfully installed python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry
+  Stage: 4.23s.  Configure: 20.10s.  Build: 19.74s.  Install: 4.65s.  Post-install: 1.27s.  Total: 50.08s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-3.11.9-4gklan4yairs5bu2rojbxgc2a3t37bry
+==> Installing curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z [50/91]
+==> No binary for curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/37/3763cd97aae41dcf41950d23e87ae23b2edb2ce3a5b0cf678af058c391b6ae31.tar.bz2
+==> No patches needed for curl
+==> curl: Executing phase: 'autoreconf'
+==> curl: Executing phase: 'configure'
+==> curl: Executing phase: 'build'
+==> curl: Executing phase: 'install'
+==> curl: Successfully installed curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z
+  Stage: 1.56s.  Autoreconf: 0.00s.  Configure: 11.52s.  Build: 5.72s.  Install: 0.55s.  Post-install: 0.08s.  Total: 19.49s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/curl-8.10.1-zzrwwpd77dgqbv7wz2gxsswvxgkihz7z
+==> Installing automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x [51/91]
+==> No binary for automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
+==> Ran patch() for automake
+==> automake: Executing phase: 'autoreconf'
+==> automake: Executing phase: 'configure'
+==> automake: Executing phase: 'build'
+==> automake: Executing phase: 'install'
+==> automake: Successfully installed automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x
+  Stage: 0.91s.  Autoreconf: 0.00s.  Configure: 1.25s.  Build: 0.22s.  Install: 0.10s.  Post-install: 0.03s.  Total: 2.55s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/automake-1.16.5-zcrsiciah6esotfkmzhkseo2oxxxmz4x
+==> Installing openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv [52/91]
+==> No binary for openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/b3/b343fbcdbff87f15b1986e6e15d6d4fc9a7d36066be6b7fb507087ba8f966c02.tar.gz
 ==> Ran patch() for openssh
 ==> openssh: Executing phase: 'autoreconf'
 ==> openssh: Executing phase: 'configure'
 ==> openssh: Executing phase: 'build'
 ==> openssh: Executing phase: 'install'
-==> openssh: Successfully installed openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw
-  Stage: 0.86s.  Autoreconf: 0.00s.  Configure: 20.63s.  Build: 3.00s.  Install: 0.12s.  Post-install: 0.03s.  Total: 24.71s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw
-==> Installing pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u [55/94]
-==> No binary for pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u found: installing from source
+==> openssh: Successfully installed openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv
+  Stage: 0.88s.  Autoreconf: 0.00s.  Configure: 22.15s.  Build: 3.30s.  Install: 0.26s.  Post-install: 0.03s.  Total: 26.70s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openssh-9.9p1-txbjtv6h3rlxwa3wb776ru3f3arglvqv
+==> Installing pmix-5.0.3-5jp3ln2b5weicgmttojanc4ib6fbe7n6 [53/91]
+==> No binary for pmix-5.0.3-5jp3ln2b5weicgmttojanc4ib6fbe7n6 found: installing from source
 /usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
 /usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
 /usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
@@ -4301,88 +3365,105 @@ Building CUDA Morphorm!
 ==> pmix: Executing phase: 'configure'
 ==> pmix: Executing phase: 'build'
 ==> pmix: Executing phase: 'install'
-==> pmix: Successfully installed pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u
-  Stage: 1.70s.  Autoreconf: 0.00s.  Configure: 12.20s.  Build: 41.93s.  Install: 2.29s.  Post-install: 0.11s.  Total: 58.30s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u
-==> Installing cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm [56/94]
-==> No binary for cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/9f/9f55e1a40508f2f29b7e065fa08c29f82c402fa0402da839fffe64a25755a86d.tar.gz
-==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/cmake/mr-9623.patch
-==> cmake: Executing phase: 'bootstrap'
-==> cmake: Executing phase: 'build'
-==> cmake: Executing phase: 'install'
-==> cmake: Successfully installed cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm
-  Stage: 2.31s.  Bootstrap: 41.19s.  Build: 1m 46.55s.  Install: 2.18s.  Post-install: 1.87s.  Total: 2m 34.16s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm
-==> Installing numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t [57/94]
-==> No binary for numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
-==> No patches needed for numactl
-==> numactl: Executing phase: 'autoreconf'
-==> numactl: Executing phase: 'configure'
-==> numactl: Executing phase: 'build'
-==> numactl: Executing phase: 'install'
-==> numactl: Successfully installed numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t
-  Stage: 0.63s.  Autoreconf: 3.19s.  Configure: 1.50s.  Build: 1.19s.  Install: 0.18s.  Post-install: 0.02s.  Total: 6.76s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t
-==> Installing esp-126-3jdfqk6y4qtsabynohnfzvneracoags6 [58/94]
-==> No binary for esp-126-3jdfqk6y4qtsabynohnfzvneracoags6 found: installing from source
-==> Fetching https://acdl.mit.edu/ESP/archive/ESP126-linux-x86_64.tgz
-==> No patches needed for esp
-==> esp: Executing phase: 'install'
-==> esp: Successfully installed esp-126-3jdfqk6y4qtsabynohnfzvneracoags6
-  Stage: 2m 23.74s.  Install: 0.41s.  Post-install: 1.01s.  Total: 2m 25.21s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-126-3jdfqk6y4qtsabynohnfzvneracoags6
-==> Installing python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p [59/94]
-==> No binary for python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p found: installing from source
-==> No patches needed for python-venv
-==> python-venv: Executing phase: 'install'
-==> python-venv: Successfully installed python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p
-  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.02s.  Total: 0.10s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p
-==> Installing re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v [60/94]
-==> No binary for re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v found: installing from source
+==> pmix: Successfully installed pmix-5.0.3-5jp3ln2b5weicgmttojanc4ib6fbe7n6
+  Stage: 1.76s.  Autoreconf: 0.00s.  Configure: 12.37s.  Build: 44.85s.  Install: 2.28s.  Post-install: 0.11s.  Total: 1m 1.45s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/pmix-5.0.3-5jp3ln2b5weicgmttojanc4ib6fbe7n6
+==> Installing re2c-3.1-e3tkqsnfla4uwrmievdghps4v5l7mkt5 [54/91]
+==> No binary for re2c-3.1-e3tkqsnfla4uwrmievdghps4v5l7mkt5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0ac299ad359e3f512b06a99397d025cfff81d3be34464ded0656f8a96676c029.tar.xz
 ==> No patches needed for re2c
 ==> re2c: Executing phase: 'autoreconf'
 ==> re2c: Executing phase: 'configure'
 ==> re2c: Executing phase: 'build'
 ==> re2c: Executing phase: 'install'
-==> re2c: Successfully installed re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v
-  Stage: 0.69s.  Autoreconf: 0.00s.  Configure: 2.33s.  Build: 14.34s.  Install: 0.22s.  Post-install: 0.10s.  Total: 17.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v
-==> Installing netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t [61/94]
-==> No binary for netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t found: installing from source
+==> re2c: Successfully installed re2c-3.1-e3tkqsnfla4uwrmievdghps4v5l7mkt5
+  Stage: 0.81s.  Autoreconf: 0.00s.  Configure: 2.41s.  Build: 15.19s.  Install: 0.22s.  Post-install: 0.10s.  Total: 18.80s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/re2c-3.1-e3tkqsnfla4uwrmievdghps4v5l7mkt5
+==> Installing esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r [55/91]
+==> No binary for esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r found: installing from source
+==> Fetching https://acdl.mit.edu/ESP/archive/ESP126-linux-x86_64.tgz
+==> No patches needed for esp
+==> esp: Executing phase: 'install'
+==> esp: Successfully installed esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r
+  Stage: 1m 29.99s.  Install: 0.41s.  Post-install: 1.00s.  Total: 1m 31.46s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/esp-126-muuxvjg6bbqdmv4srpwg3lzh354r6u5r
+==> Installing python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4 [56/91]
+==> No binary for python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4 found: installing from source
+==> No patches needed for python-venv
+==> python-venv: Executing phase: 'install'
+==> python-venv: Successfully installed python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4
+  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.02s.  Total: 0.10s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/python-venv-1.0-bm7w673dkzocrvwcb6dfebcxsstrybz4
+==> Installing cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr [57/91]
+==> No binary for cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/9f/9f55e1a40508f2f29b7e065fa08c29f82c402fa0402da839fffe64a25755a86d.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/cmake/mr-9623.patch
+==> cmake: Executing phase: 'bootstrap'
+==> cmake: Executing phase: 'build'
+==> cmake: Executing phase: 'install'
+==> cmake: Successfully installed cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr
+  Stage: 2.50s.  Bootstrap: 41.02s.  Build: 1m 48.70s.  Install: 2.13s.  Post-install: 1.83s.  Total: 2m 36.24s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cmake-3.30.5-uqzdiaj25ujkic7cfobvrnb7tmumymqr
+==> Installing numactl-2.0.18-6kpfoidedvvluknp2ybxsor5cy6imwon [58/91]
+==> No binary for numactl-2.0.18-6kpfoidedvvluknp2ybxsor5cy6imwon found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
+==> No patches needed for numactl
+==> numactl: Executing phase: 'autoreconf'
+==> numactl: Executing phase: 'configure'
+==> numactl: Executing phase: 'build'
+==> numactl: Executing phase: 'install'
+==> numactl: Successfully installed numactl-2.0.18-6kpfoidedvvluknp2ybxsor5cy6imwon
+  Stage: 0.41s.  Autoreconf: 3.17s.  Configure: 1.52s.  Build: 1.32s.  Install: 0.17s.  Post-install: 0.02s.  Total: 6.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/numactl-2.0.18-6kpfoidedvvluknp2ybxsor5cy6imwon
+==> Installing ninja-1.12.1-ips4gst7cddt2gffukhhjj5frn2ttdcx [59/91]
+==> No binary for ninja-1.12.1-ips4gst7cddt2gffukhhjj5frn2ttdcx found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
+==> No patches needed for ninja
+==> ninja: Executing phase: 'configure'
+==> ninja: Executing phase: 'install'
+==> ninja: Successfully installed ninja-1.12.1-ips4gst7cddt2gffukhhjj5frn2ttdcx
+  Stage: 0.39s.  Configure: 17.89s.  Install: 0.01s.  Post-install: 0.03s.  Total: 18.37s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ninja-1.12.1-ips4gst7cddt2gffukhhjj5frn2ttdcx
+==> Installing py-pip-23.1.2-vta7ussv3eok67an5guqchewcavqqk2r [60/91]
+==> No binary for py-pip-23.1.2-vta7ussv3eok67an5guqchewcavqqk2r found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18.whl
+==> No patches needed for py-pip
+==> py-pip: Executing phase: 'install'
+==> py-pip: Successfully installed py-pip-23.1.2-vta7ussv3eok67an5guqchewcavqqk2r
+  Stage: 0.81s.  Install: 2.08s.  Post-install: 0.17s.  Total: 3.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pip-23.1.2-vta7ussv3eok67an5guqchewcavqqk2r
+==> Installing netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb [61/91]
+==> No binary for netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/4b/4b9ba79bfd4921ca820e83979db76ab3363155709444a787979e81c22285ffa9.tar.gz
 ==> Ran patch() for netlib-lapack
 ==> netlib-lapack: Executing phase: 'cmake'
 ==> netlib-lapack: Executing phase: 'build'
 ==> netlib-lapack: Executing phase: 'install'
-==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t
-  Stage: 1.66s.  Cmake: 2.30s.  Build: 31.46s.  Install: 0.74s.  Post-install: 0.05s.  Total: 36.28s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t
-==> Installing arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw [62/94]
-==> No binary for arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
-==> Applied patch /projects/NT_Morph/engine/share/spack-repo/plato/packages/arborx/v1.1-header_only.patch
-==> arborx: Executing phase: 'cmake'
-==> arborx: Executing phase: 'build'
-==> arborx: Executing phase: 'install'
-==> arborx: Successfully installed arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw
-  Stage: 0.50s.  Cmake: 0.14s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 0.75s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw
-==> Installing libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj [63/94]
-==> No binary for libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
-==> No patches needed for libaec
-==> libaec: Executing phase: 'cmake'
-==> libaec: Executing phase: 'build'
-==> libaec: Executing phase: 'install'
-==> libaec: Successfully installed libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj
-  Stage: 0.89s.  Cmake: 0.27s.  Build: 0.57s.  Install: 0.04s.  Post-install: 0.02s.  Total: 1.84s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj
-==> Installing metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m [64/94]
-==> No binary for metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m found: installing from source
+==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb
+  Stage: 1.83s.  Cmake: 2.45s.  Build: 33.58s.  Install: 0.68s.  Post-install: 0.05s.  Total: 38.66s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netlib-lapack-3.11.0-qf2x3isnz5lb6amg2sjlsxgwmnfuomzb
+==> Installing jsoncpp-1.9.5-67vp4nmr4bqyh57lehnc2f4mhr2sq2el [62/91]
+==> No binary for jsoncpp-1.9.5-67vp4nmr4bqyh57lehnc2f4mhr2sq2el found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f4/f409856e5920c18d0c2fb85276e24ee607d2a09b5e7d5f0a371368903c275da2.tar.gz
+==> No patches needed for jsoncpp
+==> jsoncpp: Executing phase: 'cmake'
+==> jsoncpp: Executing phase: 'build'
+==> jsoncpp: Executing phase: 'install'
+==> jsoncpp: Successfully installed jsoncpp-1.9.5-67vp4nmr4bqyh57lehnc2f4mhr2sq2el
+  Stage: 0.60s.  Cmake: 0.51s.  Build: 2.50s.  Install: 0.03s.  Post-install: 0.03s.  Total: 3.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/jsoncpp-1.9.5-67vp4nmr4bqyh57lehnc2f4mhr2sq2el
+==> Installing googletest-1.12.1-emx7bkn3ojdajbf64dm4eym36zeyt3qq [63/91]
+==> No binary for googletest-1.12.1-emx7bkn3ojdajbf64dm4eym36zeyt3qq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
+==> No patches needed for googletest
+==> googletest: Executing phase: 'cmake'
+==> googletest: Executing phase: 'build'
+==> googletest: Executing phase: 'install'
+==> googletest: Successfully installed googletest-1.12.1-emx7bkn3ojdajbf64dm4eym36zeyt3qq
+  Stage: 0.74s.  Cmake: 0.47s.  Build: 11.49s.  Install: 0.05s.  Post-install: 0.03s.  Total: 12.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/googletest-1.12.1-emx7bkn3ojdajbf64dm4eym36zeyt3qq
+==> Installing metis-5.1.0-ozxtyhgntoju53wvcyt5e25a6hgl6rs5 [64/91]
+==> No binary for metis-5.1.0-ozxtyhgntoju53wvcyt5e25a6hgl6rs5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/install_gklib_defs_rename.patch
@@ -4391,66 +3472,3520 @@ Building CUDA Morphorm!
 ==> metis: Executing phase: 'cmake'
 ==> metis: Executing phase: 'build'
 ==> metis: Executing phase: 'install'
-==> metis: Successfully installed metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m
-  Stage: 1.26s.  Cmake: 0.36s.  Build: 1.43s.  Install: 0.07s.  Post-install: 0.02s.  Total: 3.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m
-==> Installing jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei [65/94]
-==> No binary for jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f4/f409856e5920c18d0c2fb85276e24ee607d2a09b5e7d5f0a371368903c275da2.tar.gz
-==> No patches needed for jsoncpp
-==> jsoncpp: Executing phase: 'cmake'
-==> jsoncpp: Executing phase: 'build'
-==> jsoncpp: Executing phase: 'install'
-==> jsoncpp: Successfully installed jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei
-  Stage: 0.57s.  Cmake: 0.54s.  Build: 2.28s.  Install: 0.04s.  Post-install: 0.03s.  Total: 3.50s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei
-==> Installing googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs [66/94]
-==> No binary for googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
-==> No patches needed for googletest
-==> googletest: Executing phase: 'cmake'
-==> googletest: Executing phase: 'build'
-==> googletest: Executing phase: 'install'
-==> googletest: Successfully installed googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs
-  Stage: 0.58s.  Cmake: 0.46s.  Build: 12.11s.  Install: 0.05s.  Post-install: 0.03s.  Total: 13.28s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs
-==> Installing snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz [67/94]
-==> No binary for snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz found: installing from source
+==> metis: Successfully installed metis-5.1.0-ozxtyhgntoju53wvcyt5e25a6hgl6rs5
+  Stage: 1.09s.  Cmake: 0.38s.  Build: 1.64s.  Install: 0.07s.  Post-install: 0.02s.  Total: 3.26s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/metis-5.1.0-ozxtyhgntoju53wvcyt5e25a6hgl6rs5
+==> Installing arborx-v1.1-5abk3myddzz3i5d6irilt3jxves5rkdy [65/91]
+==> No binary for arborx-v1.1-5abk3myddzz3i5d6irilt3jxves5rkdy found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
+==> Applied patch /projects/NT_Morph/engine/share/spack-repo/plato/packages/arborx/v1.1-header_only.patch
+==> arborx: Executing phase: 'cmake'
+==> arborx: Executing phase: 'build'
+==> arborx: Executing phase: 'install'
+==> arborx: Successfully installed arborx-v1.1-5abk3myddzz3i5d6irilt3jxves5rkdy
+  Stage: 0.56s.  Cmake: 0.13s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 0.80s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/arborx-v1.1-5abk3myddzz3i5d6irilt3jxves5rkdy
+==> Installing snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5 [66/91]
+==> No binary for snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5 found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/73/736aeb64d86566d2236ddffa2865ee5d7a82d26c9016b36218fcc27ea4f09f86.tar.gz
 ==> No patches needed for snappy
 ==> snappy: Executing phase: 'cmake'
 ==> snappy: Executing phase: 'build'
 ==> snappy: Executing phase: 'install'
-==> snappy: Successfully installed snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz
-  Stage: 0.65s.  Cmake: 1.60s.  Build: 1.18s.  Install: 0.02s.  Post-install: 0.02s.  Total: 3.52s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz
-==> Installing openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx [68/94]
-==> No binary for openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx found: installing from source
+==> snappy: Successfully installed snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5
+  Stage: 0.53s.  Cmake: 1.76s.  Build: 1.40s.  Install: 0.02s.  Post-install: 0.02s.  Total: 3.78s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/snappy-1.2.1-b23ln2t6tuw355mdsvvxrd5a3nifwtj5
+==> Installing libaec-1.0.6-rwqpi3iv23ta7xmqbj3qmvl3inxfesfm [67/91]
+==> No binary for libaec-1.0.6-rwqpi3iv23ta7xmqbj3qmvl3inxfesfm found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
+==> No patches needed for libaec
+==> libaec: Executing phase: 'cmake'
+==> libaec: Executing phase: 'build'
+==> libaec: Executing phase: 'install'
+==> libaec: Successfully installed libaec-1.0.6-rwqpi3iv23ta7xmqbj3qmvl3inxfesfm
+  Stage: 0.97s.  Cmake: 0.28s.  Build: 0.64s.  Install: 0.04s.  Post-install: 0.02s.  Total: 2.00s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/libaec-1.0.6-rwqpi3iv23ta7xmqbj3qmvl3inxfesfm
+==> Installing openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi [68/91]
+==> No binary for openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi found: installing from source
 ==> Fetching https://mirror.spack.io/_source-cache/archive/65/6588d57c0a4bd299a24103f4e196051b29e8b55fbda49e11d5b3d32030a32776.tar.bz2
 ==> No patches needed for openmpi
 ==> openmpi: Executing phase: 'autoreconf'
 ==> openmpi: Executing phase: 'configure'
 ==> openmpi: Executing phase: 'build'
 ==> openmpi: Executing phase: 'install'
+==> openmpi: Successfully installed openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi
+  Stage: 23.34s.  Autoreconf: 0.00s.  Configure: 53.53s.  Build: 1m 41.77s.  Install: 9.74s.  Post-install: 0.43s.  Total: 3m 8.96s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/openmpi-5.0.5-lvantwusm43ieh7ht3i2hziwqsshjabi
+==> Installing py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv [69/91]
+==> No binary for py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
+==> No patches needed for py-setuptools
+==> py-setuptools: Executing phase: 'install'
+==> py-setuptools: Successfully installed py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv
+  Stage: 0.64s.  Install: 0.67s.  Post-install: 0.09s.  Total: 1.45s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-setuptools-69.2.0-7ths5p5xoj3sy6t34kjd4kuqrvi4dewv
+==> Installing py-wheel-0.41.2-22yidclmycngre3iklorrqlgz42dzzvo [70/91]
+==> No binary for py-wheel-0.41.2-22yidclmycngre3iklorrqlgz42dzzvo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8.whl
+==> No patches needed for py-wheel
+==> py-wheel: Executing phase: 'install'
+==> py-wheel: Successfully installed py-wheel-0.41.2-22yidclmycngre3iklorrqlgz42dzzvo
+  Stage: 0.29s.  Install: 0.35s.  Post-install: 0.03s.  Total: 0.72s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-wheel-0.41.2-22yidclmycngre3iklorrqlgz42dzzvo
+==> Installing Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi [71/91]
+==> No binary for Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi found: installing from source
+==> No patches needed for Tpmumps
+==> Tpmumps: Executing phase: 'autoreconf'
+==> Tpmumps: Executing phase: 'configure'
+==> Tpmumps: Executing phase: 'build'
+==> Tpmumps: Executing phase: 'install'
+==> Tpmumps: Successfully installed Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi
+  Stage: 2.39s.  Autoreconf: 1.31s.  Configure: 2.28s.  Build: 12.02s.  Install: 0.08s.  Post-install: 0.02s.  Total: 18.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/Tpmumps-3.0.4-q3psddw7gdsq77wtwdpmxnu77qpxbchi
+==> Installing c-blosc-1.21.5-qy356qcteddiiclivfkvq7vmmmljqbto [72/91]
+==> No binary for c-blosc-1.21.5-qy356qcteddiiclivfkvq7vmmmljqbto found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
+==> No patches needed for c-blosc
+==> c-blosc: Executing phase: 'cmake'
+==> c-blosc: Executing phase: 'build'
+==> c-blosc: Executing phase: 'install'
+==> c-blosc: Successfully installed c-blosc-1.21.5-qy356qcteddiiclivfkvq7vmmmljqbto
+  Stage: 0.93s.  Cmake: 0.21s.  Build: 0.85s.  Install: 0.04s.  Post-install: 0.02s.  Total: 2.09s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/c-blosc-1.21.5-qy356qcteddiiclivfkvq7vmmmljqbto
+==> Installing parallel-netcdf-1.12.3-mlihs7viweectn7j4i32qjt6ruimaiw5 [73/91]
+==> No binary for parallel-netcdf-1.12.3-mlihs7viweectn7j4i32qjt6ruimaiw5 found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/43/439e359d09bb93d0e58a6e3f928f39c2eae965b6c97f64e67cd42220d6034f77.tar.gz
+==> No patches needed for parallel-netcdf
+==> parallel-netcdf: Executing phase: 'autoreconf'
+==> parallel-netcdf: Executing phase: 'configure'
+==> parallel-netcdf: Executing phase: 'build'
+==> parallel-netcdf: Executing phase: 'install'
+==> parallel-netcdf: Successfully installed parallel-netcdf-1.12.3-mlihs7viweectn7j4i32qjt6ruimaiw5
+  Stage: 0.87s.  Autoreconf: 0.00s.  Configure: 9.70s.  Build: 33.12s.  Install: 0.49s.  Post-install: 0.05s.  Total: 44.31s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parallel-netcdf-1.12.3-mlihs7viweectn7j4i32qjt6ruimaiw5
+==> Installing parmetis-4.0.3-k7hzwvkr5rfhpbb5d7mujtpcdxgfmuui [74/91]
+==> No binary for parmetis-4.0.3-k7hzwvkr5rfhpbb5d7mujtpcdxgfmuui found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/enable_external_metis.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-1c1a9fd0f408dc4d42c57f5c3ee6ace411eb222b.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-82409d68aa1d6cbc70740d0f35024aae17f7d5cb.patch
+==> parmetis: Executing phase: 'cmake'
+==> parmetis: Executing phase: 'build'
+==> parmetis: Executing phase: 'install'
+==> parmetis: Successfully installed parmetis-4.0.3-k7hzwvkr5rfhpbb5d7mujtpcdxgfmuui
+  Stage: 1.86s.  Cmake: 0.27s.  Build: 1.29s.  Install: 0.06s.  Post-install: 0.03s.  Total: 3.60s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/parmetis-4.0.3-k7hzwvkr5rfhpbb5d7mujtpcdxgfmuui
+==> Installing hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz [75/91]
+==> No binary for hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/hdf5/find_package_zlib.patch
+==> Ran patch() for hdf5
+==> hdf5: Executing phase: 'cmake'
+==> hdf5: Executing phase: 'build'
+==> hdf5: Executing phase: 'install'
+==> hdf5: Successfully installed hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz
+  Stage: 2.92s.  Cmake: 9.12s.  Build: 26.62s.  Install: 0.52s.  Post-install: 0.37s.  Total: 39.66s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/hdf5-1.12.2-ak6os54byhlgapzvdudfm4quoaa2obhz
+==> Installing meson-1.5.1-qelii2uhlqui7sc5gvkmpafzegxksjhr [76/91]
+==> No binary for meson-1.5.1-qelii2uhlqui7sc5gvkmpafzegxksjhr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
+==> meson: Executing phase: 'install'
+==> meson: Successfully installed meson-1.5.1-qelii2uhlqui7sc5gvkmpafzegxksjhr
+  Stage: 1.29s.  Install: 1.44s.  Post-install: 0.09s.  Total: 2.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/meson-1.5.1-qelii2uhlqui7sc5gvkmpafzegxksjhr
+==> Installing py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr [77/91]
+==> No binary for py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
+==> No patches needed for py-flit-core
+==> py-flit-core: Executing phase: 'install'
+==> py-flit-core: Successfully installed py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr
+  Stage: 0.39s.  Install: 0.51s.  Post-install: 0.04s.  Total: 1.01s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-flit-core-3.9.0-acxxoms6iktwzwl2wunr5vpn44ggr6fr
+==> Installing py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw [78/91]
+==> No binary for py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
+==> No patches needed for py-cython
+==> py-cython: Executing phase: 'install'
+==> py-cython: Successfully installed py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw
+  Stage: 0.96s.  Install: 2m 46.89s.  Post-install: 0.12s.  Total: 2m 48.04s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-cython-3.0.11-w7t5pgni5sriwi2hi5xbavj3mkumpnyw
+==> Installing ipopt-3.14.5-x63e57kzclmwvwon5d74lhuq4d373u7y [79/91]
+==> No binary for ipopt-3.14.5-x63e57kzclmwvwon5d74lhuq4d373u7y found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
+==> No patches needed for ipopt
+==> ipopt: Executing phase: 'autoreconf'
+==> ipopt: Executing phase: 'configure'
+==> ipopt: Executing phase: 'build'
+==> ipopt: Executing phase: 'install'
+==> ipopt: Successfully installed ipopt-3.14.5-x63e57kzclmwvwon5d74lhuq4d373u7y
+  Stage: 0.93s.  Autoreconf: 0.00s.  Configure: 4.50s.  Build: 1m 33.07s.  Install: 0.46s.  Post-install: 0.03s.  Total: 1m 39.06s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/ipopt-3.14.5-x63e57kzclmwvwon5d74lhuq4d373u7y
+==> Installing netcdf-c-4.9.2-jlvrhnrzycdlusa4d6l3lfqc2d5r73ab [80/91]
+==> No binary for netcdf-c-4.9.2-jlvrhnrzycdlusa4d6l3lfqc2d5r73ab found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
+==> Fetching https://mirror.spack.io/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
+==> Applied patch https://github.com/Unidata/netcdf-c/commit/f8904d5a1d89420dde0f9d2c0e051ba08d08e086.patch?full_index=1
+==> netcdf-c: Executing phase: 'autoreconf'
+==> netcdf-c: Executing phase: 'configure'
+==> netcdf-c: Executing phase: 'build'
+==> netcdf-c: Executing phase: 'install'
+==> netcdf-c: Successfully installed netcdf-c-4.9.2-jlvrhnrzycdlusa4d6l3lfqc2d5r73ab
+  Stage: 3.27s.  Autoreconf: 0.00s.  Configure: 9.48s.  Build: 12.13s.  Install: 0.60s.  Post-install: 0.04s.  Total: 25.61s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/netcdf-c-4.9.2-jlvrhnrzycdlusa4d6l3lfqc2d5r73ab
+==> Installing matio-1.5.26-qeh6vv6qldjhbdb6a2jcj6qvrwgw4qsx [81/91]
+==> No binary for matio-1.5.26-qeh6vv6qldjhbdb6a2jcj6qvrwgw4qsx found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
+==> Ran patch() for matio
+==> matio: Executing phase: 'autoreconf'
+==> matio: Executing phase: 'configure'
+==> matio: Executing phase: 'build'
+==> matio: Executing phase: 'install'
+==> matio: Successfully installed matio-1.5.26-qeh6vv6qldjhbdb6a2jcj6qvrwgw4qsx
+  Stage: 1.95s.  Autoreconf: 0.00s.  Configure: 3.75s.  Build: 17.09s.  Install: 0.12s.  Post-install: 0.04s.  Total: 23.04s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/matio-1.5.26-qeh6vv6qldjhbdb6a2jcj6qvrwgw4qsx
+==> Installing cgns-4.4.0-nwyqumpsyvembl46yyezi7mjhnopy7fn [82/91]
+==> No binary for cgns-4.4.0-nwyqumpsyvembl46yyezi7mjhnopy7fn found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-nwyqumpsyvembl46yyezi7mjhnopy7fn
+  Stage: 0.97s.  Cmake: 0.86s.  Build: 26.61s.  Install: 0.08s.  Post-install: 0.04s.  Total: 28.65s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/cgns-4.4.0-nwyqumpsyvembl46yyezi7mjhnopy7fn
+==> Installing py-packaging-24.1-i4nejzkg7zfrlbrevrnwa5td3aifv7ic [83/91]
+==> No binary for py-packaging-24.1-i4nejzkg7zfrlbrevrnwa5td3aifv7ic found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/02/026ed72c8ed3fcce5bf8950572258698927fd1dbda10a5e981cdf0ac37f4f002.tar.gz
+==> No patches needed for py-packaging
+==> py-packaging: Executing phase: 'install'
+==> py-packaging: Successfully installed py-packaging-24.1-i4nejzkg7zfrlbrevrnwa5td3aifv7ic
+  Stage: 0.45s.  Install: 0.61s.  Post-install: 0.02s.  Total: 1.14s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-packaging-24.1-i4nejzkg7zfrlbrevrnwa5td3aifv7ic
+==> Installing trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq [84/91]
+==> No binary for trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/56/5651f1f967217a807f2c418a73b7e649532824dbf2742fa517951d6cc11518fb.tar.gz
+==> No patches needed for trilinos
+==> trilinos: Executing phase: 'cmake'
+==> trilinos: Executing phase: 'build'
+==> trilinos: Executing phase: 'install'
+==> trilinos: Successfully installed trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq
+  Stage: 26.06s.  Cmake: 9.98s.  Build: 13m 25.91s.  Install: 3.30s.  Post-install: 3.05s.  Total: 14m 8.67s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/trilinos-15.0.0-g24owc76zb475aztbfclfhuu2fq4hyzq
+==> Installing py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv [85/91]
+==> No binary for py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
+==> No patches needed for py-pyproject-metadata
+==> py-pyproject-metadata: Executing phase: 'install'
+==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv
+  Stage: 0.37s.  Install: 0.62s.  Post-install: 0.02s.  Total: 1.07s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-pyproject-metadata-0.7.1-mjctxm3a7mdpym72zaqiogopzetxybdv
+==> Installing py-meson-python-0.16.0-kyqgis4kwfuqudodrgigqnyut7g3mqke [86/91]
+==> No binary for py-meson-python-0.16.0-kyqgis4kwfuqudodrgigqnyut7g3mqke found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/90/9068c17e36c89d6c7ff709fffb2a8a9925e8cd0b02629728e5ceaf2ec505cb5f.tar.gz
+==> No patches needed for py-meson-python
+==> py-meson-python: Executing phase: 'install'
+==> py-meson-python: Successfully installed py-meson-python-0.16.0-kyqgis4kwfuqudodrgigqnyut7g3mqke
+  Stage: 0.31s.  Install: 0.94s.  Post-install: 0.02s.  Total: 1.35s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-meson-python-0.16.0-kyqgis4kwfuqudodrgigqnyut7g3mqke
+==> Installing py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl [87/91]
+==> No binary for py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/13/13532a088217fa624c99b843eeb54640de23b3414b14aa66d023805eb731066c.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
+==> py-numpy: Executing phase: 'install'
+==> py-numpy: Successfully installed py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl
+  Stage: 3.16s.  Install: 49.31s.  Post-install: 0.26s.  Total: 52.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/py-numpy-2.1.2-2grmes4lvmce2pmi4fhbj7p6tyfizxrl
+==> Installing nlopt-2.8.0-fmjbalsot7ztm3suzjbnxrz7pqy4vsdk [88/91]
+==> No binary for nlopt-2.8.0-fmjbalsot7ztm3suzjbnxrz7pqy4vsdk found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/e0/e02a4956a69d323775d79fdaec7ba7a23ed912c7d45e439bc933d991ea3193fd.tar.gz
+==> No patches needed for nlopt
+==> nlopt: Executing phase: 'cmake'
+==> nlopt: Executing phase: 'build'
+==> nlopt: Executing phase: 'install'
+==> nlopt: Successfully installed nlopt-2.8.0-fmjbalsot7ztm3suzjbnxrz7pqy4vsdk
+  Stage: 15.84s.  Cmake: 1.57s.  Build: 5.73s.  Install: 0.07s.  Post-install: 0.04s.  Total: 23.34s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/nlopt-2.8.0-fmjbalsot7ztm3suzjbnxrz7pqy4vsdk
+==> Installing platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x [89/91]
+==> No binary for platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x found: installing from source
+==> No patches needed for platoengine
+==> platoengine: Executing phase: 'cmake'
+==> platoengine: Executing phase: 'build'
+==> platoengine: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x/.spack/archived-files/errors.txt
+==> platoengine: Successfully installed platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x
+  Stage: 0.00s.  Cmake: 1.95s.  Build: 2m 14.72s.  Install: 0.74s.  Post-install: 1.00s.  Total: 2m 18.65s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoengine-develop-g5v2gask67miu25bmm4j6fqm3jh6hi2x
+==> Installing platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u [90/91]
+==> No binary for platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u found: installing from source
+==> No patches needed for platoanalyze
+==> platoanalyze: Executing phase: 'cmake'
+==> platoanalyze: Executing phase: 'build'
+==> platoanalyze: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u/.spack/archived-files/errors.txt
+==> platoanalyze: Successfully installed platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u
+  Stage: 0.00s.  Cmake: 1.78s.  Build: 14m 38.00s.  Install: 2.16s.  Post-install: 3.49s.  Total: 14m 45.65s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/platoanalyze-develop-7v2rbayw4pxnrsnu3whlhywzfllk5o3u
+==> Installing morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5 [91/91]
+==> No binary for morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5 found: installing from source
+==> No patches needed for morphormtests
+==> morphormtests: Executing phase: 'cmake'
+==> morphormtests: Executing phase: 'build'
+==> morphormtests: Executing phase: 'install'
+==> Warning: Errors occurred when archiving files.
+	See: /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5/.spack/archived-files/errors.txt
+==> morphormtests: Successfully installed morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5
+  Stage: 0.00s.  Cmake: 0.70s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.05s.  Total: 0.94s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-13.3.0/morphormtests-main-r72kmcxqvnzevz2hrkwl6rcbtezmngf5
+==> Updating view at /projects/NT_Morph/.spack-env/view
++ return 0
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MF Build","message":"Passing","color":"green"}'
++ ENG_BUILD_DIR=/projects/NT_Morph/engine/build
++ echo ''
+
++ echo 'Test location is /projects/NT_Morph/engine/build'
+Test location is /projects/NT_Morph/engine/build
++ echo ''
+
++ ctest --test-dir /projects/NT_Morph/engine/build
+Internal ctest changing into directory: /projects/NT_Morph/engine/build
+Test project /projects/NT_Morph/engine/build
+    Start 1: PlatoTools_UnitTester
+1/5 Test #1: PlatoTools_UnitTester ............   Passed    0.04 sec
+    Start 2: PlatoXMLGenerator_UnitTester
+2/5 Test #2: PlatoXMLGenerator_UnitTester .....   Passed    0.58 sec
+    Start 3: Plato_Operations_UnitTester
+3/5 Test #3: Plato_Operations_UnitTester ......   Passed    0.05 sec
+    Start 4: PlatoSu2ToExodus_UnitTester
+4/5 Test #4: PlatoSu2ToExodus_UnitTester ......   Passed    0.01 sec
+    Start 5: PlatoMainUnitTester
+5/5 Test #5: PlatoMainUnitTester ..............   Passed   13.85 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Label Time Summary:
+large    =  13.85 sec*proc (1 test)
+small    =   0.67 sec*proc (4 tests)
+
+Total Test time (real) =  14.53 sec
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MFEng Tests","message":"Passing","color":"green"}'
++ MFMORPH_BUILD_DIR=/projects/NT_Morph/morphormtests/build
++ echo ''
+
++ echo 'Test location is /projects/NT_Morph/morphormtests/build'
+Test location is /projects/NT_Morph/morphormtests/build
++ echo ''
+
++ ctest --test-dir /projects/NT_Morph/morphormtests/build
+Internal ctest changing into directory: /projects/NT_Morph/morphormtests/build
+Test project /projects/NT_Morph/morphormtests/build
+      Start  1: runPlatoXMLGeneratorUnitTester
+ 1/88 Test  #1: runPlatoXMLGeneratorUnitTester ........................   Passed    0.60 sec
+      Start  2: runPlatoMainUnitTester
+ 2/88 Test  #2: runPlatoMainUnitTester ................................   Passed   14.06 sec
+      Start  3: runPlatoOperationsUnitTester
+ 3/88 Test  #3: runPlatoOperationsUnitTester ..........................   Passed    0.05 sec
+      Start  4: runPlatoSu2ToExodusUnitTester
+ 4/88 Test  #4: runPlatoSu2ToExodusUnitTester .........................   Passed    0.01 sec
+      Start  5: runPlatoToolsUnitTester
+ 5/88 Test  #5: runPlatoToolsUnitTester ...............................   Passed    0.03 sec
+      Start  6: Analyze_CompMin3D_Restart_OC
+ 6/88 Test  #6: Analyze_CompMin3D_Restart_OC ..........................   Passed   16.39 sec
+      Start  7: Analyze_MassProp3D_MMA
+ 7/88 Test  #7: Analyze_MassProp3D_MMA ................................   Passed  150.84 sec
+      Start  8: Analyze_CompMin2D_OC
+ 8/88 Test  #8: Analyze_CompMin2D_OC ..................................   Passed    4.83 sec
+      Start  9: Analyze_PruneRefine_2D
+ 9/88 Test  #9: Analyze_PruneRefine_2D ................................   Passed    7.45 sec
+      Start 10: Analyze_PruneRefine_3D
+10/88 Test #10: Analyze_PruneRefine_3D ................................   Passed   73.34 sec
+      Start 11: Analyze_LocalConstraint_3D
+11/88 Test #11: Analyze_LocalConstraint_3D ............................   Passed   13.10 sec
+      Start 12: Analyze_CompMin3D_2Load_OC
+12/88 Test #12: Analyze_CompMin3D_2Load_OC ............................   Passed   39.40 sec
+      Start 13: Analyze_CompMin3D_MultiBlock_OC
+13/88 Test #13: Analyze_CompMin3D_MultiBlock_OC .......................   Passed    6.83 sec
+      Start 14: Analyze_CompMin3D_Orthotropic_OC
+14/88 Test #14: Analyze_CompMin3D_Orthotropic_OC ......................   Passed   51.26 sec
+      Start 15: Analyze_CompMin3D_2_constraints_MMA
+15/88 Test #15: Analyze_CompMin3D_2_constraints_MMA ...................   Passed  213.02 sec
+      Start 16: Analyze_CompMin3D_2Loads_1Performer_OC
+16/88 Test #16: Analyze_CompMin3D_2Loads_1Performer_OC ................   Passed    7.28 sec
+      Start 17: Analyze_DisplacementCriterion_MMA
+17/88 Test #17: Analyze_DisplacementCriterion_MMA .....................   Passed  549.36 sec
+      Start 18: Analyze_FixedBlocks_NoEnforceBounds_OC
+18/88 Test #18: Analyze_FixedBlocks_NoEnforceBounds_OC ................   Passed  127.74 sec
+      Start 19: Analyze_FixedBlocks_DefaultEnforceBounds_OC
+19/88 Test #19: Analyze_FixedBlocks_DefaultEnforceBounds_OC ...........   Passed  127.84 sec
+      Start 20: Analyze_Helmholtz3D_Projection_OC
+20/88 Test #20: Analyze_Helmholtz3D_Projection_OC .....................   Passed   17.90 sec
+      Start 21: Analyze_Helmholtz3D_SurfaceLengthScale_OC
+21/88 Test #21: Analyze_Helmholtz3D_SurfaceLengthScale_OC .............   Passed  346.76 sec
+      Start 22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC
+22/88 Test #22: Analyze_Helmholtz3D_SurfaceLengthScale_SymmPlane_OC ...   Passed  159.45 sec
+      Start 23: Analyze_NLMech2D_MMA
+23/88 Test #23: Analyze_NLMech2D_MMA ..................................   Passed  100.95 sec
+      Start 24: Analyze_Thermal_Opt_MMA
+24/88 Test #24: Analyze_Thermal_Opt_MMA ...............................   Passed   37.93 sec
+      Start 25: Analyze_Tmech_Opt_MMA
+25/88 Test #25: Analyze_Tmech_Opt_MMA .................................   Passed  142.83 sec
+      Start 26: Analyze_VolAvgTensile_MMA
+26/88 Test #26: Analyze_VolAvgTensile_MMA .............................   Passed    6.96 sec
+      Start 27: Analyze_Thermomechanics_MMA_IPOPT
+27/88 Test #27: Analyze_Thermomechanics_MMA_IPOPT .....................   Passed   89.51 sec
+      Start 28: Analyze_MultiScenario
+28/88 Test #28: Analyze_MultiScenario .................................   Passed  163.44 sec
+      Start 29: Analyze_Mech2D_Inverse_MMA
+29/88 Test #29: Analyze_Mech2D_Inverse_MMA ............................   Passed    5.15 sec
+      Start 30: Analyze_NLThermoMech2D_MMA
+30/88 Test #30: Analyze_NLThermoMech2D_MMA ............................***Failed  110.48 sec
+      Start 31: Analyze_Thermal_Radiation_MMA
+31/88 Test #31: Analyze_Thermal_Radiation_MMA .........................   Passed   39.98 sec
+      Start 32: Analyze_ParallelESP_MMA
+32/88 Test #32: Analyze_ParallelESP_MMA ...............................***Failed    0.29 sec
+      Start 33: Elastic_Tet4_timing
+33/88 Test #33: Elastic_Tet4_timing ...................................   Passed    0.00 sec
+      Start 34: Elastic_Tet4_regression
+34/88 Test #34: Elastic_Tet4_regression ...............................   Passed   49.33 sec
+      Start 35: Elastic_Tet4_regression_parallel
+35/88 Test #35: Elastic_Tet4_regression_parallel ......................   Passed   14.73 sec
+      Start 36: Elastic_Tri3_timing
+36/88 Test #36: Elastic_Tri3_timing ...................................   Passed    0.00 sec
+      Start 37: Elastic_Tri3_regression
+37/88 Test #37: Elastic_Tri3_regression ...............................   Passed    0.17 sec
+      Start 38: Elastic_Tri3_regression_parallel
+38/88 Test #38: Elastic_Tri3_regression_parallel ......................   Passed    0.30 sec
+      Start 39: JouleHeating_Tet4_timing
+39/88 Test #39: JouleHeating_Tet4_timing ..............................   Passed    0.00 sec
+      Start 40: JouleHeating_Tet4_regression
+40/88 Test #40: JouleHeating_Tet4_regression ..........................   Passed    0.28 sec
+      Start 41: Electrostatics_Tet4_timing
+41/88 Test #41: Electrostatics_Tet4_timing ............................   Passed    0.00 sec
+      Start 42: Electrostatics_Tet4_regression
+42/88 Test #42: Electrostatics_Tet4_regression ........................   Passed    0.23 sec
+      Start 43: Electrostatics_Tet4_regression_parallel
+43/88 Test #43: Electrostatics_Tet4_regression_parallel ...............   Passed    0.38 sec
+      Start 44: ThermalConvection_Tri3_timing
+44/88 Test #44: ThermalConvection_Tri3_timing .........................   Passed    0.00 sec
+      Start 45: ThermalConvection_Tri3_regression
+45/88 Test #45: ThermalConvection_Tri3_regression .....................   Passed    0.30 sec
+      Start 46: ThermalConvection_Tri3_regression_parallel
+46/88 Test #46: ThermalConvection_Tri3_regression_parallel ............   Passed    0.39 sec
+      Start 47: Thermoelastic_Tet4_timing
+47/88 Test #47: Thermoelastic_Tet4_timing .............................   Passed    0.00 sec
+      Start 48: Thermoelastic_Tet4_regression
+48/88 Test #48: Thermoelastic_Tet4_regression .........................   Passed   85.35 sec
+      Start 49: Thermoelastic_Tet4_regression_parallel
+49/88 Test #49: Thermoelastic_Tet4_regression_parallel ................   Passed   24.96 sec
+      Start 50: Thermoelastic_Tet4_Expr_timing
+50/88 Test #50: Thermoelastic_Tet4_Expr_timing ........................   Passed    0.00 sec
+      Start 51: Thermoelastic_Tet4_Expr_regression
+51/88 Test #51: Thermoelastic_Tet4_Expr_regression ....................   Passed   85.95 sec
+      Start 52: Thermoelastic_Tet4_Expr_regression_parallel
+52/88 Test #52: Thermoelastic_Tet4_Expr_regression_parallel ...........   Passed   25.12 sec
+      Start 53: MechTotalLagrangian_Hex8_timing
+53/88 Test #53: MechTotalLagrangian_Hex8_timing .......................   Passed    0.00 sec
+      Start 54: MechTotalLagrangian_Hex8_regression
+54/88 Test #54: MechTotalLagrangian_Hex8_regression ...................   Passed    0.16 sec
+      Start 55: ThermoMechTotalLagrangian_Hex8_timing
+55/88 Test #55: ThermoMechTotalLagrangian_Hex8_timing .................   Passed    0.01 sec
+      Start 56: ThermoMechTotalLagrangian_Hex8_regression
+56/88 Test #56: ThermoMechTotalLagrangian_Hex8_regression .............   Passed    0.17 sec
+      Start 57: runRealArrayUnitTests
+57/88 Test #57: runRealArrayUnitTests .................................   Passed    0.04 sec
+      Start 58: runExpressionParserUnitTests
+58/88 Test #58: runExpressionParserUnitTests ..........................   Passed    0.04 sec
+      Start 59: runBLASUnitTests
+59/88 Test #59: runBLASUnitTests ......................................   Passed    0.15 sec
+      Start 60: runPlatoMathHelpersUnitTests
+60/88 Test #60: runPlatoMathHelpersUnitTests ..........................   Passed    0.17 sec
+      Start 61: runCrsMatrixUtilsUnitTests
+61/88 Test #61: runCrsMatrixUtilsUnitTests ............................   Passed    0.13 sec
+      Start 62: runElementUnitTests
+62/88 Test #62: runElementUnitTests ...................................   Passed    0.14 sec
+      Start 63: runLinearMaterialModelUnitTests
+63/88 Test #63: runLinearMaterialModelUnitTests .......................   Passed    0.12 sec
+      Start 64: runMaterialBasisUnitTests
+64/88 Test #64: runMaterialBasisUnitTests .............................   Passed    0.03 sec
+      Start 65: runPlatoMaterialModelUnitTests
+65/88 Test #65: runPlatoMaterialModelUnitTests ........................   Passed    0.12 sec
+      Start 66: runPlatoMathTypesUnitTests
+66/88 Test #66: runPlatoMathTypesUnitTests ............................   Passed    0.03 sec
+      Start 67: runPlatoSpatialModelUnitTests
+67/88 Test #67: runPlatoSpatialModelUnitTests .........................   Passed    0.15 sec
+      Start 68: runReadDataUnitTests
+68/88 Test #68: runReadDataUnitTests ..................................   Passed    0.13 sec
+      Start 69: runTensorNormUnitTests
+69/88 Test #69: runTensorNormUnitTests ................................   Passed    0.04 sec
+      Start 70: runReadWriteUtilitiesUnitTests
+70/88 Test #70: runReadWriteUtilitiesUnitTests ........................   Passed    0.13 sec
+      Start 71: runAugmentedLagrangianCriterionUnitTests
+71/88 Test #71: runAugmentedLagrangianCriterionUnitTests ..............   Passed    0.72 sec
+      Start 72: runAugLagStressUnitTests
+72/88 Test #72: runAugLagStressUnitTests ..............................   Passed    0.20 sec
+      Start 73: runCriterionStateResponseUnitTests
+73/88 Test #73: runCriterionStateResponseUnitTests ....................   Passed    0.17 sec
+      Start 74: runEllipticNitscheUnitTests
+74/88 Test #74: runEllipticNitscheUnitTests ...........................   Passed    0.16 sec
+      Start 75: runElastic_Tet10UnitTests
+75/88 Test #75: runElastic_Tet10UnitTests .............................   Passed    0.18 sec
+      Start 76: runElastostaticTotalLagrangianUnitTests
+76/88 Test #76: runElastostaticTotalLagrangianUnitTests ...............   Passed    0.16 sec
+      Start 77: runElastostaticUnitTests
+77/88 Test #77: runElastostaticUnitTests ..............................   Passed    0.18 sec
+      Start 78: runElectroelasticUnitTests
+78/88 Test #78: runElectroelasticUnitTests ............................   Passed    0.13 sec
+      Start 79: runElectrostaticsUnitTests
+79/88 Test #79: runElectrostaticsUnitTests ............................   Passed    0.15 sec
+      Start 80: runElectroThermalUnitTests
+80/88 Test #80: runElectroThermalUnitTests ............................   Passed    0.14 sec
+      Start 81: runSolutionFunctionUnitTests
+81/88 Test #81: runSolutionFunctionUnitTests ..........................   Passed    0.14 sec
+      Start 82: runSolverInterfaceUnitTests
+82/88 Test #82: runSolverInterfaceUnitTests ...........................   Passed    0.18 sec
+      Start 83: runThermoelasticUnitTests
+83/88 Test #83: runThermoelasticUnitTests .............................   Passed    0.15 sec
+      Start 84: runThermoelastostaticTotalLagrangianUnitTests
+84/88 Test #84: runThermoelastostaticTotalLagrangianUnitTests .........   Passed    0.16 sec
+      Start 85: runThermostaticUnitTests
+85/88 Test #85: runThermostaticUnitTests ..............................   Passed    0.16 sec
+      Start 86: runVolumeAverageCriterionUnitTests
+86/88 Test #86: runVolumeAverageCriterionUnitTests ....................   Passed    0.19 sec
+      Start 87: runTachoSolverUnitTests
+87/88 Test #87: runTachoSolverUnitTests ...............................   Passed    0.12 sec
+      Start 88: runHelmholtzFilterUnitTests
+88/88 Test #88: runHelmholtzFilterUnitTests ...........................   Passed    0.20 sec
+
+98% tests passed, 2 tests failed out of 88
+
+Label Time Summary:
+large     = 600.62 sec*proc (2 tests)
+medium    = 1175.88 sec*proc (13 tests)
+small     =  21.07 sec*proc (3 tests)
+
+Total Test time (real) = 2917.83 sec
+
+The following tests FAILED:
+	 30 - Analyze_NLThermoMech2D_MMA (Failed)
+	 32 - Analyze_ParallelESP_MMA (Failed)
+Errors while running CTest
+Output from these tests are in: /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
++ '[' 8 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MFMorp Tests","message":"Failed","color":"red"}'
++ cp /projects/NT_Morph/engine/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFEngine_tests.md
++ cp /projects/NT_Morph/morphormtests/build/Testing/Temporary/LastTest.log /projects/NT_Morph/nightly/engine.wiki/Details/MFMorphorm_tests.md
++ echo 'Building CUDA Morphorm!'
+Building CUDA Morphorm!
++ cd /projects/NT_Morph
++ spack clean -m
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper clean -m
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' clean '!=' clean ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=clean
++ shift
++ case $_sp_subcommand in
++ command spack clean -m
+==> Removing cached information on repositories
++ return 0
++ spack rm -a
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper rm -a
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' rm '!=' rm ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=rm
++ shift
++ case $_sp_subcommand in
++ command spack rm -a
++ return 0
++ cd moris
++ rm -rf 'build*'
++ cd morphormtests
++ rm -rf build build-linux-ubuntu24.04-cascadelake-r72kmcx
++ cd engine
++ rm -rf build build-linux-ubuntu24.04-cascadelake-g5v2gas
++ cd analyze
++ rm -rf build build-linux-ubuntu24.04-cascadelake-7v2rbay
++ spack rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' rm '!=' rm ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=rm
++ shift
++ case $_sp_subcommand in
++ command spack rm morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
+==> Error: Cannot remove 'morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk' from 'specs' definition in /projects/NT_Morph/spack.yaml, no spec matches
++ return 1
++ spack add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' add '!=' add ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=add
++ shift
++ case $_sp_subcommand in
++ command spack add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
+==> Adding morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int to environment /projects/NT_Morph
++ return 0
++ spack config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' config '!=' config ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=config
++ shift
++ case $_sp_subcommand in
++ command spack config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
++ return 0
++ spack compiler find
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper compiler find
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' compiler '!=' compiler ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=compiler
++ shift
++ case $_sp_subcommand in
++ command spack compiler find
+==> Added 3 new compilers to /projects/NT_Morph/spack.yaml
+    gcc@12.3.0
+    gcc@11.4.0
+    clang@15.0.7
+==> Compilers are defined in the following files:
+    /projects/NT_Morph/spack.yaml
++ return 0
++ spack compiler rm gcc@12.3.0
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper compiler rm gcc@12.3.0
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' compiler '!=' compiler ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=compiler
++ shift
++ case $_sp_subcommand in
++ command spack compiler rm gcc@12.3.0
+==> gcc@12.3.0 has been removed
++ return 0
++ spack compiler rm gcc@13.2.0
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper compiler rm gcc@13.2.0
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' compiler '!=' compiler ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=compiler
++ shift
++ case $_sp_subcommand in
++ command spack compiler rm gcc@13.2.0
+==> Error: No compilers match spec gcc@13.2.0
++ return 1
++ spack compiler rm clang@15.0.7
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper compiler rm clang@15.0.7
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' compiler '!=' compiler ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=compiler
++ shift
++ case $_sp_subcommand in
++ command spack compiler rm clang@15.0.7
+==> clang@15.0.7 has been removed
++ return 0
++ spack concretize -f -U
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper concretize -f -U
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' concretize '!=' concretize ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=concretize
++ shift
++ case $_sp_subcommand in
++ command spack concretize -f -U
+==> Concretized 1 spec:
+ -   6lfud32  morphormtests@main%gcc@11.4.0+analyze_tests+cuda+esp+hex~ipo+mpi+prune+stk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/morphormtests generator=make arch=linux-ubuntu24.04-cascadelake
+ -   jcqzhhh      ^cmake@3.30.5%gcc@11.4.0~doc+ncurses+ownlibs~qtgui build_system=generic build_type=RelWithDebInfo patches=dbc3892 arch=linux-ubuntu24.04-cascadelake
+ -   dzovc5y          ^curl@8.10.1%gcc@11.4.0~gssapi~ldap~libidn2~librtmp~libssh~libssh2+nghttp2 build_system=autotools libs=shared,static tls=openssl arch=linux-ubuntu24.04-cascadelake
+ -   podiwjg              ^nghttp2@1.63.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   4bx667d                  ^diffutils@3.10%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   7mfmo6s              ^openssl@3.4.0%gcc@11.4.0~docs+shared build_system=generic certs=mozilla arch=linux-ubuntu24.04-cascadelake
+ -   xr44kgr                  ^ca-certificates-mozilla@2023-05-30%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   rnsnj36          ^ncurses@6.5%gcc@11.4.0~symlinks+termlib abi=none build_system=autotools patches=7a351bc arch=linux-ubuntu24.04-cascadelake
+ -   l45fdjj          ^zlib-ng@2.2.1%gcc@11.4.0+compat~new_strategies+opt+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ea3bsvu      ^cuda@11.6.2%gcc@11.4.0~allow-unsupported-compilers~dev build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   ro7qn4p          ^libxml2@2.13.4%gcc@11.4.0+pic~python+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   fwpaoja              ^libiconv@1.17%gcc@11.4.0 build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   i3l4jwr              ^xz@5.4.6%gcc@11.4.0~pic build_system=autotools libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   3jdfqk6      ^esp@126%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   jphsvc5          ^python@3.11.9%gcc@11.4.0+bz2+crypt+ctypes+dbm~debug+libxml2+lzma~nis~optimizations+pic+pyexpat+pythoncmd+readline+shared+sqlite3+ssl~tkinter+uuid+zlib build_system=generic patches=13fa8bf,b0615b2,ebdca64,f2fd060 arch=linux-ubuntu24.04-cascadelake
+ -   zvryyuc              ^bzip2@1.0.8%gcc@11.4.0~debug~pic+shared build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   vkrxfif              ^expat@2.6.4%gcc@11.4.0+libbsd build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   dp77gmc                  ^libbsd@0.12.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   7v3wrgm                      ^libmd@1.0.4%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   35kbrcg              ^gdbm@1.23%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   kxby5r5              ^gettext@0.22.5%gcc@11.4.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   bs4fadp                  ^tar@1.34%gcc@11.4.0 build_system=autotools zip=pigz arch=linux-ubuntu24.04-cascadelake
+ -   uxtz2u2                      ^pigz@2.8%gcc@11.4.0 build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   jrgwv46              ^libffi@3.4.6%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   g7rydic              ^libxcrypt@4.4.35%gcc@11.4.0~obsolete_api build_system=autotools patches=4885da3 arch=linux-ubuntu24.04-cascadelake
+ -   edkvojm              ^readline@8.2%gcc@11.4.0 build_system=autotools patches=bbf97f1 arch=linux-ubuntu24.04-cascadelake
+ -   xx3rc6v              ^sqlite@3.46.0%gcc@11.4.0+column_metadata+dynamic_extensions+fts~functions+rtree build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   yjbpz27              ^util-linux-uuid@2.40.2%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ksfwqxz      ^gcc-runtime@11.4.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+[e]  tjzktbr      ^glibc@2.39%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   siidu4m      ^gmake@4.4.1%gcc@11.4.0~guile build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   gwaplqm      ^hdf5@1.12.2%gcc@11.4.0~cxx~fortran+hl~ipo~java+mpi+shared~szip~threadsafe+tools api=default build_system=cmake build_type=RelWithDebInfo generator=make patches=f42732a arch=linux-ubuntu24.04-cascadelake
+ -   k6ljl4b          ^openmpi@5.0.5%gcc@11.4.0+atomics~cuda~debug~gpfs~internal-hwloc~internal-libevent~internal-pmix~java~lustre~memchecker~openshmem~romio+rsh~static~two_level_namespace+vt+wrapper-rpath build_system=autotools fabrics=none romio-filesystem=none schedulers=none arch=linux-ubuntu24.04-cascadelake
+ -   sm2jcft              ^autoconf@2.72%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   wb3akgv                  ^m4@1.4.19%gcc@11.4.0+sigsegv build_system=autotools patches=9dc5fbd,bfdffa7 arch=linux-ubuntu24.04-cascadelake
+ -   yavqsep                      ^libsigsegv@2.14%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   cqdgm7s              ^automake@1.16.5%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   fxxlnbr              ^hwloc@2.11.1%gcc@11.4.0~cairo+cuda~gl~libudev+libxml2~nvml~oneapi-level-zero~opencl+pci~rocm build_system=autotools cuda_arch=86 libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   7zqhkoq                  ^libpciaccess@0.17%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ghhwczh                      ^util-macros@1.20.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   tral4a3              ^libevent@2.1.12%gcc@11.4.0+openssl build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   2gjn6i2              ^libtool@2.4.7%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   3eyz2n3                  ^findutils@4.9.0%gcc@11.4.0 build_system=autotools patches=440b954 arch=linux-ubuntu24.04-cascadelake
+ -   i5r4q6y              ^numactl@2.0.18%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   crypqk7              ^openssh@9.9p1%gcc@11.4.0+gssapi build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   bcjovf2                  ^krb5@1.21.3%gcc@11.4.0+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ggexb5p                      ^bison@3.8.2%gcc@11.4.0~color build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   zwny2sf                  ^libedit@3.1-20240808%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   edffdek              ^perl@5.40.0%gcc@11.4.0+cpanm+opcode+open+shared+threads build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   5qnjxhw                  ^berkeley-db@18.1.40%gcc@11.4.0+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc arch=linux-ubuntu24.04-cascadelake
+ -   d76g5zs              ^pmix@5.0.3%gcc@11.4.0~munge~python~restful build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   lw2bixz          ^pkgconf@2.2.0%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   uld5mf2      ^numdiff@5.9.0%gcc@11.4.0~gmp~nls build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   gvt2w43      ^platoanalyze@develop%gcc@11.4.0+amgx+cuda~debug+enginemesh+epetra+esp+geometry+helmholtz+hex~ipo+meshmap+mpmd~omega-h~openmp+parallel+physics+python~rocket+tacho+tpetra+unittests~verificationdoc+verificationtests~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/analyze generator=make arch=linux-ubuntu24.04-cascadelake
+ -   fghulai          ^amgx@2.3.0%gcc@11.4.0+cuda~ipo~magma~mkl+mpi build_system=cmake build_type=RelWithDebInfo cuda_arch=86 generator=make arch=linux-ubuntu24.04-cascadelake
+ -   tfefrxx          ^arborx@v1.1%gcc@11.4.0~cuda~ipo~mpi~openmp~serial build_system=cmake build_type=RelWithDebInfo generator=make patches=7e2311f arch=linux-ubuntu24.04-cascadelake
+ -   rbttttk          ^netlib-lapack@3.11.0%gcc@11.4.0~external-blas~ipo+lapacke+pic+shared~xblas build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   eoh44ve          ^trilinos@15.0.0%gcc@11.4.0~adelus~adios2+amesos+amesos2+anasazi+aztec~basker+belos+boost+chaco~complex+cuda~cuda_rdc~debug~dtk+epetra+epetraext~epetraextbtf~epetraextexperimental~epetraextgraphreorderings+exodus+explicit_template_instantiation~float+fortran~gtest~hdf5~hypre+ifpack+ifpack2+intrepid+intrepid2~ipo~isorropia+kokkos+kokkoskernels~mesquite+minitensor+ml+mpi+muelu~mumps~nox~openmp+pamgen~panzer+percept~phalanx~piro~python~rocm~rocm_rdc~rol~rythmos+sacado~scorec+shards+shared~shylu+stk~stokhos~stratimikos~strumpack~suite-sparse~superlu~superlu-dist+tacho~teko~tempus+teuchos~thyra+tpetra~trilinoscouplings~uvm+wrapper~x11+zoltan+zoltan2 build_system=cmake build_type=RelWithDebInfo cuda_arch=86 cxxstd=17 generator=make gotype=int arch=linux-ubuntu24.04-cascadelake
+ -   wsg7qfn              ^cgns@4.4.0%gcc@11.4.0~base_scope~fortran+hdf5~int64~ipo~legacy~mem_debug+mpi~pic+scoping+shared~static~testing~tools build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   femgq7r              ^kokkos-nvcc-wrapper@4.4.01%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   pm2iqin              ^matio@1.5.26%gcc@11.4.0+hdf5+shared+zlib build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   5uhgvui              ^metis@5.1.0%gcc@11.4.0~gdb~int64~ipo~real64+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4991da9,93a7903,b1225da arch=linux-ubuntu24.04-cascadelake
+ -   432xmuw              ^netcdf-c@4.9.2%gcc@11.4.0+blosc~byterange~dap~fsync~hdf4~jna~logging+mpi~nczarr_zip+optimize+parallel-netcdf+pic+shared+szip+zstd build_system=autotools patches=0161eb8 arch=linux-ubuntu24.04-cascadelake
+ -   kqjxncn                  ^c-blosc@1.21.5%gcc@11.4.0+avx2~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   iuaqilp                      ^lz4@1.10.0%gcc@11.4.0+pic build_system=makefile libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   ssfczfx                      ^snappy@1.2.1%gcc@11.4.0~ipo+pic+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   d67qtzv                  ^libaec@1.0.6%gcc@11.4.0~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   kx2vebj                  ^zstd@1.5.6%gcc@11.4.0+programs build_system=makefile compression=none libs=shared,static arch=linux-ubuntu24.04-cascadelake
+ -   345nmtj              ^openblas@0.3.28%gcc@11.4.0~bignuma~consistent_fpcsr+dynamic_dispatch+fortran~ilp64+locking+pic+shared build_system=makefile patches=d0b9276 symbol_suffix=none threads=none arch=linux-ubuntu24.04-cascadelake
+ -   dbnmfyx              ^parallel-netcdf@1.12.3%gcc@11.4.0~burstbuffer+cxx+fortran+pic+shared build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   jtphjwk              ^parmetis@4.0.3%gcc@11.4.0~gdb~int64~ipo+shared build_system=cmake build_type=RelWithDebInfo generator=make patches=4f89253,50ed208,704b84f arch=linux-ubuntu24.04-cascadelake
+ -   ilsahtv              ^zlib@1.3.1%gcc@11.4.0+optimize+pic+shared build_system=makefile arch=linux-ubuntu24.04-cascadelake
+ -   vjqbrnb      ^platoengine@develop%gcc@11.4.0~albany_tests+analyze_tests+cuda~dakota~debug+esp+expy+geometry~ipo+ipopt+jsoncpp+platomain+platoproxy+platostatics+prune~rol~services+stk~tpetra_tests+unit_testing~xtk build_system=cmake build_type=RelWithDebInfo cuda_arch=86 dev_path=/projects/NT_Morph/engine generator=make arch=linux-ubuntu24.04-cascadelake
+ -   zuvoi7d          ^boost@1.86.0%gcc@11.4.0~atomic~charconv~chrono~clanglibcpp~cobalt~container~context~contract~coroutine~date_time~debug+exception~fiber+filesystem+graph~graph_parallel~icu~iostreams~json~locale~log+math~mpi+multithreaded~nowide~numpy~pic+program_options~python~random+regex+serialization+shared~signals~singlethreaded+stacktrace+system~taggedlayout~test~thread~timer~type_erasure~url~versionedlayout~wave build_system=generic cxxstd=11 patches=a440f96 visibility=hidden arch=linux-ubuntu24.04-cascadelake
+ -   kqdx4i5          ^googletest@1.12.1%gcc@11.4.0+gmock~ipo+pthreads+shared build_system=cmake build_type=RelWithDebInfo cxxstd=11 generator=make arch=linux-ubuntu24.04-cascadelake
+ -   e736iv7          ^ipopt@3.14.5%gcc@11.4.0+Tpmumps~coinhsl~debug~metis~mumps build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   vwuapqz              ^Tpmumps@3.0.4%gcc@11.4.0+metis build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   wnfqmbq          ^jsoncpp@1.9.5%gcc@11.4.0~ipo build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   ypplkqe          ^nlopt@2.8.0%gcc@11.4.0~cxx~guile~ipo~matlab~octave+python+shared build_system=cmake build_type=RelWithDebInfo generator=make arch=linux-ubuntu24.04-cascadelake
+ -   dsmm47x              ^python-venv@1.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   ef4rrup              ^swig@4.1.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   ikxkrtq                  ^pcre2@10.44%gcc@11.4.0~jit+multibyte build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   qqfnazm          ^py-numpy@2.1.2%gcc@11.4.0 build_system=python_pip patches=873745d arch=linux-ubuntu24.04-cascadelake
+ -   tfucalr              ^py-cython@3.0.11%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   dfjbzb7                  ^py-setuptools@69.2.0%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   7bhmmpp              ^py-meson-python@0.16.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   6hupfjy                  ^meson@1.5.1%gcc@11.4.0 build_system=python_pip patches=0f0b1bd arch=linux-ubuntu24.04-cascadelake
+ -   u5e5tup                      ^ninja@1.12.1%gcc@11.4.0+re2c build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   enfmbhg                          ^re2c@3.1%gcc@11.4.0 build_system=autotools arch=linux-ubuntu24.04-cascadelake
+ -   w374vhv                  ^py-packaging@24.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   zynvtkc                      ^py-flit-core@3.9.0%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   hpv2kwk                  ^py-pyproject-metadata@0.7.1%gcc@11.4.0 build_system=python_pip arch=linux-ubuntu24.04-cascadelake
+ -   2h4srox              ^py-pip@23.1.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+ -   mgbgayh              ^py-wheel@0.41.2%gcc@11.4.0 build_system=generic arch=linux-ubuntu24.04-cascadelake
+
++ return 0
++ spack install
++ : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
++ : the real spack script is here: /projects/NT_Morph/spack/bin/spack
++ _spack_shell_wrapper install
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_LIBRARY_PATH-}" ]; then export SPACK_DYLD_LIBRARY_PATH=${DYLD_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ for var in DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
++ eval 'if [ -n "${DYLD_FALLBACK_LIBRARY_PATH-}" ]; then export SPACK_DYLD_FALLBACK_LIBRARY_PATH=${DYLD_FALLBACK_LIBRARY_PATH}; fi'
+++ '[' -n '' ']'
++ '[' -n '' ']'
++ _sp_flags=
++ '[' '!' -z x ']'
++ '[' install '!=' install ']'
++ '[' -n '' ']'
++ '[' '' '!=' '' ']'
++ _sp_subcommand=
++ '[' '!' -z x ']'
++ _sp_subcommand=install
++ shift
++ case $_sp_subcommand in
++ command spack install
+[+] /usr (external glibc-2.39-tjzktbrv7ifygiroajpzl2scvhjzg3iz)
+==> Installing gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn [2/94]
+==> No binary for gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn found: installing from source
+==> No patches needed for gcc-runtime
+==> gcc-runtime: Executing phase: 'install'
+==> gcc-runtime: Successfully installed gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn
+  Stage: 0.00s.  Install: 0.03s.  Post-install: 0.03s.  Total: 0.07s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gcc-runtime-11.4.0-ksfwqxzc3lfpijnjngaknxorkbg2uikn
+==> Installing boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf [3/94]
+==> No binary for boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/1b/1bed88e40401b2cb7a1f76d4bab499e352fa4d0c5f31c0dbae64e24d34d7513b.tar.bz2
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/boost/bootstrap-compiler.patch
+==> Ran patch() for boost
+==> boost: Executing phase: 'install'
+==> boost: Successfully installed boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf
+  Stage: 14.63s.  Install: 59.52s.  Post-install: 2.21s.  Total: 1m 16.40s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/boost-1.86.0-zuvoi7dcjrtvwokb7kjozbaixwyvs3wf
+==> Installing gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp [4/94]
+==> No binary for gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/dd/dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3.tar.gz
+==> No patches needed for gmake
+==> gmake: Executing phase: 'install'
+==> gmake: Successfully installed gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp
+  Stage: 0.05s.  Install: 8.43s.  Post-install: 0.01s.  Total: 8.50s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gmake-4.4.1-siidu4mogdknw6tfkygfvuysmwgirlgp
+==> Installing ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2 [5/94]
+==> No binary for ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5fadcae90aa4ae041150f8e2d26c37d980522cdb49f923fc1e1b5eb8d74e71ad
+==> No patches needed for ca-certificates-mozilla
+==> ca-certificates-mozilla: Executing phase: 'install'
+==> ca-certificates-mozilla: Successfully installed ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2
+  Stage: 0.00s.  Install: 0.00s.  Post-install: 0.00s.  Total: 0.02s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ca-certificates-mozilla-2023-05-30-xr44kgr7rflchubamyflwowpcsz42fn2
+==> Installing openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff [6/94]
+==> No binary for openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f1/f1003466ad074e9b0c8d421a204121100b0751c96fc6fcf3d1456bd12f8a00a1.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/openblas/openblas-0.3.28-thread-buffer.patch
+==> openblas: Executing phase: 'edit'
+==> openblas: Executing phase: 'build'
+==> openblas: Executing phase: 'install'
+==> openblas: Successfully installed openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff
+  Stage: 0.71s.  Edit: 0.00s.  Build: 2m 58.83s.  Install: 1.31s.  Post-install: 0.09s.  Total: 3m 0.97s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openblas-0.3.28-345nmtjupmynerkjgx4dr2i22dosrrff
+==> Installing zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul [7/94]
+==> No binary for zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ec/ec6a76169d4214e2e8b737e0850ba4acb806c69eeace6240ed4481b9f5c57cdf.tar.gz
+==> No patches needed for zlib-ng
+==> zlib-ng: Executing phase: 'autoreconf'
+==> zlib-ng: Executing phase: 'configure'
+==> zlib-ng: Executing phase: 'build'
+==> zlib-ng: Executing phase: 'install'
+==> zlib-ng: Successfully installed zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul
+  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 1.97s.  Build: 0.86s.  Install: 0.07s.  Post-install: 0.01s.  Total: 2.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-ng-2.2.1-l45fdjju5limbwnr5gfaltgnmqenqgul
+==> Installing pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t [8/94]
+==> No binary for pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b0/b06ff63a83536aa8c2f6422fa80ad45e4833f590266feb14eaddfe1d4c853c69.tar.xz
+==> No patches needed for pkgconf
+==> pkgconf: Executing phase: 'autoreconf'
+==> pkgconf: Executing phase: 'configure'
+==> pkgconf: Executing phase: 'build'
+==> pkgconf: Executing phase: 'install'
+==> pkgconf: Successfully installed pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.04s.  Build: 0.81s.  Install: 0.14s.  Post-install: 0.01s.  Total: 3.05s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pkgconf-2.2.0-lw2bixz7t5y5hbzvgcwrdzii76sy4p6t
+==> Installing pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c [9/94]
+==> No binary for pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/d3/d34f02e113cf7193a1ebf2770d3ac527088d485d4e047ed10e5d217c6ef5de96.tar.bz2
+==> No patches needed for pcre2
+==> pcre2: Executing phase: 'autoreconf'
+==> pcre2: Executing phase: 'configure'
+==> pcre2: Executing phase: 'build'
+==> pcre2: Executing phase: 'install'
+==> pcre2: Successfully installed pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c
+  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 2.27s.  Build: 11.20s.  Install: 0.39s.  Post-install: 0.04s.  Total: 14.17s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pcre2-10.44-ikxkrtqwuo2pveacmxczovxaqlnrgj4c
+==> Installing xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj [10/94]
+==> No binary for xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/91/913851b274e8e1d31781ec949f1c23e8dbcf0ecf6e73a2436dc21769dd3e6f49.tar.bz2
+==> No patches needed for xz
+==> xz: Executing phase: 'autoreconf'
+==> xz: Executing phase: 'configure'
+==> xz: Executing phase: 'build'
+==> xz: Executing phase: 'install'
+==> xz: Successfully installed xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj
+  Stage: 0.24s.  Autoreconf: 0.00s.  Configure: 4.51s.  Build: 2.56s.  Install: 0.77s.  Post-install: 0.05s.  Total: 8.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/xz-5.4.6-i3l4jwrpyb4x7eymnny4btak2jnunvrj
+==> Installing libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6 [11/94]
+==> No binary for libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b0/b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e.tar.gz
+==> No patches needed for libffi
+==> libffi: Executing phase: 'autoreconf'
+==> libffi: Executing phase: 'configure'
+==> libffi: Executing phase: 'build'
+==> libffi: Executing phase: 'install'
+==> libffi: Successfully installed libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.63s.  Build: 0.88s.  Install: 0.16s.  Post-install: 0.01s.  Total: 3.75s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libffi-3.4.6-jrgwv46wcsqsbuw5sfelvfmh25tsy2y6
+==> Installing berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt [12/94]
+==> No binary for berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0c/0cecb2ef0c67b166de93732769abdeba0555086d51de1090df325e18ee8da9c8.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/drop-docs.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/berkeley-db/tls.patch
+==> Ran patch() for berkeley-db
+==> berkeley-db: Executing phase: 'autoreconf'
+==> berkeley-db: Executing phase: 'configure'
+==> berkeley-db: Executing phase: 'build'
+==> berkeley-db: Executing phase: 'install'
+==> berkeley-db: Successfully installed berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt
+  Stage: 0.59s.  Autoreconf: 0.00s.  Configure: 7.57s.  Build: 5.14s.  Install: 0.24s.  Post-install: 0.02s.  Total: 13.59s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/berkeley-db-18.1.40-5qnjxhwhxjuuxbqe2n36qrgc2pjy37zt
+==> Installing libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4 [13/94]
+==> No binary for libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8f/8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313.tar.gz
+==> No patches needed for libiconv
+==> libiconv: Executing phase: 'autoreconf'
+==> libiconv: Executing phase: 'configure'
+==> libiconv: Executing phase: 'build'
+==> libiconv: Executing phase: 'install'
+==> libiconv: Successfully installed libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.88s.  Build: 6.64s.  Install: 0.39s.  Post-install: 0.03s.  Total: 15.09s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libiconv-1.17-fwpaoja25qaf4wx224vyaggrdodlxue4
+==> Installing zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da [14/94]
+==> No binary for zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/30/30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7.tar.gz
+==> No patches needed for zstd
+==> zstd: Executing phase: 'edit'
+==> zstd: Executing phase: 'build'
+==> zstd: Executing phase: 'install'
+==> zstd: Successfully installed zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da
+  Stage: 0.05s.  Edit: 0.00s.  Build: 0.00s.  Install: 12.38s.  Post-install: 0.01s.  Total: 12.46s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zstd-1.5.6-kx2vebjefkb6hmnbbb36v5wd57lyo6da
+==> Installing libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s [15/94]
+==> No binary for libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f5/f51c921042e34beddeded4b75557656559cf5b1f2448033b4c1eec11c07e530f.tar.xz
+==> No patches needed for libmd
+==> libmd: Executing phase: 'autoreconf'
+==> libmd: Executing phase: 'configure'
+==> libmd: Executing phase: 'build'
+==> libmd: Executing phase: 'install'
+==> libmd: Successfully installed libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.08s.  Build: 0.49s.  Install: 0.13s.  Post-install: 0.01s.  Total: 2.75s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libmd-1.0.4-7v3wrgm5e36e7shmowpyct3zhhs4qi6s
+==> Installing util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y [16/94]
+==> No binary for util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0b/0b308f62dce78ac0f4d9de6888234bf170f276b64ac7c96e99779bb4319bcef5.tar.xz
+==> No patches needed for util-macros
+==> util-macros: Executing phase: 'autoreconf'
+==> util-macros: Executing phase: 'configure'
+==> util-macros: Executing phase: 'build'
+==> util-macros: Executing phase: 'install'
+==> util-macros: Successfully installed util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 1.17s.  Build: 0.00s.  Install: 0.01s.  Post-install: 0.01s.  Total: 1.22s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-macros-1.20.1-ghhwczhvbga2p57cz52kvbnhmhm6466y
+==> Installing findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i [17/94]
+==> No binary for findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a2/a2bfb8c09d436770edc59f50fa483e785b161a3b7b9d547573cb08065fd462fe.tar.xz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/findutils/nonnull.patch
+==> findutils: Executing phase: 'autoreconf'
+==> findutils: Executing phase: 'configure'
+==> findutils: Executing phase: 'build'
+==> findutils: Executing phase: 'install'
+==> findutils: Successfully installed findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i
+  Stage: 0.12s.  Autoreconf: 0.00s.  Configure: 24.54s.  Build: 2.38s.  Install: 0.70s.  Post-install: 0.03s.  Total: 27.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/findutils-4.9.0-3eyz2n37dljfghjunc4fwrpiiv3jyw6i
+==> Installing libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx [18/94]
+==> No binary for libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/cd/cdac3941803364cf81a908499beb79c200ead60b6b5b40cad124fd1e06caa295.tar.gz
+==> No patches needed for libsigsegv
+==> libsigsegv: Executing phase: 'autoreconf'
+==> libsigsegv: Executing phase: 'configure'
+==> libsigsegv: Executing phase: 'build'
+==> libsigsegv: Executing phase: 'install'
+==> libsigsegv: Successfully installed libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.52s.  Build: 0.44s.  Install: 0.08s.  Post-install: 0.01s.  Total: 3.10s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libsigsegv-2.14-yavqseppsitughrgb7lu23yj3qjzmjgx
+==> Installing zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb [19/94]
+==> No binary for zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9a/9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23.tar.gz
+==> No patches needed for zlib
+==> zlib: Executing phase: 'edit'
+==> zlib: Executing phase: 'build'
+==> zlib: Executing phase: 'install'
+==> zlib: Successfully installed zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb
+  Stage: 0.03s.  Edit: 0.24s.  Build: 0.43s.  Install: 0.09s.  Post-install: 0.01s.  Total: 0.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/zlib-1.3.1-ilsahtvbo7vgssqi5kljfpaj4zp5o3nb
+==> Installing lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v [20/94]
+==> No binary for lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/53/537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b.tar.gz
+==> Ran patch() for lz4
+==> lz4: Executing phase: 'edit'
+==> lz4: Executing phase: 'build'
+==> lz4: Executing phase: 'install'
+==> lz4: Successfully installed lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v
+  Stage: 0.01s.  Edit: 0.00s.  Build: 5.85s.  Install: 0.06s.  Post-install: 0.01s.  Total: 5.96s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/lz4-1.10.0-iuaqilpt3it4rte6iry5ss67zvzsuw2v
+==> Installing numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe [21/94]
+==> No binary for numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/87/87284a117944723eebbf077f857a0a114d818f8b5b54d289d59e73581194f5ef.tar.gz
+==> No patches needed for numdiff
+==> numdiff: Executing phase: 'autoreconf'
+==> numdiff: Executing phase: 'configure'
+==> numdiff: Executing phase: 'build'
+==> numdiff: Executing phase: 'install'
+==> numdiff: Successfully installed numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 2.47s.  Build: 0.12s.  Install: 0.26s.  Post-install: 0.01s.  Total: 2.91s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numdiff-5.9.0-uld5mf2sly3q7hfnt657fucfnowl4nwe
+==> Installing pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5 [22/94]
+==> No binary for pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2f/2f7f6a6986996d21cb8658535fff95f1c7107ddce22b5324f4b41890e2904706.tar.gz
+==> No patches needed for pigz
+==> pigz: Executing phase: 'edit'
+==> pigz: Executing phase: 'build'
+==> pigz: Executing phase: 'install'
+==> pigz: Successfully installed pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5
+  Stage: 0.01s.  Edit: 0.00s.  Build: 1.12s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pigz-2.8-uxtz2u2wa5citu7x4wvptmtw6zvikfg5
+==> Installing ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w [23/94]
+==> No binary for ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/13/136d91bc269a9a5785e5f9e980bc76ab57428f604ce3e5a5a90cebc767971cc6.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/ncurses/rxvt_unicode_6_4.patch
+==> ncurses: Executing phase: 'autoreconf'
+==> ncurses: Executing phase: 'configure'
+==> ncurses: Executing phase: 'build'
+==> ncurses: Executing phase: 'install'
+==> ncurses: Successfully installed ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w
+  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 19.50s.  Build: 13.14s.  Install: 3.72s.  Post-install: 0.37s.  Total: 36.87s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ncurses-6.5-rnsnj36hyyzx5faozkrklu3zvisq635w
+==> Installing util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt [24/94]
+==> No binary for util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/7b/7bec316b713a14c6be1a5721aa0e56a3b6170277329e6e1f1a56013cc91eece0.tar.gz
+==> No patches needed for util-linux-uuid
+==> util-linux-uuid: Executing phase: 'autoreconf'
+==> util-linux-uuid: Executing phase: 'configure'
+==> util-linux-uuid: Executing phase: 'build'
+==> util-linux-uuid: Executing phase: 'install'
+==> util-linux-uuid: Successfully installed util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt
+  Stage: 0.44s.  Autoreconf: 0.00s.  Configure: 9.66s.  Build: 0.54s.  Install: 0.27s.  Post-install: 0.03s.  Total: 10.97s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/util-linux-uuid-2.40.2-yjbpz27qz65stkuycihwdqkoe5tiylpt
+==> Installing swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274 [25/94]
+==> No binary for swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2af08aced8fcd65cdb5cc62426768914bedc735b1c250325203716f78e39ac9b.tar.gz
+==> No patches needed for swig
+==> swig: Executing phase: 'autoreconf'
+==> swig: Executing phase: 'configure'
+==> swig: Executing phase: 'build'
+==> swig: Executing phase: 'install'
+==> swig: Successfully installed swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274
+  Stage: 0.18s.  Autoreconf: 0.00s.  Configure: 3.74s.  Build: 3.96s.  Install: 1.86s.  Post-install: 0.11s.  Total: 9.89s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/swig-4.1.1-ef4rrupk4boh2byukspjupnkp22c3274
+==> Installing libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo [26/94]
+==> No binary for libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/65/65d042e1c8010243e617efb02afda20b85c2160acdbfbcb5b26b80cec6515650.tar.xz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/96/96151685cec997e1f9f3387e3626d61e6284d4d6e66e0e440c209286c03e9cc7.tar.gz
+==> Moving resource stage
+	source: /tmp/hansen/spack-stage/resource-xmlts-ro7qn4phgwoy2slz7t37c4gkid5zreuo/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo/spack-src/xmlconf
+==> Ran patch() for libxml2
+==> libxml2: Executing phase: 'autoreconf'
+==> libxml2: Executing phase: 'configure'
+==> libxml2: Executing phase: 'build'
+==> libxml2: Executing phase: 'install'
+==> libxml2: Successfully installed libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo
+  Stage: 0.46s.  Autoreconf: 0.00s.  Configure: 2.30s.  Build: 4.64s.  Install: 0.16s.  Post-install: 0.03s.  Total: 7.63s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxml2-2.13.4-ro7qn4phgwoy2slz7t37c4gkid5zreuo
+==> Installing diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo [27/94]
+==> No binary for diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/90/90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e.tar.xz
+==> No patches needed for diffutils
+==> diffutils: Executing phase: 'autoreconf'
+==> diffutils: Executing phase: 'configure'
+==> diffutils: Executing phase: 'build'
+==> diffutils: Executing phase: 'install'
+==> diffutils: Successfully installed diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo
+  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 17.44s.  Build: 1.35s.  Install: 0.35s.  Post-install: 0.02s.  Total: 19.29s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/diffutils-3.10-4bx667d3kgm4f5jowj3vgvjdyxngi7xo
+==> Installing libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj [28/94]
+==> No binary for libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b8/b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014.tar.xz
+==> No patches needed for libbsd
+==> libbsd: Executing phase: 'autoreconf'
+==> libbsd: Executing phase: 'configure'
+==> libbsd: Executing phase: 'build'
+==> libbsd: Executing phase: 'install'
+==> libbsd: Successfully installed libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 3.79s.  Build: 1.02s.  Install: 0.20s.  Post-install: 0.04s.  Total: 5.10s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libbsd-0.12.2-dp77gmcv52qkndglefsci2nxy5umjsoj
+==> Installing libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix [29/94]
+==> No binary for libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bf/bf6985a77d2ecb00e2c79da3edfb26b909178ffca3f2e9d14ed0620259ab733b.tar.gz
+==> No patches needed for libpciaccess
+==> libpciaccess: Executing phase: 'autoreconf'
+==> libpciaccess: Executing phase: 'configure'
+==> libpciaccess: Executing phase: 'build'
+==> libpciaccess: Executing phase: 'install'
+==> libpciaccess: Successfully installed libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix
+  Stage: 0.01s.  Autoreconf: 0.00s.  Configure: 2.51s.  Build: 0.67s.  Install: 0.12s.  Post-install: 0.01s.  Total: 3.35s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libpciaccess-0.17-7zqhkoqw2hfd2qpffsiqpuzj5crga7ix
+==> Installing libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw [30/94]
+==> No binary for libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/5f/5f0573349d77c4a48967191cdd6634dd7aa5f6398c6a57fe037cc02696d6099f.tar.gz
+==> No patches needed for libedit
+==> libedit: Executing phase: 'autoreconf'
+==> libedit: Executing phase: 'configure'
+==> libedit: Executing phase: 'build'
+==> libedit: Executing phase: 'install'
+==> libedit: Successfully installed libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw
+  Stage: 0.02s.  Autoreconf: 0.00s.  Configure: 3.14s.  Build: 1.57s.  Install: 0.15s.  Post-install: 0.01s.  Total: 4.93s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libedit-3.1-20240808-zwny2sfwhtv7yjg6q2huin6ujmqmzphw
+==> Installing readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg [31/94]
+==> No binary for readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3f/3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bb/bbf97f1ec40a929edab5aa81998c1e2ef435436c597754916e6a5868f273aff7
+==> Applied patch https://ftpmirror.gnu.org/readline/readline-8.2-patches/readline82-001
+==> readline: Executing phase: 'autoreconf'
+==> readline: Executing phase: 'configure'
+==> readline: Executing phase: 'build'
+==> readline: Executing phase: 'install'
+==> readline: Successfully installed readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg
+  Stage: 0.06s.  Autoreconf: 0.00s.  Configure: 3.29s.  Build: 1.04s.  Install: 0.09s.  Post-install: 0.02s.  Total: 4.53s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/readline-8.2-edkvojm4aly5zq7nrbpb6a6kouvmjkgg
+==> Installing cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn [32/94]
+==> No binary for cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/99/99b7a73dcc52a52cef4c1fceb4a60c3015ac9b6404082c1677d9efdaba1d4593
+==> No patches needed for cuda
+==> cuda: Executing phase: 'install'
+==> cuda: Successfully installed cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn
+  Stage: 7m 35.25s.  Install: 1m 13.68s.  Post-install: 6.91s.  Total: 8m 55.87s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cuda-11.6.2-ea3bsvuxvvbky6rmmepeiyzxklz6h3jn
+==> Installing nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv [33/94]
+==> No binary for nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/93/9318a2cc00238f5dd6546212109fb833f977661321a2087f03034e25444d3dbb.tar.gz
+==> No patches needed for nghttp2
+==> nghttp2: Executing phase: 'autoreconf'
+==> nghttp2: Executing phase: 'configure'
+==> nghttp2: Executing phase: 'build'
+==> nghttp2: Executing phase: 'install'
+==> nghttp2: Successfully installed nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 32.72s.  Build: 2.35s.  Install: 0.16s.  Post-install: 0.01s.  Total: 35.36s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nghttp2-1.63.0-podiwjgsgpvmrqzomhbyeuavzuli3bfv
+==> Installing bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj [34/94]
+==> No binary for bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269.tar.gz
+==> Ran patch() for bzip2
+==> bzip2: Executing phase: 'install'
+==> bzip2: Successfully installed bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj
+  Stage: 0.02s.  Install: 1.59s.  Post-install: 0.01s.  Total: 1.64s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bzip2-1.0.8-zvryyuc3ofll5anb5cm3k3wdvwjhxqrj
+==> Installing m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe [35/94]
+==> No binary for m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3be4a26d825ffdfda52a56fc43246456989a3630093cced3fbddf4771ee58a70.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.1.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/m4/checks-198.sysval.2.patch
+==> Ran patch() for m4
+==> m4: Executing phase: 'autoreconf'
+==> m4: Executing phase: 'configure'
+==> m4: Executing phase: 'build'
+==> m4: Executing phase: 'install'
+==> m4: Successfully installed m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe
+  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 21.05s.  Build: 2.90s.  Install: 0.40s.  Post-install: 0.02s.  Total: 24.50s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/m4-1.4.19-wb3akgvfvrzee6jdg4dpjs3w4rabjlpe
+==> Installing expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os [36/94]
+==> No binary for expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8d/8dc480b796163d4436e6f1352e71800a774f73dbae213f1860b60607d2a83ada.tar.bz2
+==> No patches needed for expat
+==> expat: Executing phase: 'autoreconf'
+==> expat: Executing phase: 'configure'
+==> expat: Executing phase: 'build'
+==> expat: Executing phase: 'install'
+==> expat: Successfully installed expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os
+  Stage: 0.08s.  Autoreconf: 0.00s.  Configure: 2.81s.  Build: 3.63s.  Install: 0.17s.  Post-install: 0.01s.  Total: 6.74s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/expat-2.6.4-vkrxfifvrbthvxjku5gceqqldtk4u2os
+==> Installing sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q [37/94]
+==> No binary for sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/6f/6f8e6a7b335273748816f9b3b62bbdc372a889de8782d7f048c653a447417a7d.tar.gz
+==> No patches needed for sqlite
+==> sqlite: Executing phase: 'autoreconf'
+==> sqlite: Executing phase: 'configure'
+==> sqlite: Executing phase: 'build'
+==> sqlite: Executing phase: 'install'
+==> sqlite: Successfully installed sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 2.01s.  Build: 1m 0.67s.  Install: 0.14s.  Post-install: 0.04s.  Total: 1m 2.97s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/sqlite-3.46.0-xx3rc6vw3kawkwaprxv6wriz2gadm44q
+==> Installing gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk [38/94]
+==> No binary for gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/74/74b1081d21fff13ae4bd7c16e5d6e504a4c26f7cde1dca0d963a484174bbcacd.tar.gz
+==> No patches needed for gdbm
+==> gdbm: Executing phase: 'autoreconf'
+==> gdbm: Executing phase: 'configure'
+==> gdbm: Executing phase: 'build'
+==> gdbm: Executing phase: 'install'
+==> gdbm: Successfully installed gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 2.67s.  Build: 1.56s.  Install: 0.39s.  Post-install: 0.02s.  Total: 4.70s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gdbm-1.23-35kbrcggjddda37l2vetqawdno5ptqgk
+==> Installing kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo [39/94]
+==> No binary for kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo found: installing from source
+==> Fetching https://mirror.spack.io/_source-cache/archive/3f/3f7096d17eaaa4004c7497ac082bf1ae3ff47b5104149e54af021a89414c3682.tar.gz
+==> No patches needed for kokkos-nvcc-wrapper
+==> kokkos-nvcc-wrapper: Executing phase: 'install'
+==> kokkos-nvcc-wrapper: Successfully installed kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo
+  Stage: 0.98s.  Install: 0.00s.  Post-install: 0.01s.  Total: 1.01s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/kokkos-nvcc-wrapper-4.4.01-femgq7r42rlm6zcqtrtrmlpnryy5bnfo
+==> Installing hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c [40/94]
+==> No binary for hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9f/9f320925cfd0daeaf3a3d724c93e127ecac63750c623654dca0298504aac4c2c.tar.gz
+==> No patches needed for hwloc
+==> hwloc: Executing phase: 'autoreconf'
+==> hwloc: Executing phase: 'configure'
+==> hwloc: Executing phase: 'build'
+==> hwloc: Executing phase: 'install'
+==> hwloc: Successfully installed hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 7.57s.  Build: 5.54s.  Install: 0.46s.  Post-install: 0.09s.  Total: 13.82s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hwloc-2.11.1-fxxlnbrogz4tefm3zqzybfd2tbiln33c
+==> Installing tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx [41/94]
+==> No binary for tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/03/03d908cf5768cfe6b7ad588c921c6ed21acabfb2b79b788d1330453507647aed.tar.gz
+==> No patches needed for tar
+==> tar: Executing phase: 'autoreconf'
+==> tar: Executing phase: 'configure'
+==> tar: Executing phase: 'build'
+==> tar: Executing phase: 'install'
+==> tar: Successfully installed tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx
+  Stage: 0.10s.  Autoreconf: 0.00s.  Configure: 19.91s.  Build: 3.31s.  Install: 0.37s.  Post-install: 0.03s.  Total: 23.77s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/tar-1.34-bs4fadpmzuhh4up5elw6b6mruxl6leqx
+==> Installing bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi [42/94]
+==> No binary for bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/06/06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb.tar.gz
+==> No patches needed for bison
+==> bison: Executing phase: 'autoreconf'
+==> bison: Executing phase: 'configure'
+==> bison: Executing phase: 'build'
+==> bison: Executing phase: 'install'
+==> bison: Successfully installed bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi
+  Stage: 0.19s.  Autoreconf: 0.00s.  Configure: 16.69s.  Build: 1.51s.  Install: 0.64s.  Post-install: 0.06s.  Total: 19.13s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/bison-3.8.2-ggexb5p7cjcgpvws2ikivxgtavfhztwi
+==> Installing libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu [43/94]
+==> No binary for libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/04/04e96c2404ea70c590c546eba4202a4e12722c640016c12b9b2f1ce3d481e9a8.tar.gz
+==> Ran patch() for libtool
+==> libtool: Executing phase: 'autoreconf'
+==> libtool: Executing phase: 'configure'
+==> libtool: Executing phase: 'build'
+==> libtool: Executing phase: 'install'
+==> libtool: Successfully installed libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu
+  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 3.52s.  Build: 0.93s.  Install: 0.23s.  Post-install: 0.02s.  Total: 4.79s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libtool-2.4.7-2gjn6i2nb7lu4m5y7ouheshhdncwvtgu
+==> Installing perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka [44/94]
+==> No binary for perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c7/c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9d/9da50e155df72bce55cb69f51f1dbb4b62d23740fb99f6178bb27f22ebdf8a46.tar.gz
+==> Moving resource stage
+	source: /tmp/hansen/spack-stage/resource-cpanm-edffdek3tnjv7o7vh46phvjxjlz2dlka/spack-src/
+	destination: /tmp/hansen/spack-stage/spack-stage-perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka/spack-src/cpanm/cpanm
+==> Ran patch() for perl
+==> perl: Executing phase: 'configure'
+==> perl: Executing phase: 'build'
+==> perl: Executing phase: 'install'
+==> perl: Successfully installed perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka
+  Stage: 0.50s.  Configure: 33.19s.  Build: 24.94s.  Install: 15.36s.  Post-install: 0.45s.  Total: 1m 14.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/perl-5.40.0-edffdek3tnjv7o7vh46phvjxjlz2dlka
+==> Installing gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3 [45/94]
+==> No binary for gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/fe/fe10c37353213d78a5b83d48af231e005c4da84db5ce88037d88355938259640.tar.xz
+==> Ran patch() for gettext
+==> gettext: Executing phase: 'autoreconf'
+==> gettext: Executing phase: 'configure'
+==> gettext: Executing phase: 'build'
+==> gettext: Executing phase: 'install'
+==> gettext: Successfully installed gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3
+  Stage: 0.62s.  Autoreconf: 0.00s.  Configure: 1m 5.06s.  Build: 1m 7.40s.  Install: 7.63s.  Post-install: 0.31s.  Total: 2m 21.09s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/gettext-0.22.5-kxby5r5ihesfqagv2c3ko5f4vpoeskq3
+==> Installing openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj [46/94]
+==> No binary for openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e1/e15dda82fe2fe8139dc2ac21a36d4ca01d5313c75f99f46c4e8a27709b7294bf.tar.gz
+==> Ran patch() for openssl
+==> openssl: Executing phase: 'install'
+==> openssl: Successfully installed openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj
+  Stage: 0.38s.  Install: 32.64s.  Post-install: 0.06s.  Total: 33.12s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssl-3.4.0-7mfmo6safwjgazlezs5oactoh6vv4onj
+==> Installing autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj [47/94]
+==> No binary for autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/af/afb181a76e1ee72832f6581c0eddf8df032b83e2e0239ef79ebedc4467d92d6e.tar.gz
+==> Ran patch() for autoconf
+==> autoconf: Executing phase: 'autoreconf'
+==> autoconf: Executing phase: 'configure'
+==> autoconf: Executing phase: 'build'
+==> autoconf: Executing phase: 'install'
+==> autoconf: Successfully installed autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj
+  Stage: 0.05s.  Autoreconf: 0.00s.  Configure: 1.16s.  Build: 0.13s.  Install: 0.07s.  Post-install: 0.03s.  Total: 1.48s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/autoconf-2.72-sm2jcftot4ny2gt2b6hbyvtkgs3uu6dj
+==> Installing libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y [48/94]
+==> No binary for libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/a8/a8c935505b55f1df0d17f8bfd59468c7c6709a1d31831b0f8e3e045ab8fd455d.tar.xz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/libxcrypt/commit-95d56e0.patch
+==> libxcrypt: Executing phase: 'autoreconf'
+==> libxcrypt: Executing phase: 'configure'
+==> libxcrypt: Executing phase: 'build'
+==> libxcrypt: Executing phase: 'install'
+==> libxcrypt: Successfully installed libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 3.00s.  Build: 1.51s.  Install: 0.14s.  Post-install: 0.02s.  Total: 4.75s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libxcrypt-4.4.35-g7rydic4epsfh6pil267fzdyiaei2u5y
+==> Installing krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w [49/94]
+==> No binary for krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b7/b7a4cd5ead67fb08b980b21abd150ff7217e85ea320c9ed0c6dadd304840ad35.tar.gz
+==> Ran patch() for krb5
+==> krb5: Executing phase: 'autoreconf'
+==> krb5: Executing phase: 'configure'
+==> krb5: Executing phase: 'build'
+==> krb5: Executing phase: 'install'
+==> krb5: Successfully installed krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w
+  Stage: 0.16s.  Autoreconf: 0.00s.  Configure: 7.94s.  Build: 10.29s.  Install: 0.60s.  Post-install: 0.05s.  Total: 19.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/krb5-1.21.3-bcjovf2sow6ag5n4ch7gu45oyknwvm7w
+==> Installing libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn [50/94]
+==> No binary for libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/92/92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb.tar.gz
+==> Ran patch() for libevent
+==> libevent: Executing phase: 'autoreconf'
+==> libevent: Executing phase: 'configure'
+==> libevent: Executing phase: 'build'
+==> libevent: Executing phase: 'install'
+==> libevent: Successfully installed libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn
+  Stage: 0.03s.  Autoreconf: 0.00s.  Configure: 6.24s.  Build: 3.03s.  Install: 0.33s.  Post-install: 0.03s.  Total: 9.71s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libevent-2.1.12-tral4a34a5nq6ly45yqssjit4hykmejn
+==> Installing curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg [51/94]
+==> No binary for curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/37/3763cd97aae41dcf41950d23e87ae23b2edb2ce3a5b0cf678af058c391b6ae31.tar.bz2
+==> No patches needed for curl
+==> curl: Executing phase: 'autoreconf'
+==> curl: Executing phase: 'configure'
+==> curl: Executing phase: 'build'
+==> curl: Executing phase: 'install'
+==> curl: Successfully installed curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg
+  Stage: 0.41s.  Autoreconf: 0.00s.  Configure: 11.16s.  Build: 5.41s.  Install: 0.58s.  Post-install: 0.08s.  Total: 17.68s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/curl-8.10.1-dzovc5yyjac5mrequzvblb7xlvkaymzg
+==> Installing automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu [52/94]
+==> No binary for automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/07/07bd24ad08a64bc17250ce09ec56e921d6343903943e99ccf63bbf0705e34605.tar.gz
+==> Ran patch() for automake
+==> automake: Executing phase: 'autoreconf'
+==> automake: Executing phase: 'configure'
+==> automake: Executing phase: 'build'
+==> automake: Executing phase: 'install'
+==> automake: Successfully installed automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 1.21s.  Build: 0.22s.  Install: 0.10s.  Post-install: 0.03s.  Total: 1.68s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/automake-1.16.5-cqdgm7sehbizwoxrbvikphx7xgaacpfu
+==> Installing python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na [53/94]
+==> No binary for python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e7/e7de3240a8bc2b1e1ba5c81bf943f06861ff494b69fda990ce2722a504c6153d.tgz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.7.4+-distutils-C++-testsuite.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/python-3.11-distutils-C++.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/tkinter-3.11.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/python/rpath-non-gcc.patch
+==> Ran patch() for python
+==> python: Executing phase: 'configure'
+==> python: Executing phase: 'build'
+==> python: Executing phase: 'install'
+==> python: Successfully installed python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na
+  Stage: 0.30s.  Configure: 19.97s.  Build: 17.94s.  Install: 4.62s.  Post-install: 1.27s.  Total: 44.18s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-3.11.9-jphsvc5rsfsyjktxdwd6aewa4b6qo3na
+==> Installing openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw [54/94]
+==> No binary for openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/b3/b343fbcdbff87f15b1986e6e15d6d4fc9a7d36066be6b7fb507087ba8f966c02.tar.gz
+==> Ran patch() for openssh
+==> openssh: Executing phase: 'autoreconf'
+==> openssh: Executing phase: 'configure'
+==> openssh: Executing phase: 'build'
+==> openssh: Executing phase: 'install'
+==> openssh: Successfully installed openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw
+  Stage: 0.07s.  Autoreconf: 0.00s.  Configure: 20.59s.  Build: 3.00s.  Install: 0.39s.  Post-install: 0.09s.  Total: 24.21s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openssh-9.9p1-crypqk77wu575ehakzohsu55ymwqfikw
+==> Installing pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u [55/94]
+==> No binary for pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u found: installing from source
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.creationtime'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.lastuseddate#PS'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemTextContentLanguage'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseVersion'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseLabels'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.metadata:kMDItemKeyphraseConfidences'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/usr/bin/tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3f/3f779434ed59fc3d63e4f77f170605ac3a80cd40b1f324112214b0efbdc34f13.tar.bz2
+==> No patches needed for pmix
+==> pmix: Executing phase: 'autoreconf'
+==> pmix: Executing phase: 'configure'
+==> pmix: Executing phase: 'build'
+==> pmix: Executing phase: 'install'
+==> pmix: Successfully installed pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u
+  Stage: 0.56s.  Autoreconf: 0.00s.  Configure: 12.18s.  Build: 41.93s.  Install: 2.29s.  Post-install: 0.11s.  Total: 57.19s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/pmix-5.0.3-d76g5zscfkyscwyk32m5vhqkj5jt234u
+==> Installing cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm [56/94]
+==> No binary for cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9f/9f55e1a40508f2f29b7e065fa08c29f82c402fa0402da839fffe64a25755a86d.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/cmake/mr-9623.patch
+==> cmake: Executing phase: 'bootstrap'
+==> cmake: Executing phase: 'build'
+==> cmake: Executing phase: 'install'
+==> cmake: Successfully installed cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm
+  Stage: 0.42s.  Bootstrap: 40.99s.  Build: 1m 46.28s.  Install: 2.19s.  Post-install: 1.92s.  Total: 2m 31.86s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cmake-3.30.5-jcqzhhhvr3t7wdsieag4gaawucbdnemm
+==> Installing numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t [57/94]
+==> No binary for numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8c/8cd6c13f3096e9c2293c1d732f56e2aa37a7ada1a98deed3fac7bd6da1aaaaf6.tar.gz
+==> No patches needed for numactl
+==> numactl: Executing phase: 'autoreconf'
+==> numactl: Executing phase: 'configure'
+==> numactl: Executing phase: 'build'
+==> numactl: Executing phase: 'install'
+==> numactl: Successfully installed numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t
+  Stage: 0.01s.  Autoreconf: 3.17s.  Configure: 1.49s.  Build: 1.18s.  Install: 0.18s.  Post-install: 0.02s.  Total: 6.10s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/numactl-2.0.18-i5r4q6yjhwgdczswqvbzek3crnd6yw7t
+==> Installing esp-126-3jdfqk6y4qtsabynohnfzvneracoags6 [58/94]
+==> No binary for esp-126-3jdfqk6y4qtsabynohnfzvneracoags6 found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/14/14fa4c5579571976de4c88ca3327299fd6c163bb0cc37cfcedb7ad25f57b774d.tgz
+==> No patches needed for esp
+==> esp: Executing phase: 'install'
+==> esp: Successfully installed esp-126-3jdfqk6y4qtsabynohnfzvneracoags6
+  Stage: 11.08s.  Install: 0.42s.  Post-install: 1.00s.  Total: 12.55s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/esp-126-3jdfqk6y4qtsabynohnfzvneracoags6
+==> Installing python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p [59/94]
+==> No binary for python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p found: installing from source
+==> No patches needed for python-venv
+==> python-venv: Executing phase: 'install'
+==> python-venv: Successfully installed python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p
+  Stage: 0.00s.  Install: 0.04s.  Post-install: 0.02s.  Total: 0.11s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/python-venv-1.0-dsmm47xvmskjds6onfzruebkqw7q5z5p
+==> Installing re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v [60/94]
+==> No binary for re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0a/0ac299ad359e3f512b06a99397d025cfff81d3be34464ded0656f8a96676c029.tar.xz
+==> No patches needed for re2c
+==> re2c: Executing phase: 'autoreconf'
+==> re2c: Executing phase: 'configure'
+==> re2c: Executing phase: 'build'
+==> re2c: Executing phase: 'install'
+==> re2c: Successfully installed re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v
+  Stage: 0.11s.  Autoreconf: 0.00s.  Configure: 2.32s.  Build: 14.34s.  Install: 0.21s.  Post-install: 0.10s.  Total: 17.16s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/re2c-3.1-enfmbhgicmix3pamrujziwu22bsg2z3v
+==> Installing libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj [61/94]
+==> No binary for libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/ab/abab8c237d85c982bb4d6bde9b03c1f3d611dcacbd58bca55afac2496d61d4be.tar.gz
+==> No patches needed for libaec
+==> libaec: Executing phase: 'cmake'
+==> libaec: Executing phase: 'build'
+==> libaec: Executing phase: 'install'
+==> libaec: Successfully installed libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj
+  Stage: 0.04s.  Cmake: 0.27s.  Build: 0.57s.  Install: 0.05s.  Post-install: 0.02s.  Total: 0.99s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/libaec-1.0.6-d67qtzvd6hhjkjyn3un7znokbrdgxfaj
+==> Installing netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t [62/94]
+==> No binary for netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/4b/4b9ba79bfd4921ca820e83979db76ab3363155709444a787979e81c22285ffa9.tar.gz
+==> Ran patch() for netlib-lapack
+==> netlib-lapack: Executing phase: 'cmake'
+==> netlib-lapack: Executing phase: 'build'
+==> netlib-lapack: Executing phase: 'install'
+==> netlib-lapack: Successfully installed netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t
+  Stage: 0.24s.  Cmake: 2.31s.  Build: 31.52s.  Install: 0.71s.  Post-install: 0.05s.  Total: 34.91s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netlib-lapack-3.11.0-rbttttkw2oufaobngnfvct4yid443y7t
+==> Installing googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs [63/94]
+==> No binary for googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/81/81964fe578e9bd7c94dfdb09c8e4d6e6759e19967e397dbea48d1c10e45d0df2.tar.gz
+==> No patches needed for googletest
+==> googletest: Executing phase: 'cmake'
+==> googletest: Executing phase: 'build'
+==> googletest: Executing phase: 'install'
+==> googletest: Successfully installed googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs
+  Stage: 0.02s.  Cmake: 0.46s.  Build: 12.09s.  Install: 0.05s.  Post-install: 0.03s.  Total: 12.69s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/googletest-1.12.1-kqdx4i5kfbgy5mxvyxw4za2mqqtbqxrs
+==> Installing jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei [64/94]
+==> No binary for jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f4/f409856e5920c18d0c2fb85276e24ee607d2a09b5e7d5f0a371368903c275da2.tar.gz
+==> No patches needed for jsoncpp
+==> jsoncpp: Executing phase: 'cmake'
+==> jsoncpp: Executing phase: 'build'
+==> jsoncpp: Executing phase: 'install'
+==> jsoncpp: Successfully installed jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei
+  Stage: 0.01s.  Cmake: 0.50s.  Build: 2.26s.  Install: 0.04s.  Post-install: 0.03s.  Total: 2.89s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/jsoncpp-1.9.5-wnfqmbqcpf3zfcjg32sj2mvone7iirei
+==> Installing arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw [65/94]
+==> No binary for arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2b/2b5f2d2d5cec57c52f470c2bf4f42621b40271f870b4f80cb57e52df1acd90ce.tar.gz
+==> Applied patch /projects/NT_Morph/engine/share/spack-repo/plato/packages/arborx/v1.1-header_only.patch
+==> arborx: Executing phase: 'cmake'
+==> arborx: Executing phase: 'build'
+==> arborx: Executing phase: 'install'
+==> arborx: Successfully installed arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw
+  Stage: 0.01s.  Cmake: 0.13s.  Build: 0.02s.  Install: 0.02s.  Post-install: 0.02s.  Total: 0.25s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/arborx-v1.1-tfefrxxsgtfj4mr4d5accoby7wk6oipw
+==> Installing metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m [66/94]
+==> No binary for metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/76/76faebe03f6c963127dbb73c13eab58c9a3faeae48779f049066a21c087c5db2.tar.gz
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_path.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/install_gklib_defs_rename.patch
+==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/metis/gklib_nomisleadingindentation_warning.patch
+==> Ran patch() for metis
+==> metis: Executing phase: 'cmake'
+==> metis: Executing phase: 'build'
+==> metis: Executing phase: 'install'
+==> metis: Successfully installed metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m
+  Stage: 0.10s.  Cmake: 0.37s.  Build: 1.43s.  Install: 0.07s.  Post-install: 0.02s.  Total: 2.03s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/metis-5.1.0-5uhgvuiqkuwfoqmuzaitp2n6nvcjeq4m
+==> Installing snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz [67/94]
+==> No binary for snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/73/736aeb64d86566d2236ddffa2865ee5d7a82d26c9016b36218fcc27ea4f09f86.tar.gz
+==> No patches needed for snappy
+==> snappy: Executing phase: 'cmake'
+==> snappy: Executing phase: 'build'
+==> snappy: Executing phase: 'install'
+==> snappy: Successfully installed snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz
+  Stage: 0.02s.  Cmake: 1.60s.  Build: 1.17s.  Install: 0.03s.  Post-install: 0.02s.  Total: 2.88s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/snappy-1.2.1-ssfczfxu3y6hvm7makvcj3yq4oznw5bz
+==> Installing openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx [68/94]
+==> No binary for openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/65/6588d57c0a4bd299a24103f4e196051b29e8b55fbda49e11d5b3d32030a32776.tar.bz2
+==> No patches needed for openmpi
+==> openmpi: Executing phase: 'autoreconf'
+==> openmpi: Executing phase: 'configure'
+==> openmpi: Executing phase: 'build'
+==> openmpi: Executing phase: 'install'
 ==> openmpi: Successfully installed openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx
-  Stage: 8.17s.  Autoreconf: 0.00s.  Configure: 51.80s.  Build: 1m 34.20s.  Install: 9.79s.  Post-install: 0.43s.  Total: 2m 44.54s
+  Stage: 3.94s.  Autoreconf: 0.00s.  Configure: 51.61s.  Build: 1m 34.05s.  Install: 9.87s.  Post-install: 0.43s.  Total: 2m 40.05s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/openmpi-5.0.5-k6ljl4bnputsl2vc3e6asepjvhcyp2kx
 ==> Installing py-pip-23.1.2-2h4sroxr4ofu44535lmuoyhrszeu7mrs [69/94]
 ==> No binary for py-pip-23.1.2-2h4sroxr4ofu44535lmuoyhrszeu7mrs found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18.whl
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3e/3ef6ac33239e4027d9a5598a381b9d30880a1477e50039db2eac6e8a8f6d1b18.whl
 ==> No patches needed for py-pip
 ==> py-pip: Executing phase: 'install'
 ==> py-pip: Successfully installed py-pip-23.1.2-2h4sroxr4ofu44535lmuoyhrszeu7mrs
-  Stage: 0.78s.  Install: 2.10s.  Post-install: 0.17s.  Total: 3.11s
+  Stage: 0.01s.  Install: 2.11s.  Post-install: 0.17s.  Total: 2.34s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pip-23.1.2-2h4sroxr4ofu44535lmuoyhrszeu7mrs
 ==> Installing ninja-1.12.1-u5e5tupthtodeuszfdsznnhzskhd3jdb [70/94]
 ==> No binary for ninja-1.12.1-u5e5tupthtodeuszfdsznnhzskhd3jdb found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/82/821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a.tar.gz
 ==> No patches needed for ninja
 ==> ninja: Executing phase: 'configure'
 ==> ninja: Executing phase: 'install'
 ==> ninja: Successfully installed ninja-1.12.1-u5e5tupthtodeuszfdsznnhzskhd3jdb
-  Stage: 0.52s.  Configure: 16.35s.  Install: 0.01s.  Post-install: 0.03s.  Total: 16.96s
+  Stage: 0.01s.  Configure: 16.29s.  Install: 0.01s.  Post-install: 0.03s.  Total: 16.40s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ninja-1.12.1-u5e5tupthtodeuszfdsznnhzskhd3jdb
 ==> Installing Tpmumps-3.0.4-vwuapqzhdvlkyt73etprhj4bwcwg5lzz [71/94]
 ==> No binary for Tpmumps-3.0.4-vwuapqzhdvlkyt73etprhj4bwcwg5lzz found: installing from source
@@ -4460,32 +6995,32 @@ Building CUDA Morphorm!
 ==> Tpmumps: Executing phase: 'build'
 ==> Tpmumps: Executing phase: 'install'
 ==> Tpmumps: Successfully installed Tpmumps-3.0.4-vwuapqzhdvlkyt73etprhj4bwcwg5lzz
-  Stage: 2.18s.  Autoreconf: 1.39s.  Configure: 2.21s.  Build: 10.96s.  Install: 0.08s.  Post-install: 0.02s.  Total: 16.91s
+  Stage: 1.38s.  Autoreconf: 2.24s.  Configure: 2.20s.  Build: 10.96s.  Install: 0.08s.  Post-install: 0.02s.  Total: 16.95s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/Tpmumps-3.0.4-vwuapqzhdvlkyt73etprhj4bwcwg5lzz
 ==> Installing c-blosc-1.21.5-kqjxncnqludegbgzsnx5i3jlvlrxq3oq [72/94]
 ==> No binary for c-blosc-1.21.5-kqjxncnqludegbgzsnx5i3jlvlrxq3oq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/32/32e61961bbf81ffea6ff30e9d70fca36c86178afd3e3cfa13376adec8c687509.tar.gz
 ==> No patches needed for c-blosc
 ==> c-blosc: Executing phase: 'cmake'
 ==> c-blosc: Executing phase: 'build'
 ==> c-blosc: Executing phase: 'install'
 ==> c-blosc: Successfully installed c-blosc-1.21.5-kqjxncnqludegbgzsnx5i3jlvlrxq3oq
-  Stage: 0.89s.  Cmake: 0.20s.  Build: 0.62s.  Install: 0.04s.  Post-install: 0.02s.  Total: 1.82s
+  Stage: 0.05s.  Cmake: 0.20s.  Build: 0.61s.  Install: 0.04s.  Post-install: 0.02s.  Total: 0.96s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/c-blosc-1.21.5-kqjxncnqludegbgzsnx5i3jlvlrxq3oq
 ==> Installing parallel-netcdf-1.12.3-dbnmfyxk324a4e7etxwmxfmtb44baylx [73/94]
 ==> No binary for parallel-netcdf-1.12.3-dbnmfyxk324a4e7etxwmxfmtb44baylx found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/43/439e359d09bb93d0e58a6e3f928f39c2eae965b6c97f64e67cd42220d6034f77.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/43/439e359d09bb93d0e58a6e3f928f39c2eae965b6c97f64e67cd42220d6034f77.tar.gz
 ==> No patches needed for parallel-netcdf
 ==> parallel-netcdf: Executing phase: 'autoreconf'
 ==> parallel-netcdf: Executing phase: 'configure'
 ==> parallel-netcdf: Executing phase: 'build'
 ==> parallel-netcdf: Executing phase: 'install'
 ==> parallel-netcdf: Successfully installed parallel-netcdf-1.12.3-dbnmfyxk324a4e7etxwmxfmtb44baylx
-  Stage: 0.81s.  Autoreconf: 0.00s.  Configure: 9.60s.  Build: 31.18s.  Install: 0.50s.  Post-install: 0.05s.  Total: 42.25s
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 9.58s.  Build: 31.21s.  Install: 0.50s.  Post-install: 0.05s.  Total: 41.46s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parallel-netcdf-1.12.3-dbnmfyxk324a4e7etxwmxfmtb44baylx
 ==> Installing parmetis-4.0.3-jtphjwks2oeffxp7wtcvddv5xexenhmw [74/94]
 ==> No binary for parmetis-4.0.3-jtphjwks2oeffxp7wtcvddv5xexenhmw found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/f2/f2d9a231b7cf97f1fee6e8c9663113ebf6c240d407d3c118c55b3633d6be6e5f.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/enable_external_metis.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-1c1a9fd0f408dc4d42c57f5c3ee6ace411eb222b.patch
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/parmetis/pkg-parmetis-82409d68aa1d6cbc70740d0f35024aae17f7d5cb.patch
@@ -4493,18 +7028,18 @@ Building CUDA Morphorm!
 ==> parmetis: Executing phase: 'build'
 ==> parmetis: Executing phase: 'install'
 ==> parmetis: Successfully installed parmetis-4.0.3-jtphjwks2oeffxp7wtcvddv5xexenhmw
-  Stage: 1.27s.  Cmake: 0.28s.  Build: 1.18s.  Install: 0.06s.  Post-install: 0.03s.  Total: 2.89s
+  Stage: 0.08s.  Cmake: 0.28s.  Build: 1.18s.  Install: 0.06s.  Post-install: 0.03s.  Total: 1.71s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/parmetis-4.0.3-jtphjwks2oeffxp7wtcvddv5xexenhmw
 ==> Installing hdf5-1.12.2-gwaplqmtqujqyphrz7zlpma73w4t3ybv [75/94]
 ==> No binary for hdf5-1.12.2-gwaplqmtqujqyphrz7zlpma73w4t3ybv found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/2a/2a89af03d56ce7502dcae18232c241281ad1773561ec00c0f0e8ee2463910f14.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/hdf5/find_package_zlib.patch
 ==> Ran patch() for hdf5
 ==> hdf5: Executing phase: 'cmake'
 ==> hdf5: Executing phase: 'build'
 ==> hdf5: Executing phase: 'install'
 ==> hdf5: Successfully installed hdf5-1.12.2-gwaplqmtqujqyphrz7zlpma73w4t3ybv
-  Stage: 2.42s.  Cmake: 9.03s.  Build: 23.45s.  Install: 0.53s.  Post-install: 0.38s.  Total: 35.91s
+  Stage: 0.21s.  Cmake: 9.17s.  Build: 23.46s.  Install: 0.53s.  Post-install: 0.37s.  Total: 33.85s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/hdf5-1.12.2-gwaplqmtqujqyphrz7zlpma73w4t3ybv
 ==> Installing amgx-2.3.0-fghulaiowxmkunkmvkr3umkef4bgeybm [76/94]
 ==> No binary for amgx-2.3.0-fghulaiowxmkunkmvkr3umkef4bgeybm found: installing from source
@@ -4514,92 +7049,92 @@ Building CUDA Morphorm!
 ==> amgx: Executing phase: 'build'
 ==> amgx: Executing phase: 'install'
 ==> amgx: Successfully installed amgx-2.3.0-fghulaiowxmkunkmvkr3umkef4bgeybm
-  Stage: 0.75s.  Cmake: 2.65s.  Build: 5m 19.43s.  Install: 2.83s.  Post-install: 4.43s.  Total: 5m 30.23s
+  Stage: 0.80s.  Cmake: 2.60s.  Build: 5m 19.08s.  Install: 2.85s.  Post-install: 4.43s.  Total: 5m 29.85s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/amgx-2.3.0-fghulaiowxmkunkmvkr3umkef4bgeybm
-==> Installing py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d [77/94]
-==> No binary for py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
-==> No patches needed for py-setuptools
-==> py-setuptools: Executing phase: 'install'
-==> py-setuptools: Successfully installed py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d
-  Stage: 0.60s.  Install: 0.68s.  Post-install: 0.09s.  Total: 1.42s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d
-==> Installing py-wheel-0.41.2-mgbgayh27u34445b42v7ags3nlvpfqwd [78/94]
+==> Installing py-wheel-0.41.2-mgbgayh27u34445b42v7ags3nlvpfqwd [77/94]
 ==> No binary for py-wheel-0.41.2-mgbgayh27u34445b42v7ags3nlvpfqwd found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8.whl
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/75/75909db2664838d015e3d9139004ee16711748a52c8f336b52882266540215d8.whl
 ==> No patches needed for py-wheel
 ==> py-wheel: Executing phase: 'install'
 ==> py-wheel: Successfully installed py-wheel-0.41.2-mgbgayh27u34445b42v7ags3nlvpfqwd
-  Stage: 0.40s.  Install: 0.35s.  Post-install: 0.03s.  Total: 0.84s
+  Stage: 0.00s.  Install: 0.34s.  Post-install: 0.03s.  Total: 0.42s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-wheel-0.41.2-mgbgayh27u34445b42v7ags3nlvpfqwd
+==> Installing py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d [78/94]
+==> No binary for py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/c2/c21c49fb1042386df081cb5d86759792ab89efca84cf114889191cd09aacc80c.whl
+==> No patches needed for py-setuptools
+==> py-setuptools: Executing phase: 'install'
+==> py-setuptools: Successfully installed py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d
+  Stage: 0.01s.  Install: 0.65s.  Post-install: 0.09s.  Total: 0.81s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-setuptools-69.2.0-dfjbzb7fstuqthnuvuy3pddreso3jy3d
 ==> Installing ipopt-3.14.5-e736iv7jsdpdnkl34eh5vtueenxuu2xo [79/94]
 ==> No binary for ipopt-3.14.5-e736iv7jsdpdnkl34eh5vtueenxuu2xo found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/9e/9ebbbbf14a64e998e3fba5d2662a8f9bd03f97b1406017e78ae54e5d105ae932.tar.gz
 ==> No patches needed for ipopt
 ==> ipopt: Executing phase: 'autoreconf'
 ==> ipopt: Executing phase: 'configure'
 ==> ipopt: Executing phase: 'build'
 ==> ipopt: Executing phase: 'install'
 ==> ipopt: Successfully installed ipopt-3.14.5-e736iv7jsdpdnkl34eh5vtueenxuu2xo
-  Stage: 0.89s.  Autoreconf: 0.00s.  Configure: 4.30s.  Build: 1m 36.34s.  Install: 0.48s.  Post-install: 0.03s.  Total: 1m 42.16s
+  Stage: 0.04s.  Autoreconf: 0.00s.  Configure: 4.28s.  Build: 1m 33.73s.  Install: 0.48s.  Post-install: 0.03s.  Total: 1m 38.63s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/ipopt-3.14.5-e736iv7jsdpdnkl34eh5vtueenxuu2xo
-==> Installing cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq [80/94]
-==> No binary for cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
-==> No patches needed for cgns
-==> cgns: Executing phase: 'cmake'
-==> cgns: Executing phase: 'build'
-==> cgns: Executing phase: 'install'
-==> cgns: Successfully installed cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq
-  Stage: 0.80s.  Cmake: 0.92s.  Build: 24.21s.  Install: 0.09s.  Post-install: 0.04s.  Total: 26.20s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq
-==> Installing matio-1.5.26-pm2iqindv5vhke3avjfmmspsi3by5ews [81/94]
+==> Installing matio-1.5.26-pm2iqindv5vhke3avjfmmspsi3by5ews [80/94]
 ==> No binary for matio-1.5.26-pm2iqindv5vhke3avjfmmspsi3by5ews found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/8b/8b47c29f58e468dba7a5555371c6a72ad4c6aa8b15f459b2b0b65a303c063933.tar.gz
 ==> Ran patch() for matio
 ==> matio: Executing phase: 'autoreconf'
 ==> matio: Executing phase: 'configure'
 ==> matio: Executing phase: 'build'
 ==> matio: Executing phase: 'install'
 ==> matio: Successfully installed matio-1.5.26-pm2iqindv5vhke3avjfmmspsi3by5ews
-  Stage: 1.85s.  Autoreconf: 0.00s.  Configure: 3.61s.  Build: 14.49s.  Install: 0.13s.  Post-install: 0.04s.  Total: 20.21s
+  Stage: 0.09s.  Autoreconf: 0.00s.  Configure: 3.70s.  Build: 14.42s.  Install: 0.13s.  Post-install: 0.04s.  Total: 18.47s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/matio-1.5.26-pm2iqindv5vhke3avjfmmspsi3by5ews
-==> Installing netcdf-c-4.9.2-432xmuwjyg4yupw6iflg4xvton4pjuz2 [82/94]
+==> Installing netcdf-c-4.9.2-432xmuwjyg4yupw6iflg4xvton4pjuz2 [81/94]
 ==> No binary for netcdf-c-4.9.2-432xmuwjyg4yupw6iflg4xvton4pjuz2 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
-==> Fetching https://mirror.spack.io/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/bc/bc104d101278c68b303359b3dc4192f81592ae8640f1aee486921138f7f88cb7.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/01/0161eb870fdfaf61be9d70132c9447a537320342366362e76b8460c823bf95ca
 ==> Applied patch https://github.com/Unidata/netcdf-c/commit/f8904d5a1d89420dde0f9d2c0e051ba08d08e086.patch?full_index=1
 ==> netcdf-c: Executing phase: 'autoreconf'
 ==> netcdf-c: Executing phase: 'configure'
 ==> netcdf-c: Executing phase: 'build'
 ==> netcdf-c: Executing phase: 'install'
 ==> netcdf-c: Successfully installed netcdf-c-4.9.2-432xmuwjyg4yupw6iflg4xvton4pjuz2
-  Stage: 3.53s.  Autoreconf: 0.00s.  Configure: 9.20s.  Build: 11.06s.  Install: 0.60s.  Post-install: 0.04s.  Total: 24.53s
+  Stage: 0.25s.  Autoreconf: 0.00s.  Configure: 9.22s.  Build: 11.05s.  Install: 0.60s.  Post-install: 0.04s.  Total: 21.27s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/netcdf-c-4.9.2-432xmuwjyg4yupw6iflg4xvton4pjuz2
-==> Installing py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o [83/94]
-==> No binary for py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
-==> No patches needed for py-cython
-==> py-cython: Executing phase: 'install'
-==> py-cython: Successfully installed py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o
-  Stage: 0.97s.  Install: 2m 31.94s.  Post-install: 0.12s.  Total: 2m 33.09s
-[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o
-==> Installing py-flit-core-3.9.0-zynvtkccvoribyydv6tcxqjcccscbwce [84/94]
+==> Installing cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq [82/94]
+==> No binary for cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/3b/3b0615d1e6b566aa8772616ba5fd9ca4eca1a600720e36eadd914be348925fe2.tar.gz
+==> No patches needed for cgns
+==> cgns: Executing phase: 'cmake'
+==> cgns: Executing phase: 'build'
+==> cgns: Executing phase: 'install'
+==> cgns: Successfully installed cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq
+  Stage: 0.03s.  Cmake: 0.85s.  Build: 24.08s.  Install: 0.08s.  Post-install: 0.04s.  Total: 25.22s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/cgns-4.4.0-wsg7qfnxcuczfrrkr6463evr63sxh6vq
+==> Installing py-flit-core-3.9.0-zynvtkccvoribyydv6tcxqjcccscbwce [83/94]
 ==> No binary for py-flit-core-3.9.0-zynvtkccvoribyydv6tcxqjcccscbwce found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/72/72ad266176c4a3fcfab5f2930d76896059851240570ce9a98733b658cb786eba.tar.gz
 ==> No patches needed for py-flit-core
 ==> py-flit-core: Executing phase: 'install'
 ==> py-flit-core: Successfully installed py-flit-core-3.9.0-zynvtkccvoribyydv6tcxqjcccscbwce
-  Stage: 0.40s.  Install: 0.52s.  Post-install: 0.04s.  Total: 1.02s
+  Stage: 0.01s.  Install: 0.50s.  Post-install: 0.04s.  Total: 0.60s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-flit-core-3.9.0-zynvtkccvoribyydv6tcxqjcccscbwce
-==> Installing meson-1.5.1-6hupfjy6ftiszkocwc3xtuna5dhpk3zv [85/94]
+==> Installing meson-1.5.1-6hupfjy6ftiszkocwc3xtuna5dhpk3zv [84/94]
 ==> No binary for meson-1.5.1-6hupfjy6ftiszkocwc3xtuna5dhpk3zv found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/55/55f6acd5bf72c14d4aa5a781993633f84a1d117bdf2c2057735902ced9b81390.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/meson/rpath-0.64.patch
 ==> meson: Executing phase: 'install'
 ==> meson: Successfully installed meson-1.5.1-6hupfjy6ftiszkocwc3xtuna5dhpk3zv
-  Stage: 1.28s.  Install: 1.43s.  Post-install: 0.09s.  Total: 2.87s
+  Stage: 0.10s.  Install: 1.41s.  Post-install: 0.09s.  Total: 1.67s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/meson-1.5.1-6hupfjy6ftiszkocwc3xtuna5dhpk3zv
+==> Installing py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o [85/94]
+==> No binary for py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o found: installing from source
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/71/7146dd2af8682b4ca61331851e6aebce9fe5158e75300343f80c07ca80b1faff.tar.gz
+==> No patches needed for py-cython
+==> py-cython: Executing phase: 'install'
+==> py-cython: Successfully installed py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o
+  Stage: 0.05s.  Install: 2m 31.62s.  Post-install: 0.12s.  Total: 2m 31.85s
+[+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-cython-3.0.11-tfucalrhmmey5yddt3zg44jusxrhhh7o
 ==> Installing trilinos-15.0.0-eoh44vebvs6ywtejn5dqsack7ylqngdm [86/94]
 ==> No binary for trilinos-15.0.0-eoh44vebvs6ywtejn5dqsack7ylqngdm found: installing from source
 ==> Error: TypeError: 'TrilinosWrapper' object is not subscriptable
@@ -4614,50 +7149,50 @@ Building CUDA Morphorm!
         528            else:
 
 
-==> Warning: Skipping build of platoengine-develop-vjqbrnb4b733lkfnqzdxswwd2na3oyno since trilinos-15.0.0-eoh44vebvs6ywtejn5dqsack7ylqngdm failed
-==> Warning: Skipping build of platoanalyze-develop-gvt2w43tqvvuewjmqlexk75jqfpwm424 since platoengine-develop-vjqbrnb4b733lkfnqzdxswwd2na3oyno failed
+==> Warning: Skipping build of platoanalyze-develop-gvt2w43tqvvuewjmqlexk75jqfpwm424 since trilinos-15.0.0-eoh44vebvs6ywtejn5dqsack7ylqngdm failed
 ==> Warning: Skipping build of morphormtests-main-6lfud324353ws3xl7gqkn2eyt64ha225 since platoanalyze-develop-gvt2w43tqvvuewjmqlexk75jqfpwm424 failed
+==> Warning: Skipping build of platoengine-develop-vjqbrnb4b733lkfnqzdxswwd2na3oyno since trilinos-15.0.0-eoh44vebvs6ywtejn5dqsack7ylqngdm failed
 ==> Installing py-packaging-24.1-w374vhvv7rieqeiynn2eosoci7srwiw6 [87/94]
 ==> No binary for py-packaging-24.1-w374vhvv7rieqeiynn2eosoci7srwiw6 found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/02/026ed72c8ed3fcce5bf8950572258698927fd1dbda10a5e981cdf0ac37f4f002.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/02/026ed72c8ed3fcce5bf8950572258698927fd1dbda10a5e981cdf0ac37f4f002.tar.gz
 ==> No patches needed for py-packaging
 ==> py-packaging: Executing phase: 'install'
 ==> py-packaging: Successfully installed py-packaging-24.1-w374vhvv7rieqeiynn2eosoci7srwiw6
-  Stage: 0.53s.  Install: 0.51s.  Post-install: 0.02s.  Total: 1.12s
+  Stage: 0.01s.  Install: 0.49s.  Post-install: 0.02s.  Total: 0.58s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-packaging-24.1-w374vhvv7rieqeiynn2eosoci7srwiw6
 ==> Installing py-pyproject-metadata-0.7.1-hpv2kwk6xw3b2bvr3dclo6pprmsppwwd [88/94]
 ==> No binary for py-pyproject-metadata-0.7.1-hpv2kwk6xw3b2bvr3dclo6pprmsppwwd found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/0a/0a94f18b108b9b21f3a26a3d541f056c34edcb17dc872a144a15618fed7aef67.tar.gz
 ==> No patches needed for py-pyproject-metadata
 ==> py-pyproject-metadata: Executing phase: 'install'
 ==> py-pyproject-metadata: Successfully installed py-pyproject-metadata-0.7.1-hpv2kwk6xw3b2bvr3dclo6pprmsppwwd
-  Stage: 0.33s.  Install: 0.62s.  Post-install: 0.02s.  Total: 1.02s
+  Stage: 0.01s.  Install: 0.60s.  Post-install: 0.02s.  Total: 0.69s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-pyproject-metadata-0.7.1-hpv2kwk6xw3b2bvr3dclo6pprmsppwwd
 ==> Installing py-meson-python-0.16.0-7bhmmpp7ubrfzlleoi26lwq5npgl53yp [89/94]
 ==> No binary for py-meson-python-0.16.0-7bhmmpp7ubrfzlleoi26lwq5npgl53yp found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/90/9068c17e36c89d6c7ff709fffb2a8a9925e8cd0b02629728e5ceaf2ec505cb5f.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/90/9068c17e36c89d6c7ff709fffb2a8a9925e8cd0b02629728e5ceaf2ec505cb5f.tar.gz
 ==> No patches needed for py-meson-python
 ==> py-meson-python: Executing phase: 'install'
 ==> py-meson-python: Successfully installed py-meson-python-0.16.0-7bhmmpp7ubrfzlleoi26lwq5npgl53yp
-  Stage: 0.48s.  Install: 0.96s.  Post-install: 0.02s.  Total: 1.54s
+  Stage: 0.01s.  Install: 0.93s.  Post-install: 0.02s.  Total: 1.03s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-meson-python-0.16.0-7bhmmpp7ubrfzlleoi26lwq5npgl53yp
 ==> Installing py-numpy-2.1.2-qqfnazmaflowe7gl3s3m7uvmj4mhuboa [90/94]
 ==> No binary for py-numpy-2.1.2-qqfnazmaflowe7gl3s3m7uvmj4mhuboa found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/13/13532a088217fa624c99b843eeb54640de23b3414b14aa66d023805eb731066c.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/13/13532a088217fa624c99b843eeb54640de23b3414b14aa66d023805eb731066c.tar.gz
 ==> Applied patch /projects/NT_Morph/spack/var/spack/repos/builtin/packages/py-numpy/check_executables.patch
 ==> py-numpy: Executing phase: 'install'
 ==> py-numpy: Successfully installed py-numpy-2.1.2-qqfnazmaflowe7gl3s3m7uvmj4mhuboa
-  Stage: 3.07s.  Install: 43.71s.  Post-install: 0.26s.  Total: 47.12s
+  Stage: 0.26s.  Install: 43.49s.  Post-install: 0.26s.  Total: 44.09s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/py-numpy-2.1.2-qqfnazmaflowe7gl3s3m7uvmj4mhuboa
 ==> Installing nlopt-2.8.0-ypplkqeuy4jwpz724addfzsceerx35wl [91/94]
 ==> No binary for nlopt-2.8.0-ypplkqeuy4jwpz724addfzsceerx35wl found: installing from source
-==> Fetching https://mirror.spack.io/_source-cache/archive/e0/e02a4956a69d323775d79fdaec7ba7a23ed912c7d45e439bc933d991ea3193fd.tar.gz
+==> Using cached archive: /projects/NT_Morph/spack/var/spack/cache/_source-cache/archive/e0/e02a4956a69d323775d79fdaec7ba7a23ed912c7d45e439bc933d991ea3193fd.tar.gz
 ==> No patches needed for nlopt
 ==> nlopt: Executing phase: 'cmake'
 ==> nlopt: Executing phase: 'build'
 ==> nlopt: Executing phase: 'install'
 ==> nlopt: Successfully installed nlopt-2.8.0-ypplkqeuy4jwpz724addfzsceerx35wl
-  Stage: 0.83s.  Cmake: 1.50s.  Build: 5.20s.  Install: 0.06s.  Post-install: 0.04s.  Total: 7.73s
+  Stage: 0.03s.  Cmake: 1.49s.  Build: 5.22s.  Install: 0.06s.  Post-install: 0.04s.  Total: 6.93s
 [+] /projects/NT_Morph/spack/opt/spack/linux-ubuntu24.04-cascadelake/gcc-11.4.0/nlopt-2.8.0-ypplkqeuy4jwpz724addfzsceerx35wl
 ==> Error: morphormtests-main-6lfud324353ws3xl7gqkn2eyt64ha225: Package was not installed
 ==> Error: Installation request failed.  Refer to reported errors for failing package(s).
