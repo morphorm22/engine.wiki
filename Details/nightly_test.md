@@ -47,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/29882/exe ']'
-++++ readlink /proc/29882/exe
++++ '[' -f /proc/398564/exe ']'
+++++ readlink /proc/398564/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -104,9 +104,9 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ '[' -z '' ']'
 ++ need_module=no
 ++ _spack_fn_exists use
-++ grep -q function
 ++ LANG=
 ++ type use
+++ grep -q function
 ++ _spack_fn_exists module
 ++ LANG=
 ++ type module
@@ -596,8 +596,8 @@ Building MORIS-Free Morphorm!
 + shift
 + case $_sp_subcommand in
 + command spack repo add /projects/NT_Morph/engine/share/spack-repo/plato
-==> Added repo with namespace 'plato'.
-+ return 0
+==> Error: No such file or directory: /projects/NT_Morph/engine/share/spack-repo/plato
++ return 1
 + spack develop --path /projects/NT_Morph/engine -b /projects/NT_Morph/engine/build platoengine@develop
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
 + : the real spack script is here: /projects/NT_Morph/spack/bin/spack
@@ -712,8 +712,8 @@ Building MORIS-Free Morphorm!
 + shift
 + case $_sp_subcommand in
 + command spack add morphormtests@main+hex '^platoanalyze@develop~cuda~amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing+analyze_tests~xtk' '^openblas' '^netlib-lapack'
-==> Adding morphormtests@main+hex ^netlib-lapack ^openblas ^platoanalyze@develop~amgx~cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk to environment /projects/NT_Morph
-+ return 0
+==> Error: no such package: morphormtests
++ return 1
 + spack config add packages:all:variants:build_type=RelWithDebInfo
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
 + : the real spack script is here: /projects/NT_Morph/spack/bin/spack
@@ -753,7 +753,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Sat Nov 15 01:06:39 AM MST 2025","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Sun Nov 16 01:08:19 AM MST 2025","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
@@ -778,10 +778,8 @@ Building MORIS-Free Morphorm!
 + shift
 + case $_sp_subcommand in
 + command spack concretize -f -U
-==> Error: a single spec was requested, but parsed more than one:
-gcc@11.4.0 languages:='c,c++,fortran'
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-+ return 3
+==> No new specs to concretize.
++ return 0
 + echo 'Installing Morphorm!'
 Installing Morphorm!
 + spack install
@@ -806,12 +804,10 @@ Installing Morphorm!
 + shift
 + case $_sp_subcommand in
 + command spack install
-==> Error: a single spec was requested, but parsed more than one:
-gcc@11.4.0 languages:='c,c++,fortran'
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-+ return 3
-+ '[' 3 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"MF Build","message":"Failed","color":"red"}'
+==> /projects/NT_Morph environment has no specs to install
++ return 0
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"MF Build","message":"Passing","color":"green"}'
 + ENG_BUILD_DIR=/projects/NT_Morph/engine/build
 + echo ''
 
@@ -944,8 +940,8 @@ Building CUDA Morphorm!
 + shift
 + case $_sp_subcommand in
 + command spack add morphormtests@main+cuda+hex '^platoanalyze@develop+cuda+amgx+mpmd+python+geometry+esp+enginemesh+tacho+tpetra+hex' '^platoengine@develop+analyze_tests+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk+cuda' '^openblas' '^netlib-lapack' '^cuda@11.6' '^trilinos+exodus+chaco+intrepid+shards~mumps+cuda+wrapper' gotype=int
-==> Adding morphormtests@main+cuda+hex ^cuda@11.6 ^netlib-lapack ^openblas ^platoanalyze@develop+amgx+cuda+enginemesh+esp+geometry+hex+mpmd+python+tacho+tpetra ^platoengine@develop+analyze_tests+cuda+esp+expy+geometry+ipopt+platoproxy+platostatics+prune+stk+unit_testing~xtk ^trilinos+chaco+cuda+exodus+intrepid~mumps+shards+wrapper gotype=int to environment /projects/NT_Morph
-+ return 0
+==> Error: no such package: morphormtests
++ return 1
 + spack config add 'packages:all:variants:cuda_arch=86 build_type=RelWithDebInfo'
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
 + : the real spack script is here: /projects/NT_Morph/spack/bin/spack
@@ -1095,10 +1091,8 @@ gcc@11.4.0 languages:='c,c++,fortran'
 + shift
 + case $_sp_subcommand in
 + command spack concretize -f -U
-==> Error: a single spec was requested, but parsed more than one:
-gcc@11.4.0 languages:='c,c++,fortran'
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-+ return 3
+==> No new specs to concretize.
++ return 0
 + spack install
 + : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
 + : the real spack script is here: /projects/NT_Morph/spack/bin/spack
@@ -1121,12 +1115,10 @@ gcc@11.4.0 languages:='c,c++,fortran'
 + shift
 + case $_sp_subcommand in
 + command spack install
-==> Error: a single spec was requested, but parsed more than one:
-gcc@11.4.0 languages:='c,c++,fortran'
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-+ return 3
-+ '[' 3 -ne 0 ']'
-+ echo '{"schemaVersion":1,"label":"CUDA Build","message":"Failed","color":"red"}'
+==> /projects/NT_Morph environment has no specs to install
++ return 0
++ '[' 0 -ne 0 ']'
++ echo '{"schemaVersion":1,"label":"CUDA Build","message":"Passing","color":"green"}'
 + ENG_BUILD_DIR=/projects/NT_Morph/engine/build
 + echo ''
 
