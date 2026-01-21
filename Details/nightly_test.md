@@ -10,7 +10,6 @@ Cleaning build directory!
 + rm -rf spack engine analyze moris morphormtests
 + rm -rf .spack-env
 + rm spack.yaml spack.lock
-rm: cannot remove 'spack.yaml': No such file or directory
 rm: cannot remove 'spack.lock': No such file or directory
 + git clone git@github.com:spack/spack.git
 Cloning into 'spack'...
@@ -48,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/11160/exe ']'
-++++ readlink /proc/11160/exe
++++ '[' -f /proc/20789/exe ']'
+++++ readlink /proc/20789/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -742,8 +741,7 @@ Building MORIS-Free Morphorm!
 /projects/NT_Morph/nightly/engine.wiki /projects/NT_Morph
 + git checkout master
 Already on 'master'
-Your branch is ahead of 'origin/master' by 1 commit.
-  (use "git push" to publish your local commits)
+Your branch is up to date with 'origin/master'.
 + git pull origin master
 From github.com:morphorm22/engine.wiki
  * branch            master     -> FETCH_HEAD
@@ -755,7 +753,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Tue Jan 20 01:06:05 AM MST 2026","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Wed Jan 21 01:06:35 AM MST 2026","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
