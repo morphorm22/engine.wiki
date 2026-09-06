@@ -47,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/260171/exe ']'
-++++ readlink /proc/260171/exe
++++ '[' -f /proc/304442/exe ']'
+++++ readlink /proc/304442/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -104,13 +104,13 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ '[' -z '' ']'
 ++ need_module=no
 ++ _spack_fn_exists use
-++ grep -q function
 ++ LANG=
 ++ type use
+++ grep -q function
 ++ _spack_fn_exists module
+++ grep -q function
 ++ LANG=
 ++ type module
-++ grep -q function
 ++ need_module=yes
 ++ '[' yes = yes ']'
 +++ spack --print-shell-vars sh,modules
@@ -753,7 +753,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Sat Sep  5 01:02:33 AM MDT 2026","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Sun Sep  6 01:02:28 AM MDT 2026","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
