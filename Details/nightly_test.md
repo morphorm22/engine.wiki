@@ -47,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/1100337/exe ']'
-++++ readlink /proc/1100337/exe
++++ '[' -f /proc/33660/exe ']'
+++++ readlink /proc/33660/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -84,12 +84,7 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ eval 'export PATH="/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"'
 +++ export PATH=/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 +++ PATH=/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
-++ eval 'spack() {
-    : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh
-    : the real spack script is here: /projects/NT_Morph/spack/bin/spack
-    _spack_shell_wrapper "$@"
-    return $?
-}'
+++ eval $'spack() {\n    : this is a shell function from: /projects/NT_Morph/spack/share/spack/setup-env.sh\n    : the real spack script is here: /projects/NT_Morph/spack/bin/spack\n    _spack_shell_wrapper "$@"\n    return $?\n}'
 ++ '[' bash = bash ']'
 ++ export -f spack
 ++ export -f _spack_shell_wrapper
@@ -108,9 +103,9 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ type use
 ++ grep -q function
 ++ _spack_fn_exists module
-++ grep -q function
 ++ LANG=
 ++ type module
+++ grep -q function
 ++ need_module=yes
 ++ '[' yes = yes ']'
 +++ spack --print-shell-vars sh,modules
@@ -136,9 +131,9 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 +++ command spack --print-shell-vars sh,modules
 +++ return
 +++ return 0
-++ eval '_sp_sys_type='\''linux-ubuntu24.04-cascadelake'\''' '_sp_compatible_sys_types='\''linux-ubuntu24.04-cascadelake:linux-ubuntu24.04-skylake_avx512:linux-ubuntu24.04-skylake:linux-ubuntu24.04-x86_64_v4:linux-ubuntu24.04-broadwell:linux-ubuntu24.04-haswell:linux-ubuntu24.04-ivybridge:linux-ubuntu24.04-x86_64_v3:linux-ubuntu24.04-sandybridge:linux-ubuntu24.04-westmere:linux-ubuntu24.04-nehalem:linux-ubuntu24.04-core2:linux-ubuntu24.04-x86_64_v2:linux-ubuntu24.04-nocona:linux-ubuntu24.04-x86_64'\''' '_sp_tcl_roots='\''/projects/NT_Morph/spack/share/spack/modules'\''' '_sp_lmod_roots='\''/projects/NT_Morph/spack/share/spack/lmod'\''' '_sp_module_prefix='\''not_installed'\'''
-+++ _sp_sys_type=linux-ubuntu24.04-cascadelake
-+++ _sp_compatible_sys_types=linux-ubuntu24.04-cascadelake:linux-ubuntu24.04-skylake_avx512:linux-ubuntu24.04-skylake:linux-ubuntu24.04-x86_64_v4:linux-ubuntu24.04-broadwell:linux-ubuntu24.04-haswell:linux-ubuntu24.04-ivybridge:linux-ubuntu24.04-x86_64_v3:linux-ubuntu24.04-sandybridge:linux-ubuntu24.04-westmere:linux-ubuntu24.04-nehalem:linux-ubuntu24.04-core2:linux-ubuntu24.04-x86_64_v2:linux-ubuntu24.04-nocona:linux-ubuntu24.04-x86_64
+++ eval '_sp_sys_type='\''linux-ubuntu26.04-cascadelake'\''' '_sp_compatible_sys_types='\''linux-ubuntu26.04-cascadelake:linux-ubuntu26.04-skylake_avx512:linux-ubuntu26.04-skylake:linux-ubuntu26.04-x86_64_v4:linux-ubuntu26.04-broadwell:linux-ubuntu26.04-haswell:linux-ubuntu26.04-ivybridge:linux-ubuntu26.04-x86_64_v3:linux-ubuntu26.04-sandybridge:linux-ubuntu26.04-westmere:linux-ubuntu26.04-nehalem:linux-ubuntu26.04-core2:linux-ubuntu26.04-x86_64_v2:linux-ubuntu26.04-nocona:linux-ubuntu26.04-x86_64'\''' '_sp_tcl_roots='\''/projects/NT_Morph/spack/share/spack/modules'\''' '_sp_lmod_roots='\''/projects/NT_Morph/spack/share/spack/lmod'\''' '_sp_module_prefix='\''not_installed'\'''
++++ _sp_sys_type=linux-ubuntu26.04-cascadelake
++++ _sp_compatible_sys_types=linux-ubuntu26.04-cascadelake:linux-ubuntu26.04-skylake_avx512:linux-ubuntu26.04-skylake:linux-ubuntu26.04-x86_64_v4:linux-ubuntu26.04-broadwell:linux-ubuntu26.04-haswell:linux-ubuntu26.04-ivybridge:linux-ubuntu26.04-x86_64_v3:linux-ubuntu26.04-sandybridge:linux-ubuntu26.04-westmere:linux-ubuntu26.04-nehalem:linux-ubuntu26.04-core2:linux-ubuntu26.04-x86_64_v2:linux-ubuntu26.04-nocona:linux-ubuntu26.04-x86_64
 +++ _sp_tcl_roots=/projects/NT_Morph/spack/share/spack/modules
 +++ _sp_lmod_roots=/projects/NT_Morph/spack/share/spack/lmod
 +++ _sp_module_prefix=not_installed
@@ -148,170 +143,170 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ '[' bash = zsh ']'
 ++ for pth in $2
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-cascadelake
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-cascadelake
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-cascadelake ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-cascadelake ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-cascadelake
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-cascadelake
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-cascadelake ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-cascadelake ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake_avx512
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake_avx512
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake_avx512 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake_avx512 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake_avx512
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake_avx512
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake_avx512 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake_avx512 ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-skylake ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-skylake ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v4
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v4
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v4 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v4 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v4
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v4
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v4 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v4 ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-broadwell
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-broadwell
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-broadwell ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-broadwell ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-broadwell
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-broadwell
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-broadwell ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-broadwell ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-haswell
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-haswell
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-haswell ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-haswell ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-haswell
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-haswell
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-haswell ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-haswell ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-ivybridge
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-ivybridge
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-ivybridge ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-ivybridge ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-ivybridge
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-ivybridge
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-ivybridge ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-ivybridge ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v3
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v3
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v3 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v3 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v3
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v3
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v3 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v3 ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-sandybridge
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-sandybridge
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-sandybridge ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-sandybridge ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-sandybridge
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-sandybridge
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-sandybridge ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-sandybridge ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-westmere
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-westmere
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-westmere ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-westmere ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-westmere
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-westmere
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-westmere ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-westmere ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nehalem
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nehalem
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nehalem ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nehalem ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nehalem
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nehalem
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nehalem ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nehalem ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-core2
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-core2
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-core2 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-core2 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-core2
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-core2
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-core2 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-core2 ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v2
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v2
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v2 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v2 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v2
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v2
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64_v2 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64_v2 ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nocona
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nocona
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nocona ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nocona ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nocona
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nocona
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-nocona ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-nocona ']'
 ++ for systype in ${_sp_compatible_sys_types}
-++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64
+++ _spack_pathadd MODULEPATH /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64
 ++ _pa_varname=PATH
 ++ _pa_new_path=MODULEPATH
-++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64 ']'
+++ '[' -n /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64 ']'
 ++ _pa_varname=MODULEPATH
-++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64
+++ _pa_new_path=/projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64
 ++ eval '_pa_oldvalue=${MODULEPATH:-}'
 +++ _pa_oldvalue=
 ++ _pa_canonical=:
-++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu24.04-x86_64 ']'
+++ '[' -d /projects/NT_Morph/spack/share/spack/modules/linux-ubuntu26.04-x86_64 ']'
 ++ test bash = bash
 ++ source /projects/NT_Morph/spack/share/spack/spack-completion.bash
 +++ test -n ''
@@ -388,22 +383,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 + '[' ' /projects/NT_Morph' '!=' ' /projects/NT_Morph' ']'
 ++ SPACK_COLOR=always
 ++ command spack env activate --sh /projects/NT_Morph
-+ stdout='export SPACK_ENV=/projects/NT_Morph;
-export SPACK_ENV_VIEW=default;
-alias despacktivate='\''spack env deactivate'\'';
-export ACLOCAL_PATH=/projects/NT_Morph/.spack-env/view/share/aclocal;
-export CMAKE_PREFIX_PATH=/projects/NT_Morph/.spack-env/view;
-export MANPATH=/projects/NT_Morph/.spack-env/view/share/man:/projects/NT_Morph/.spack-env/view/man:/usr/local/texlive/2023/texmf-dist/doc/man:;
-export PATH=/projects/NT_Morph/.spack-env/view/bin:/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin;
-export PKG_CONFIG_PATH=/projects/NT_Morph/.spack-env/view/share/pkgconfig:/projects/NT_Morph/.spack-env/view/lib64/pkgconfig:/projects/NT_Morph/.spack-env/view/lib/pkgconfig;'
-+ eval 'export SPACK_ENV=/projects/NT_Morph;
-export SPACK_ENV_VIEW=default;
-alias despacktivate='\''spack env deactivate'\'';
-export ACLOCAL_PATH=/projects/NT_Morph/.spack-env/view/share/aclocal;
-export CMAKE_PREFIX_PATH=/projects/NT_Morph/.spack-env/view;
-export MANPATH=/projects/NT_Morph/.spack-env/view/share/man:/projects/NT_Morph/.spack-env/view/man:/usr/local/texlive/2023/texmf-dist/doc/man:;
-export PATH=/projects/NT_Morph/.spack-env/view/bin:/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin;
-export PKG_CONFIG_PATH=/projects/NT_Morph/.spack-env/view/share/pkgconfig:/projects/NT_Morph/.spack-env/view/lib64/pkgconfig:/projects/NT_Morph/.spack-env/view/lib/pkgconfig;'
++ stdout=$'export SPACK_ENV=/projects/NT_Morph;\nexport SPACK_ENV_VIEW=default;\nalias despacktivate=\'spack env deactivate\';\nexport ACLOCAL_PATH=/projects/NT_Morph/.spack-env/view/share/aclocal;\nexport CMAKE_PREFIX_PATH=/projects/NT_Morph/.spack-env/view;\nexport MANPATH=/projects/NT_Morph/.spack-env/view/share/man:/projects/NT_Morph/.spack-env/view/man:/usr/local/texlive/2023/texmf-dist/doc/man:;\nexport PATH=/projects/NT_Morph/.spack-env/view/bin:/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin;\nexport PKG_CONFIG_PATH=/projects/NT_Morph/.spack-env/view/share/pkgconfig:/projects/NT_Morph/.spack-env/view/lib64/pkgconfig:/projects/NT_Morph/.spack-env/view/lib/pkgconfig;'
++ eval $'export SPACK_ENV=/projects/NT_Morph;\nexport SPACK_ENV_VIEW=default;\nalias despacktivate=\'spack env deactivate\';\nexport ACLOCAL_PATH=/projects/NT_Morph/.spack-env/view/share/aclocal;\nexport CMAKE_PREFIX_PATH=/projects/NT_Morph/.spack-env/view;\nexport MANPATH=/projects/NT_Morph/.spack-env/view/share/man:/projects/NT_Morph/.spack-env/view/man:/usr/local/texlive/2023/texmf-dist/doc/man:;\nexport PATH=/projects/NT_Morph/.spack-env/view/bin:/projects/NT_Morph/spack/bin:/usr/local/texlive/2023/bin/x86_64-linux:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin;\nexport PKG_CONFIG_PATH=/projects/NT_Morph/.spack-env/view/share/pkgconfig:/projects/NT_Morph/.spack-env/view/lib64/pkgconfig:/projects/NT_Morph/.spack-env/view/lib/pkgconfig;'
 ++ export SPACK_ENV=/projects/NT_Morph
 ++ SPACK_ENV=/projects/NT_Morph
 ++ export SPACK_ENV_VIEW=default
@@ -753,7 +734,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Wed Sep 30 01:02:31 AM MDT 2026","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Thu Oct  1 01:02:35 AM MDT 2026","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
