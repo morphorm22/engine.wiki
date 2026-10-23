@@ -47,8 +47,8 @@ HEAD is now at 2bfcc69fa8 Set version to v0.23.1
 ++ export _sp_initializing=true
 ++ _sp_initializing=true
 +++ _spack_determine_shell
-+++ '[' -f /proc/926624/exe ']'
-++++ readlink /proc/926624/exe
++++ '[' -f /proc/1001422/exe ']'
+++++ readlink /proc/1001422/exe
 +++ _sp_exe=/usr/bin/bash
 +++ basename /usr/bin/bash
 +++ tr -d 0123456789
@@ -734,7 +734,7 @@ Switched to a new branch 'working'
 + popd
 /projects/NT_Morph
 ++ date
-+ echo '{"schemaVersion":1,"label":"Today is","message":"Thu Oct 22 01:02:43 AM MDT 2026","color":"blue"}'
++ echo '{"schemaVersion":1,"label":"Today is","message":"Fri Oct 23 01:02:39 AM MDT 2026","color":"blue"}'
 + echo 'Building MORIS-Free Morphorm!'
 Building MORIS-Free Morphorm!
 + spack concretize -f -U
